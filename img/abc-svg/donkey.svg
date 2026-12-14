@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="dnk-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A8B4C7"/>
+      <stop offset="0.6" stop-color="#8795AD"/>
+      <stop offset="1" stop-color="#6B7891"/>
+    </linearGradient>
+    <linearGradient id="dnk-muzzle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5F7FA"/>
+      <stop offset="1" stop-color="#DCE2EC"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#ECF4EA"/>
+  <ellipse cx="206" cy="270" rx="112" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- Tufted donkey tail -->
+  <path d="M276 168 C 306 172, 318 196, 310 220" fill="none" stroke="#7A88A1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M310 214 C 322 222, 322 238, 308 242 C 296 238, 298 222, 310 214 Z" fill="#3D4E6E"/>
+  <!-- Back legs -->
+  <rect x="166" y="198" width="22" height="62" rx="9" fill="#6D7A94"/>
+  <rect x="242" y="198" width="22" height="62" rx="9" fill="#6D7A94"/>
+  <rect x="166" y="248" width="22" height="14" rx="5" fill="#2C3852"/>
+  <rect x="242" y="248" width="22" height="14" rx="5" fill="#2C3852"/>
+  <!-- Plump grey donkey body -->
+  <ellipse cx="218" cy="180" rx="68" ry="44" fill="url(#dnk-body)"/>
+  <ellipse cx="218" cy="196" rx="46" ry="22" fill="#DCE2EC" opacity="0.72"/>
+  <!-- Front legs -->
+  <rect x="150" y="200" width="24" height="64" rx="10" fill="url(#dnk-body)"/>
+  <rect x="256" y="200" width="24" height="64" rx="10" fill="url(#dnk-body)"/>
+  <rect x="150" y="250" width="24" height="15" rx="5" fill="#2C3852"/>
+  <rect x="256" y="250" width="24" height="15" rx="5" fill="#2C3852"/>
+  <!-- Thick donkey neck & spiky upright dark mane -->
+  <path d="M138 112 L 182 118 L 194 176 L 146 178 Z" fill="url(#dnk-body)"/>
+  <path d="M162 88 L 178 96 L 170 108 L 186 116 L 176 128 L 192 138 L 180 150 L 166 138 L 154 114 Z" fill="#3D4E6E"/>
+  <!-- Signature HUGE tall donkey ears with pink insides! -->
+  <g transform="rotate(-18 134 74)">
+    <ellipse cx="134" cy="56" rx="14" ry="44" fill="#7D8BA6" stroke="#5D6B85" stroke-width="2.5"/>
+    <ellipse cx="134" cy="58" rx="7" ry="30" fill="#F2B8C6"/>
+  </g>
+  <g transform="rotate(20 166 74)">
+    <ellipse cx="166" cy="56" rx="14" ry="44" fill="#7D8BA6" stroke="#5D6B85" stroke-width="2.5"/>
+    <ellipse cx="166" cy="58" rx="7" ry="30" fill="#F2B8C6"/>
+  </g>
+  <!-- Cute forelock tuft between ears -->
+  <path d="M138 82 C 146 70, 158 70, 164 84 C 156 80, 148 84, 144 92 Z" fill="#3D4E6E"/>
+  <!-- Friendly donkey head & pale white/cream muzzle -->
+  <ellipse cx="138" cy="118" rx="38" ry="36" fill="url(#dnk-body)"/>
+  <ellipse cx="110" cy="138" rx="34" ry="26" fill="url(#dnk-muzzle)" stroke="#BAC5D9" stroke-width="2"/>
+  <!-- Cute nostrils & happy gentle smile -->
+  <ellipse cx="96" cy="132" rx="4.5" ry="3" fill="#3D4E6E"/>
+  <ellipse cx="114" cy="132" rx="4.5" ry="3" fill="#3D4E6E"/>
+  <path d="M96 148 Q 108 158, 122 148" fill="none" stroke="#3D4E6E" stroke-width="3" stroke-linecap="round"/>
+  <!-- Bright friendly eyes & rosy cheek -->
+  <circle cx="134" cy="108" r="6.5" fill="#23304D"/>
+  <circle cx="136" cy="105.5" r="2.4" fill="#FFFFFF"/>
+  <circle cx="158" cy="108" r="6" fill="#23304D"/>
+  <circle cx="160" cy="105.5" r="2.2" fill="#FFFFFF"/>
+  <ellipse cx="144" cy="124" rx="7" ry="4.5" fill="#FF9AA8" opacity="0.48"/>
+  <!-- Sparkles -->
+  <path d="M78 76 Q 78 83, 85 83 Q 78 83, 78 90 Q 78 83, 71 83 Q 78 83, 78 76 Z" fill="#FFC93C"/>
+  <path d="M322 124 Q 322 130, 328 130 Q 322 130, 322 136 Q 322 130, 316 130 Q 322 130, 322 124 Z" fill="#22B26A"/>
+</svg>

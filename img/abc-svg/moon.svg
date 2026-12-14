@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="moon-glow" cx="0.3" cy="0.6" r="0.8"><stop offset="0" stop-color="#FFF3B8"/><stop offset="0.55" stop-color="#FFDB5C"/><stop offset="1" stop-color="#F5B82E"/></radialGradient>
+    <clipPath id="moon-clip"><path d="M187.7 30.3 A 120 120 0 1 0 304.2 202 A 104 104 0 0 1 187.7 30.3 Z"/></clipPath>
+  </defs>
+  <path d="M52 96 C 90 30, 256 14, 334 48 C 398 76, 400 202, 352 250 C 306 296, 116 298, 60 260 C 10 226, 16 150, 52 96 Z" fill="#ECE5FF"/>
+  <!-- stars -->
+  <g fill="#FFC93C" stroke="#FFC93C" stroke-width="3" stroke-linejoin="round">
+    <path d="M272.0 95.0 L 276.4 105.9 L 288.2 106.7 L 279.1 114.3 L 282.0 125.8 L 272.0 119.5 L 262.0 125.8 L 264.9 114.3 L 255.8 106.7 L 267.6 105.9 Z"/>
+    <path d="M338.0 59.0 L 340.9 66.0 L 348.5 66.6 L 342.8 71.5 L 344.5 78.9 L 338.0 75.0 L 331.5 78.9 L 333.2 71.5 L 327.5 66.6 L 335.1 66.0 Z"/>
+    <path d="M328.0 222.0 L 330.6 228.4 L 337.5 228.9 L 332.3 233.4 L 333.9 240.1 L 328.0 236.5 L 322.1 240.1 L 323.7 233.4 L 318.5 228.9 L 325.4 228.4 Z"/>
+    <path d="M80.0 49.0 L 82.4 54.8 L 88.6 55.2 L 83.8 59.2 L 85.3 65.3 L 80.0 62.0 L 74.7 65.3 L 76.2 59.2 L 71.4 55.2 L 77.6 54.8 Z"/>
+  </g>
+  <circle cx="356" cy="150" r="3.5" fill="#B39DFF"/>
+  <circle cx="226" cy="58" r="3" fill="#B39DFF"/>
+  <circle cx="300" cy="160" r="3" fill="#B39DFF"/>
+  <g transform="translate(8 0)">
+    <path d="M187.7 30.3 A 120 120 0 1 0 304.2 202 A 104 104 0 0 1 187.7 30.3 Z" fill="url(#moon-glow)"/>
+    <g clip-path="url(#moon-clip)">
+      <path d="M150 52 A 104 104 0 0 0 290 214 A 112 112 0 0 1 150 52 Z" fill="#E8A21E" opacity="0.18"/>
+      <circle cx="104" cy="196" r="13" fill="#F0B12A" opacity="0.4"/>
+      <circle cx="160" cy="236" r="9" fill="#F0B12A" opacity="0.4"/>
+      <circle cx="214" cy="250" r="7" fill="#F0B12A" opacity="0.35"/>
+    </g>
+    <path d="M110 86 C 96 108, 90 136, 94 164" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+    <!-- sleepy face -->
+    <path d="M120 142 Q 132 154 144 142" fill="none" stroke="#23304D" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M124 149 L 121 155 M 132 152 L 132 158 M 140 149 L 143 155" stroke="#23304D" stroke-width="2.2" stroke-linecap="round"/>
+    <ellipse cx="128" cy="172" rx="11" ry="7" fill="#FF85B8" opacity="0.5"/>
+    <path d="M148 182 Q 158 194 170 183" fill="none" stroke="#23304D" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+</svg>

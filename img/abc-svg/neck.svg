@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="nck-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+    <linearGradient id="nck-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9D6"/><stop offset="1" stop-color="#F5BF96"/></linearGradient>
+    <linearGradient id="nck-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6EA6FF"/><stop offset="1" stop-color="#2D6BEF"/></linearGradient>
+    <linearGradient id="nck-hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A4E36"/><stop offset="1" stop-color="#4B2B1A"/></linearGradient>
+    <radialGradient id="nck-glow"><stop offset="0" stop-color="#FFF2A0" stop-opacity="0.95"/><stop offset="0.65" stop-color="#FFE066" stop-opacity="0.4"/><stop offset="1" stop-color="#FFE066" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E3EEFF"/>
+
+  <g clip-path="url(#nck-clip)">
+    <!-- Shoulders & shirt (lineless) -->
+    <path d="M98 296 C 104 222, 144 198, 192 198 C 240 198, 280 222, 286 296 Z" fill="url(#nck-shirt)"/>
+    <!-- Soft golden glow highlighting the NECK -->
+    <ellipse cx="192" cy="182" rx="40" ry="26" fill="url(#nck-glow)"/>
+    <!-- Natural sturdy child's NECK (not skinny/elongated!) -->
+    <rect x="174" y="148" width="36" height="58" rx="16" fill="#F2BA92"/>
+    <path d="M176 164 Q 192 174, 208 164" fill="none" stroke="#DF9F76" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M168 198 C 180 212, 204 212, 216 198" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity="0.92"/>
+
+    <!-- Ears & warm friendly face -->
+    <circle cx="136" cy="106" r="11" fill="url(#nck-skin)"/>
+    <circle cx="248" cy="106" r="11" fill="url(#nck-skin)"/>
+    <ellipse cx="192" cy="102" rx="58" ry="55" fill="url(#nck-skin)"/>
+
+    <!-- Neat soft hair -->
+    <path d="M134 102 C 128 50, 164 34, 194 34 C 228 34, 256 52, 250 102 C 244 82, 232 72, 214 74 C 202 66, 184 66, 172 74 C 154 72, 140 82, 134 102 Z" fill="url(#nck-hair)"/>
+    <path d="M164 48 C 180 41, 204 41, 218 46" fill="none" stroke="#9E6A4B" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- Sparkling eyes, blush & happy smile -->
+    <path d="M162 88 Q 170 83, 178 87 M206 87 Q 214 83, 222 88" fill="none" stroke="#7A4E36" stroke-width="2.6" stroke-linecap="round"/>
+    <ellipse cx="170" cy="104" rx="7.5" ry="9" fill="#23304D"/>
+    <circle cx="172.5" cy="101" r="2.6" fill="#FFFFFF"/>
+    <ellipse cx="214" cy="104" rx="7.5" ry="9" fill="#23304D"/>
+    <circle cx="216.5" cy="101" r="2.6" fill="#FFFFFF"/>
+    <ellipse cx="156" cy="120" rx="9.5" ry="6" fill="#FF85B8" opacity="0.45"/>
+    <ellipse cx="228" cy="120" rx="9.5" ry="6" fill="#FF85B8" opacity="0.45"/>
+    <path d="M180 128 C 186 138, 198 138, 204 128" fill="none" stroke="#23304D" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Natural gently curved raised arm + soft lineless hand pointing to NECK -->
+    <path d="M246 250 C 288 238, 300 208, 264 184" fill="none" stroke="#1E52C4" stroke-width="31" stroke-linecap="round" opacity="0.32"/>
+    <path d="M250 248 C 288 238, 300 208, 266 184" fill="none" stroke="url(#nck-shirt)" stroke-width="26" stroke-linecap="round"/>
+    <g transform="translate(212 182) rotate(10) scale(0.92)">
+      <rect x="24" y="-12" width="42" height="32" rx="14" fill="url(#nck-skin)" stroke="#D99A72" stroke-width="1.5"/>
+      <path d="M34 8 C 40 11, 48 11, 54 8 M34 17 C 40 19, 48 19, 54 17" fill="none" stroke="#D99A72" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+      <path d="M30 -10 L 2 -10 C -6 -10, -6 4, 2 4 L 30 4 Z" fill="url(#nck-skin)" stroke="#D99A72" stroke-width="1.5"/>
+      <ellipse cx="5" cy="-3" rx="3.5" ry="4" fill="#FFFFFF" opacity="0.6"/>
+      <path d="M44 -12 C 34 -18, 22 -16, 22 -9 C 24 -4, 36 -4, 46 -6 Z" fill="#F2BC94" stroke="#D99A72" stroke-width="1.2"/>
+    </g>
+
+    <path d="M82 110 Q 82 118, 90 118 Q 82 118, 82 126 Q 82 118, 74 118 Q 82 118, 82 110 Z" fill="#FFC93C"/>
+    <path d="M314 82 Q 314 88, 320 88 Q 314 88, 314 94 Q 314 88, 308 88 Q 314 88, 314 82 Z" fill="#6EA6FF"/>
+  </g>
+</svg>

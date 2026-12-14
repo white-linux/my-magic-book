@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="girl-hair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A5233"/>
+      <stop offset="1" stop-color="#5C311B"/>
+    </linearGradient>
+    <linearGradient id="girl-dress" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7EDB8F"/>
+      <stop offset="0.55" stop-color="#22B26A"/>
+      <stop offset="1" stop-color="#168A50"/>
+    </linearGradient>
+    <linearGradient id="girl-skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDE1C8"/>
+      <stop offset="1" stop-color="#F3C39E"/>
+    </linearGradient>
+  </defs>
+  <path d="M52 84 C 94 24, 272 14, 342 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 14 138, 52 84 Z" fill="#DDF6E6"/>
+  <ellipse cx="200" cy="274" rx="86" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- pigtails -->
+  <circle cx="122" cy="96" r="32" fill="url(#girl-hair)"/>
+  <circle cx="278" cy="96" r="32" fill="url(#girl-hair)"/>
+  <!-- hair bows -->
+  <path d="M134 74 L 152 62 L 150 84 Z M134 74 L 122 58 L 116 78 Z" fill="#E2408A"/>
+  <circle cx="136" cy="74" r="6" fill="#FF85B8"/>
+  <path d="M266 74 L 248 62 L 250 84 Z M266 74 L 278 58 L 284 78 Z" fill="#E2408A"/>
+  <circle cx="264" cy="74" r="6" fill="#FF85B8"/>
+  <!-- legs & shoes -->
+  <rect x="176" y="218" width="14" height="44" rx="7" fill="url(#girl-skin)"/>
+  <rect x="210" y="218" width="14" height="44" rx="7" fill="url(#girl-skin)"/>
+  <ellipse cx="179" cy="264" rx="16" ry="9" fill="#EF4A36"/>
+  <ellipse cx="221" cy="264" rx="16" ry="9" fill="#EF4A36"/>
+  <!-- arms waving -->
+  <path d="M164 166 C 142 158, 126 144, 120 130" fill="none" stroke="url(#girl-skin)" stroke-width="15" stroke-linecap="round"/>
+  <path d="M236 166 C 258 158, 274 144, 280 130" fill="none" stroke="url(#girl-skin)" stroke-width="15" stroke-linecap="round"/>
+  <!-- dress -->
+  <path d="M170 156 L 230 156 L 252 226 C 224 234, 176 234, 148 226 Z" fill="url(#girl-dress)"/>
+  <path d="M174 156 Q 200 172, 226 156" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="182" cy="196" r="5" fill="#FFC93C"/>
+  <circle cx="204" cy="208" r="5" fill="#FFC93C"/>
+  <circle cx="224" cy="192" r="5" fill="#FFC93C"/>
+  <!-- neck -->
+  <rect x="190" y="142" width="20" height="18" rx="8" fill="url(#girl-skin)"/>
+  <!-- head -->
+  <circle cx="200" cy="100" r="52" fill="url(#girl-hair)"/>
+  <ellipse cx="148" cy="106" rx="9" ry="11" fill="url(#girl-skin)"/>
+  <ellipse cx="252" cy="106" rx="9" ry="11" fill="url(#girl-skin)"/>
+  <circle cx="200" cy="106" r="46" fill="url(#girl-skin)"/>
+  <!-- bangs -->
+  <path d="M154 96 C 160 58, 240 58, 246 96 C 232 80, 214 78, 200 84 C 186 78, 168 80, 154 96 Z" fill="url(#girl-hair)"/>
+  <!-- eyes -->
+  <circle cx="182" cy="108" r="6.5" fill="#23304D"/>
+  <circle cx="184" cy="105.5" r="2.4" fill="#FFFFFF"/>
+  <circle cx="218" cy="108" r="6.5" fill="#23304D"/>
+  <circle cx="220" cy="105.5" r="2.4" fill="#FFFFFF"/>
+  <!-- blush & happy smile -->
+  <circle cx="168" cy="120" r="8" fill="#FF85B8" opacity="0.5"/>
+  <circle cx="232" cy="120" r="8" fill="#FF85B8" opacity="0.5"/>
+  <path d="M188 124 C 194 134, 206 134, 212 124" fill="none" stroke="#23304D" stroke-width="3" stroke-linecap="round"/>
+  <!-- sparkles -->
+  <path d="M72 178 Q 72 186, 80 186 Q 72 186, 72 194 Q 72 186, 64 186 Q 72 186, 72 178 Z" fill="#FFC93C"/>
+  <path d="M326 68 Q 326 75, 333 75 Q 326 75, 326 82 Q 326 75, 319 75 Q 326 75, 326 68 Z" fill="#E2408A"/>
+</svg>

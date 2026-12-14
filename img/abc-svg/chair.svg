@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="ch2-leather" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D4854A"/>
+      <stop offset="0.48" stop-color="#A85926"/>
+      <stop offset="1" stop-color="#753813"/>
+    </linearGradient>
+    <linearGradient id="ch2-side" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#964C1E"/>
+      <stop offset="1" stop-color="#612C0E"/>
+    </linearGradient>
+    <linearGradient id="ch2-seat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E0945A"/>
+      <stop offset="0.55" stop-color="#B8662E"/>
+      <stop offset="1" stop-color="#874217"/>
+    </linearGradient>
+    <linearGradient id="ch2-arm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DF9358"/>
+      <stop offset="0.5" stop-color="#AD5B26"/>
+      <stop offset="1" stop-color="#783912"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#EBF4EE"/>
+  <ellipse cx="204" cy="268" rx="124" ry="13" fill="#23304D" opacity="0.14"/>
+
+  <!-- Turned dark-wood classic armchair legs (matching the photo!) -->
+  <!-- Back-left & back-right wooden legs -->
+  <path d="M100 220 L 94 256 L 108 256 L 116 222 Z" fill="#4A220C"/>
+  <path d="M214 218 L 214 250 L 228 250 L 230 218 Z" fill="#4A220C"/>
+  <!-- Front-left turned wooden leg with caster -->
+  <g transform="translate(132 232)">
+    <ellipse cx="0" cy="4" rx="11" ry="6" fill="#59280F"/>
+    <ellipse cx="0" cy="11" rx="8" ry="5" fill="#421C09"/>
+    <path d="M-7 14 L 7 14 L 4 30 L -4 30 Z" fill="#59280F"/>
+    <circle cx="0" cy="33" r="4.5" fill="#2B160B"/>
+  </g>
+  <!-- Front-right turned wooden leg with caster -->
+  <g transform="translate(274 228)">
+    <ellipse cx="0" cy="4" rx="11" ry="6" fill="#59280F"/>
+    <ellipse cx="0" cy="11" rx="8" ry="5" fill="#421C09"/>
+    <path d="M-7 14 L 7 14 L 4 30 L -4 30 Z" fill="#59280F"/>
+    <circle cx="0" cy="33" r="4.5" fill="#2B160B"/>
+  </g>
+
+  <!-- Outer left side panel of the plush armchair (clean 3/4 angle matching the photo!) -->
+  <path d="M88 122 L 136 144 L 136 236 L 94 226 C 88 202, 86 158, 88 122 Z" fill="url(#ch2-side)" stroke="#54250A" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Deep tufted curving leather backrest (extended smoothly behind seat so zero gap!) -->
+  <path d="M90 66 C 122 54, 198 52, 232 62 C 242 66, 248 78, 252 98 L 266 184 L 126 196 L 88 124 C 82 96, 82 72, 90 66 Z" fill="url(#ch2-leather)" stroke="#5C290C" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Soft leather cushion sheen along top ridge of backrest -->
+  <path d="M104 68 C 138 60, 194 60, 226 68" fill="none" stroke="#F5C08E" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Diamond-tufted leather creases & buttons across backrest -->
+  <g stroke="#6B3210" stroke-width="2" opacity="0.52" fill="none">
+    <path d="M106 72 L 132 96 L 160 70 L 188 94 L 216 70"/>
+    <path d="M132 96 L 106 124 L 136 148 L 166 122 L 194 146 L 222 120 L 188 94"/>
+    <path d="M132 96 L 166 122 M188 94 L 166 122"/>
+  </g>
+  <!-- Tufting buttons with subtle light highlight beside each button -->
+  <g>
+    <circle cx="132" cy="96" r="4.2" fill="#54250A"/><circle cx="136" cy="94" r="2.2" fill="#F2BA85" opacity="0.55"/>
+    <circle cx="188" cy="94" r="4.2" fill="#54250A"/><circle cx="192" cy="92" r="2.2" fill="#F2BA85" opacity="0.55"/>
+    <circle cx="166" cy="122" r="4.2" fill="#54250A"/><circle cx="170" cy="120" r="2.2" fill="#F2BA85" opacity="0.55"/>
+    <circle cx="136" cy="148" r="4.2" fill="#54250A"/><circle cx="140" cy="146" r="2.2" fill="#F2BA85" opacity="0.55"/>
+    <circle cx="194" cy="146" r="4.2" fill="#54250A"/><circle cx="198" cy="144" r="2.2" fill="#F2BA85" opacity="0.55"/>
+    <circle cx="222" cy="120" r="4.2" fill="#54250A"/>
+  </g>
+
+  <!-- Right sweeping cushioned armrest (curves seamlessly out from backrest & joins seat!) -->
+  <path d="M236 96 C 258 106, 286 112, 306 116 C 316 118, 318 128, 314 146 L 304 226 L 260 232 L 228 182 L 228 124 Z" fill="url(#ch2-arm)" stroke="#5C290C" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M248 110 C 270 115, 294 120, 306 124" fill="none" stroke="#F5C08E" stroke-width="4.5" stroke-linecap="round" opacity="0.48"/>
+  <!-- Inner tufting dimples on right armrest -->
+  <circle cx="262" cy="144" r="3.8" fill="#54250A"/>
+  <circle cx="288" cy="148" r="3.8" fill="#54250A"/>
+
+  <!-- Deep plush tufted seat & vertical-pleated front apron (signature shape of the photo!) -->
+  <path d="M132 172 C 174 162, 234 158, 276 168 L 292 184 L 292 228 C 252 234, 174 238, 128 236 L 122 192 Z" fill="url(#ch2-seat)" stroke="#5C290C" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Plush vertical front cushion pleats -->
+  <g stroke="#6B3210" stroke-width="2.2" stroke-linecap="round" opacity="0.58">
+    <path d="M168 184 C 174 198, 174 218, 172 234"/>
+    <path d="M208 182 C 214 196, 214 216, 212 232"/>
+    <path d="M248 180 C 254 194, 254 214, 252 230"/>
+  </g>
+  <circle cx="170" cy="184" r="3.8" fill="#54250A"/>
+  <circle cx="210" cy="182" r="3.8" fill="#54250A"/>
+  <circle cx="250" cy="180" r="3.8" fill="#54250A"/>
+  <!-- Glossy leather highlights on plump seat ridges -->
+  <path d="M150 198 Q 160 194, 166 206 M186 196 Q 196 192, 204 204 M226 194 Q 236 190, 244 202" fill="none" stroke="#F7C796" stroke-width="4.5" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Sweeping left curved armrest curving cleanly forward from backrest to front leg! -->
+  <path d="M88 110 C 110 116, 134 128, 148 148 C 160 166, 166 196, 166 236 L 126 238 C 122 204, 120 170, 114 150 C 106 138, 94 130, 86 122 Z" fill="url(#ch2-arm)" stroke="#5C290C" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M100 120 C 118 128, 136 140, 146 158" fill="none" stroke="#F7C796" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Sparkles -->
+  <path d="M64 82 Q 64 89, 71 89 Q 64 89, 64 96 Q 64 89, 57 89 Q 64 89, 64 82 Z" fill="#FFC93C"/>
+  <path d="M336 98 Q 336 105, 343 105 Q 336 105, 336 112 Q 336 105, 329 105 Q 336 105, 336 98 Z" fill="#22B26A"/>
+</svg>

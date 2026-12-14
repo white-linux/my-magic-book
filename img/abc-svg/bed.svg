@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bed-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D98A4E"/>
+      <stop offset="1" stop-color="#A65A2A"/>
+    </linearGradient>
+    <linearGradient id="bed-quilt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6FA0FF"/>
+      <stop offset="0.55" stop-color="#2D6BEF"/>
+      <stop offset="1" stop-color="#1D4FC4"/>
+    </linearGradient>
+    <linearGradient id="bed-sheet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4EDFF"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 94 C 86 26, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 4 148, 40 94 Z" fill="#ECE5FF"/>
+  <ellipse cx="200" cy="264" rx="156" ry="10" fill="#23304D" opacity="0.14"/>
+  <!-- Headboard (left) -->
+  <rect x="48" y="88" width="26" height="168" rx="12" fill="url(#bed-wood)"/>
+  <circle cx="61" cy="84" r="14" fill="#E8A26B"/>
+  <!-- Footboard (right) -->
+  <rect x="326" y="138" width="24" height="118" rx="11" fill="url(#bed-wood)"/>
+  <circle cx="338" cy="134" r="13" fill="#E8A26B"/>
+  <!-- Fluffy white pillow -->
+  <path d="M74 166 C 74 134, 96 124, 134 128 C 156 130, 168 144, 168 168 Z" fill="url(#bed-sheet)" stroke="#CBD6EB" stroke-width="2.5"/>
+  <!-- Mattress -->
+  <rect x="68" y="166" width="264" height="44" rx="14" fill="#FFFFFF" stroke="#DDE3EE" stroke-width="2"/>
+  <!-- Cozy blue blanket / quilt -->
+  <path d="M148 158 C 188 152, 294 152, 330 164 L 330 218 C 330 226, 322 230, 314 230 L 154 230 C 146 230, 140 222, 140 214 L 140 168 C 140 162, 144 159, 148 158 Z" fill="url(#bed-quilt)"/>
+  <!-- Folded yellow blanket cuff -->
+  <path d="M138 158 C 154 156, 166 160, 168 172 L 168 230 L 142 230 C 136 230, 132 224, 132 216 L 132 168 C 132 162, 134 159, 138 158 Z" fill="#FFC93C"/>
+  <!-- Cute stars on quilt -->
+  <path d="M212 178 L 216 187 L 226 188 L 219 195 L 221 205 L 212 200 L 203 205 L 205 195 L 198 188 L 208 187 Z" fill="#FFE066"/>
+  <path d="M278 186 L 281 193 L 289 194 L 283 199 L 285 207 L 278 203 L 271 207 L 273 199 L 267 194 L 275 193 Z" fill="#FF85B8"/>
+  <!-- Bed frame rail -->
+  <rect x="52" y="206" width="296" height="24" rx="8" fill="url(#bed-wood)"/>
+  <path d="M64 212 L 336 212" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.25"/>
+  <!-- Sparkles -->
+  <path d="M286 78 Q 286 86, 294 86 Q 286 86, 286 94 Q 286 86, 278 86 Q 286 86, 286 78 Z" fill="#FFC93C"/>
+  <path d="M136 68 Q 136 74, 142 74 Q 136 74, 136 80 Q 136 74, 130 74 Q 136 74, 136 68 Z" fill="#7C4DFF"/>
+</svg>

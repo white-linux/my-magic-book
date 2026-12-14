@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="cg-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE070"/><stop offset="0.58" stop-color="#E8A628"/><stop offset="1" stop-color="#B8760E"/></linearGradient>
+    <radialGradient id="cg-bird" cx="0.38" cy="0.3" r="0.78"><stop offset="0" stop-color="#FFE87A"/><stop offset="1" stop-color="#F5A623"/></radialGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E3F2FF"/>
+  <ellipse cx="200" cy="268" rx="92" ry="10" fill="#23304D" opacity="0.14"/>
+
+  <!-- Soft interior glow inside birdcage -->
+  <path d="M126 232 L 126 128 C 126 78, 274 78, 274 128 L 274 232 Z" fill="#FFF8E3" opacity="0.7"/>
+
+  <!-- Cute sunny yellow songbird sitting on perch inside cage -->
+  <rect x="134" y="206" width="132" height="8" rx="4" fill="#C97E34"/>
+  <g id="bird" transform="translate(200 184)">
+    <path d="M-26 6 L -44 14 L -38 -2 Z" fill="#E89114"/>
+    <ellipse cx="0" cy="0" rx="26" ry="20" fill="url(#cg-bird)"/>
+    <circle cx="14" cy="-16" r="15" fill="url(#cg-bird)"/>
+    <path d="M27 -18 L 38 -14 L 27 -10 Z" fill="#EF4A36"/>
+    <circle cx="18" cy="-18" r="3.4" fill="#23304D"/>
+    <circle cx="19.2" cy="-19" r="1.2" fill="#FFFFFF"/>
+    <ellipse cx="-2" cy="4" rx="14" ry="8" fill="#F29E1C"/>
+  </g>
+
+  <!-- Lineless golden birdcage dome, hanging ring & bars -->
+  <circle cx="200" cy="46" r="14" fill="none" stroke="url(#cg-gold)" stroke-width="7"/>
+  <path d="M126 232 L 126 128 C 126 76, 274 76, 274 128 L 274 232" fill="none" stroke="url(#cg-gold)" stroke-width="9" stroke-linecap="round"/>
+  <g fill="none" stroke="#E09E22" stroke-width="5" stroke-linecap="round">
+    <path d="M154 232 L 154 126 C 154 90, 178 78, 200 78"/>
+    <path d="M246 232 L 246 126 C 246 90, 222 78, 200 78"/>
+    <line x1="178" y1="84" x2="178" y2="232"/>
+    <line x1="222" y1="84" x2="222" y2="232"/>
+    <line x1="200" y1="78" x2="200" y2="232"/>
+  </g>
+  <!-- Horizontal decorative middle bands -->
+  <rect x="122" y="130" width="156" height="9" rx="4.5" fill="url(#cg-gold)"/>
+  <rect x="122" y="182" width="156" height="7" rx="3.5" fill="#E8A628"/>
+  <!-- Sturdy rounded golden base -->
+  <path d="M116 230 L 284 230 L 272 258 C 270 264, 264 266, 256 266 L 144 266 C 136 266, 130 264, 128 258 Z" fill="url(#cg-gold)"/>
+  <rect x="114" y="226" width="172" height="14" rx="7" fill="#FFE070"/>
+
+  <path d="M84 96 Q 84 103, 91 103 Q 84 103, 84 110 Q 84 103, 77 103 Q 84 103, 84 96 Z" fill="#FFC93C"/>
+</svg>

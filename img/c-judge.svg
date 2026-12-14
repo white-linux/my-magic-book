@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="c-judge-chair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9C78FF"/>
+      <stop offset="1" stop-color="#5A2FD6"/>
+    </linearGradient>
+    <linearGradient id="c-judge-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C98A52"/>
+      <stop offset="1" stop-color="#8E5226"/>
+    </linearGradient>
+    <linearGradient id="c-judge-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E6B27C"/>
+      <stop offset="1" stop-color="#C98A52"/>
+    </linearGradient>
+    <linearGradient id="c-judge-robe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3A4566"/>
+      <stop offset="1" stop-color="#161C2E"/>
+    </linearGradient>
+    <linearGradient id="c-judge-gavel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C98A52"/>
+      <stop offset="1" stop-color="#6B3E26"/>
+    </linearGradient>
+    <linearGradient id="c-judge-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#E0A42A"/>
+    </linearGradient>
+  </defs>
+  <path d="M44 86 C 86 24, 262 8, 336 48 C 398 82, 398 208, 350 252 C 298 296, 112 296, 58 258 C 8 224, 8 140, 44 86 Z" fill="#ECE5FF"/>
+  <ellipse cx="200" cy="282" rx="160" ry="9" fill="#23304D" opacity="0.14"/>
+
+  <!-- chair back -->
+  <rect x="126" y="28" width="148" height="170" rx="30" fill="url(#c-judge-chair)"/>
+  <rect x="140" y="40" width="120" height="150" rx="22" fill="none" stroke="#B39DFF" stroke-width="2" stroke-dasharray="1 7" stroke-linecap="round"/>
+
+  <!-- robe body -->
+  <path d="M110 196 C 110 150, 130 124, 168 118 L 232 118 C 270 124, 290 150, 290 196 Z" fill="url(#c-judge-robe)"/>
+  <!-- collar & bands -->
+  <path d="M176 118 L 200 142 L 224 118 Z" fill="#FFFFFF"/>
+  <path d="M192 136 L 200 142 L 208 136 L 210 166 L 200 170 L 190 166 Z" fill="#FFFFFF"/>
+  <line x1="200" y1="142" x2="200" y2="168" stroke="#DDE3EE" stroke-width="1.5"/>
+  <path d="M168 120 C 176 140, 182 170, 186 196 M232 120 C 224 140, 218 170, 214 196" stroke="#4A5578" stroke-width="3" fill="none"/>
+  <!-- head -->
+  <rect x="190" y="100" width="20" height="22" rx="8" fill="#E0A47A"/>
+  <circle cx="200" cy="82" r="28" fill="#E0A47A"/>
+  <path d="M172 82 C 168 60, 184 48, 200 48 C 218 48, 232 60, 228 82 C 226 72, 220 66, 214 64 C 204 70, 188 70, 178 66 C 174 70, 172 76, 172 82 Z" fill="#DDE3EE"/>
+  <path d="M172 84 C 168 84, 168 94, 174 96 M228 84 C 232 84, 232 94, 226 96" fill="#E0A47A" stroke="#C98E66" stroke-width="1.5"/>
+  <g fill="none" stroke="#23304D" stroke-width="2.2">
+    <circle cx="190" cy="85" r="7"/>
+    <circle cx="210" cy="85" r="7"/>
+    <line x1="197" y1="85" x2="203" y2="85"/>
+  </g>
+  <circle cx="190" cy="86" r="2" fill="#23304D"/>
+  <circle cx="210" cy="86" r="2" fill="#23304D"/>
+  <path d="M184 75 L 194 74 M206 74 L 216 75" stroke="#9AA6BF" stroke-width="3" stroke-linecap="round"/>
+  <path d="M193 100 C 197 102, 203 102, 207 100" fill="none" stroke="#23304D" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- raised arm with gavel -->
+  <path d="M140 150 C 124 136, 112 116, 106 96" fill="none" stroke="url(#c-judge-robe)" stroke-width="28" stroke-linecap="round"/>
+  <g transform="rotate(-28 104 80)">
+    <rect x="98" y="48" width="12" height="70" rx="5" fill="url(#c-judge-gavel)" transform="rotate(90 104 80)"/>
+    <rect x="44" y="58" width="26" height="44" rx="7" fill="url(#c-judge-gavel)"/>
+    <rect x="40" y="62" width="34" height="6" rx="3" fill="url(#c-judge-gold)"/>
+    <rect x="40" y="92" width="34" height="6" rx="3" fill="url(#c-judge-gold)"/>
+    <rect x="49" y="70" width="5" height="20" rx="2.5" fill="#FFFFFF" opacity="0.35"/>
+  </g>
+  <circle cx="104" cy="84" r="12" fill="#E0A47A"/>
+  <path d="M96 78 C 100 74, 108 74, 112 78" fill="none" stroke="#C98E66" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- motion arcs -->
+  <g fill="none" stroke="#7C4DFF" stroke-width="3.5" stroke-linecap="round" opacity="0.7">
+    <path d="M44 120 C 40 104, 44 88, 54 76"/>
+    <path d="M30 128 C 24 108, 28 88, 40 72"/>
+  </g>
+
+  <!-- bench -->
+  <rect x="50" y="182" width="300" height="18" rx="5" fill="url(#c-judge-top)"/>
+  <rect x="60" y="200" width="280" height="80" fill="url(#c-judge-wood)"/>
+  <rect x="60" y="200" width="280" height="7" fill="#23304D" opacity="0.2"/>
+  <rect x="78" y="216" width="70" height="52" rx="5" fill="none" stroke="#A86434" stroke-width="3"/>
+  <rect x="252" y="216" width="70" height="52" rx="5" fill="none" stroke="#A86434" stroke-width="3"/>
+  <!-- emblem -->
+  <circle cx="200" cy="240" r="30" fill="#7C4DFF"/>
+  <circle cx="200" cy="240" r="24" fill="none" stroke="#B39DFF" stroke-width="2"/>
+  <g stroke="url(#c-judge-gold)" stroke-width="2.6" stroke-linecap="round" fill="none">
+    <line x1="200" y1="224" x2="200" y2="254"/>
+    <line x1="186" y1="230" x2="214" y2="230"/>
+    <line x1="193" y1="254" x2="207" y2="254"/>
+    <path d="M186 230 L 181 242 M186 230 L 191 242 M214 230 L 209 242 M214 230 L 219 242"/>
+  </g>
+  <path d="M180 242 a6 4 0 0 0 12 0 Z" fill="#FFC93C"/>
+  <path d="M208 242 a6 4 0 0 0 12 0 Z" fill="#FFC93C"/>
+  <!-- sound block -->
+  <ellipse cx="96" cy="182" rx="24" ry="6" fill="#6B3E26"/>
+  <rect x="72" y="172" width="48" height="10" rx="3" fill="url(#c-judge-gavel)"/>
+  <ellipse cx="96" cy="172" rx="24" ry="5" fill="#C98A52"/>
+  <!-- papers + other hand -->
+  <path d="M236 178 L 300 172 L 304 184 L 238 188 Z" fill="#FFFFFF"/>
+  <path d="M244 180 L 290 176" stroke="#DDE3EE" stroke-width="2"/>
+  <path d="M250 150 C 262 162, 270 172, 266 182" fill="none" stroke="url(#c-judge-robe)" stroke-width="24" stroke-linecap="round"/>
+  <ellipse cx="268" cy="182" rx="12" ry="7" fill="#E0A47A"/>
+</svg>

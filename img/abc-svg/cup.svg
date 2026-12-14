@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="cup-body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8A73"/>
+      <stop offset="0.5" stop-color="#EF4A36"/>
+      <stop offset="1" stop-color="#C2321F"/>
+    </linearGradient>
+    <linearGradient id="cup-saucer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCE4F2"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF3D6"/>
+  <ellipse cx="196" cy="264" rx="134" ry="11" fill="#23304D" opacity="0.14"/>
+  <!-- Gentle steam curls -->
+  <path d="M166 86 C 156 70, 176 58, 166 42" fill="none" stroke="#9AA6BF" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <path d="M200 80 C 190 62, 210 50, 200 32" fill="none" stroke="#9AA6BF" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <path d="M234 86 C 224 70, 244 58, 234 42" fill="none" stroke="#9AA6BF" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <!-- Saucer -->
+  <ellipse cx="196" cy="242" rx="124" ry="22" fill="url(#cup-saucer)" stroke="#C5CFE2" stroke-width="3"/>
+  <ellipse cx="196" cy="238" rx="76" ry="11" fill="#DCE4F2"/>
+  <!-- Cup handle -->
+  <path d="M276 132 C 324 132, 326 206, 266 206" fill="none" stroke="#EF4A36" stroke-width="18" stroke-linecap="round"/>
+  <path d="M278 134 C 314 134, 316 198, 270 198" fill="none" stroke="#FF8A73" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+  <!-- Cup main body -->
+  <path d="M104 108 L 284 108 L 274 190 C 268 228, 240 242, 194 242 C 148 242, 120 228, 114 190 Z" fill="url(#cup-body)"/>
+  <!-- Cheerful polka dots on cup -->
+  <circle cx="152" cy="172" r="10" fill="#FFE066" opacity="0.9"/>
+  <circle cx="196" cy="196" r="10" fill="#FFE066" opacity="0.9"/>
+  <circle cx="238" cy="168" r="10" fill="#FFE066" opacity="0.9"/>
+  <!-- Gloss highlight -->
+  <path d="M126 130 L 136 208" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.32"/>
+  <!-- Cup rim & warm cocoa inside -->
+  <ellipse cx="194" cy="108" rx="90" ry="18" fill="#FFFFFF"/>
+  <ellipse cx="194" cy="109" rx="78" ry="12" fill="#8A5233"/>
+  <ellipse cx="176" cy="107" rx="22" ry="4" fill="#C98A5B" opacity="0.55"/>
+  <!-- Sparkles -->
+  <path d="M76 102 Q 76 109, 83 109 Q 76 109, 76 116 Q 76 109, 69 109 Q 76 109, 76 102 Z" fill="#FFC93C"/>
+  <path d="M328 100 Q 328 107, 335 107 Q 328 107, 328 114 Q 328 107, 321 107 Q 328 107, 328 100 Z" fill="#22B26A"/>
+</svg>

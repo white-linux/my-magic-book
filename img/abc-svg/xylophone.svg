@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="xylophone-b0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF8A73"/><stop offset="1" stop-color="#EF4A36"/></linearGradient>
+    <linearGradient id="xylophone-b1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFC27A"/><stop offset="1" stop-color="#FF9F43"/></linearGradient>
+    <linearGradient id="xylophone-b2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFE17A"/><stop offset="1" stop-color="#FFC93C"/></linearGradient>
+    <linearGradient id="xylophone-b3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7EDB8F"/><stop offset="1" stop-color="#22B26A"/></linearGradient>
+    <linearGradient id="xylophone-b4" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7FD8E0"/><stop offset="1" stop-color="#22A6B3"/></linearGradient>
+    <linearGradient id="xylophone-b5" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6FA0FF"/><stop offset="1" stop-color="#2D6BEF"/></linearGradient>
+    <linearGradient id="xylophone-b6" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B39DFF"/><stop offset="1" stop-color="#7C4DFF"/></linearGradient>
+    <linearGradient id="xylophone-b7" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF85B8"/><stop offset="1" stop-color="#E2408A"/></linearGradient>
+    <linearGradient id="xylophone-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E3A86A"/><stop offset="1" stop-color="#B9773E"/></linearGradient>
+    <radialGradient id="xylophone-ball1" cx="0.35" cy="0.35" r="0.7"><stop offset="0" stop-color="#FF8A73"/><stop offset="1" stop-color="#C2321F"/></radialGradient>
+    <radialGradient id="xylophone-ball2" cx="0.35" cy="0.35" r="0.7"><stop offset="0" stop-color="#6FA0FF"/><stop offset="1" stop-color="#1D4FC4"/></radialGradient>
+  </defs>
+  <path d="M40 98 C 78 30, 252 14, 334 46 C 398 74, 400 200, 354 250 C 304 296, 116 296, 60 260 C 10 226, 10 150, 40 98 Z" fill="#FFE1EE"/>
+  <ellipse cx="200" cy="266" rx="150" ry="9" fill="#23304D" opacity="0.12"/>
+  <!-- frame -->
+  <path d="M44 84.2 L 330 120.3 C 336 120.3, 338 134.3, 330 134.3 L 44 98.2 C 38 98.2, 38 84.2, 44 84.2 Z" fill="url(#xylophone-wood)"/>
+  <path d="M44 219.8 L 330 183.7 C 336 183.7, 338 197.7, 330 197.7 L 44 233.8 C 38 233.8, 38 219.8, 44 219.8 Z" fill="url(#xylophone-wood)"/>
+  <!-- bars -->
+  <rect x="62" y="83.1" width="26" height="151.7" rx="8" fill="url(#xylophone-b0)"/>
+  <rect x="67" y="89.1" width="5" height="63.7" rx="2.5" fill="#FFFFFF" opacity="0.45"/>
+  <rect x="95" y="88.8" width="26" height="140.4" rx="8" fill="url(#xylophone-b1)"/>
+  <rect x="100" y="94.8" width="5" height="59.0" rx="2.5" fill="#FFFFFF" opacity="0.45"/>
+  <rect x="128" y="94.5" width="26" height="129.1" rx="8" fill="url(#xylophone-b2)"/>
+  <rect x="133" y="100.5" width="5" height="54.2" rx="2.5" fill="#FFFFFF" opacity="0.45"/>
+  <rect x="161" y="100.1" width="26" height="117.8" rx="8" fill="url(#xylophone-b3)"/>
+  <rect x="166" y="106.1" width="5" height="49.5" rx="2.5" fill="#FFFFFF" opacity="0.45"/>
+  <rect x="194" y="105.8" width="26" height="106.5" rx="8" fill="url(#xylophone-b4)"/>
+  <rect x="199" y="111.8" width="5" height="44.7" rx="2.5" fill="#FFFFFF" opacity="0.45"/>
+  <rect x="227" y="111.4" width="26" height="95.1" rx="8" fill="url(#xylophone-b5)"/>
+  <rect x="232" y="117.4" width="5" height="40.0" rx="2.5" fill="#FFFFFF" opacity="0.45"/>
+  <rect x="260" y="117.1" width="26" height="83.8" rx="8" fill="url(#xylophone-b6)"/>
+  <rect x="265" y="123.1" width="5" height="35.2" rx="2.5" fill="#FFFFFF" opacity="0.45"/>
+  <rect x="293" y="122.7" width="26" height="72.5" rx="8" fill="url(#xylophone-b7)"/>
+  <rect x="298" y="128.7" width="5" height="30.5" rx="2.5" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="75.0" cy="95.1" r="3.2" fill="#DDE3EE"/><circle cx="75.0" cy="222.9" r="3.2" fill="#DDE3EE"/><circle cx="108.0" cy="99.3" r="3.2" fill="#DDE3EE"/><circle cx="108.0" cy="218.7" r="3.2" fill="#DDE3EE"/><circle cx="141.0" cy="103.5" r="3.2" fill="#DDE3EE"/><circle cx="141.0" cy="214.5" r="3.2" fill="#DDE3EE"/><circle cx="174.0" cy="107.6" r="3.2" fill="#DDE3EE"/><circle cx="174.0" cy="210.4" r="3.2" fill="#DDE3EE"/><circle cx="207.0" cy="111.8" r="3.2" fill="#DDE3EE"/><circle cx="207.0" cy="206.2" r="3.2" fill="#DDE3EE"/><circle cx="240.0" cy="115.9" r="3.2" fill="#DDE3EE"/><circle cx="240.0" cy="202.1" r="3.2" fill="#DDE3EE"/><circle cx="273.0" cy="120.1" r="3.2" fill="#DDE3EE"/><circle cx="273.0" cy="197.9" r="3.2" fill="#DDE3EE"/><circle cx="306.0" cy="124.2" r="3.2" fill="#DDE3EE"/><circle cx="306.0" cy="193.8" r="3.2" fill="#DDE3EE"/>
+  <!-- mallets -->
+  <path d="M196 140 L 318 262" stroke="#23304D" stroke-width="7" stroke-linecap="round" opacity="0.15" transform="translate(4 6)"/>
+  <path d="M196 140 L 318 262" stroke="#C9822F" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="192" cy="136" r="15" fill="url(#xylophone-ball1)"/>
+  <circle cx="187" cy="131" r="4.5" fill="#FFFFFF" opacity="0.6"/>
+  <path d="M252 132 L 352 248" stroke="#23304D" stroke-width="7" stroke-linecap="round" opacity="0.15" transform="translate(4 6)"/>
+  <path d="M252 132 L 352 248" stroke="#E3A86A" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="248" cy="128" r="15" fill="url(#xylophone-ball2)"/>
+  <circle cx="243" cy="123" r="4.5" fill="#FFFFFF" opacity="0.6"/>
+</svg>

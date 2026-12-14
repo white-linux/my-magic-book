@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="jellyfish-bell" cx="0.4" cy="0.25" r="0.9"><stop offset="0" stop-color="#FFD3EA"/><stop offset="0.55" stop-color="#FF9CCB"/><stop offset="1" stop-color="#C77DFF"/></radialGradient>
+    <linearGradient id="jellyfish-arm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9A6FF"/><stop offset="1" stop-color="#B39DFF"/></linearGradient>
+    <linearGradient id="jellyfish-ten" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9CCB"/><stop offset="1" stop-color="#C9B6FF"/></linearGradient>
+  </defs>
+  <path d="M50 96 C 88 30, 256 14, 334 48 C 398 76, 400 200, 354 250 C 308 296, 118 298, 62 262 C 12 228, 14 150, 50 96 Z" fill="#E0EAFF"/>
+  <!-- tentacles -->
+  <g fill="none" stroke="url(#jellyfish-ten)" stroke-width="7" stroke-linecap="round">
+    <path d="M128 150 C 116 176, 136 192, 124 216 C 114 236, 130 250, 122 264"/>
+    <path d="M158 156 C 150 182, 168 198, 158 224 C 150 246, 164 260, 158 276"/>
+    <path d="M242 156 C 250 182, 232 198, 242 224 C 250 246, 236 260, 242 276"/>
+    <path d="M272 150 C 284 176, 264 192, 276 216 C 286 236, 270 250, 278 264"/>
+  </g>
+  <!-- oral arms -->
+  <path d="M182 150 C 170 176, 192 196, 178 222 C 168 242, 186 258, 182 274 C 192 262, 196 246, 190 228 C 200 204, 184 184, 198 152 Z" fill="url(#jellyfish-arm)"/>
+  <path d="M218 150 C 230 176, 208 196, 222 222 C 232 242, 214 258, 218 274 C 208 262, 204 246, 210 228 C 200 204, 216 184, 202 152 Z" fill="url(#jellyfish-arm)"/>
+  <!-- bell -->
+  <path d="M112 148 C 104 84, 146 38, 200 38 C 254 38, 296 84, 288 148 Q 277 164 266 150 Q 255 164 244 150 Q 233 164 222 150 Q 211 164 200 150 Q 189 164 178 150 Q 167 164 156 150 Q 145 164 134 150 Q 123 164 112 148 Z" fill="url(#jellyfish-bell)"/>
+  <path d="M120 140 Q 200 156 280 140" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+  <path d="M138 92 C 146 70, 164 56, 186 50" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="132" cy="112" r="4" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="250" cy="66" r="5" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="266" cy="84" r="3" fill="#FFFFFF" opacity="0.45"/>
+  <!-- face -->
+  <circle cx="176" cy="106" r="7.5" fill="#23304D"/>
+  <circle cx="178.5" cy="103" r="2.6" fill="#FFFFFF"/>
+  <circle cx="224" cy="106" r="7.5" fill="#23304D"/>
+  <circle cx="226.5" cy="103" r="2.6" fill="#FFFFFF"/>
+  <ellipse cx="160" cy="124" rx="9" ry="5.5" fill="#FF5FA2" opacity="0.45"/>
+  <ellipse cx="240" cy="124" rx="9" ry="5.5" fill="#FF5FA2" opacity="0.45"/>
+  <path d="M190 120 C 194 128, 206 128, 210 120" fill="none" stroke="#23304D" stroke-width="3" stroke-linecap="round"/>
+  <!-- bubbles -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="2.5">
+    <circle cx="82" cy="90" r="8"/><circle cx="98" cy="66" r="5"/><circle cx="318" cy="198" r="7"/><circle cx="332" cy="174" r="4"/>
+  </g>
+</svg>

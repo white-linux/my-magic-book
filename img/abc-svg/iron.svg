@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="irn-body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7FD3FF"/>
+      <stop offset="0.55" stop-color="#2D8CF0"/>
+      <stop offset="1" stop-color="#1D4FC4"/>
+    </linearGradient>
+    <linearGradient id="irn-sole" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#A6B5CF"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E0EAFF"/>
+  <ellipse cx="202" cy="248" rx="138" ry="12" fill="#23304D" opacity="0.14"/>
+  <!-- Curled power cord at back right -->
+  <path d="M318 202 C 350 202, 360 176, 346 164 C 334 154, 352 134, 370 144" fill="none" stroke="#64739A" stroke-width="7" stroke-linecap="round"/>
+  <!-- Soft steam puffs coming out the front -->
+  <circle cx="64" cy="184" r="12" fill="#FFFFFF" opacity="0.88"/>
+  <circle cx="80" cy="170" r="9" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="54" cy="162" r="8" fill="#FFFFFF" opacity="0.72"/>
+  <!-- Ergonomic open iron handle -->
+  <path d="M138 142 C 158 88, 224 72, 294 76 C 314 78, 322 94, 322 126 L 322 204 L 292 204 L 292 122 C 292 108, 286 104, 274 104 C 224 104, 184 114, 166 146 Z" fill="url(#irn-body)"/>
+  <!-- Temperature dial under handle -->
+  <circle cx="234" cy="156" r="18" fill="#FFFFFF" stroke="#1D4FC4" stroke-width="3"/>
+  <circle cx="234" cy="156" r="9" fill="#FFC93C"/>
+  <!-- Sleek iron main body & water tank -->
+  <path d="M74 220 C 90 156, 152 132, 234 134 L 316 140 C 324 140, 328 150, 328 164 L 328 220 Z" fill="url(#irn-body)"/>
+  <!-- Translucent light-blue water window on iron -->
+  <path d="M108 198 C 122 166, 162 152, 206 154 L 206 198 Z" fill="#BFE8FF" opacity="0.85"/>
+  <path d="M114 196 L 202 196 L 202 178 C 174 172, 146 184, 118 178 Z" fill="#6FA0FF" opacity="0.55"/>
+  <!-- Gloss highlight on front nose -->
+  <path d="M102 186 C 118 158, 152 146, 188 144" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+  <!-- Shiny metallic bottom soleplate -->
+  <path d="M68 220 L 332 220 C 334 232, 326 238, 314 238 L 74 238 C 64 238, 62 228, 68 220 Z" fill="url(#irn-sole)" stroke="#7F8FA8" stroke-width="3"/>
+  <!-- Steam button on top of handle -->
+  <rect x="204" y="68" width="28" height="12" rx="6" fill="#EF4A36"/>
+  <!-- Sparkles -->
+  <path d="M118 96 Q 118 104, 126 104 Q 118 104, 118 112 Q 118 104, 110 104 Q 118 104, 118 96 Z" fill="#FFC93C"/>
+</svg>

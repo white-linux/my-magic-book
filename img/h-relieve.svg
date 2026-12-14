@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="h-relieve-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8A73"/>
+      <stop offset="1" stop-color="#EF4A36"/>
+    </linearGradient>
+    <linearGradient id="h-relieve-legs" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8F66FF"/>
+      <stop offset="1" stop-color="#5A2FD6"/>
+    </linearGradient>
+    <linearGradient id="h-relieve-pot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DDE3EE"/>
+    </linearGradient>
+    <radialGradient id="h-relieve-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- backdrop -->
+  <path d="M70 62 C110 18 210 12 282 28 C350 44 388 104 378 172 C368 240 310 284 206 284 C114 284 40 256 26 188 C16 136 36 98 70 62 Z" fill="#FFE3DE"/>
+  <!-- soft circles -->
+  <circle cx="200" cy="140" r="112" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="200" cy="140" r="86" fill="#FFFFFF" opacity="0.4"/>
+  <circle cx="200" cy="140" r="60" fill="url(#h-relieve-glow)"/>
+  <circle cx="200" cy="140" r="132" fill="none" stroke="#FF8A73" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round" opacity="0.7"/>
+  <g fill="#FF8A73" opacity="0.7">
+    <circle cx="80" cy="96" r="5"/><circle cx="324" cy="78" r="4"/><circle cx="300" cy="40" r="3"/><circle cx="104" cy="52" r="3"/>
+  </g>
+  <path d="M60 140 l4 -10 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4 Z" fill="#FFC93C"/>
+  <path d="M336 128 l3 -7 l3 7 l7 3 l-7 3 l-3 7 l-3 -7 l-7 -3 Z" fill="#FFC93C"/>
+  <!-- mat -->
+  <ellipse cx="200" cy="262" rx="150" ry="12" fill="#23304D" opacity="0.1"/>
+  <path d="M70 244 L330 244 L350 262 L50 262 Z" fill="#EF4A36"/>
+  <path d="M50 262 L350 262 L350 268 L50 268 Z" fill="#C2321F"/>
+  <path d="M84 248 L316 248" stroke="#FF8A73" stroke-width="2" stroke-linecap="round"/>
+  <!-- plant -->
+  <g transform="translate(-4 28)">
+    <path d="M326 150 C318 124 326 104 338 96 C344 116 340 136 330 152 Z" fill="#22B26A"/>
+    <path d="M330 156 C312 146 300 128 302 114 C318 120 328 136 332 154 Z" fill="#7EDB8F"/>
+    <path d="M334 154 C344 136 360 128 372 130 C368 146 354 154 336 158 Z" fill="#168A50"/>
+    <path d="M332 160 C328 140 330 120 336 104" stroke="#168A50" stroke-width="2" fill="none"/>
+    <path d="M312 160 L356 160 L350 214 C350 220 318 220 318 214 Z" fill="url(#h-relieve-pot)"/>
+    <rect x="308" y="154" width="52" height="12" rx="4" fill="#FFFFFF"/>
+    <path d="M318 176 L346 176" stroke="#FF8A73" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- candle -->
+  <g>
+    <rect x="56" y="208" width="26" height="36" rx="4" fill="#FFFFFF"/>
+    <rect x="56" y="208" width="26" height="6" rx="3" fill="#FFE3DE"/>
+    <line x1="69" y1="208" x2="69" y2="200" stroke="#23304D" stroke-width="2" stroke-linecap="round"/>
+    <path d="M69 182 C76 192 76 198 69 202 C62 198 62 192 69 182 Z" fill="#FF9F43"/>
+    <path d="M69 190 C72 195 72 198 69 200 C66 198 66 195 69 190 Z" fill="#FFC93C"/>
+    <circle cx="69" cy="194" r="16" fill="#FFC93C" opacity="0.2"/>
+  </g>
+  <!-- crossed legs -->
+  <path d="M100 232 C100 204 156 194 200 208 C244 194 300 204 300 232 C300 250 250 252 200 244 C150 252 100 250 100 232 Z" fill="url(#h-relieve-legs)"/>
+  <path d="M150 238 C176 230 214 224 252 230" stroke="#5A2FD6" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M120 214 C136 206 160 204 178 208" stroke="#B39DFF" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+  <ellipse cx="236" cy="236" rx="16" ry="9" fill="#E0A47A" transform="rotate(-8 236 236)"/>
+  <ellipse cx="164" cy="240" rx="15" ry="8" fill="#C98A5E" transform="rotate(8 164 240)"/>
+  <!-- torso -->
+  <path d="M168 132 C180 122 220 122 232 132 C238 156 232 186 226 210 L174 210 C168 186 162 156 168 132 Z" fill="url(#h-relieve-top)"/>
+  <path d="M176 140 C174 160 176 184 180 204" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.45"/>
+  <path d="M188 124 C192 132 208 132 212 124" fill="#E0A47A"/>
+  <!-- arms -->
+  <path d="M172 136 L150 178 L126 210" fill="none" stroke="#E0A47A" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M228 136 L250 178 L274 210" fill="none" stroke="#E0A47A" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="122" cy="213" r="9" fill="#E0A47A"/>
+  <circle cx="278" cy="213" r="9" fill="#E0A47A"/>
+  <circle cx="120" cy="210" r="3" fill="none" stroke="#C98A5E" stroke-width="2"/>
+  <circle cx="280" cy="210" r="3" fill="none" stroke="#C98A5E" stroke-width="2"/>
+  <!-- neck + head -->
+  <rect x="193" y="108" width="14" height="20" rx="6" fill="#E0A47A"/>
+  <circle cx="200" cy="92" r="24" fill="#E0A47A"/>
+  <path d="M176 92 C174 70 190 62 204 64 C220 66 228 80 224 96 C216 82 196 78 182 88 C180 90 178 92 176 92 Z" fill="#23304D"/>
+  <circle cx="200" cy="60" r="11" fill="#23304D"/>
+  <path d="M188 96 C190 99 194 99 196 96 M204 96 C206 99 210 99 212 96" stroke="#23304D" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <path d="M194 105 C197 108 203 108 206 105" stroke="#23304D" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <circle cx="186" cy="103" r="3.5" fill="#FF8A73" opacity="0.6"/>
+  <circle cx="214" cy="103" r="3.5" fill="#FF8A73" opacity="0.6"/>
+</svg>

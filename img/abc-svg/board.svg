@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="brd-frame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8A26B"/>
+      <stop offset="0.5" stop-color="#C97A40"/>
+      <stop offset="1" stop-color="#9A5322"/>
+    </linearGradient>
+    <linearGradient id="brd-green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2D7A53"/>
+      <stop offset="1" stop-color="#1A5236"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 90 C 86 24, 278 14, 346 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 4 146, 40 90 Z" fill="#FFE3DE"/>
+  <ellipse cx="200" cy="268" rx="142" ry="10" fill="#23304D" opacity="0.14"/>
+  <!-- Wooden easel legs peeking slightly at bottom -->
+  <path d="M110 228 L 92 264" stroke="#9A5322" stroke-width="14" stroke-linecap="round"/>
+  <path d="M290 228 L 308 264" stroke="#9A5322" stroke-width="14" stroke-linecap="round"/>
+  <!-- Outer wooden frame -->
+  <rect x="46" y="48" width="308" height="190" rx="16" fill="url(#brd-frame)"/>
+  <!-- Inner green chalkboard -->
+  <rect x="64" y="66" width="272" height="154" rx="8" fill="url(#brd-green)"/>
+  <!-- Subtle chalk dust sheen -->
+  <path d="M84 96 C 122 86, 152 108, 194 96" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.22"/>
+  <!-- Simple chalk doodle (sun + wavy hills, NO letters/text!) -->
+  <circle cx="122" cy="116" r="18" fill="none" stroke="#FFE066" stroke-width="4" opacity="0.9"/>
+  <g stroke="#FFE066" stroke-width="3.5" stroke-linecap="round" opacity="0.85">
+    <line x1="122" y1="86" x2="122" y2="92"/>
+    <line x1="122" y1="140" x2="122" y2="146"/>
+    <line x1="92" y1="116" x2="98" y2="116"/>
+    <line x1="146" y1="116" x2="152" y2="116"/>
+    <line x1="101" y1="95" x2="105" y2="99"/>
+    <line x1="139" y1="133" x2="143" y2="137"/>
+    <line x1="143" y1="95" x2="139" y2="99"/>
+    <line x1="105" y1="133" x2="101" y2="137"/>
+  </g>
+  <path d="M182 178 C 204 134, 242 134, 264 178 C 276 154, 298 154, 314 178" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  <path d="M84 182 Q 198 192, 316 180" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 8" opacity="0.45"/>
+  <!-- Chalk tray ledge -->
+  <rect x="38" y="226" width="324" height="18" rx="9" fill="#B5662F"/>
+  <rect x="44" y="228" width="312" height="5" rx="2.5" fill="#F0B584" opacity="0.5"/>
+  <!-- White chalk stick on ledge -->
+  <rect x="116" y="216" width="44" height="11" rx="4" fill="#FFFFFF"/>
+  <rect x="172" y="218" width="32" height="9" rx="3.5" fill="#FFE066"/>
+  <!-- Duster / sponge eraser on ledge -->
+  <rect x="242" y="208" width="54" height="19" rx="6" fill="#EF4A36"/>
+  <rect x="242" y="220" width="54" height="7" rx="3" fill="#23304D"/>
+  <!-- Sparkles -->
+  <path d="M358 50 Q 358 57, 365 57 Q 358 57, 358 64 Q 358 57, 351 57 Q 358 57, 358 50 Z" fill="#FFC93C"/>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="rn-cloud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A8C4E3"/>
+      <stop offset="0.58" stop-color="#769AC7"/>
+      <stop offset="1" stop-color="#5579AA"/>
+    </linearGradient>
+    <linearGradient id="rn-drop" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#66C8FF"/>
+      <stop offset="0.52" stop-color="#2580F5"/>
+      <stop offset="1" stop-color="#1354BD"/>
+    </linearGradient>
+    <linearGradient id="rn-puddle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#74CBFF"/>
+      <stop offset="1" stop-color="#2B87F5"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft misty-blue pastel house-style organic blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E4F2FF"/>
+
+  <!-- Splashing rain puddle at the bottom (makes RAIN 100% unmistakable!) -->
+  <g id="puddle">
+    <ellipse cx="200" cy="264" rx="116" ry="16" fill="url(#rn-puddle)" opacity="0.82"/>
+    <ellipse cx="200" cy="263" rx="88" ry="9" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.55"/>
+    <ellipse cx="146" cy="263" rx="22" ry="4.5" fill="none" stroke="#FFFFFF" stroke-width="2.2" opacity="0.72"/>
+    <ellipse cx="246" cy="265" rx="26" ry="5" fill="none" stroke="#FFFFFF" stroke-width="2.2" opacity="0.72"/>
+    <!-- Tiny splash crowns jumping off the puddle -->
+    <path d="M138 258 Q 132 248, 126 252 M154 258 Q 160 248, 166 252" fill="none" stroke="#2580F5" stroke-width="3" stroke-linecap="round"/>
+    <path d="M238 259 Q 232 249, 226 253 M254 259 Q 260 249, 266 253" fill="none" stroke="#2580F5" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Plump cool blue-grey storybook raincloud -->
+  <g id="raincloud">
+    <path d="M108 148 C 78 148, 62 126, 68 102 C 72 82, 92 70, 114 72 C 124 42, 156 26, 194 30 C 228 32, 254 50, 264 76 C 294 72, 326 88, 330 116 C 332 136, 314 150, 288 150 Z" fill="url(#rn-cloud)"/>
+    <path d="M124 64 C 146 42, 178 36, 206 42" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" opacity="0.5"/>
+    <!-- Friendly storybook cloud face -->
+    <circle cx="174" cy="102" r="6" fill="#23304D"/>
+    <circle cx="176" cy="99.8" r="2.2" fill="#FFFFFF"/>
+    <circle cx="226" cy="102" r="6" fill="#23304D"/>
+    <circle cx="228" cy="99.8" r="2.2" fill="#FFFFFF"/>
+    <circle cx="158" cy="112" r="7.5" fill="#FF85B8" opacity="0.45"/>
+    <circle cx="242" cy="112" r="7.5" fill="#FF85B8" opacity="0.45"/>
+    <path d="M190 110 C 195 118, 205 118, 210 110" fill="none" stroke="#23304D" stroke-width="2.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Diagonal glossy liquid blue raindrops (2 full rows, bold & crisp) -->
+  <g id="raindrops" fill="url(#rn-drop)">
+    <!-- Row 1 -->
+    <g transform="translate(116 184) rotate(12)"><path d="M0 -24 C 0 -24, 15 -2, 15 9 C 15 17.5, 8.5 24, 0 24 C -8.5 24, -15 17.5, -15 9 C -15 -2, 0 -24, 0 -24 Z"/><ellipse cx="-4.5" cy="7" rx="3" ry="5.5" fill="#FFFFFF" opacity="0.65"/></g>
+    <g transform="translate(172 190) rotate(12)"><path d="M0 -24 C 0 -24, 15 -2, 15 9 C 15 17.5, 8.5 24, 0 24 C -8.5 24, -15 17.5, -15 9 C -15 -2, 0 -24, 0 -24 Z"/><ellipse cx="-4.5" cy="7" rx="3" ry="5.5" fill="#FFFFFF" opacity="0.65"/></g>
+    <g transform="translate(228 186) rotate(12)"><path d="M0 -24 C 0 -24, 15 -2, 15 9 C 15 17.5, 8.5 24, 0 24 C -8.5 24, -15 17.5, -15 9 C -15 -2, 0 -24, 0 -24 Z"/><ellipse cx="-4.5" cy="7" rx="3" ry="5.5" fill="#FFFFFF" opacity="0.65"/></g>
+    <g transform="translate(284 182) rotate(12)"><path d="M0 -24 C 0 -24, 15 -2, 15 9 C 15 17.5, 8.5 24, 0 24 C -8.5 24, -15 17.5, -15 9 C -15 -2, 0 -24, 0 -24 Z"/><ellipse cx="-4.5" cy="7" rx="3" ry="5.5" fill="#FFFFFF" opacity="0.65"/></g>
+    <!-- Row 2 -->
+    <g transform="translate(142 232) rotate(12) scale(0.88)"><path d="M0 -24 C 0 -24, 15 -2, 15 9 C 15 17.5, 8.5 24, 0 24 C -8.5 24, -15 17.5, -15 9 C -15 -2, 0 -24, 0 -24 Z"/><ellipse cx="-4.5" cy="7" rx="3" ry="5.5" fill="#FFFFFF" opacity="0.65"/></g>
+    <g transform="translate(200 236) rotate(12) scale(0.88)"><path d="M0 -24 C 0 -24, 15 -2, 15 9 C 15 17.5, 8.5 24, 0 24 C -8.5 24, -15 17.5, -15 9 C -15 -2, 0 -24, 0 -24 Z"/><ellipse cx="-4.5" cy="7" rx="3" ry="5.5" fill="#FFFFFF" opacity="0.65"/></g>
+    <g transform="translate(256 232) rotate(12) scale(0.88)"><path d="M0 -24 C 0 -24, 15 -2, 15 9 C 15 17.5, 8.5 24, 0 24 C -8.5 24, -15 17.5, -15 9 C -15 -2, 0 -24, 0 -24 Z"/><ellipse cx="-4.5" cy="7" rx="3" ry="5.5" fill="#FFFFFF" opacity="0.65"/></g>
+  </g>
+</svg>

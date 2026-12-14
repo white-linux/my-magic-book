@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="pig-skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFCADB"/>
+      <stop offset="1" stop-color="#F598B6"/>
+    </linearGradient>
+    <radialGradient id="pig-head" cx="0.42" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#FFD6E3"/>
+      <stop offset="1" stop-color="#F7A2BE"/>
+    </radialGradient>
+    <linearGradient id="pig-snout" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFA8C6"/>
+      <stop offset="1" stop-color="#F282A8"/>
+    </linearGradient>
+  </defs>
+  <!-- backdrop -->
+  <path d="M48 110 C60 50 140 18 220 20 C310 22 378 70 384 140 C390 215 335 280 240 284 C150 290 70 268 40 210 C24 178 40 140 48 110 Z" fill="#DDF6E6"/>
+  <!-- shadow -->
+  <ellipse cx="196" cy="268" rx="150" ry="12" fill="#23304D" opacity="0.13"/>
+  <!-- tail -->
+  <path d="M74 168 C56 166 48 150 58 142 C68 134 78 146 68 152 C60 156 54 146 44 150" fill="none" stroke="#F28AAE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- far legs -->
+  <rect x="106" y="206" width="30" height="58" rx="13" fill="#EA86A8"/>
+  <rect x="214" y="206" width="30" height="58" rx="13" fill="#EA86A8"/>
+  <path d="M106 248 L136 248 L136 252 C136 260 130 265 121 265 C112 265 106 260 106 252 Z" fill="#C9608A"/>
+  <path d="M214 248 L244 248 L244 252 C244 260 238 265 229 265 C220 265 214 260 214 252 Z" fill="#C9608A"/>
+  <!-- body -->
+  <ellipse cx="176" cy="178" rx="114" ry="74" fill="url(#pig-skin)"/>
+  <ellipse cx="140" cy="140" rx="46" ry="18" fill="#FFFFFF" opacity="0.35" transform="rotate(-14 140 140)"/>
+  <!-- near legs -->
+  <rect x="78" y="212" width="32" height="56" rx="14" fill="#F59AB8"/>
+  <rect x="184" y="212" width="32" height="56" rx="14" fill="#F59AB8"/>
+  <path d="M78 252 L110 252 L110 255 C110 263 104 268 94 268 C84 268 78 263 78 255 Z" fill="#D06E94"/>
+  <path d="M184 252 L216 252 L216 255 C216 263 210 268 200 268 C190 268 184 263 184 255 Z" fill="#D06E94"/>
+  <path d="M94 254 L94 266 M200 254 L200 266" stroke="#B5527A" stroke-width="2" stroke-linecap="round"/>
+  <!-- ears (back) -->
+  <path d="M232 100 C222 80 214 58 218 42 C238 44 262 58 276 80 Z" fill="#EA86A8"/>
+  <path d="M338 100 C348 80 356 58 352 42 C332 44 308 58 294 80 Z" fill="#EA86A8"/>
+  <path d="M238 92 C232 78 227 64 228 54 C242 56 258 66 268 80 Z" fill="#FFB3C8"/>
+  <path d="M332 92 C338 78 343 64 342 54 C328 56 312 66 302 80 Z" fill="#FFB3C8"/>
+  <!-- head -->
+  <circle cx="285" cy="140" r="70" fill="url(#pig-head)"/>
+  <ellipse cx="258" cy="100" rx="20" ry="10" fill="#FFFFFF" opacity="0.4" transform="rotate(-25 258 100)"/>
+  <!-- eyes -->
+  <circle cx="258" cy="126" r="8" fill="#23304D"/>
+  <circle cx="312" cy="126" r="8" fill="#23304D"/>
+  <circle cx="255" cy="123" r="2.8" fill="#FFFFFF"/>
+  <circle cx="309" cy="123" r="2.8" fill="#FFFFFF"/>
+  <!-- cheeks -->
+  <ellipse cx="238" cy="160" rx="13" ry="8" fill="#FF6F9F" opacity="0.4"/>
+  <ellipse cx="332" cy="160" rx="13" ry="8" fill="#FF6F9F" opacity="0.4"/>
+  <!-- snout -->
+  <ellipse cx="285" cy="162" rx="34" ry="24" fill="url(#pig-snout)"/>
+  <ellipse cx="285" cy="157" rx="24" ry="9" fill="#FFFFFF" opacity="0.25"/>
+  <ellipse cx="273" cy="164" rx="6" ry="9" fill="#B5527A"/>
+  <ellipse cx="297" cy="164" rx="6" ry="9" fill="#B5527A"/>
+  <!-- smile -->
+  <path d="M268 194 C278 202 292 202 302 194" fill="none" stroke="#23304D" stroke-width="3" stroke-linecap="round"/>
+</svg>

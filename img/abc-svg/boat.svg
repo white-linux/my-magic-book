@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bt-hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E89D54"/><stop offset="0.58" stop-color="#C9762E"/><stop offset="1" stop-color="#964F16"/></linearGradient>
+    <linearGradient id="bt-oar" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7C986"/><stop offset="1" stop-color="#C97E34"/></linearGradient>
+    <linearGradient id="bt-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5CC4FF"/><stop offset="1" stop-color="#2D7BF0"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E3F2FF"/>
+
+  <!-- Lineless warm wooden rowboat -->
+  <g id="rowboat">
+    <!-- Interior wooden hull & seats -->
+    <ellipse cx="200" cy="166" rx="126" ry="22" fill="#8C4914"/>
+    <rect x="134" y="156" width="132" height="14" rx="6" fill="#F2B86B"/>
+    <!-- Outer curved hull -->
+    <path d="M74 166 C 84 216, 128 242, 200 242 C 272 242, 316 216, 326 166 C 276 184, 124 184, 74 166 Z" fill="url(#bt-hull)"/>
+    <!-- Wood plank lines & cheerful red rim stripe -->
+    <path d="M84 176 C 132 192, 268 192, 316 176" fill="none" stroke="#EF4A36" stroke-width="8" stroke-linecap="round"/>
+    <path d="M98 202 C 146 214, 254 214, 302 202" fill="none" stroke="#A65A1A" stroke-width="3.2" stroke-linecap="round" opacity="0.55"/>
+    <!-- Wooden oar resting cleanly across rowboat -->
+    <g transform="translate(182 152) rotate(40)">
+      <rect x="-106" y="-5" width="196" height="10" rx="5" fill="url(#bt-oar)"/>
+      <ellipse cx="-92" cy="0" rx="28" ry="12" fill="#F2B86B"/>
+      <ellipse cx="88" cy="0" rx="10" ry="6" fill="#9E571B"/>
+    </g>
+  </g>
+
+  <!-- Playful lineless ocean waves cradling the boat -->
+  <path d="M56 238 C 82 222, 114 222, 138 238 C 162 222, 196 222, 220 238 C 244 222, 278 222, 302 238 C 320 226, 338 228, 350 240 C 336 266, 272 276, 200 276 C 128 276, 70 264, 56 238 Z" fill="url(#bt-water)"/>
+  <path d="M88 252 Q 112 244, 136 252 M186 256 Q 212 248, 238 256 M278 252 Q 300 244, 322 252" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+
+  <path d="M312 86 Q 312 93, 319 93 Q 312 93, 312 100 Q 312 93, 305 93 Q 312 93, 312 86 Z" fill="#FFC93C"/>
+</svg>

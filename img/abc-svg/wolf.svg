@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="wlf-fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8C99B0"/>
+      <stop offset="0.55" stop-color="#6B7892"/>
+      <stop offset="1" stop-color="#4E5A73"/>
+    </linearGradient>
+    <linearGradient id="wlf-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5F7FC"/>
+      <stop offset="1" stop-color="#D5DFEE"/>
+    </linearGradient>
+  </defs>
+  <path d="M44 86 C 90 22, 282 14, 348 60 C 398 96, 392 216, 342 256 C 288 296, 106 296, 52 254 C 6 218, 6 140, 44 86 Z" fill="#E0EAFF"/>
+  <ellipse cx="204" cy="268" rx="136" ry="10" fill="#23304D" opacity="0.14"/>
+  <!-- Bushy grey wolf tail with pale cream tip -->
+  <path d="M286 154 C 336 136, 370 168, 354 214 C 342 238, 304 226, 282 194 Z" fill="url(#wlf-fur)"/>
+  <path d="M336 184 C 356 190, 360 212, 348 222 C 334 228, 320 216, 318 202 Z" fill="url(#wlf-light)"/>
+  <!-- Far-side back legs -->
+  <rect x="176" y="186" width="22" height="74" rx="11" fill="#525E78"/>
+  <rect x="266" y="184" width="22" height="76" rx="11" fill="#525E78"/>
+  <ellipse cx="182" cy="260" rx="13" ry="7" fill="#BCC8DC"/>
+  <ellipse cx="272" cy="260" rx="13" ry="7" fill="#BCC8DC"/>
+  <!-- Near-side legs blending cleanly with torso -->
+  <path d="M126 142 C 134 116, 184 118, 246 124 C 288 128, 306 154, 300 186 C 296 202, 282 208, 266 210 L 266 254 C 266 264, 242 264, 242 254 L 242 212 C 218 214, 194 212, 172 210 L 172 254 C 172 264, 148 264, 148 254 L 148 198 C 130 188, 122 168, 126 142 Z" fill="url(#wlf-fur)"/>
+  <!-- Pale fluffy chest ruff & belly -->
+  <path d="M128 144 C 132 178, 158 204, 212 206 C 242 206, 266 200, 274 188 C 234 194, 178 186, 158 146 Z" fill="url(#wlf-light)"/>
+  <!-- Near paws -->
+  <ellipse cx="154" cy="260" rx="14" ry="8" fill="#E6EEF9"/>
+  <ellipse cx="248" cy="260" rx="14" ry="8" fill="#E6EEF9"/>
+  <!-- Pointed upright wolf ears -->
+  <path d="M114 78 L 106 34 L 142 64 Z" fill="url(#wlf-fur)"/>
+  <path d="M116 70 L 112 46 L 132 64 Z" fill="#E8B4C4"/>
+  <path d="M148 76 L 166 34 L 178 76 Z" fill="url(#wlf-fur)"/>
+  <path d="M154 70 L 165 46 L 172 70 Z" fill="#E8B4C4"/>
+  <!-- Wolf head & fluffy cheeks -->
+  <path d="M98 112 C 98 76, 128 60, 160 66 C 186 72, 198 100, 186 128 C 174 150, 144 156, 118 146 Z" fill="url(#wlf-fur)"/>
+  <!-- Long tapered wolf muzzle -->
+  <path d="M110 108 L 58 122 C 50 124, 52 138, 66 142 L 128 146 C 148 146, 162 134, 162 120 Z" fill="url(#wlf-light)"/>
+  <path d="M108 106 L 62 118 C 72 112, 92 104, 114 100 Z" fill="#7D8BA6"/>
+  <!-- Dark nose & friendly smile -->
+  <ellipse cx="58" cy="124" rx="9" ry="7" fill="#23304D"/>
+  <circle cx="56" cy="122" r="2.2" fill="#FFFFFF" opacity="0.6"/>
+  <path d="M74 136 C 84 142, 98 142, 108 136" fill="none" stroke="#23304D" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Expressive amber wolf eye -->
+  <circle cx="122" cy="100" r="8" fill="#FFC93C"/>
+  <circle cx="120" cy="100" r="4.8" fill="#23304D"/>
+  <circle cx="122" cy="98" r="2" fill="#FFFFFF"/>
+  <!-- Fluffy cheek tufts -->
+  <path d="M168 124 L 184 132 L 168 138 L 178 146 L 154 148" fill="url(#wlf-light)"/>
+</svg>

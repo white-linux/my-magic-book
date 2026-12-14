@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="d-application-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4F86F5"/>
+      <stop offset="1" stop-color="#1D4FC4"/>
+    </linearGradient>
+    <linearGradient id="d-application-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4F8FF"/>
+      <stop offset="1" stop-color="#CFE0FF"/>
+    </linearGradient>
+    <linearGradient id="d-application-ledge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E6B27C"/>
+      <stop offset="1" stop-color="#B9773E"/>
+    </linearGradient>
+    <linearGradient id="d-application-coat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8A73"/>
+      <stop offset="1" stop-color="#EF4A36"/>
+    </linearGradient>
+  </defs>
+  <path d="M30 96 C 66 30, 250 8, 334 46 C 398 76, 400 210, 354 254 C 300 298, 110 298, 56 262 C 8 228, 4 150, 30 96 Z" fill="#E0EAFF"/>
+  <ellipse cx="110" cy="280" rx="70" ry="8" fill="#23304D" opacity="0.14"/>
+
+  <!-- booth front -->
+  <rect x="168" y="24" width="214" height="256" rx="12" fill="url(#d-application-wall)"/>
+  <!-- window interior -->
+  <rect x="188" y="44" width="174" height="140" rx="8" fill="#E8EEF9"/>
+  <rect x="188" y="44" width="174" height="34" rx="8" fill="#DDE3EE"/>
+  <!-- shelves inside -->
+  <rect x="300" y="62" width="50" height="5" rx="2" fill="#9AA6BF"/>
+  <rect x="304" y="48" width="8" height="14" rx="1" fill="#22B26A"/>
+  <rect x="314" y="51" width="8" height="11" rx="1" fill="#FF9F43"/>
+  <rect x="324" y="46" width="9" height="16" rx="1" fill="#2D6BEF"/>
+  <!-- clerk -->
+  <path d="M232 184 C 232 146, 246 132, 276 132 C 306 132, 320 146, 320 184 Z" fill="#22B26A"/>
+  <path d="M264 134 L276 152 L288 134 Z" fill="#FFFFFF"/>
+  <path d="M273 146 L279 146 L281 172 L276 178 L271 172 Z" fill="#1D4FC4"/>
+  <rect x="268" y="114" width="16" height="22" rx="6" fill="#A86F48"/>
+  <circle cx="276" cy="100" r="22" fill="#A86F48"/>
+  <path d="M254 98 C 252 78, 266 72, 278 74 C 292 74, 300 84, 298 98 C 292 88, 280 84, 268 88 C 262 90, 258 94, 254 98 Z" fill="#2B2B2B"/>
+  <g fill="none" stroke="#23304D" stroke-width="2">
+    <circle cx="268" cy="103" r="6"/>
+    <circle cx="286" cy="103" r="6"/>
+    <line x1="274" y1="103" x2="280" y2="103"/>
+  </g>
+  <circle cx="268" cy="103" r="1.8" fill="#23304D"/>
+  <circle cx="286" cy="103" r="1.8" fill="#23304D"/>
+  <path d="M271 113 C 274 116, 279 116, 282 113" fill="none" stroke="#23304D" stroke-width="2" stroke-linecap="round"/>
+  <!-- clerk arm reaching -->
+  <path d="M248 150 C 252 162, 256 170, 262 178" fill="none" stroke="#168A50" stroke-width="16" stroke-linecap="round"/>
+  <!-- glass -->
+  <rect x="188" y="44" width="174" height="126" rx="8" fill="url(#d-application-glass)" opacity="0.45"/>
+  <path d="M206 44 L 230 44 L 196 110 L 188 110 L 188 80 Z" fill="#FFFFFF" opacity="0.55"/>
+  <path d="M244 44 L 254 44 L 214 124 L 204 124 Z" fill="#FFFFFF" opacity="0.4"/>
+  <!-- frame -->
+  <rect x="188" y="44" width="174" height="140" rx="8" fill="none" stroke="#1D4FC4" stroke-width="5"/>
+  <rect x="188" y="168" width="174" height="6" fill="#1D4FC4"/>
+  <!-- slot opening -->
+  <path d="M206 184 L 206 176 a8 8 0 0 1 8 -8 h 60 a8 8 0 0 1 8 8 v 8 Z" fill="#C9D6EE"/>
+  <!-- ledge -->
+  <rect x="160" y="184" width="230" height="14" rx="4" fill="url(#d-application-ledge)"/>
+  <rect x="164" y="198" width="222" height="6" fill="#23304D" opacity="0.18"/>
+  <!-- lower panel lines -->
+  <rect x="190" y="218" width="170" height="50" rx="6" fill="#FFFFFF" opacity="0.12"/>
+
+  <!-- envelope -->
+  <g transform="rotate(-5 228 176)">
+    <rect x="192" y="154" width="72" height="44" rx="4" fill="#23304D" opacity="0.15" transform="translate(2 3)"/>
+    <rect x="192" y="154" width="72" height="44" rx="4" fill="#FFFFFF"/>
+    <path d="M192 156 L228 182 L264 156" fill="none" stroke="#9AA6BF" stroke-width="2.2" stroke-linejoin="round"/>
+    <rect x="244" y="161" width="13" height="10" rx="1.5" fill="#EF4A36"/>
+  </g>
+  <!-- clerk hand on envelope -->
+  <path d="M256 170 C 262 166, 272 170, 270 178 C 268 186, 258 186, 255 180 Z" fill="#A86F48"/>
+
+  <!-- applicant -->
+  <g>
+    <!-- legs -->
+    <path d="M86 210 L 82 272" stroke="#23304D" stroke-width="16" stroke-linecap="round"/>
+    <path d="M110 210 L 118 272" stroke="#2B3B63" stroke-width="16" stroke-linecap="round"/>
+    <path d="M70 276 C 70 268, 80 266, 92 268 L 94 280 L 72 280 Z" fill="#5B6785"/>
+    <path d="M108 280 L 110 268 C 120 266, 132 268, 134 276 L 134 280 Z" fill="#5B6785"/>
+    <!-- coat -->
+    <path d="M72 120 C 72 104, 86 96, 100 96 C 116 96, 128 104, 130 120 L 136 222 L 66 222 Z" fill="url(#d-application-coat)"/>
+    <path d="M100 98 L 104 220" stroke="#C2321F" stroke-width="2"/>
+    <!-- bag strap -->
+    <path d="M86 100 L 120 170" stroke="#6B3E26" stroke-width="4"/>
+    <rect x="110" y="166" width="22" height="18" rx="4" fill="#8E5226"/>
+    <!-- neck & head -->
+    <rect x="94" y="78" width="14" height="22" rx="6" fill="#F6D0B1"/>
+    <circle cx="104" cy="66" r="22" fill="#F6D0B1"/>
+    <path d="M82 66 C 78 42, 100 36, 112 42 C 124 46, 128 56, 124 62 C 112 60, 100 54, 96 46 C 94 56, 90 64, 86 74 Z" fill="#C9822F"/>
+    <path d="M86 52 C 72 56, 66 74, 72 90 C 78 82, 82 74, 86 66 Z" fill="#C9822F"/>
+    <circle cx="116" cy="66" r="2.4" fill="#23304D"/>
+    <path d="M116 78 C 120 79, 123 77, 124 74" fill="none" stroke="#23304D" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="112" cy="74" r="3" fill="#FF8A73" opacity="0.5"/>
+    <!-- arm -->
+    <path d="M110 112 C 128 140, 150 166, 182 172" fill="none" stroke="#EF4A36" stroke-width="16" stroke-linecap="round"/>
+    <path d="M176 171 L 182 172" stroke="#FFFFFF" stroke-width="16" stroke-linecap="butt"/>
+    <circle cx="192" cy="174" r="8" fill="#F6D0B1"/>
+  </g>
+</svg>

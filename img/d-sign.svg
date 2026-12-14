@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="d-sign-paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EEF2FA"/>
+    </linearGradient>
+    <linearGradient id="d-sign-barrel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6FA0FF"/>
+      <stop offset="0.45" stop-color="#2D6BEF"/>
+      <stop offset="1" stop-color="#1D4FC4"/>
+    </linearGradient>
+    <linearGradient id="d-sign-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#E0A42A"/>
+    </linearGradient>
+    <linearGradient id="d-sign-skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F9DCC3"/>
+      <stop offset="1" stop-color="#E9B993"/>
+    </linearGradient>
+    <linearGradient id="d-sign-sleeve" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5A86E8"/>
+      <stop offset="1" stop-color="#23304D"/>
+    </linearGradient>
+  </defs>
+  <path d="M48 78 C 92 22, 250 8, 330 46 C 396 80, 398 206, 352 252 C 300 296, 120 296, 62 260 C 10 226, 12 124, 48 78 Z" fill="#E0EAFF"/>
+  <ellipse cx="190" cy="274" rx="150" ry="11" fill="#23304D" opacity="0.12"/>
+
+  <!-- paper -->
+  <g transform="rotate(-5 180 150)">
+    <rect x="64" y="22" width="232" height="250" rx="8" fill="#DDE3EE" transform="translate(5 5)"/>
+    <rect x="64" y="22" width="232" height="250" rx="8" fill="url(#d-sign-paper)"/>
+    <rect x="88" y="46" width="100" height="8" rx="4" fill="#2D6BEF"/>
+    <g stroke="#9AA6BF" stroke-width="4" stroke-linecap="round">
+      <line x1="88" y1="76" x2="272" y2="76"/>
+      <line x1="88" y1="92" x2="262" y2="92"/>
+      <line x1="88" y1="108" x2="272" y2="108"/>
+      <line x1="88" y1="124" x2="230" y2="124"/>
+    </g>
+    <g stroke="#DDE3EE" stroke-width="4" stroke-linecap="round">
+      <line x1="88" y1="146" x2="272" y2="146"/>
+      <line x1="88" y1="162" x2="250" y2="162"/>
+    </g>
+    <!-- signature line -->
+    <line x1="88" y1="240" x2="250" y2="240" stroke="#5B6785" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M86 236 l8 -8 m-8 0 l8 8" stroke="#9AA6BF" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- signature squiggle (flowing) -->
+  <path d="M104 230 C 110 200, 126 196, 122 214 C 118 232, 112 236, 118 226 C 126 210, 136 204, 138 218 C 140 228, 146 214, 152 210 C 158 206, 158 224, 166 220 C 172 216, 176 204, 182 208 C 188 212, 184 226, 194 222 C 202 218, 204 214, 208 216" fill="none" stroke="#1D4FC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112 236 C 140 232, 170 228, 196 226" fill="none" stroke="#1D4FC4" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- sleeve -->
+  <path d="M296 186 C 330 190, 370 210, 404 222 L 404 304 L 320 304 C 300 280, 284 256, 276 238 Z" fill="url(#d-sign-sleeve)"/>
+  <path d="M286 190 C 300 192, 310 196, 318 200 C 312 222, 300 244, 290 256 C 282 248, 274 240, 268 232 Z" fill="#FFFFFF"/>
+  <path d="M286 190 C 300 192, 310 196, 318 200" fill="none" stroke="#DDE3EE" stroke-width="2"/>
+
+  <!-- thumb (behind pen) -->
+  <path d="M216 196 C 214 188, 222 182, 234 176 L 262 164 C 270 162, 276 174, 268 180 L 240 196 C 232 200, 220 204, 216 196 Z" fill="#E9B993"/>
+
+  <!-- pen -->
+  <g transform="translate(208 218) rotate(-42)">
+    <path d="M0 0 L22 -7 L22 7 Z" fill="url(#d-sign-gold)"/>
+    <line x1="4" y1="0" x2="20" y2="0" stroke="#A0731A" stroke-width="1.2"/>
+    <circle cx="16" cy="0" r="1.6" fill="#A0731A"/>
+    <rect x="22" y="-8" width="20" height="16" rx="3" fill="#23304D"/>
+    <rect x="40" y="-9.5" width="96" height="19" rx="5" fill="url(#d-sign-barrel)"/>
+    <rect x="48" y="-6" width="80" height="3" rx="1.5" fill="#FFFFFF" opacity="0.45"/>
+    <rect x="132" y="-10" width="16" height="20" rx="7" fill="#1D4FC4"/>
+    <rect x="70" y="-12" width="58" height="5" rx="2.5" fill="url(#d-sign-gold)"/>
+    <rect x="66" y="-10" width="5" height="20" fill="url(#d-sign-gold)"/>
+  </g>
+
+  <!-- hand back -->
+  <path d="M236 188 C 248 176, 270 170, 286 178 C 300 186, 306 200, 300 220 C 294 240, 280 250, 262 248 C 244 246, 232 236, 228 224 C 224 212, 228 198, 236 188 Z" fill="url(#d-sign-skin)"/>
+  <!-- curled fingers -->
+  <path d="M226 212 C 220 214, 220 226, 228 228 C 236 230, 240 222, 236 214 Z" fill="#F2C9A6"/>
+  <path d="M232 226 C 226 230, 230 242, 238 242 C 248 242, 248 232, 242 228 Z" fill="#EDC19C"/>
+  <path d="M244 236 C 240 242, 246 252, 256 250 C 264 248, 262 238, 254 236 Z" fill="#E9B993"/>
+  <!-- index finger on pen -->
+  <path d="M222 207 C 218 203, 220 197, 226 194 L 256 176 C 264 172, 274 180, 268 190 L 236 210 C 230 214, 225 211, 222 207 Z" fill="#F6D0B1"/>
+  <path d="M224 202 C 226 199, 229 198, 232 197" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <path d="M244 196 C 246 194, 249 194, 251 196" fill="none" stroke="#C98E66" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- knuckle highlights -->
+  <path d="M262 180 C 272 176, 282 178, 290 186" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+</svg>

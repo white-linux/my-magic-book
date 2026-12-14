@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="oven-body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCE3EF"/>
+    </linearGradient>
+    <linearGradient id="oven-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6F7C9C"/>
+      <stop offset="1" stop-color="#3E4A68"/>
+    </linearGradient>
+    <radialGradient id="oven-glow" cx="0.5" cy="0.55" r="0.7">
+      <stop offset="0" stop-color="#FFC266"/>
+      <stop offset="0.55" stop-color="#F07A2E"/>
+      <stop offset="1" stop-color="#7A2C18"/>
+    </radialGradient>
+    <linearGradient id="oven-pie" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8CB7A"/>
+      <stop offset="1" stop-color="#C77A2A"/>
+    </linearGradient>
+    <linearGradient id="oven-handle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4F6FB"/>
+      <stop offset="1" stop-color="#9AA6BF"/>
+    </linearGradient>
+  </defs>
+  <path d="M50 84 C 92 24, 276 14, 344 56 C 398 90, 396 214, 348 256 C 296 296, 106 296, 54 256 C 8 220, 12 140, 50 84 Z" fill="#FFE8DE"/>
+  <ellipse cx="200" cy="276" rx="124" ry="9" fill="#23304D" opacity="0.13"/>
+  <!-- feet -->
+  <rect x="104" y="262" width="22" height="12" rx="4" fill="#3E4A68"/>
+  <rect x="274" y="262" width="22" height="12" rx="4" fill="#3E4A68"/>
+  <!-- cabinet -->
+  <rect x="92" y="40" width="216" height="228" rx="18" fill="url(#oven-body)" stroke="#8C99B4" stroke-width="2.6"/>
+  <!-- control panel -->
+  <rect x="104" y="52" width="192" height="40" rx="10" fill="url(#oven-panel)"/>
+  <g fill="#F4F6FB" stroke="#9AA6BF" stroke-width="2">
+    <circle cx="128" cy="72" r="11"/><circle cx="160" cy="72" r="11"/>
+    <circle cx="240" cy="72" r="11"/><circle cx="272" cy="72" r="11"/>
+  </g>
+  <g stroke="#3E4A68" stroke-width="3" stroke-linecap="round">
+    <line x1="128" y1="72" x2="128" y2="63"/><line x1="160" y1="72" x2="167" y2="66"/>
+    <line x1="240" y1="72" x2="233" y2="66"/><line x1="272" y1="72" x2="272" y2="63"/>
+  </g>
+  <rect x="184" y="62" width="32" height="20" rx="6" fill="#23304D"/>
+  <circle cx="200" cy="72" r="5" fill="#FF9F43"/>
+  <!-- door -->
+  <rect x="108" y="104" width="184" height="152" rx="14" fill="#F4F6FB" stroke="#8C99B4" stroke-width="2.4"/>
+  <rect x="128" y="132" width="144" height="108" rx="12" fill="url(#oven-glow)" stroke="#3E4A68" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- heating element -->
+  <path d="M142 146 L 154 154 L 166 146 L 178 154 L 190 146 L 202 154 L 214 146 L 226 154 L 238 146 L 250 154 L 258 148" fill="none" stroke="#FF5A2A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- rack + pie -->
+  <line x1="134" y1="222" x2="266" y2="222" stroke="#5B2414" stroke-width="3" opacity="0.6"/>
+  <path d="M156 214 L 162 222 L 238 222 L 244 214 Z" fill="#9AA6BF"/>
+  <path d="M154 212 C 154 186, 246 186, 246 212 Z" fill="url(#oven-pie)" stroke="#9E5A1C" stroke-width="1.2" stroke-opacity="0.22"/>
+  <ellipse cx="200" cy="212" rx="46" ry="5" fill="#B5682A"/>
+  <g fill="none" stroke="#9E5A1C" stroke-width="2" stroke-linecap="round">
+    <path d="M176 196 C 182 200, 182 206, 178 210"/>
+    <path d="M200 192 C 204 198, 204 204, 200 210"/>
+    <path d="M224 196 C 218 200, 218 206, 222 210"/>
+  </g>
+  <!-- heat lines -->
+  <g fill="none" stroke="#FFE3B3" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <path d="M182 184 C 178 176, 186 172, 182 164"/>
+    <path d="M200 180 C 196 172, 204 168, 200 160"/>
+    <path d="M218 184 C 214 176, 222 172, 218 164"/>
+  </g>
+  <!-- glass glare -->
+  <path d="M136 236 L 188 136 L 204 136 L 152 236 Z" fill="#FFFFFF" opacity="0.14"/>
+  <!-- handle -->
+  <rect x="134" y="112" width="132" height="12" rx="6" fill="url(#oven-handle)" stroke="#7D8AA6" stroke-width="2"/>
+  <!-- sparkles -->
+  <path d="M64 136 Q 64 145, 73 145 Q 64 145, 64 154 Q 64 145, 55 145 Q 64 145, 64 136 Z" fill="#FFC93C"/>
+  <path d="M336 108 Q 336 115, 343 115 Q 336 115, 336 122 Q 336 115, 329 115 Q 336 115, 336 108 Z" fill="#EF4A36"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="n4-num" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B08AFF"/>
+      <stop offset="0.55" stop-color="#7C4DFF"/>
+      <stop offset="1" stop-color="#4E24B8"/>
+    </linearGradient>
+    <linearGradient id="n4-st" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF07A"/>
+      <stop offset="1" stop-color="#FFB414"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#F1EBFF"/>
+  <ellipse cx="158" cy="264" rx="76" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- Big chunky glossy Numeral 4 -->
+  <text x="162" y="246" text-anchor="middle" font-family="Fredoka, 'Nunito', sans-serif" font-weight="800" font-size="240" fill="#3B188F" opacity="0.22">4</text>
+  <text x="156" y="240" text-anchor="middle" font-family="Fredoka, 'Nunito', sans-serif" font-weight="800" font-size="240" fill="url(#n4-num)" stroke="#3B188F" stroke-width="2" stroke-opacity="0.32" stroke-linejoin="round">4</text>
+  <!-- 4 bright golden countable stars (2x2) -->
+  <g fill="url(#n4-st)" stroke="#E09A1A" stroke-width="1" stroke-opacity="0.35" stroke-linejoin="round">
+    <path transform="translate(274 122)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(328 122)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(274 186)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(328 186)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+  </g>
+</svg>

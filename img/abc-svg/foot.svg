@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="ft-skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE6CE"/><stop offset="0.58" stop-color="#F7C29B"/><stop offset="1" stop-color="#E29B6E"/></linearGradient>
+    <linearGradient id="ft-cuff" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#60D685"/><stop offset="1" stop-color="#22B26A"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#DCF5E8"/>
+  <ellipse cx="204" cy="252" rx="126" ry="12" fill="#23304D" opacity="0.14"/>
+
+  <!-- Lineless green ankle cuff -->
+  <rect x="86" y="42" width="76" height="32" rx="12" fill="url(#ft-cuff)"/>
+  <line x1="94" y1="64" x2="154" y2="64" stroke="#A6F2C2" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Lineless background toes stepping behind big toe -->
+  <ellipse cx="294" cy="204" rx="13" ry="10.5" fill="#DF966A"/>
+  <ellipse cx="304" cy="211" rx="15" ry="11.5" fill="#E8A67B"/>
+  <ellipse cx="310" cy="219" rx="16.5" ry="12.5" fill="#F0B58B"/>
+
+  <!-- Main bare foot body (lineless soft gradient) -->
+  <path d="M96 74 L 152 74 C 156 116, 170 144, 202 166 C 234 188, 270 198, 304 206 C 324 210, 326 240, 296 242 C 264 244, 228 238, 194 236 C 166 234, 144 244, 118 242 C 88 240, 74 218, 78 190 C 82 162, 96 124, 96 74 Z" fill="url(#ft-skin)"/>
+  <!-- Soft sole rim shading -->
+  <path d="M84 218 C 94 238, 116 242, 152 238 C 194 234, 250 242, 296 242 C 258 246, 204 240, 156 242 C 118 246, 90 240, 84 218 Z" fill="#D98F64" opacity="0.45"/>
+
+  <!-- Cute toenail & soft creases -->
+  <ellipse cx="304" cy="217" rx="11.5" ry="7" transform="rotate(12 304 217)" fill="#FFD5DF"/>
+  <path d="M270 218 C 266 226, 268 234, 274 238" fill="none" stroke="#D48D64" stroke-width="2.6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M126 164 C 134 156, 146 158, 148 168" fill="none" stroke="#D99468" stroke-width="2.8" stroke-linecap="round" opacity="0.55"/>
+  <path d="M168 158 C 194 176, 222 188, 248 196" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity="0.45"/>
+
+  <path d="M236 106 Q 236 113, 243 113 Q 236 113, 236 120 Q 236 113, 229 113 Q 236 113, 236 106 Z" fill="#FFC93C"/>
+  <path d="M326 146 Q 326 152, 332 152 Q 326 152, 326 158 Q 326 152, 320 152 Q 326 152, 326 146 Z" fill="#22B26A"/>
+</svg>

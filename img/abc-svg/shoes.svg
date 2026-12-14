@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="sh-red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF7862"/>
+      <stop offset="0.55" stop-color="#EF4A36"/>
+      <stop offset="1" stop-color="#C42B1B"/>
+    </linearGradient>
+    <linearGradient id="sh-red2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2634D"/>
+      <stop offset="1" stop-color="#B82516"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#EBF4FF"/>
+  <ellipse cx="204" cy="264" rx="134" ry="12" fill="#23304D" opacity="0.13"/>
+  <!-- Back shoe (slightly behind and to the right, clearly showing a PAIR of shoes!) -->
+  <g transform="translate(36 -38)">
+    <path d="M98 184 L 146 164 C 160 158, 174 166, 188 184 C 216 200, 256 206, 286 212 C 302 216, 308 232, 302 246 L 94 246 C 84 246, 82 232, 86 214 Z" fill="url(#sh-red2)" stroke="#A62014" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M254 206 C 276 209, 296 214, 304 234 L 254 234 Z" fill="#FFFFFF"/>
+    <rect x="82" y="232" width="226" height="18" rx="9" fill="#FFFFFF" stroke="#B8C8E0" stroke-width="2.5"/>
+    <line x1="90" y1="241" x2="300" y2="241" stroke="#2D6BEF" stroke-width="3" stroke-linecap="round"/>
+    <g stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round">
+      <line x1="184" y1="184" x2="198" y2="194"/>
+      <line x1="202" y1="194" x2="216" y2="204"/>
+      <line x1="220" y1="202" x2="234" y2="211"/>
+    </g>
+  </g>
+  <!-- Front shoe -->
+  <g transform="translate(-14 14)">
+    <path d="M98 184 L 146 164 C 160 158, 174 166, 188 184 C 216 200, 256 206, 286 212 C 302 216, 308 232, 302 246 L 94 246 C 84 246, 82 232, 86 214 Z" fill="url(#sh-red)" stroke="#A62014" stroke-width="3" stroke-linejoin="round"/>
+    <!-- White side stripe & star accent -->
+    <path d="M120 226 L 166 196 L 178 204 L 136 232 Z" fill="#FFFFFF" opacity="0.88"/>
+    <!-- White rubber toe cap -->
+    <path d="M254 206 C 276 209, 296 214, 304 234 L 254 234 Z" fill="#FFFFFF"/>
+    <!-- Soft shoe ankle cuff -->
+    <path d="M96 184 C 110 194, 134 192, 148 164" fill="none" stroke="#FFE066" stroke-width="7" stroke-linecap="round"/>
+    <!-- Thick crisp white sneaker sole -->
+    <rect x="82" y="232" width="226" height="18" rx="9" fill="#FFFFFF" stroke="#B8C8E0" stroke-width="2.5"/>
+    <line x1="90" y1="241" x2="300" y2="241" stroke="#2D6BEF" stroke-width="3" stroke-linecap="round"/>
+    <!-- Crisp white shoelaces & little bow -->
+    <g stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round">
+      <line x1="184" y1="184" x2="198" y2="194"/>
+      <line x1="202" y1="194" x2="216" y2="204"/>
+      <line x1="220" y1="202" x2="234" y2="211"/>
+    </g>
+    <path d="M180 176 C 166 164, 174 152, 186 166 C 198 152, 206 164, 192 176" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M84 96 Q 84 104, 92 104 Q 84 104, 84 112 Q 84 104, 76 104 Q 84 104, 84 96 Z" fill="#FFC93C"/>
+  <path d="M332 110 Q 332 117, 339 117 Q 332 117, 332 124 Q 332 117, 325 117 Q 332 117, 332 110 Z" fill="#2D6BEF"/>
+</svg>

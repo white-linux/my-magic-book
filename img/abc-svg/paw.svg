@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="pw-fur" cx="0.38" cy="0.32" r="0.78"><stop offset="0" stop-color="#F7C278"/><stop offset="0.58" stop-color="#DC9348"/><stop offset="1" stop-color="#B56E2A"/></radialGradient>
+    <radialGradient id="pw-pad" cx="0.38" cy="0.3" r="0.75"><stop offset="0" stop-color="#FFB3CF"/><stop offset="0.6" stop-color="#FF78A8"/><stop offset="1" stop-color="#E04880"/></radialGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFEBF2"/>
+  <ellipse cx="200" cy="266" rx="96" ry="11" fill="#23304D" opacity="0.14"/>
+
+  <!-- Plump lineless animal PAW silhouette -->
+  <path d="M138 258 L 138 228 C 102 214, 92 162, 112 128 C 122 110, 140 108, 152 118 C 154 78, 178 60, 200 72 C 222 60, 246 78, 248 118 C 260 108, 278 110, 288 128 C 308 162, 298 214, 262 228 L 262 258 Z" fill="url(#pw-fur)"/>
+
+  <!-- 4 adorable glossy pink toe beans -->
+  <ellipse cx="132" cy="144" rx="22" ry="28" transform="rotate(-18 132 144)" fill="url(#pw-pad)"/>
+  <ellipse cx="127" cy="134" rx="7" ry="10" transform="rotate(-18 127 134)" fill="#FFFFFF" opacity="0.48"/>
+
+  <ellipse cx="176" cy="108" rx="22" ry="30" transform="rotate(-6 176 108)" fill="url(#pw-pad)"/>
+  <ellipse cx="172" cy="97" rx="7" ry="10" transform="rotate(-6 172 97)" fill="#FFFFFF" opacity="0.48"/>
+
+  <ellipse cx="224" cy="108" rx="22" ry="30" transform="rotate(6 224 108)" fill="url(#pw-pad)"/>
+  <ellipse cx="220" cy="97" rx="7" ry="10" transform="rotate(6 220 97)" fill="#FFFFFF" opacity="0.48"/>
+
+  <ellipse cx="268" cy="144" rx="22" ry="28" transform="rotate(18 268 144)" fill="url(#pw-pad)"/>
+  <ellipse cx="263" cy="134" rx="7" ry="10" transform="rotate(18 263 134)" fill="#FFFFFF" opacity="0.48"/>
+
+  <!-- Big plush heart-shaped main paw pad -->
+  <path d="M200 154 C 232 154, 254 182, 248 208 C 244 226, 224 234, 200 226 C 176 234, 156 226, 152 208 C 146 182, 168 154, 200 154 Z" fill="url(#pw-pad)"/>
+  <path d="M174 176 C 182 166, 200 162, 214 166" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" opacity="0.5"/>
+
+  <path d="M78 106 Q 78 113, 85 113 Q 78 113, 78 120 Q 78 113, 71 113 Q 78 113, 78 106 Z" fill="#FFC93C"/>
+  <path d="M322 108 Q 322 114, 328 114 Q 322 114, 322 120 Q 322 114, 316 114 Q 322 114, 322 108 Z" fill="#E2408A"/>
+</svg>

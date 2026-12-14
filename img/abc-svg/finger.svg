@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="fng-skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE2C8"/><stop offset="0.6" stop-color="#F4BC94"/><stop offset="1" stop-color="#DE996D"/></linearGradient>
+    <linearGradient id="fng-cuff" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5AA2FF"/><stop offset="1" stop-color="#2D6BEF"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E3EEFF"/>
+  <ellipse cx="200" cy="272" rx="84" ry="9" fill="#23304D" opacity="0.13"/>
+
+  <!-- Lineless wrist cuff -->
+  <rect x="164" y="242" width="72" height="26" rx="10" fill="url(#fng-cuff)"/>
+  <!-- Hand palm & pointing index FINGER (lineless!) -->
+  <path d="M164 244 L 154 196 C 148 168, 154 146, 170 144 L 170 68 C 170 46, 204 46, 204 68 L 204 142 L 236 142 C 254 142, 266 156, 264 178 L 256 218 C 252 236, 242 244, 230 244 Z" fill="url(#fng-skin)"/>
+  <!-- Curled secondary fingers (soft tonal depth) -->
+  <rect x="200" y="138" width="24" height="44" rx="12" fill="#EBA97F"/>
+  <rect x="220" y="146" width="23" height="42" rx="11.5" fill="#E29E73"/>
+  <rect x="238" y="156" width="22" height="38" rx="11" fill="#D89166"/>
+  <!-- Curled thumb resting softly across palm -->
+  <path d="M158 186 C 172 174, 204 176, 214 192 C 218 204, 206 214, 186 212 C 168 210, 152 200, 158 186 Z" fill="#F7C6A0"/>
+  <!-- Cute pink fingernail on pointing finger -->
+  <rect x="176" y="54" width="22" height="24" rx="10" fill="#FFD4E0"/>
+  <path d="M180 104 L 194 104 M180 124 L 194 124" stroke="#D9946A" stroke-width="2.6" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Cheerful tap/attention rays around fingertip -->
+  <path d="M187 38 L 187 24 M156 54 L 144 46 M218 54 L 230 46" stroke="#2D6BEF" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

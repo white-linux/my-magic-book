@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="oni-skin" cx="0.36" cy="0.34" r="0.76"><stop offset="0" stop-color="#F7C97E"/><stop offset="0.56" stop-color="#D99044"/><stop offset="1" stop-color="#A8601E"/></radialGradient>
+    <linearGradient id="oni-sprout" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7EE08F"/><stop offset="1" stop-color="#22B26A"/></linearGradient>
+    <radialGradient id="oni-cut" cx="0.45" cy="0.45" r="0.65"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.78" stop-color="#FFF5E6"/><stop offset="1" stop-color="#E8CFA8"/></radialGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#ECE6FF"/>
+  <ellipse cx="204" cy="264" rx="124" ry="12" fill="#23304D" opacity="0.14"/>
+
+  <!-- Fresh green onion sprouts at top (lineless) -->
+  <path d="M168 92 C 154 68, 146 50, 148 34 C 162 48, 170 68, 176 90 Z" fill="url(#oni-sprout)"/>
+  <path d="M174 90 C 176 62, 184 44, 198 32 C 194 52, 186 70, 182 92 Z" fill="url(#oni-sprout)"/>
+  <path d="M178 92 C 190 70, 204 56, 218 52 C 206 68, 194 80, 184 94 Z" fill="#1E9E58"/>
+
+  <!-- Little roots at bottom of whole onion -->
+  <path d="M162 252 L 154 266 M174 254 L 174 268 M186 252 L 194 266" stroke="#C49A6C" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Plump golden-brown whole ONION bulb (lineless!) -->
+  <path d="M174 86 C 186 112, 246 132, 246 188 C 246 234, 214 256, 174 256 C 134 256, 102 234, 102 188 C 102 132, 162 112, 174 86 Z" fill="url(#oni-skin)"/>
+  <!-- Subtle vertical onion skin stripes -->
+  <g fill="none" stroke="#B56E2A" stroke-width="3" opacity="0.45">
+    <path d="M174 96 C 150 132, 140 184, 152 248"/>
+    <path d="M174 96 C 198 132, 208 184, 196 248"/>
+    <path d="M174 98 L 174 254"/>
+  </g>
+  <path d="M130 156 C 122 174, 122 198, 130 218" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.42"/>
+
+  <!-- Clean sliced half-onion in front right showing crisp concentric rings -->
+  <g transform="translate(268 206)">
+    <circle cx="0" cy="0" r="54" fill="#D48C42"/>
+    <circle cx="0" cy="0" r="48" fill="url(#oni-cut)"/>
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#E5BE8A" stroke-width="3.5"/>
+    <circle cx="0" cy="0" r="27" fill="none" stroke="#E5BE8A" stroke-width="3.2"/>
+    <circle cx="0" cy="0" r="16" fill="none" stroke="#E5BE8A" stroke-width="2.8"/>
+    <circle cx="0" cy="0" r="6" fill="#F2D8A6"/>
+  </g>
+
+  <path d="M84 108 Q 84 115, 91 115 Q 84 115, 84 122 Q 84 115, 77 115 Q 84 115, 84 108 Z" fill="#FFC93C"/>
+  <path d="M322 104 Q 322 110, 328 110 Q 322 110, 322 116 Q 322 110, 316 110 Q 322 110, 322 104 Z" fill="#22B26A"/>
+</svg>

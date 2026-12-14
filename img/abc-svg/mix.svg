@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><clipPath id="mix-clip"><path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z"/></clipPath><linearGradient id="mix-b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FA0FF"/><stop offset="1" stop-color="#2256D6"/></linearGradient><linearGradient id="mix-d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF1C9"/><stop offset="1" stop-color="#FFD98A"/></linearGradient><linearGradient id="mix-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2BC7A"/><stop offset="1" stop-color="#C98743"/></linearGradient><linearGradient id="mix-i" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F4FC0"/><stop offset="1" stop-color="#173E9E"/></linearGradient><radialGradient id="mix-s" cx="0.35" cy="0.3" r="0.85"><stop offset="0" stop-color="#FF8A72"/><stop offset="1" stop-color="#D92C1C"/></radialGradient><radialGradient id="mix-e" cx="0.35" cy="0.3" r="0.85"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F3E2CB"/></radialGradient></defs>
+  <path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#FFE9F2"/>
+  <ellipse cx="200" cy="272" rx="100" ry="10" fill="#23304D" opacity="0.13"/>
+  <ellipse cx="200" cy="168" rx="112" ry="26" fill="url(#mix-i)" stroke="#173E9E" stroke-width="2.6"/>
+  <ellipse cx="200" cy="174" rx="100" ry="20" fill="url(#mix-d)"/>
+  <path d="M128 174 C 136 160, 250 156, 268 172 C 276 186, 168 190, 164 177 C 164 168, 226 166, 230 175" fill="none" stroke="#E9B24E" stroke-width="5" stroke-linecap="round"/>
+  <!-- spoon -->
+  <path d="M232 178 L 296 62" stroke="#9A5B22" stroke-width="17" stroke-linecap="round"/><path d="M232 178 L 296 62" stroke="url(#mix-w)" stroke-width="13" stroke-linecap="round"/><path d="M232 178 L 296 62" stroke="#E3A863" stroke-width="12.500" stroke-linecap="round"/><path d="M262 116 L 290 66" stroke="#fff" stroke-width="3.600" stroke-linecap="round" opacity=".55"/>
+  <ellipse cx="230" cy="181" rx="24" ry="9" fill="#FFE7AE" stroke="#E9B24E" stroke-width="3"/>
+  <!-- bowl front -->
+  <path d="M88 168 C 90 196, 310 196, 312 168 C 312 222, 276 264, 240 270 H 160 C 124 264, 88 222, 88 168 Z" fill="url(#mix-b)" stroke="#173E9E" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M95 204 C 140 222, 260 222, 305 204" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9"/><path d="M104 196 C 106 216, 116 234, 130 246" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".4"/>
+  <!-- falling strawberry, egg, butter, milk drop -->
+  <g transform="translate(118 108) rotate(-16)"><path d="M0 24 C -20 12, -22 -10, -12 -14 C -6 -17, 6 -17, 12 -14 C 22 -10, 20 12, 0 24 Z" fill="url(#mix-s)" stroke="#A82414" stroke-width="2.2"/><path d="M-13 -14 L -6 -22 L 0 -16 L 6 -23 L 13 -14 C 6 -8, -6 -8, -13 -14 Z" fill="#3FC06F" stroke="#168A50" stroke-width="2" stroke-linejoin="round"/><g fill="#FFE08A"><circle cx="-7" cy="-2" r="1.800"/><circle cx="5" cy="-1" r="1.800"/><circle cx="-1" cy="8" r="1.800"/></g></g>
+  <ellipse cx="180" cy="76" rx="20" ry="26" transform="rotate(18 180 76)" fill="url(#mix-e)" stroke="#D9B48A" stroke-width="2.4"/>
+  <g transform="translate(232 112) rotate(14)"><path d="M-18 -6 L -8 -15 H 20 L 11 -6 Z" fill="#FFF0A8"/><path d="M-18 -6 H 11 V 12 H -18 Z" fill="#FFDC5E"/><path d="M11 -6 L 20 -15 V 3 L 11 12 Z" fill="#F0B92E"/><path d="M-18 -6 L -8 -15 H 20 V 3 L 11 12 H -18 Z M-18 -6 H 11 V 12 M11 -6 L 20 -15" fill="none" stroke="#B87A00" stroke-width="2" stroke-linejoin="round"/></g>
+  <!-- stirring motion -->
+  <path d="M316 84 C 334 92, 338 108, 328 122 M270 48 C 280 38, 296 34, 310 38" fill="none" stroke="#2D6BEF" stroke-width="5" stroke-linecap="round"/>
+  <path d="M76 126 Q 76 134, 84 134 Q 76 134, 76 142 Q 76 134, 68 134 Q 76 134, 76 126 Z" fill="#FFC93C"/><path d="M338 199 Q 338 206, 345 206 Q 338 206, 338 213 Q 338 206, 331 206 Q 338 206, 338 199 Z" fill="#22B26A"/>
+</svg>

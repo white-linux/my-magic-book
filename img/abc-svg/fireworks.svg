@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="fwk-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E2B5C"/>
+      <stop offset="1" stop-color="#364C8F"/>
+    </linearGradient>
+  </defs>
+  <!-- Deep twilight night sky blob so colourful fireworks pop brilliantly! -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="url(#fwk-sky)"/>
+  <!-- Big golden-red firework burst (center-left) -->
+  <g transform="translate(158 124)">
+    <g stroke="#FFC93C" stroke-width="5.5" stroke-linecap="round">
+      <line x1="0" y1="-16" x2="0" y2="-66"/><line x1="0" y1="16" x2="0" y2="66"/>
+      <line x1="-16" y1="0" x2="-66" y2="0"/><line x1="16" y1="0" x2="66" y2="0"/>
+      <line x1="-11" y1="-11" x2="-48" y2="-48"/><line x1="11" y1="-11" x2="48" y2="-48"/>
+      <line x1="-11" y1="11" x2="-48" y2="48"/><line x1="11" y1="11" x2="48" y2="48"/>
+    </g>
+    <g stroke="#EF4A36" stroke-width="4" stroke-linecap="round">
+      <line x1="-8" y1="-22" x2="-22" y2="-56"/><line x1="8" y1="-22" x2="22" y2="-56"/>
+      <line x1="-8" y1="22" x2="-22" y2="56"/><line x1="8" y1="22" x2="22" y2="56"/>
+      <line x1="-22" y1="-8" x2="-56" y2="-22"/><line x1="22" y1="-8" x2="56" y2="-22"/>
+      <line x1="-22" y1="8" x2="-56" y2="22"/><line x1="22" y1="8" x2="56" y2="22"/>
+    </g>
+    <circle cx="0" cy="-76" r="5" fill="#FFE680"/><circle cx="0" cy="76" r="5" fill="#FFE680"/>
+    <circle cx="-76" cy="0" r="5" fill="#FFE680"/><circle cx="76" cy="0" r="5" fill="#FFE680"/>
+    <circle cx="-54" cy="-54" r="4.5" fill="#FF8A73"/><circle cx="54" cy="-54" r="4.5" fill="#FF8A73"/>
+    <circle cx="-54" cy="54" r="4.5" fill="#FF8A73"/><circle cx="54" cy="54" r="4.5" fill="#FF8A73"/>
+    <circle cx="0" cy="0" r="10" fill="#FFFFFF"/>
+  </g>
+  <!-- Second pink-purple firework burst (top right) -->
+  <g transform="translate(284 114)">
+    <g stroke="#FF85B8" stroke-width="4.5" stroke-linecap="round">
+      <line x1="0" y1="-12" x2="0" y2="-50"/><line x1="0" y1="12" x2="0" y2="50"/>
+      <line x1="-12" y1="0" x2="-50" y2="0"/><line x1="12" y1="0" x2="50" y2="0"/>
+      <line x1="-9" y1="-9" x2="-36" y2="-36"/><line x1="9" y1="-9" x2="36" y2="-36"/>
+      <line x1="-9" y1="9" x2="-36" y2="36"/><line x1="9" y1="9" x2="36" y2="36"/>
+    </g>
+    <circle cx="0" cy="-58" r="4" fill="#B39DFF"/><circle cx="58" cy="0" r="4" fill="#B39DFF"/>
+    <circle cx="0" cy="58" r="4" fill="#B39DFF"/><circle cx="-58" cy="0" r="4" fill="#B39DFF"/>
+    <circle cx="0" cy="0" r="8" fill="#FFFFFF"/>
+  </g>
+  <!-- Third turquoise-green firework burst (bottom right) -->
+  <g transform="translate(248 214)">
+    <g stroke="#7EDB8F" stroke-width="4.5" stroke-linecap="round">
+      <line x1="0" y1="-10" x2="0" y2="-40"/><line x1="0" y1="10" x2="0" y2="40"/>
+      <line x1="-10" y1="0" x2="-40" y2="0"/><line x1="10" y1="0" x2="40" y2="0"/>
+      <line x1="-7" y1="-7" x2="-28" y2="-28"/><line x1="7" y1="-7" x2="28" y2="-28"/>
+      <line x1="-7" y1="7" x2="-28" y2="28"/><line x1="7" y1="7" x2="28" y2="28"/>
+    </g>
+    <circle cx="0" cy="-47" r="3.5" fill="#7FD3FF"/><circle cx="47" cy="0" r="3.5" fill="#7FD3FF"/>
+    <circle cx="-47" cy="0" r="3.5" fill="#7FD3FF"/><circle cx="0" cy="47" r="3.5" fill="#7FD3FF"/>
+    <circle cx="0" cy="0" r="7" fill="#FFFFFF"/>
+  </g>
+  <!-- Twinkling background stars & launch trails -->
+  <path d="M138 258 Q 146 210, 158 148" fill="none" stroke="#FFE680" stroke-width="3" stroke-dasharray="6 8" stroke-linecap="round" opacity="0.65"/>
+  <path d="M294 256 Q 290 190, 284 134" fill="none" stroke="#FF85B8" stroke-width="2.5" stroke-dasharray="5 8" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="86" cy="216" r="3" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="116" cy="242" r="2.5" fill="#FFE680" opacity="0.8"/>
+  <circle cx="334" cy="184" r="3" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="222" cy="54" r="3" fill="#7FD3FF" opacity="0.85"/>
+</svg>

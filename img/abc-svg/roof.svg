@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="rf-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9BD6FF"/>
+      <stop offset="1" stop-color="#E6F6FF"/>
+    </linearGradient>
+    <linearGradient id="rf-tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF765E"/>
+      <stop offset="0.52" stop-color="#E8442E"/>
+      <stop offset="1" stop-color="#BA2818"/>
+    </linearGradient>
+    <clipPath id="rf-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#rf-clip)">
+    <rect width="400" height="300" fill="url(#rf-sky)"/>
+    <!-- Fluffy cloud in sky -->
+    <g fill="#FFFFFF" opacity="0.88">
+      <circle cx="96" cy="78" r="18"/><circle cx="118" cy="70" r="22"/><circle cx="140" cy="80" r="16"/>
+      <rect x="92" y="78" width="52" height="16" rx="8"/>
+    </g>
+    <!-- Top edge of warm cream house wall softly cropped at bottom so 100% focus is the ROOF! -->
+    <rect x="74" y="218" width="252" height="90" fill="#FFF2D6" stroke="#D9B88C" stroke-width="3"/>
+    <!-- Little attic half-window right under the gable eaves -->
+    <rect x="174" y="236" width="52" height="42" rx="6" fill="#9CD8FF" stroke="#FFFFFF" stroke-width="4"/>
+    <line x1="200" y1="236" x2="200" y2="278" stroke="#FFFFFF" stroke-width="3"/>
+    <line x1="174" y1="257" x2="226" y2="257" stroke="#FFFFFF" stroke-width="3"/>
+
+    <!-- Cozy brick chimney rising cleanly out of the right roof slope -->
+    <rect x="256" y="74" width="38" height="68" rx="3" fill="#B84B36" stroke="#852C1D" stroke-width="1.2" stroke-opacity="0.22"/>
+    <rect x="250" y="66" width="50" height="14" rx="4" fill="#D46048" stroke="#852C1D" stroke-width="1.2" stroke-opacity="0.22"/>
+    <g stroke="#852C1D" stroke-width="2" opacity="0.5">
+      <line x1="256" y1="92" x2="294" y2="92"/>
+      <line x1="256" y1="108" x2="294" y2="108"/>
+      <line x1="274" y1="80" x2="274" y2="92"/>
+      <line x1="266" y1="92" x2="266" y2="108"/>
+      <line x1="282" y1="92" x2="282" y2="108"/>
+    </g>
+    <!-- Soft gentle smoke puffs from chimney -->
+    <g fill="#FFFFFF" opacity="0.72">
+      <circle cx="282" cy="52" r="10"/><circle cx="296" cy="40" r="13"/>
+    </g>
+
+    <!-- BIG HEROIC RED TILED ROOF filling the center of the card! -->
+    <path d="M36 226 L 200 84 L 364 226 Z" fill="url(#rf-tile)" stroke="#961D12" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+    <!-- Scalloped terracotta shingle tile rows across the roof! -->
+    <g fill="none" stroke="#FFC4B5" stroke-width="3.2" stroke-linecap="round" opacity="0.62">
+      <path d="M156 130 Q 170 142, 184 130 Q 200 142, 216 130 Q 230 142, 244 130"/>
+      <path d="M124 158 Q 139 170, 154 158 Q 169 170, 184 158 Q 200 170, 216 158 Q 231 170, 246 158 Q 261 170, 276 158"/>
+      <path d="M92 186 Q 107 198, 122 186 Q 137 198, 152 186 Q 167 198, 182 186 Q 198 198, 214 186 Q 229 198, 244 186 Q 259 198, 274 186 Q 289 198, 304 186"/>
+      <path d="M62 212 Q 77 224, 92 212 Q 107 224, 122 212 Q 137 224, 152 212 Q 167 224, 182 212 Q 198 224, 214 212 Q 229 224, 244 212 Q 259 224, 274 212 Q 289 224, 304 212 Q 319 224, 334 212"/>
+    </g>
+    <!-- Crisp white roof ridge fascia trim along the eaves -->
+    <path d="M32 226 L 200 80 L 368 226" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M32 226 L 200 80 L 368 226" fill="none" stroke="#B82A1B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Cute wooden ridge cap peak -->
+    <circle cx="200" cy="82" r="8" fill="#FFC93C" stroke="#B86B0C" stroke-width="1.2" stroke-opacity="0.22"/>
+  </g>
+</svg>

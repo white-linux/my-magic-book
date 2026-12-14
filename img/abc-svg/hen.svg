@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="hen-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7C97E"/>
+      <stop offset="0.55" stop-color="#E59A45"/>
+      <stop offset="1" stop-color="#BF7126"/>
+    </linearGradient>
+    <linearGradient id="hen-wing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D98332"/>
+      <stop offset="1" stop-color="#A65A1A"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF3D6"/>
+  <ellipse cx="204" cy="268" rx="112" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- Orange legs & feet -->
+  <path d="M180 224 L 180 260 M180 260 L 160 264 M180 260 L 178 268 M180 260 L 196 264" fill="none" stroke="#FF9F43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M226 224 L 226 260 M226 260 L 208 264 M226 260 L 226 268 M226 260 L 244 264" fill="none" stroke="#FF9F43" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Short rounded hen tail feathers -->
+  <ellipse cx="308" cy="144" rx="28" ry="15" transform="rotate(-30 308 144)" fill="#C97828"/>
+  <ellipse cx="316" cy="166" rx="28" ry="15" transform="rotate(-12 316 166)" fill="#DF8F3B"/>
+  <!-- Small cute red comb on top of head -->
+  <circle cx="118" cy="64" r="11" fill="#EF4A36"/>
+  <circle cx="134" cy="60" r="12" fill="#EF4A36"/>
+  <circle cx="148" cy="68" r="10" fill="#EF4A36"/>
+  <!-- Plump cozy hen body & neck -->
+  <path d="M98 110 C 98 76, 134 62, 160 80 C 176 92, 180 116, 198 124 C 242 120, 296 134, 304 176 C 310 214, 272 238, 206 238 C 142 238, 108 214, 108 172 C 108 150, 98 134, 98 110 Z" fill="url(#hen-body)"/>
+  <!-- Soft cream chest highlight -->
+  <path d="M122 146 C 122 184, 146 218, 196 222 C 160 206, 144 178, 144 146 Z" fill="#FFE8BC" opacity="0.55"/>
+  <!-- Cute rounded wing with scalloped feather edge -->
+  <path d="M174 150 C 218 142, 266 154, 270 182 C 272 204, 232 216, 192 208 C 170 202, 158 176, 174 150 Z" fill="url(#hen-wing)"/>
+  <path d="M196 172 C 214 172, 234 176, 250 184 M192 188 C 212 190, 232 194, 244 198" fill="none" stroke="#F7C97E" stroke-width="3.5" stroke-linecap="round" opacity="0.6"/>
+  <!-- Beak & small red wattle -->
+  <path d="M100 104 L 74 114 L 102 122 Z" fill="#FFC93C" stroke="#E08E26" stroke-width="2" stroke-linejoin="round"/>
+  <ellipse cx="104" cy="128" rx="7" ry="10" fill="#EF4A36"/>
+  <!-- Friendly eye & rosy cheek -->
+  <circle cx="124" cy="100" r="6.5" fill="#23304D"/>
+  <circle cx="122" cy="98" r="2.2" fill="#FFFFFF"/>
+  <ellipse cx="136" cy="114" rx="8" ry="5" fill="#FF8A73" opacity="0.55"/>
+</svg>

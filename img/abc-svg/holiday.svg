@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="hld-b1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8A73"/>
+      <stop offset="1" stop-color="#EF4A36"/>
+    </linearGradient>
+    <linearGradient id="hld-b2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6FA0FF"/>
+      <stop offset="1" stop-color="#2D6BEF"/>
+    </linearGradient>
+    <linearGradient id="hld-b3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE680"/>
+      <stop offset="1" stop-color="#FFC93C"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF3D6"/>
+  <ellipse cx="200" cy="268" rx="124" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- Festive colourful bunting banner garland across the top -->
+  <path d="M46 72 Q 200 128, 354 72" fill="none" stroke="#64739A" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M72 82 L 106 90 L 82 120 Z" fill="#EF4A36"/>
+  <path d="M114 92 L 150 98 L 130 130 Z" fill="#FFC93C"/>
+  <path d="M158 99 L 196 101 L 176 134 Z" fill="#22B26A"/>
+  <path d="M204 101 L 242 99 L 224 134 Z" fill="#2D6BEF"/>
+  <path d="M250 98 L 286 92 L 270 130 Z" fill="#7C4DFF"/>
+  <path d="M294 90 L 328 82 L 318 120 Z" fill="#E2408A"/>
+  <!-- Floating party balloons (left & right) -->
+  <path d="M114 198 C 110 220, 126 234, 134 252" fill="none" stroke="#9AA6BF" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="110" cy="160" rx="32" ry="40" transform="rotate(-12 110 160)" fill="url(#hld-b1)"/>
+  <ellipse cx="98" cy="146" rx="7" ry="12" transform="rotate(-18 98 146)" fill="#FFFFFF" opacity="0.45"/>
+  <path d="M286 196 C 290 218, 274 234, 266 252" fill="none" stroke="#9AA6BF" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="290" cy="158" rx="32" ry="40" transform="rotate(12 290 158)" fill="url(#hld-b2)"/>
+  <ellipse cx="278" cy="144" rx="7" ry="12" transform="rotate(12 278 144)" fill="#FFFFFF" opacity="0.45"/>
+  <!-- Festive holiday cake / party centerpiece with golden star candle -->
+  <rect x="148" y="206" width="104" height="54" rx="12" fill="#FF85B8"/>
+  <rect x="164" y="170" width="72" height="40" rx="10" fill="#B39DFF"/>
+  <!-- Creamy frosting drips -->
+  <path d="M148 214 Q 160 226, 174 214 Q 186 226, 200 214 Q 214 226, 226 214 Q 240 226, 252 214 L 252 206 L 148 206 Z" fill="#FFFFFF"/>
+  <path d="M164 178 Q 176 188, 188 178 Q 200 188, 212 178 Q 224 188, 236 178 L 236 170 L 164 170 Z" fill="#FFFFFF"/>
+  <!-- Sparkler / festive candle on top -->
+  <rect x="195" y="144" width="10" height="26" rx="4" fill="#FFC93C"/>
+  <path d="M200 120 C 208 130, 208 142, 200 144 C 192 142, 192 130, 200 120 Z" fill="#EF4A36"/>
+  <circle cx="200" cy="135" r="4" fill="#FFE680"/>
+  <!-- Cheerful confetti & sparkles -->
+  <circle cx="66" cy="212" r="6" fill="#22B26A"/>
+  <circle cx="336" cy="216" r="6" fill="#FF9F43"/>
+  <rect x="150" y="138" width="10" height="6" rx="2" transform="rotate(28 155 141)" fill="#2D6BEF"/>
+  <rect x="242" y="140" width="10" height="6" rx="2" transform="rotate(-24 247 143)" fill="#EF4A36"/>
+  <path d="M200 54 Q 200 63, 209 63 Q 200 63, 200 72 Q 200 63, 191 63 Q 200 63, 200 54 Z" fill="#FFC93C"/>
+</svg>

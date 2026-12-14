@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="pno-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4B5B82"/>
+      <stop offset="0.5" stop-color="#2D3A5C"/>
+      <stop offset="1" stop-color="#1E2842"/>
+    </linearGradient>
+    <linearGradient id="pno-lid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6073A3"/>
+      <stop offset="1" stop-color="#2D3A5C"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#ECE5FF"/>
+  <ellipse cx="200" cy="268" rx="136" ry="11" fill="#23304D" opacity="0.14"/>
+  <!-- Piano legs & brass pedals -->
+  <rect x="96" y="204" width="18" height="60" rx="6" fill="#1E2842"/>
+  <rect x="286" y="204" width="18" height="60" rx="6" fill="#1E2842"/>
+  <rect x="184" y="210" width="32" height="52" rx="6" fill="#253152"/>
+  <ellipse cx="192" cy="256" rx="6" ry="4" fill="#FFC93C"/>
+  <ellipse cx="208" cy="256" rx="6" ry="4" fill="#FFC93C"/>
+  <!-- Open grand piano wing lid & golden prop stick -->
+  <path d="M96 146 L 136 56 C 186 38, 258 44, 304 92 L 304 146 Z" fill="url(#pno-lid)" stroke="#1E2842" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M126 140 L 154 78 C 194 64, 248 68, 286 106 L 286 140 Z" fill="#EF4A36" opacity="0.22"/>
+  <path d="M270 144 L 286 92" stroke="#FFC93C" stroke-width="5" stroke-linecap="round"/>
+  <!-- Sheet music stand & tiny white music sheet -->
+  <rect x="166" y="106" width="68" height="40" rx="5" fill="#FFFFFF" stroke="#D5DFEE" stroke-width="2.5"/>
+  <path d="M176 118 L 224 118 M176 126 L 224 126 M176 134 L 224 134" stroke="#9AA6BF" stroke-width="2" stroke-linecap="round"/>
+  <!-- Main piano cabinet -->
+  <rect x="78" y="142" width="244" height="72" rx="14" fill="url(#pno-body)"/>
+  <!-- Glossy sheen on piano edge -->
+  <path d="M94 150 L 306 150" stroke="#8599CC" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  <!-- Prominent crisp white piano keyboard -->
+  <rect x="94" y="160" width="212" height="44" rx="6" fill="#FFFFFF" stroke="#1E2842" stroke-width="2.5"/>
+  <!-- White key dividers (10 clean keys) -->
+  <path d="M115 160 L 115 204 M136 160 L 136 204 M157 160 L 157 204 M178 160 L 178 204 M199 160 L 199 204 M220 160 L 220 204 M241 160 L 241 204 M262 160 L 262 204 M283 160 L 283 204" stroke="#CBD5E6" stroke-width="2"/>
+  <!-- Crisp black sharp/flat keys (grouped 2-3-2) -->
+  <rect x="109" y="160" width="12" height="27" rx="3" fill="#23304D"/>
+  <rect x="130" y="160" width="12" height="27" rx="3" fill="#23304D"/>
+  <rect x="172" y="160" width="12" height="27" rx="3" fill="#23304D"/>
+  <rect x="193" y="160" width="12" height="27" rx="3" fill="#23304D"/>
+  <rect x="214" y="160" width="12" height="27" rx="3" fill="#23304D"/>
+  <rect x="256" y="160" width="12" height="27" rx="3" fill="#23304D"/>
+  <rect x="277" y="160" width="12" height="27" rx="3" fill="#23304D"/>
+  <!-- Cheerful floating music notes -->
+  <path d="M74 92 L 74 68 L 90 64 L 90 88" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="69" cy="93" r="5.5" fill="#7C4DFF"/>
+  <circle cx="85" cy="89" r="5.5" fill="#7C4DFF"/>
+  <path d="M326 84 L 326 60 L 340 56" fill="none" stroke="#E2408A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="321" cy="85" r="5.5" fill="#E2408A"/>
+</svg>

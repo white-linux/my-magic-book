@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="c-punishment-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D8CFF5"/>
+      <stop offset="1" stop-color="#B8A9EA"/>
+    </linearGradient>
+    <linearGradient id="c-punishment-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6FA0FF"/>
+      <stop offset="1" stop-color="#BFE3FF"/>
+    </linearGradient>
+    <linearGradient id="c-punishment-bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5B6785"/>
+      <stop offset="1" stop-color="#23304D"/>
+    </linearGradient>
+    <linearGradient id="c-punishment-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8F7BD8"/>
+      <stop offset="1" stop-color="#6A55C4"/>
+    </linearGradient>
+    <linearGradient id="c-punishment-bench" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C98A52"/>
+      <stop offset="1" stop-color="#8E5226"/>
+    </linearGradient>
+    <linearGradient id="c-punishment-beam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF6C9" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FFF6C9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M30 96 C 66 30, 250 8, 334 46 C 398 76, 400 210, 354 254 C 300 298, 110 298, 56 262 C 8 228, 4 150, 30 96 Z" fill="#ECE5FF"/>
+  <ellipse cx="200" cy="284" rx="170" ry="9" fill="#23304D" opacity="0.14"/>
+
+  <!-- cell interior -->
+  <rect x="56" y="38" width="288" height="232" fill="url(#c-punishment-wall)"/>
+  <g fill="#C7BAF0" opacity="0.8"><rect x="58" y="46" width="36" height="18" rx="3"/><rect x="102" y="46" width="36" height="18" rx="3"/><rect x="146" y="46" width="36" height="18" rx="3"/><rect x="190" y="46" width="36" height="18" rx="3"/><rect x="234" y="46" width="36" height="18" rx="3"/><rect x="278" y="46" width="36" height="18" rx="3"/><rect x="322" y="46" width="20" height="18" rx="3"/><rect x="58" y="68" width="14" height="18" rx="3"/><rect x="80" y="68" width="36" height="18" rx="3"/><rect x="124" y="68" width="36" height="18" rx="3"/><rect x="256" y="68" width="36" height="18" rx="3"/><rect x="300" y="68" width="36" height="18" rx="3"/><rect x="58" y="90" width="36" height="18" rx="3"/><rect x="102" y="90" width="36" height="18" rx="3"/><rect x="146" y="90" width="36" height="18" rx="3"/><rect x="278" y="90" width="36" height="18" rx="3"/><rect x="322" y="90" width="20" height="18" rx="3"/><rect x="58" y="112" width="14" height="18" rx="3"/><rect x="80" y="112" width="36" height="18" rx="3"/><rect x="124" y="112" width="36" height="18" rx="3"/><rect x="256" y="112" width="36" height="18" rx="3"/><rect x="300" y="112" width="36" height="18" rx="3"/><rect x="58" y="134" width="36" height="18" rx="3"/><rect x="102" y="134" width="36" height="18" rx="3"/><rect x="146" y="134" width="36" height="18" rx="3"/><rect x="190" y="134" width="36" height="18" rx="3"/><rect x="234" y="134" width="36" height="18" rx="3"/><rect x="278" y="134" width="36" height="18" rx="3"/><rect x="322" y="134" width="20" height="18" rx="3"/><rect x="58" y="156" width="14" height="18" rx="3"/><rect x="80" y="156" width="36" height="18" rx="3"/><rect x="124" y="156" width="36" height="18" rx="3"/><rect x="168" y="156" width="36" height="18" rx="3"/><rect x="212" y="156" width="36" height="18" rx="3"/><rect x="256" y="156" width="36" height="18" rx="3"/><rect x="300" y="156" width="36" height="18" rx="3"/><rect x="58" y="178" width="36" height="18" rx="3"/><rect x="102" y="178" width="36" height="18" rx="3"/><rect x="146" y="178" width="36" height="18" rx="3"/><rect x="190" y="178" width="36" height="18" rx="3"/><rect x="234" y="178" width="36" height="18" rx="3"/><rect x="278" y="178" width="36" height="18" rx="3"/><rect x="322" y="178" width="20" height="18" rx="3"/><rect x="58" y="200" width="14" height="18" rx="3"/><rect x="80" y="200" width="36" height="18" rx="3"/><rect x="124" y="200" width="36" height="18" rx="3"/><rect x="168" y="200" width="36" height="18" rx="3"/><rect x="212" y="200" width="36" height="18" rx="3"/><rect x="256" y="200" width="36" height="18" rx="3"/><rect x="300" y="200" width="36" height="18" rx="3"/></g>
+  <path d="M56 222 L 344 222 L 344 270 L 56 270 Z" fill="url(#c-punishment-floor)"/>
+  <rect x="56" y="218" width="288" height="6" fill="#7C4DFF" opacity="0.35"/>
+  <!-- light beam -->
+  <path d="M164 122 L 240 122 L 300 222 L 150 222 Z" fill="url(#c-punishment-beam)"/>
+  <!-- window -->
+  <rect x="154" y="58" width="92" height="70" rx="6" fill="#5A2FD6"/>
+  <rect x="162" y="64" width="76" height="58" rx="3" fill="url(#c-punishment-sky)"/>
+  <path d="M176 104 a10 10 0 0 1 16 -8 a13 13 0 0 1 24 4 a8 8 0 0 1 4 14 h-40 a8 8 0 0 1 -4 -10 Z" fill="#FFFFFF"/>
+  <circle cx="222" cy="78" r="8" fill="#FFC93C"/>
+  <g fill="#23304D"><rect x="178" y="64" width="5" height="58"/><rect x="198" y="64" width="5" height="58"/><rect x="218" y="64" width="5" height="58"/></g>
+  <rect x="150" y="124" width="100" height="8" rx="3" fill="#9C88DD"/>
+  <!-- bench -->
+  <rect x="74" y="180" width="128" height="14" rx="4" fill="url(#c-punishment-bench)"/>
+  <rect x="74" y="180" width="128" height="4" rx="2" fill="#E6B27C"/>
+  <rect x="84" y="194" width="8" height="34" fill="#5B6785"/>
+  <rect x="184" y="194" width="8" height="34" fill="#5B6785"/>
+  <rect x="82" y="168" width="44" height="13" rx="6" fill="#FFFFFF"/>
+  <rect x="82" y="174" width="44" height="7" rx="3" fill="#DDE3EE"/>
+  <!-- small cup -->
+  <path d="M290 206 L 312 206 L 309 226 L 293 226 Z" fill="#9AA6BF"/>
+  <ellipse cx="301" cy="206" rx="11" ry="3" fill="#C4CCDC"/>
+  <!-- shadow inside the frame -->
+  <rect x="56" y="38" width="288" height="12" fill="#23304D" opacity="0.15"/>
+
+  <!-- bars (front) -->
+  <rect x="44" y="24" width="312" height="16" rx="5" fill="url(#c-punishment-bar)"/>
+  <rect x="44" y="262" width="312" height="16" rx="5" fill="url(#c-punishment-bar)"/>
+  <rect x="48" y="140" width="304" height="12" rx="4" fill="url(#c-punishment-bar)"/>
+  <rect x="44" y="24" width="14" height="254" rx="5" fill="url(#c-punishment-bar)"/>
+  <rect x="342" y="24" width="14" height="254" rx="5" fill="url(#c-punishment-bar)"/>
+  <g fill="url(#c-punishment-bar)"><rect x="66" y="30" width="9" height="244" rx="4"/><rect x="100" y="30" width="9" height="244" rx="4"/><rect x="134" y="30" width="9" height="244" rx="4"/><rect x="168" y="30" width="9" height="244" rx="4"/><rect x="202" y="30" width="9" height="244" rx="4"/><rect x="236" y="30" width="9" height="244" rx="4"/><rect x="270" y="30" width="9" height="244" rx="4"/><rect x="304" y="30" width="9" height="244" rx="4"/><rect x="338" y="30" width="9" height="244" rx="4"/></g>
+  <g fill="#9AA6BF" opacity="0.6"><rect x="68" y="34" width="2.5" height="236" rx="1.2"/><rect x="102" y="34" width="2.5" height="236" rx="1.2"/><rect x="136" y="34" width="2.5" height="236" rx="1.2"/><rect x="170" y="34" width="2.5" height="236" rx="1.2"/><rect x="204" y="34" width="2.5" height="236" rx="1.2"/><rect x="238" y="34" width="2.5" height="236" rx="1.2"/><rect x="272" y="34" width="2.5" height="236" rx="1.2"/><rect x="306" y="34" width="2.5" height="236" rx="1.2"/><rect x="340" y="34" width="2.5" height="236" rx="1.2"/></g>
+  <rect x="48" y="26" width="304" height="3" rx="1.5" fill="#9AA6BF" opacity="0.6"/>
+  <rect x="50" y="142" width="300" height="2.5" rx="1.2" fill="#9AA6BF" opacity="0.6"/>
+  <!-- lock -->
+  <rect x="262" y="128" width="34" height="38" rx="5" fill="#7C4DFF"/>
+  <rect x="266" y="132" width="26" height="4" rx="2" fill="#B39DFF"/>
+  <circle cx="279" cy="148" r="5" fill="#23304D"/>
+  <path d="M277 150 L 281 150 L 282 158 L 276 158 Z" fill="#23304D"/>
+</svg>

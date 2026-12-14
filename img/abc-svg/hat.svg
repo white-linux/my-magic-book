@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="hat-brim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE6A0"/><stop offset="1" stop-color="#FFC93C"/></linearGradient>
+    <linearGradient id="hat-crown" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFE9A8"/><stop offset="0.6" stop-color="#FFD25E"/><stop offset="1" stop-color="#F2B530"/></linearGradient>
+    <linearGradient id="hat-band" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF85B8"/><stop offset="1" stop-color="#E2408A"/></linearGradient>
+    <clipPath id="hat-clip"><path d="M118 194 C 116 122, 150 72, 200 72 C 250 72, 284 122, 282 194 C 260 210, 140 210, 118 194 Z"/></clipPath>
+    <linearGradient id="hat-bow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6FA8"/><stop offset="1" stop-color="#C42F72"/></linearGradient>
+  </defs>
+  <path d="M40 104 C 70 36, 250 18, 334 50 C 398 76, 400 200, 352 248 C 306 292, 116 296, 60 258 C 10 224, 14 156, 40 104 Z" fill="#FFE1EE"/>
+  <ellipse cx="200" cy="252" rx="160" ry="11" fill="#23304D" opacity="0.13"/>
+  <!-- brim -->
+  <ellipse cx="200" cy="198" rx="172" ry="52" fill="#E3A62A"/>
+  <ellipse cx="200" cy="191" rx="170" ry="49" fill="url(#hat-brim)"/>
+  <ellipse cx="200" cy="191" rx="142" ry="38" fill="none" stroke="#E8AE34" stroke-width="2" opacity="0.6"/>
+  <ellipse cx="200" cy="191" rx="114" ry="28" fill="none" stroke="#E8AE34" stroke-width="2" opacity="0.5"/>
+  <path d="M58 176 C 70 160, 100 150, 130 146" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <!-- crown -->
+  <path d="M118 194 C 116 122, 150 72, 200 72 C 250 72, 284 122, 282 194 C 260 210, 140 210, 118 194 Z" fill="url(#hat-crown)"/>
+  <g clip-path="url(#hat-clip)">
+    <path d="M100 112 Q 200 132 300 112 M 100 136 Q 200 156 300 136" fill="none" stroke="#E8AE34" stroke-width="2" opacity="0.55"/>
+    <path d="M90 158 Q 200 184 310 158 L 310 230 L 90 230 Z" fill="url(#hat-band)"/>
+    <path d="M90 158 Q 200 184 310 158" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.45"/>
+  </g>
+  <path d="M146 96 C 134 112, 130 130, 130 150" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <!-- bow -->
+  <path d="M254 190 L 240 230 L 252 224 L 258 236 L 262 192 Z" fill="#A8245F"/>
+  <path d="M262 190 L 278 224 L 284 212 L 296 216 L 270 186 Z" fill="#A8245F"/>
+  <path d="M258 188 C 232 148, 198 162, 212 194 C 220 212, 246 206, 258 188 Z" fill="url(#hat-bow)"/>
+  <path d="M266 188 C 288 146, 324 158, 310 192 C 302 212, 278 206, 266 188 Z" fill="url(#hat-bow)"/>
+  <path d="M256 190 C 244 182, 230 186, 222 194 C 236 196, 248 196, 256 190 Z" fill="#A8245F" opacity="0.6"/>
+  <path d="M268 190 C 280 182, 294 186, 302 194 C 288 196, 276 196, 268 190 Z" fill="#A8245F" opacity="0.6"/>
+  <path d="M220 178 C 222 168, 230 162, 238 162" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <ellipse cx="262" cy="189" rx="10" ry="11" fill="#C42F72"/>
+  <ellipse cx="259" cy="185" rx="3.5" ry="3" fill="#FF85B8"/>
+  <!-- flower -->
+  <g transform="translate(160 178)">
+    <circle cx="0" cy="-9" r="7" fill="#FFFFFF"/><circle cx="8.5" cy="-3" r="7" fill="#FFFFFF"/><circle cx="5.5" cy="7.5" r="7" fill="#FFFFFF"/><circle cx="-5.5" cy="7.5" r="7" fill="#FFFFFF"/><circle cx="-8.5" cy="-3" r="7" fill="#FFFFFF"/>
+    <circle cx="0" cy="0" r="5.5" fill="#FFC93C"/>
+  </g>
+</svg>

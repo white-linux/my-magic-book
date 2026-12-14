@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="n5-num" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF78B4"/>
+      <stop offset="0.55" stop-color="#E2408A"/>
+      <stop offset="1" stop-color="#A61D5C"/>
+    </linearGradient>
+    <linearGradient id="n5-st" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF07A"/>
+      <stop offset="1" stop-color="#FFB414"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FDEBF4"/>
+  <ellipse cx="158" cy="264" rx="76" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- Big chunky glossy Numeral 5 -->
+  <text x="162" y="246" text-anchor="middle" font-family="Fredoka, 'Nunito', sans-serif" font-weight="800" font-size="240" fill="#7D1444" opacity="0.22">5</text>
+  <text x="156" y="240" text-anchor="middle" font-family="Fredoka, 'Nunito', sans-serif" font-weight="800" font-size="240" fill="url(#n5-num)" stroke="#7D1444" stroke-width="2" stroke-opacity="0.32" stroke-linejoin="round">5</text>
+  <!-- 5 bright golden countable stars (2 + 1 + 2 quincunx pattern) -->
+  <g fill="url(#n5-st)" stroke="#E09A1A" stroke-width="1" stroke-opacity="0.35" stroke-linejoin="round">
+    <path transform="translate(270 96) scale(0.96)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(328 96) scale(0.96)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(299 154) scale(0.96)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(270 212) scale(0.96)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(328 212) scale(0.96)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+  </g>
+</svg>

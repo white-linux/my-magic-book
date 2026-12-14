@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="grapes-g" cx="0.5" cy="0.5" r="0.5" fx="0.36" fy="0.32">
+      <stop offset="0" stop-color="#C2AEFF"/>
+      <stop offset="0.45" stop-color="#8A5CFF"/>
+      <stop offset="0.85" stop-color="#6436E0"/>
+      <stop offset="1" stop-color="#4E25C2"/>
+    </radialGradient>
+    <linearGradient id="grapes-leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7EDB8F"/>
+      <stop offset="1" stop-color="#22B26A"/>
+    </linearGradient>
+  </defs>
+  <path d="M48 88 C 90 26, 268 12, 338 50 C 396 84, 396 208, 350 252 C 298 296, 110 296, 56 258 C 8 222, 10 142, 48 88 Z" fill="#FFE1EE"/>
+  <ellipse cx="200" cy="276" rx="80" ry="8" fill="#23304D" opacity="0.13"/>
+  <path d="M200 80 C 200 62, 196 46, 188 30" fill="none" stroke="#8A5634" stroke-width="9" stroke-linecap="round"/>
+  <path d="M194 52 C 172 44, 150 52, 150 66 C 150 76, 162 78, 164 70" fill="none" stroke="#22B26A" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M206 66 Q 218 30, 250 16 Q 256 40, 274 48 Q 292 34, 318 44 Q 304 60, 284 70 Q 302 80, 302 96 Q 250 100, 206 66 Z" fill="url(#grapes-leaf)"/>
+  <g fill="none" stroke="#168A50" stroke-width="2.5" stroke-linecap="round">
+    <path d="M210 66 C 228 50, 240 34, 248 22"/>
+    <path d="M210 66 C 244 58, 280 50, 310 46"/>
+    <path d="M210 66 C 240 74, 272 84, 296 92"/>
+  </g>
+  <circle cx="113.1" cy="96.3" r="24.4" fill="url(#grapes-g)"/>
+  <ellipse cx="105.1" cy="86.3" rx="6" ry="3.6" transform="rotate(-35 105.1 86.3)" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="154.9" cy="98.2" r="23.8" fill="url(#grapes-g)"/>
+  <ellipse cx="146.9" cy="88.2" rx="6" ry="3.6" transform="rotate(-35 146.9 88.2)" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="197.8" cy="98.0" r="23.1" fill="url(#grapes-g)"/>
+  <ellipse cx="189.8" cy="88.0" rx="6" ry="3.6" transform="rotate(-35 189.8 88.0)" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="242.7" cy="95.8" r="23.2" fill="url(#grapes-g)"/>
+  <ellipse cx="234.7" cy="85.8" rx="6" ry="3.6" transform="rotate(-35 234.7 85.8)" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="285.6" cy="99.6" r="23.3" fill="url(#grapes-g)"/>
+  <ellipse cx="277.6" cy="89.6" rx="6" ry="3.6" transform="rotate(-35 277.6 89.6)" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="134.1" cy="135.6" r="25.1" fill="url(#grapes-g)"/>
+  <ellipse cx="126.1" cy="125.6" rx="6" ry="3.6" transform="rotate(-35 126.1 125.6)" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="178.9" cy="134.5" r="25.1" fill="url(#grapes-g)"/>
+  <ellipse cx="170.9" cy="124.5" rx="6" ry="3.6" transform="rotate(-35 170.9 124.5)" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="219.2" cy="136.8" r="23.6" fill="url(#grapes-g)"/>
+  <ellipse cx="211.2" cy="126.8" rx="6" ry="3.6" transform="rotate(-35 211.2 126.8)" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="262.7" cy="133.1" r="23.7" fill="url(#grapes-g)"/>
+  <ellipse cx="254.7" cy="123.1" rx="6" ry="3.6" transform="rotate(-35 254.7 123.1)" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="158.6" cy="170.4" r="24.3" fill="url(#grapes-g)"/>
+  <ellipse cx="150.6" cy="160.4" rx="6" ry="3.6" transform="rotate(-35 150.6 160.4)" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="200.7" cy="171.4" r="24.2" fill="url(#grapes-g)"/>
+  <ellipse cx="192.7" cy="161.4" rx="6" ry="3.6" transform="rotate(-35 192.7 161.4)" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="240.8" cy="169.8" r="23.5" fill="url(#grapes-g)"/>
+  <ellipse cx="232.8" cy="159.8" rx="6" ry="3.6" transform="rotate(-35 232.8 159.8)" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="179.4" cy="208.6" r="23.7" fill="url(#grapes-g)"/>
+  <ellipse cx="171.4" cy="198.6" rx="6" ry="3.6" transform="rotate(-35 171.4 198.6)" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="221.9" cy="208.8" r="23.7" fill="url(#grapes-g)"/>
+  <ellipse cx="213.9" cy="198.8" rx="6" ry="3.6" transform="rotate(-35 213.9 198.8)" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="201.5" cy="247.0" r="23.5" fill="url(#grapes-g)"/>
+  <ellipse cx="193.5" cy="237.0" rx="6" ry="3.6" transform="rotate(-35 193.5 237.0)" fill="#FFFFFF" opacity="0.65"/>
+  <path d="M64 70 Q 64 78, 72 78 Q 64 78, 64 86 Q 64 78, 56 78 Q 64 78, 64 70 Z" fill="#FFC93C"/>
+  <path d="M332 186 Q 332 192, 338 192 Q 332 192, 332 198 Q 332 192, 326 192 Q 332 192, 332 186 Z" fill="#22B26A"/>
+  <path d="M74 214 Q 74 220, 80 220 Q 74 220, 74 226 Q 74 220, 68 220 Q 74 220, 74 214 Z" fill="#2D6BEF"/>
+</svg>

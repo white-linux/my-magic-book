@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="lck-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE680"/>
+      <stop offset="0.48" stop-color="#FFC233"/>
+      <stop offset="1" stop-color="#DE8A12"/>
+    </linearGradient>
+    <linearGradient id="lck-steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C8D6EB"/>
+      <stop offset="0.45" stop-color="#F2F7FF"/>
+      <stop offset="1" stop-color="#8FA4C4"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#EAF2FF"/>
+  <ellipse cx="200" cy="272" rx="94" ry="10" fill="#23304D" opacity="0.14"/>
+  <!-- Thick curved steel padlock shackle -->
+  <path d="M148 136 L 148 88 C 148 54, 170 36, 200 36 C 230 36, 252 54, 252 88 L 252 136" fill="none" stroke="#6E84A8" stroke-width="26" stroke-linecap="round"/>
+  <path d="M148 136 L 148 88 C 148 54, 170 36, 200 36 C 230 36, 252 54, 252 88 L 252 136" fill="none" stroke="url(#lck-steel)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M150 90 C 150 60, 170 42, 198 42" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+  <!-- Chunky golden brass lock body -->
+  <rect x="116" y="122" width="168" height="140" rx="26" fill="url(#lck-gold)" stroke="#C7780C" stroke-width="3.5"/>
+  <!-- Side metallic band grooves for classic padlock feel -->
+  <rect x="122" y="144" width="156" height="12" rx="6" fill="#E39718" opacity="0.45"/>
+  <rect x="122" y="226" width="156" height="12" rx="6" fill="#E39718" opacity="0.45"/>
+  <!-- Glossy vertical highlight -->
+  <path d="M138 142 L 138 240" stroke="#FFF7C8" stroke-width="9" stroke-linecap="round" opacity="0.65"/>
+  <!-- Crisp dark keyhole in the center -->
+  <circle cx="200" cy="182" r="24" fill="#D48410" opacity="0.35"/>
+  <circle cx="200" cy="178" r="15" fill="#23304D"/>
+  <path d="M192 186 L 208 186 L 213 222 L 187 222 Z" fill="#23304D"/>
+  <circle cx="195" cy="174" r="3.5" fill="#5D6E94" opacity="0.65"/>
+  <!-- Sparkles -->
+  <path d="M88 94 Q 88 102, 96 102 Q 88 102, 88 110 Q 88 102, 80 102 Q 88 102, 88 94 Z" fill="#FFC93C"/>
+  <path d="M312 128 Q 312 135, 319 135 Q 312 135, 312 142 Q 312 135, 305 135 Q 312 135, 312 128 Z" fill="#2D6BEF"/>
+</svg>

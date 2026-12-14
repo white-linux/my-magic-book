@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="inj-liq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8FD9FF"/>
+      <stop offset="1" stop-color="#2D8CF0"/>
+    </linearGradient>
+    <linearGradient id="inj-bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCE6F5"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#DDF6E6"/>
+  <ellipse cx="204" cy="264" rx="126" ry="10" fill="#23304D" opacity="0.12"/>
+  <g transform="translate(202 150) rotate(-38)">
+    <!-- Fine silver needle tip -->
+    <path d="M-162 0 L -94 -3 L -94 3 Z" fill="#8F9EB8" stroke="#64739A" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Needle hub collar -->
+    <rect x="-98" y="-12" width="22" height="24" rx="5" fill="#22B26A"/>
+    <!-- Clear syringe barrel -->
+    <rect x="-76" y="-26" width="164" height="52" rx="8" fill="url(#inj-bar)" stroke="#8F9EB8" stroke-width="3.5"/>
+    <!-- Bright blue medicine inside barrel -->
+    <rect x="-72" y="-22" width="104" height="44" rx="5" fill="url(#inj-liq)"/>
+    <!-- Plunger stopper inside barrel -->
+    <rect x="28" y="-22" width="16" height="44" rx="4" fill="#3A4A73"/>
+    <!-- Plunger rod & thumb rest -->
+    <rect x="44" y="-8" width="96" height="16" rx="4" fill="#CBD5E6" stroke="#8F9EB8" stroke-width="2.5"/>
+    <rect x="136" y="-26" width="16" height="52" rx="7" fill="#2D6BEF"/>
+    <!-- Barrel finger flanges -->
+    <rect x="82" y="-42" width="14" height="84" rx="7" fill="#FFFFFF" stroke="#8F9EB8" stroke-width="3"/>
+    <!-- Clean measurement tick marks (no numbers!) -->
+    <path d="M-54 -24 L -54 -10 M-34 -24 L -34 -14 M-14 -24 L -14 -10 M6 -24 L 6 -14 M26 -24 L 26 -10 M46 -24 L 46 -14 M66 -24 L 66 -10" stroke="#3A4A73" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+    <!-- Glossy shine highlight along barrel -->
+    <path d="M-64 12 L 72 12" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+  </g>
+  <!-- Tiny sparkling blue drop at needle tip -->
+  <path d="M68 250 C 62 260, 62 268, 68 268 C 74 268, 74 260, 68 250 Z" fill="#4EB4F5"/>
+  <!-- Sparkles -->
+  <path d="M126 106 Q 126 114, 134 114 Q 126 114, 126 122 Q 126 114, 118 114 Q 126 114, 126 106 Z" fill="#FFC93C"/>
+  <path d="M306 184 Q 306 191, 313 191 Q 306 191, 306 198 Q 306 191, 299 191 Q 306 191, 306 184 Z" fill="#22B26A"/>
+</svg>

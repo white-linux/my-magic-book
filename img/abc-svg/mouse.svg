@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="ms-fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D2DAE8"/>
+      <stop offset="0.6" stop-color="#AAB6CC"/>
+      <stop offset="1" stop-color="#8A98B3"/>
+    </linearGradient>
+    <linearGradient id="ms-chz" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE675"/>
+      <stop offset="1" stop-color="#F5B21E"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF4DE"/>
+  <ellipse cx="196" cy="264" rx="116" ry="11" fill="#23304D" opacity="0.13"/>
+  <!-- Cute long curled pink mouse tail -->
+  <path d="M236 228 C 280 238, 314 218, 314 190 C 314 166, 290 158, 282 174 C 276 186, 290 198, 300 192" fill="none" stroke="#FF99B0" stroke-width="10" stroke-linecap="round"/>
+  <!-- Plump sitting grey mouse body -->
+  <ellipse cx="180" cy="196" rx="68" ry="54" fill="url(#ms-fur)"/>
+  <ellipse cx="164" cy="206" rx="42" ry="34" fill="#EEF2F9"/>
+  <!-- Little pink paws -->
+  <ellipse cx="144" cy="248" rx="18" ry="10" fill="#FFA6BA"/>
+  <ellipse cx="204" cy="248" rx="18" ry="10" fill="#FFA6BA"/>
+  <!-- Huge round mouse ears with soft pink insides! -->
+  <circle cx="152" cy="86" r="36" fill="#9AA7BF" stroke="#7E8CA6" stroke-width="2.5"/>
+  <circle cx="152" cy="86" r="24" fill="#FFB5C6"/>
+  <circle cx="218" cy="96" r="36" fill="#AAB6CC" stroke="#7E8CA6" stroke-width="2.5"/>
+  <circle cx="218" cy="96" r="24" fill="#FFB5C6"/>
+  <!-- Pointed cute mouse head & snout facing left -->
+  <path d="M90 162 C 110 124, 152 106, 194 114 C 228 122, 236 164, 212 188 C 186 208, 128 202, 90 162 Z" fill="url(#ms-fur)"/>
+  <!-- Bright dark eye, rosy cheek & tiny pink button nose -->
+  <circle cx="144" cy="146" r="8" fill="#23304D"/>
+  <circle cx="146.5" cy="143" r="2.8" fill="#FFFFFF"/>
+  <ellipse cx="156" cy="164" rx="8" ry="5" fill="#FF8DA6" opacity="0.5"/>
+  <circle cx="90" cy="160" r="10.5" fill="#FF7396"/>
+  <circle cx="87" cy="157" r="3" fill="#FFD1DC"/>
+  <path d="M108 176 Q 120 184, 134 178" fill="none" stroke="#4D5C7A" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Whiskers -->
+  <g stroke="#5D6B85" stroke-width="2.2" stroke-linecap="round" opacity="0.72">
+    <line x1="98" y1="168" x2="66" y2="162"/>
+    <line x1="100" y1="174" x2="68" y2="178"/>
+    <line x1="104" y1="180" x2="76" y2="192"/>
+  </g>
+  <!-- Little golden Swiss cheese wedge beside the mouse -->
+  <g transform="translate(274 234)">
+    <path d="M-38 18 L 36 18 L 36 -18 L -38 0 Z" fill="url(#ms-chz)" stroke="#D48814" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M-38 0 L 36 -18 L 12 -32 Z" fill="#FFF099" stroke="#D48814" stroke-width="2.5" stroke-linejoin="round"/>
+    <circle cx="-6" cy="8" r="5.5" fill="#D98B14" opacity="0.55"/>
+    <circle cx="16" cy="4" r="7" fill="#D98B14" opacity="0.55"/>
+    <circle cx="4" cy="-12" r="4" fill="#D98B14" opacity="0.45"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M84 96 Q 84 103, 91 103 Q 84 103, 84 110 Q 84 103, 77 103 Q 84 103, 84 96 Z" fill="#FFC93C"/>
+  <path d="M316 112 Q 316 118, 322 118 Q 316 118, 316 124 Q 316 118, 310 118 Q 316 118, 316 112 Z" fill="#FF7396"/>
+</svg>

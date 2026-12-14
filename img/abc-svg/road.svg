@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="rd-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#87D0FF"/>
+      <stop offset="1" stop-color="#DFF4FF"/>
+    </linearGradient>
+    <linearGradient id="rd-grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8EE67E"/>
+      <stop offset="1" stop-color="#2BB562"/>
+    </linearGradient>
+    <linearGradient id="rd-asph" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6B7487"/>
+      <stop offset="0.55" stop-color="#4A5266"/>
+      <stop offset="1" stop-color="#343B4D"/>
+    </linearGradient>
+    <clipPath id="rd-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#rd-clip)">
+    <rect width="400" height="300" fill="url(#rd-sky)"/>
+    <!-- Warm sun & fluffy cloud -->
+    <circle cx="312" cy="68" r="22" fill="#FFC93C"/>
+    <g fill="#FFFFFF" opacity="0.9">
+      <circle cx="104" cy="70" r="15"/><circle cx="122" cy="64" r="19"/><circle cx="140" cy="70" r="14"/>
+      <rect x="100" y="68" width="44" height="14" rx="7"/>
+    </g>
+    <!-- Green countryside hills -->
+    <path d="M0 124 Q 110 92, 220 116 T 400 108 L 400 300 L 0 300 Z" fill="#6ED978"/>
+    <path d="M0 134 Q 180 114, 400 134 L 400 300 L 0 300 Z" fill="url(#rd-grass)"/>
+    <!-- Crisp white road shoulders + sweeping asphalt ROAD -->
+    <path d="M188 122 C 166 150, 226 178, 178 216 C 142 246, 86 270, 62 300 L 318 300 C 282 264, 240 242, 244 210 C 248 176, 194 148, 206 122 Z" fill="#E8EEF7"/>
+    <path d="M192 122 C 172 150, 232 178, 186 216 C 152 246, 98 270, 76 300 L 304 300 C 270 264, 230 242, 234 210 C 238 176, 192 148, 202 122 Z" fill="url(#rd-asph)"/>
+    <!-- Iconic bright yellow dashed center stripes on the road! -->
+    <path d="M197 126 C 194 134, 196 140, 200 146" fill="none" stroke="#FFE066" stroke-width="4" stroke-linecap="round"/>
+    <path d="M208 160 C 214 168, 218 176, 218 184" fill="none" stroke="#FFE066" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M214 202 C 210 212, 204 222, 198 232" fill="none" stroke="#FFE066" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M188 254 C 182 268, 176 280, 172 294" fill="none" stroke="#FFE066" stroke-width="10" stroke-linecap="round"/>
+    <!-- Cute roadside trees -->
+    <rect x="86" y="156" width="9" height="28" rx="3" fill="#8C5328"/>
+    <circle cx="90" cy="144" r="20" fill="#22B26A"/>
+    <rect x="308" y="164" width="10" height="32" rx="3" fill="#8C5328"/>
+    <circle cx="313" cy="150" r="22" fill="#22B26A"/>
+    <circle cx="326" cy="158" r="14" fill="#4AD17E"/>
+  </g>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="sp-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB8D4"/>
+      <stop offset="0.55" stop-color="#FF78AD"/>
+      <stop offset="1" stop-color="#E64A88"/>
+    </linearGradient>
+    <linearGradient id="sp-side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D93D7A"/>
+      <stop offset="1" stop-color="#B82560"/>
+    </linearGradient>
+    <radialGradient id="sp-bub" cx="0.35" cy="0.32" r="0.68">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.96"/>
+      <stop offset="0.58" stop-color="#CBEFFF" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#76CAFA" stop-opacity="0.82"/>
+    </radialGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E6F6FF"/>
+  <ellipse cx="200" cy="252" rx="124" ry="13" fill="#23304D" opacity="0.12"/>
+  <!-- Plump glossy pink 3D bar of soap -->
+  <g transform="translate(200 184) rotate(-8)">
+    <!-- 3D bottom thickness of soap bar -->
+    <rect x="-108" y="-34" width="216" height="106" rx="46" fill="url(#sp-side)" stroke="#A31C52" stroke-width="3"/>
+    <!-- Smooth rounded top face of soap bar -->
+    <rect x="-108" y="-52" width="216" height="104" rx="46" fill="url(#sp-top)" stroke="#C92E6D" stroke-width="3"/>
+    <!-- Classic indented oval bevel in center of soap bar -->
+    <rect x="-78" y="-30" width="156" height="60" rx="28" fill="#F25C98" opacity="0.5" stroke="#FFC4DC" stroke-width="3"/>
+    <!-- Glossy shine along upper rim -->
+    <path d="M-76 -38 C -40 -44, 28 -44, 68 -36" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.58"/>
+    <circle cx="-86" cy="-24" r="4.5" fill="#FFFFFF" opacity="0.65"/>
+  </g>
+  <!-- Creamy white soap suds resting along edge of bar -->
+  <g fill="#FFFFFF" stroke="#A6DCF7" stroke-width="2.5">
+    <circle cx="118" cy="212" r="18"/>
+    <circle cx="144" cy="224" r="14"/>
+    <circle cx="102" cy="192" r="13"/>
+    <circle cx="278" cy="144" r="16"/>
+    <circle cx="298" cy="160" r="13"/>
+    <circle cx="262" cy="130" r="11"/>
+  </g>
+  <!-- Big sparkling floating soap bubbles rising upward! -->
+  <g>
+    <circle cx="136" cy="90" r="28" fill="url(#sp-bub)" stroke="#62BFF5" stroke-width="2.8"/>
+    <path d="M120 76 A 18 18 0 0 1 138 68" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="152" cy="104" r="4.5" fill="#FFFFFF" opacity="0.75"/>
+
+    <circle cx="212" cy="68" r="22" fill="url(#sp-bub)" stroke="#62BFF5" stroke-width="2.5"/>
+    <path d="M200 58 A 14 14 0 0 1 214 52" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+
+    <circle cx="296" cy="96" r="25" fill="url(#sp-bub)" stroke="#62BFF5" stroke-width="2.5"/>
+    <path d="M282 84 A 16 16 0 0 1 298 78" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+
+    <circle cx="176" cy="114" r="12" fill="url(#sp-bub)" stroke="#62BFF5" stroke-width="2"/>
+    <circle cx="256" cy="78" r="11" fill="url(#sp-bub)" stroke="#62BFF5" stroke-width="2"/>
+    <circle cx="88" cy="134" r="13" fill="url(#sp-bub)" stroke="#62BFF5" stroke-width="2"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M84 82 Q 84 89, 91 89 Q 84 89, 84 96 Q 84 89, 77 89 Q 84 89, 84 82 Z" fill="#FFC93C"/>
+  <path d="M326 146 Q 326 153, 333 153 Q 326 153, 326 160 Q 326 153, 319 153 Q 326 153, 326 146 Z" fill="#FF78AD"/>
+</svg>

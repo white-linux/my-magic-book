@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="un-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2B872"/>
+      <stop offset="1" stop-color="#C4772C"/>
+    </linearGradient>
+    <linearGradient id="un-leg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C4772C"/>
+      <stop offset="1" stop-color="#8C4B18"/>
+    </linearGradient>
+    <radialGradient id="un-ball" cx="0.35" cy="0.32" r="0.72">
+      <stop offset="0" stop-color="#FF7862"/>
+      <stop offset="0.6" stop-color="#EF4A36"/>
+      <stop offset="1" stop-color="#BA2318"/>
+    </radialGradient>
+    <clipPath id="un-ball-clip">
+      <circle cx="200" cy="212" r="42"/>
+    </clipPath>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E8F4FF"/>
+  <!-- Soft floor shadow under table & ball -->
+  <ellipse cx="200" cy="256" rx="142" ry="14" fill="#23304D" opacity="0.13"/>
+
+  <!-- Back wooden table legs -->
+  <rect x="108" y="132" width="16" height="106" rx="5" fill="#8C4B18" stroke="#6E3910" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="276" y="132" width="16" height="106" rx="5" fill="#8C4B18" stroke="#6E3910" stroke-width="1.2" stroke-opacity="0.22"/>
+
+  <!-- BRIGHT COLORFUL BEACH BALL sitting right UNDER the table! (Paired opposite of on.svg!) -->
+  <ellipse cx="200" cy="254" rx="34" ry="8" fill="#23304D" opacity="0.22"/>
+  <circle cx="200" cy="212" r="42" fill="url(#un-ball)" stroke="#9C1D14" stroke-width="1.2" stroke-opacity="0.22"/>
+  <g clip-path="url(#un-ball-clip)">
+    <path d="M182 168 C 166 196, 166 228, 182 256 L 218 256 C 234 228, 234 196, 218 168 Z" fill="#FFC93C"/>
+    <path d="M198 168 C 216 196, 216 228, 198 256 L 234 256 C 248 228, 248 196, 234 168 Z" fill="#2D6BEF"/>
+    <circle cx="200" cy="212" r="9" fill="#FFFFFF" stroke="#23304D" stroke-width="1.4" stroke-opacity="0.28"/>
+    <ellipse cx="182" cy="190" rx="10" ry="6" transform="rotate(-28 182 190)" fill="#FFFFFF" opacity="0.55"/>
+  </g>
+  <circle cx="200" cy="212" r="42" fill="none" stroke="#9C1D14" stroke-width="3"/>
+
+  <!-- Table apron, front legs & wooden tabletop cleanly ABOVE the ball! -->
+  <rect x="78" y="132" width="244" height="20" rx="4" fill="#A65E20" stroke="#7A4114" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="76" y="140" width="20" height="114" rx="6" fill="url(#un-leg)" stroke="#7A4114" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="304" y="140" width="20" height="114" rx="6" fill="url(#un-leg)" stroke="#7A4114" stroke-width="1.2" stroke-opacity="0.22"/>
+  <path d="M58 124 L 342 124 L 342 138 C 342 142, 338 144, 332 144 L 68 144 C 62 144, 58 142, 58 138 Z" fill="#A85E1E" stroke="#7A4114" stroke-width="1.2" stroke-opacity="0.22"/>
+  <path d="M96 88 L 304 88 C 310 88, 316 91, 320 96 L 342 122 C 344 126, 340 130, 334 130 L 66 130 C 60 130, 56 126, 58 122 L 80 96 C 84 91, 90 88, 96 88 Z" fill="url(#un-top)" stroke="#8A4B16" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <path d="M104 99 L 278 99" stroke="#FFE2B8" stroke-width="4.5" stroke-linecap="round" opacity="0.55"/>
+</svg>

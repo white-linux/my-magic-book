@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bag-main" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9A7BFF"/>
+      <stop offset="0.5" stop-color="#7C4DFF"/>
+      <stop offset="1" stop-color="#5A2FD6"/>
+    </linearGradient>
+    <linearGradient id="bag-flap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B39DFF"/>
+      <stop offset="1" stop-color="#7C4DFF"/>
+    </linearGradient>
+    <linearGradient id="bag-pocket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE066"/>
+      <stop offset="1" stop-color="#FF9F43"/>
+    </linearGradient>
+  </defs>
+  <path d="M54 78 C 102 22, 294 18, 346 72 C 394 122, 386 226, 334 262 C 280 298, 108 296, 58 254 C 10 212, 12 126, 54 78 Z" fill="#FFE1EE"/>
+  <ellipse cx="200" cy="272" rx="116" ry="10" fill="#23304D" opacity="0.14"/>
+  <!-- Top carry handle -->
+  <path d="M168 62 C 168 30, 232 30, 232 62" fill="none" stroke="#5A2FD6" stroke-width="14" stroke-linecap="round"/>
+  <path d="M174 58 C 174 38, 226 38, 226 58" fill="none" stroke="#B39DFF" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <!-- Side pockets -->
+  <rect x="88" y="162" width="30" height="72" rx="14" fill="#E2408A"/>
+  <rect x="282" y="162" width="30" height="72" rx="14" fill="#E2408A"/>
+  <!-- Main backpack body -->
+  <path d="M106 116 C 106 72, 138 54, 200 54 C 262 54, 294 72, 294 116 L 298 228 C 298 248, 282 260, 260 260 L 140 260 C 118 260, 102 248, 102 228 Z" fill="url(#bag-main)"/>
+  <!-- Top curved hood seam -->
+  <path d="M112 128 C 148 112, 252 112, 288 128" fill="none" stroke="#4721B3" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  <!-- Glossy top highlight -->
+  <path d="M132 80 C 162 66, 238 66, 268 80" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+  <!-- Front sunny pocket -->
+  <rect x="130" y="158" width="140" height="84" rx="22" fill="url(#bag-pocket)"/>
+  <path d="M144 176 L 256 176" stroke="#C96B12" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="6 5" opacity="0.55"/>
+  <!-- Zipper pull -->
+  <rect x="192" y="172" width="16" height="22" rx="8" fill="#EF4A36"/>
+  <circle cx="200" cy="186" r="3" fill="#FFF2A6"/>
+  <!-- Cute star patch on top -->
+  <path d="M200 88 L 206 101 L 220 103 L 210 112 L 212 126 L 200 119 L 188 126 L 190 112 L 180 103 L 194 101 Z" fill="#FFE066"/>
+  <!-- Sparkles -->
+  <path d="M74 88 Q 74 96, 82 96 Q 74 96, 74 104 Q 74 96, 66 96 Q 74 96, 74 88 Z" fill="#FFC93C"/>
+  <path d="M332 96 Q 332 103, 339 103 Q 332 103, 332 110 Q 332 103, 325 103 Q 332 103, 332 96 Z" fill="#22B26A"/>
+</svg>

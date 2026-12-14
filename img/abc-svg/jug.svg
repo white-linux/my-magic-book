@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="jug-body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6CC7FF"/>
+      <stop offset="0.48" stop-color="#2FA0F0"/>
+      <stop offset="1" stop-color="#1B6EC2"/>
+    </linearGradient>
+    <linearGradient id="jug-neck" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7CD0FF"/>
+      <stop offset="0.55" stop-color="#35A5F2"/>
+      <stop offset="1" stop-color="#1E75CC"/>
+    </linearGradient>
+    <linearGradient id="jug-band" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFE680"/>
+      <stop offset="0.5" stop-color="#FFC93C"/>
+      <stop offset="1" stop-color="#F59F1D"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF3DC"/>
+  <ellipse cx="194" cy="268" rx="92" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- Big curved ceramic handle on the right -->
+  <path d="M232 94 C 296 86, 316 144, 294 192 C 278 224, 246 224, 238 214" fill="none" stroke="#1E75CC" stroke-width="22" stroke-linecap="round"/>
+  <path d="M232 94 C 296 86, 316 144, 294 192 C 278 224, 246 224, 238 214" fill="none" stroke="#4EB3F7" stroke-width="14" stroke-linecap="round"/>
+  <path d="M244 95 C 288 94, 304 136, 290 176" fill="none" stroke="#B5E5FF" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+  <!-- Rounded jug body with pouring spout on the left -->
+  <path d="M126 66 C 142 66, 152 62, 160 58 L 232 58 C 244 58, 244 74, 236 86 C 230 96, 232 110, 242 124 C 266 154, 270 202, 246 238 C 234 256, 218 264, 194 264 C 170 264, 154 256, 142 238 C 118 202, 122 154, 146 124 C 156 110, 154 96, 140 84 C 126 76, 118 70, 126 66 Z" fill="url(#jug-body)"/>
+  <!-- Decorative sunny yellow belly band with white wave -->
+  <path d="M129 178 C 160 190, 228 190, 259 178 C 262 190, 261 200, 258 210 C 228 222, 160 222, 130 210 C 127 200, 126 190, 129 178 Z" fill="url(#jug-band)"/>
+  <path d="M134 195 Q 150 187, 166 196 Q 182 205, 198 196 Q 214 187, 230 196 Q 244 203, 254 195" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.88"/>
+  <!-- Top opening rim & bright water shimmer -->
+  <ellipse cx="192" cy="60" rx="46" ry="12" fill="#1860AD"/>
+  <ellipse cx="192" cy="62" rx="38" ry="8" fill="#8CD8FF"/>
+  <path d="M126 66 C 146 72, 170 72, 196 72 C 220 72, 236 68, 240 60" fill="none" stroke="#B5E5FF" stroke-width="4" stroke-linecap="round"/>
+  <!-- Jug base rim -->
+  <path d="M152 252 C 170 262, 218 262, 236 252" fill="none" stroke="#16569C" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <!-- Glossy vertical highlights -->
+  <path d="M150 144 C 140 166, 138 196, 148 224" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.45"/>
+  <circle cx="158" cy="128" r="5" fill="#FFFFFF" opacity="0.6"/>
+  <!-- Cute pouring water drop near spout -->
+  <path d="M104 88 C 104 88, 94 102, 94 109 C 94 115, 98.5 119, 104 119 C 109.5 119, 114 115, 114 109 C 114 102, 104 88, 104 88 Z" fill="#5CC5FF"/>
+  <circle cx="101" cy="108" r="2.5" fill="#FFFFFF" opacity="0.85"/>
+  <!-- Sparkles -->
+  <path d="M322 76 Q 322 83, 329 83 Q 322 83, 322 90 Q 322 83, 315 83 Q 322 83, 322 76 Z" fill="#FFC93C"/>
+  <path d="M88 184 Q 88 190, 94 190 Q 88 190, 88 196 Q 88 190, 82 190 Q 88 190, 88 184 Z" fill="#2FA0F0"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="cml-fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7C77E"/>
+      <stop offset="0.55" stop-color="#E5A252"/>
+      <stop offset="1" stop-color="#C27B30"/>
+    </linearGradient>
+    <linearGradient id="cml-belly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FCE1B2"/>
+      <stop offset="1" stop-color="#EBB774"/>
+    </linearGradient>
+  </defs>
+  <path d="M44 86 C 90 22, 282 14, 348 60 C 398 96, 392 216, 342 256 C 288 296, 106 296, 52 254 C 6 218, 6 140, 44 86 Z" fill="#FFF3D6"/>
+  <ellipse cx="204" cy="270" rx="136" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- Cute tufted tail -->
+  <path d="M308 164 C 336 168, 344 196, 336 214" fill="none" stroke="#C27B30" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="334" cy="218" rx="9" ry="13" transform="rotate(14 334 218)" fill="#9E5E20"/>
+  <!-- Far legs -->
+  <rect x="176" y="182" width="18" height="82" rx="9" fill="#BA742B"/>
+  <rect x="278" y="180" width="18" height="84" rx="9" fill="#BA742B"/>
+  <ellipse cx="184" cy="264" rx="14" ry="7" fill="#8C531B"/>
+  <ellipse cx="286" cy="264" rx="14" ry="7" fill="#8C531B"/>
+  <!-- Two prominent camel humps + curved neck + body -->
+  <path d="M98 94 C 102 74, 128 72, 134 92 C 138 112, 132 146, 152 152 C 166 112, 184 80, 206 80 C 228 80, 236 108, 246 114 C 258 92, 272 78, 290 80 C 314 82, 322 124, 320 158 C 318 190, 296 200, 266 200 L 180 200 C 144 200, 124 188, 114 162 C 104 136, 94 116, 98 94 Z" fill="url(#cml-fur)"/>
+  <!-- Warm lighter belly & neck highlight -->
+  <path d="M134 156 C 144 184, 174 196, 224 196 C 260 196, 286 190, 296 176 C 254 182, 178 180, 146 154 Z" fill="url(#cml-belly)" opacity="0.7"/>
+  <!-- Fluffy tufts on top of both humps -->
+  <path d="M194 82 C 202 70, 214 70, 218 82" fill="#D48B3B"/>
+  <path d="M278 82 C 286 70, 298 70, 302 82" fill="#D48B3B"/>
+  <!-- Near legs & padded camel feet -->
+  <rect x="150" y="182" width="20" height="84" rx="10" fill="url(#cml-fur)"/>
+  <rect x="254" y="180" width="20" height="86" rx="10" fill="url(#cml-fur)"/>
+  <ellipse cx="158" cy="264" rx="15" ry="7.5" fill="#9E5E20"/>
+  <ellipse cx="262" cy="264" rx="15" ry="7.5" fill="#9E5E20"/>
+  <!-- Cute rounded camel ears -->
+  <ellipse cx="122" cy="70" rx="10" ry="7" transform="rotate(-24 122 70)" fill="#C27B30"/>
+  <ellipse cx="136" cy="72" rx="9" ry="6" transform="rotate(18 136 72)" fill="#D99142"/>
+  <!-- Friendly camel head & soft rounded muzzle -->
+  <path d="M62 96 C 60 80, 80 72, 102 72 C 122 72, 136 80, 136 98 C 136 114, 120 120, 94 118 C 72 118, 62 110, 62 96 Z" fill="url(#cml-fur)"/>
+  <ellipse cx="76" cy="100" rx="18" ry="13" fill="url(#cml-belly)"/>
+  <!-- Eye, rosy cheek, nostril & happy smile -->
+  <circle cx="104" cy="90" r="6" fill="#23304D"/>
+  <circle cx="102" cy="88" r="2.2" fill="#FFFFFF"/>
+  <ellipse cx="110" cy="102" rx="7" ry="4.5" fill="#FF8A73" opacity="0.45"/>
+  <circle cx="70" cy="96" r="2.6" fill="#7A4818"/>
+  <path d="M68 106 C 76 112, 86 112, 94 106" fill="none" stroke="#7A4818" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

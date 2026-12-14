@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="oil-gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFDD5C"/>
+      <stop offset="0.55" stop-color="#F6B42A"/>
+      <stop offset="1" stop-color="#DB8C12"/>
+    </linearGradient>
+    <linearGradient id="oil-glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#E9F1FB" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="oil-cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7EDB8F"/>
+      <stop offset="1" stop-color="#168A50"/>
+    </linearGradient>
+    <radialGradient id="oil-drop" cx="0.38" cy="0.55" r="0.7">
+      <stop offset="0" stop-color="#FFE98A"/>
+      <stop offset="0.6" stop-color="#F6B42A"/>
+      <stop offset="1" stop-color="#D98A12"/>
+    </radialGradient>
+    <clipPath id="oil-clip">
+      <path d="M166 62 L 196 62 L 196 100 C 196 118, 238 124, 238 154 L 238 254 C 238 266, 228 272, 216 272 L 146 272 C 134 272, 124 266, 124 254 L 124 154 C 124 124, 166 118, 166 100 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M52 84 C 94 24, 274 14, 342 56 C 396 90, 396 214, 348 256 C 296 296, 106 296, 54 256 C 8 220, 12 138, 52 84 Z" fill="#FFF5D6"/>
+  <ellipse cx="214" cy="274" rx="124" ry="10" fill="#23304D" opacity="0.12"/>
+  <!-- bottle -->
+  <path d="M166 62 L 196 62 L 196 100 C 196 118, 238 124, 238 154 L 238 254 C 238 266, 228 272, 216 272 L 146 272 C 134 272, 124 266, 124 254 L 124 154 C 124 124, 166 118, 166 100 Z" fill="url(#oil-glass)"/>
+  <g clip-path="url(#oil-clip)">
+    <rect x="110" y="122" width="140" height="160" fill="url(#oil-gold)"/>
+    <ellipse cx="181" cy="122" rx="36" ry="5" fill="#FFE98A"/>
+    <circle cx="150" cy="248" r="4" fill="#FFF2B0" opacity="0.8"/>
+    <circle cx="160" cy="228" r="2.6" fill="#FFF2B0" opacity="0.8"/>
+    <circle cx="214" cy="244" r="3" fill="#FFF2B0" opacity="0.7"/>
+  </g>
+  <path d="M166 62 L 196 62 L 196 100 C 196 118, 238 124, 238 154 L 238 254 C 238 266, 228 272, 216 272 L 146 272 C 134 272, 124 266, 124 254 L 124 154 C 124 124, 166 118, 166 100 Z" fill="none" stroke="#B9852A" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M138 158 C 138 140, 150 132, 162 126 M138 172 L 138 250" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.75"/>
+  <!-- label with a sunflower (no text) -->
+  <rect x="140" y="176" width="82" height="58" rx="10" fill="#FFFDF5" stroke="#22B26A" stroke-width="2.5"/>
+  <g transform="translate(181 205)">
+    <g fill="#FFC93C" stroke="#E39A12" stroke-width="1.2">
+      <ellipse cx="0" cy="-14" rx="5" ry="9"/>
+      <ellipse cx="0" cy="14" rx="5" ry="9"/>
+      <ellipse cx="-14" cy="0" rx="9" ry="5"/>
+      <ellipse cx="14" cy="0" rx="9" ry="5"/>
+      <ellipse cx="-10" cy="-10" rx="5" ry="8" transform="rotate(-45 -10 -10)"/>
+      <ellipse cx="10" cy="10" rx="5" ry="8" transform="rotate(-45 10 10)"/>
+      <ellipse cx="10" cy="-10" rx="5" ry="8" transform="rotate(45 10 -10)"/>
+      <ellipse cx="-10" cy="10" rx="5" ry="8" transform="rotate(45 -10 10)"/>
+    </g>
+    <circle r="8" fill="#8A4C22"/>
+    <circle cx="-2" cy="-2" r="2" fill="#C98F66"/>
+  </g>
+  <!-- cap -->
+  <rect x="160" y="40" width="42" height="26" rx="6" fill="url(#oil-cap)" stroke="#147A45" stroke-width="2.4"/>
+  <g stroke="#147A45" stroke-width="2" opacity="0.6"><line x1="170" y1="46" x2="170" y2="60"/><line x1="181" y1="46" x2="181" y2="60"/><line x1="192" y1="46" x2="192" y2="60"/></g>
+  <!-- big golden drop -->
+  <path d="M302 126 C 314 150, 334 172, 334 196 C 334 218, 320 232, 302 232 C 284 232, 270 218, 270 196 C 270 172, 290 150, 302 126 Z" fill="url(#oil-drop)" stroke="#C47A10" stroke-width="2.4"/>
+  <path d="M286 188 C 286 176, 292 166, 298 158" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  <circle cx="288" cy="202" r="3.5" fill="#FFFFFF" opacity="0.8"/>
+  <path d="M302 246 C 306 254, 312 260, 312 266 C 312 271, 308 274, 302 274 C 296 274, 292 271, 292 266 C 292 260, 298 254, 302 246 Z" fill="url(#oil-drop)" stroke="#C47A10" stroke-width="1.8"/>
+  <!-- sparkles -->
+  <path d="M96 116 Q 96 125, 105 125 Q 96 125, 96 134 Q 96 125, 87 125 Q 96 125, 96 116 Z" fill="#FFC93C"/>
+  <path d="M276 76 Q 276 83, 283 83 Q 276 83, 276 90 Q 276 83, 269 83 Q 276 83, 276 76 Z" fill="#22B26A"/>
+</svg>

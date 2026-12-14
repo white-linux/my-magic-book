@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#0E1530">
+<meta name="description" content="My Magic Book (1) · Alphabet — interactive 3D phonics book by the Academy of Bright Future: ABC, learn English with me!">
+<title>My Magic Book (1) · Alphabet · ABF</title>
+<link rel="icon" href="img/logo.png?v=20261137">
+<link rel="stylesheet" href="css/fonts.css?v=20261206">
+<link rel="stylesheet" href="css/book.css?v=20261137">
+<link rel="stylesheet" href="css/viewer.css?v=20261137">
+<link rel="stylesheet" href="css/abc.css?v=20261245">
+</head>
+<body>
+<div id="loader"><div class="ld-logo"><img src="img/logo.png?v=20261137" alt=""></div><div class="ld-bar"><i></i></div><div class="ld-t">Preparing your book…</div></div>
+
+<header class="topbar">
+  <a class="brand" href="#" id="brandBtn"><img src="img/logo.png?v=20261137" alt=""><span><b>My Magic Book (1)</b><small>Alphabet · Learn English with me</small></span></a>
+  <div class="tb-right">
+    <button class="ib" id="btnAnswers" title="Show answers (A)" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5"/></svg><span>Answers</span></button>
+    <button class="ib" id="btnGuides" title="Show margins & grid (G)" aria-pressed="false"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M8 3v18M4 7h16M4 17h16" stroke-dasharray="2 2"/></svg><span>Margins</span></button>
+    <button class="ib" id="btnSound" title="Sound (S)"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="off" d="M16 9l5 6M21 9l-5 6"/></svg><span>Sound</span></button>
+    <button class="ib" id="btnInfo" title="About this template (I)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span>Spec</span></button>
+    <a class="ib" id="btnPdf" href="pdf/The-Alphabet-pages.pdf" target="_blank" title="Download PDF"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>PDF</span></a>
+    <button class="ib" id="btnFull" title="Fullscreen (F)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Full</span></button>
+  </div>
+</header>
+
+<main id="stage">
+  <div id="floor"></div>
+  <div id="world"><div id="bookPos"><div id="book"></div></div></div>
+</main>
+
+<div id="closedUI">
+  <div class="hint" id="hint"><span class="hand-ic">👆</span> <b>Drag</b> to rotate · <b>Tap</b> the book to open</div>
+  <div class="views">
+    <button data-view="front">Front</button><button data-view="spine">Spine</button><button data-view="back">Back</button><button data-view="edge">Edges</button><button data-view="spin" id="btnSpin">Spin</button>
+    <button class="primary" id="btnOpen">Open book</button>
+  </div>
+</div>
+
+<nav id="toolbar" aria-label="Book navigation">
+  <button class="nb" id="btnClose" title="Close book (Esc)"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg></button>
+  <button class="nb" id="btnToc" title="Contents (C)"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
+  <button class="nb big" id="btnPrev" title="Previous (←)"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div class="pager"><input type="range" id="slider" min="0" max="66" value="1" aria-label="Page"><span id="pageLbl">1</span></div>
+  <button class="nb big" id="btnNext" title="Next (→)"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <button class="nb" id="btnZoom" title="Zoom (+/−, double-tap)"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M8 11h6M11 8v6" class="zin"/></svg></button>
+  <button class="nb" id="btnMode" title="One page / two pages (M)"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="8" height="14" rx="1"/><rect x="13" y="5" width="8" height="14" rx="1"/></svg></button>
+</nav>
+
+<aside id="toc" class="panel" aria-hidden="true"><div class="panel-h"><b>Contents</b><button class="x" data-close>×</button></div><div id="tocList"></div></aside>
+<aside id="info" class="panel wide" aria-hidden="true"><div class="panel-h"><b>Design specification</b><button class="x" data-close>×</button></div><div id="infoBody"></div></aside>
+<div id="toast"></div>
+
+<script src="js/data.js?v=20261123"></script>
+<script src="js/pages.js?v=20261236"></script>
+<script src="js/abc-data.js?v=20261160"></script>
+<script src="js/abc-strokes.js?v=20261244"></script>
+<script src="js/abc.js?v=20261249"></script>
+<script src="js/sound.js?v=20261123"></script>
+<script src="js/viewer.js?v=20261178"></script>
+</body>
+</html>

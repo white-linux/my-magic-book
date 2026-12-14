@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="lip-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF6B85"/>
+      <stop offset="0.55" stop-color="#EF3B5E"/>
+      <stop offset="1" stop-color="#C92045"/>
+    </linearGradient>
+    <linearGradient id="lip-bot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF7B94"/>
+      <stop offset="0.5" stop-color="#F24468"/>
+      <stop offset="1" stop-color="#C71E42"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFEAF0"/>
+  <ellipse cx="200" cy="242" rx="112" ry="12" fill="#23304D" opacity="0.11"/>
+  <!-- Soft outer lip shadow -->
+  <path d="M74 152 C 110 108, 152 88, 178 102 C 190 108, 196 112, 200 112 C 204 112, 210 108, 222 102 C 248 88, 290 108, 326 152 C 296 206, 250 226, 200 226 C 150 226, 104 206, 74 152 Z" fill="#A61836" transform="translate(0 6)" opacity="0.18"/>
+  <!-- Plump glossy lower lip -->
+  <path d="M74 150 C 122 154, 166 158, 200 158 C 234 158, 278 154, 326 150 C 298 204, 252 224, 200 224 C 148 224, 102 204, 74 150 Z" fill="url(#lip-bot)" stroke="#B51B3D" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Plump glossy upper lip with classic Cupid's bow -->
+  <path d="M74 150 C 108 104, 150 86, 178 100 C 189 106, 195 112, 200 112 C 205 112, 211 106, 222 100 C 250 86, 292 104, 326 150 C 282 162, 240 160, 200 156 C 160 160, 118 162, 74 150 Z" fill="url(#lip-top)" stroke="#B51B3D" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Crisp lip parting line -->
+  <path d="M84 151 C 126 160, 166 158, 200 154 C 234 158, 274 160, 316 151" fill="none" stroke="#8C102E" stroke-width="4" stroke-linecap="round"/>
+  <!-- Glossy highlights -->
+  <path d="M134 114 C 148 105, 166 104, 180 112" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" opacity="0.55"/>
+  <path d="M148 194 C 176 206, 224 206, 252 194" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.58"/>
+  <circle cx="268" cy="184" r="4.5" fill="#FFFFFF" opacity="0.6"/>
+  <!-- Sparkles -->
+  <path d="M92 88 Q 92 96, 100 96 Q 92 96, 92 104 Q 92 96, 84 96 Q 92 96, 92 88 Z" fill="#FFC93C"/>
+  <path d="M312 96 Q 312 103, 319 103 Q 312 103, 312 110 Q 312 103, 305 103 Q 312 103, 312 96 Z" fill="#E2408A"/>
+</svg>

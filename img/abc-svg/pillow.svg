@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="pil-body" cx="0.4" cy="0.34" r="0.72">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.58" stop-color="#F2F7FF"/>
+      <stop offset="1" stop-color="#B9D2FA"/>
+    </radialGradient>
+    <linearGradient id="pil-rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#96B8F5"/>
+      <stop offset="1" stop-color="#6B93E0"/>
+    </linearGradient>
+  </defs>
+  <!-- Cozy periwinkle-lavender twilight backdrop so fluffy white pillow pops -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#D5D4FA"/>
+  <ellipse cx="200" cy="252" rx="128" ry="13" fill="#23304D" opacity="0.15"/>
+
+  <!-- Cute crescent moon & golden star for sleepy bedtime context -->
+  <path d="M312 50 C 298 54, 294 74, 308 84 C 318 90, 332 88, 338 78 C 324 80, 314 68, 318 54 Z" fill="#FFC93C"/>
+  <path d="M84 68 Q 84 76, 92 76 Q 84 76, 84 84 Q 84 76, 76 76 Q 84 76, 84 68 Z" fill="#FFC93C"/>
+
+  <!-- Soft outer pillow flange / piping -->
+  <path d="M74 96 C 142 110, 258 110, 326 96 C 314 146, 314 198, 326 244 C 258 232, 142 232, 74 244 C 86 198, 86 146, 74 96 Z" fill="url(#pil-rim)"/>
+  <!-- Plump puffy inner pillow body -->
+  <path d="M88 106 C 148 118, 252 118, 312 106 C 302 150, 302 194, 312 234 C 252 222, 148 222, 88 234 C 98 194, 98 150, 88 106 Z" fill="url(#pil-body)"/>
+
+  <!-- Subtle quilted stitch pattern + plump center sheen -->
+  <g fill="#9BBBF2" opacity="0.6">
+    <circle cx="152" cy="148" r="4"/>
+    <circle cx="200" cy="148" r="4"/>
+    <circle cx="248" cy="148" r="4"/>
+    <circle cx="152" cy="192" r="4"/>
+    <circle cx="200" cy="192" r="4"/>
+    <circle cx="248" cy="192" r="4"/>
+  </g>
+  <!-- Cute soft creases at pinched pillow corners -->
+  <g stroke="#8AAEE8" stroke-width="3.2" stroke-linecap="round" opacity="0.65">
+    <line x1="94" y1="112" x2="112" y2="124"/>
+    <line x1="306" y1="112" x2="288" y2="124"/>
+    <line x1="94" y1="228" x2="112" y2="216"/>
+    <line x1="306" y1="228" x2="288" y2="216"/>
+  </g>
+  <!-- Soft glossy pillow highlight -->
+  <path d="M126 130 C 162 122, 224 122, 260 128" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="yr-sp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8CE89A"/>
+      <stop offset="1" stop-color="#3BBF62"/>
+    </linearGradient>
+    <linearGradient id="yr-su" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE666"/>
+      <stop offset="1" stop-color="#FFAE24"/>
+    </linearGradient>
+    <linearGradient id="yr-au" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFA366"/>
+      <stop offset="1" stop-color="#E65C32"/>
+    </linearGradient>
+    <linearGradient id="yr-wi" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9CD8FF"/>
+      <stop offset="1" stop-color="#3B8FF5"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft pastel lavender-sky organic house-style blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#EDF3FF"/>
+  <ellipse cx="200" cy="272" rx="108" ry="10" fill="#23304D" opacity="0.13"/>
+
+  <!-- 4-SEASONS FULL YEAR WHEEL (Spring -> Summer -> Autumn -> Winter around 2026!) -->
+  <g transform="translate(200 150)">
+    <!-- Outer crisp white circular ring frame -->
+    <circle cx="0" cy="0" r="114" fill="#FFFFFF" stroke="#B8C6E0" stroke-width="3"/>
+
+    <!-- Top-Left Quadrant: SPRING (green + pink blossom) -->
+    <path d="M-4 -4 L -106 -4 A 106 106 0 0 1 -4 -106 Z" fill="url(#yr-sp)" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+    <g transform="translate(-52 -52)">
+      <g fill="#FF78AD" stroke="#B82B65" stroke-width="1.6">
+        <circle cx="0" cy="-12" r="8"/><circle cx="11" cy="-4" r="8"/><circle cx="7" cy="10" r="8"/>
+        <circle cx="-7" cy="10" r="8"/><circle cx="-11" cy="-4" r="8"/>
+      </g>
+      <circle cx="0" cy="0" r="7" fill="#FFE047"/>
+    </g>
+
+    <!-- Top-Right Quadrant: SUMMER (golden + radiant sun) -->
+    <path d="M4 -4 L 4 -106 A 106 106 0 0 1 106 -4 Z" fill="url(#yr-su)" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+    <g transform="translate(52 -52)">
+      <g stroke="#FFF8D6" stroke-width="4" stroke-linecap="round">
+        <line x1="0" y1="-22" x2="0" y2="-15"/><line x1="0" y1="15" x2="0" y2="22"/>
+        <line x1="-22" y1="0" x2="-15" y2="0"/><line x1="15" y1="0" x2="22" y2="0"/>
+        <line x1="-15" y1="-15" x2="-10" y2="-10"/><line x1="10" y1="10" x2="15" y2="15"/>
+        <line x1="15" y1="-15" x2="10" y2="-10"/><line x1="-10" y1="10" x2="-15" y2="15"/>
+      </g>
+      <circle cx="0" cy="0" r="12" fill="#FFF7B8" stroke="#E07A00" stroke-width="2"/>
+    </g>
+
+    <!-- Bottom-Right Quadrant: AUTUMN (warm orange + maple leaf) -->
+    <path d="M4 4 L 106 4 A 106 106 0 0 1 4 106 Z" fill="url(#yr-au)" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+    <g transform="translate(52 52)">
+      <path d="M0 -20 L 6 -6 L 18 -10 L 12 2 L 20 8 L 6 10 L 0 16 L -6 10 L -20 8 L -12 2 L -18 -10 L -6 -6 Z" fill="#FFE066" stroke="#9C2D0E" stroke-width="1.8" stroke-linejoin="round"/>
+      <line x1="0" y1="8" x2="0" y2="22" stroke="#7A2108" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- Bottom-Left Quadrant: WINTER (cool blue + crisp white snowflake) -->
+    <path d="M-4 4 L -4 106 A 106 106 0 0 1 -106 4 Z" fill="url(#yr-wi)" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+    <g transform="translate(-52 52)" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round">
+      <line x1="0" y1="-20" x2="0" y2="20"/>
+      <line x1="-17" y1="-10" x2="17" y2="10"/>
+      <line x1="-17" y1="10" x2="17" y2="-10"/>
+      <circle cx="0" cy="0" r="4" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Central Year Badge displaying bold "2026" (instant YEAR cue, zero words!) -->
+    <circle cx="0" cy="0" r="46" fill="#FFFFFF" stroke="#2D4A8A" stroke-width="4"/>
+    <text x="0" y="9" text-anchor="middle" font-family="Fredoka, 'Nunito', sans-serif" font-weight="800" font-size="27" fill="#23304D">2026</text>
+    <!-- 12 tiny golden month ticks around the center ring -->
+    <g fill="#FFC93C">
+      <circle cx="0" cy="-36" r="2.8"/><circle cx="18" cy="-31" r="2.5"/><circle cx="31" cy="-18" r="2.5"/>
+      <circle cx="36" cy="0" r="2.8"/><circle cx="31" cy="18" r="2.5"/><circle cx="18" cy="31" r="2.5"/>
+      <circle cx="0" cy="36" r="2.8"/><circle cx="-18" cy="31" r="2.5"/><circle cx="-31" cy="18" r="2.5"/>
+      <circle cx="-36" cy="0" r="2.8"/><circle cx="-31" cy="-18" r="2.5"/><circle cx="-18" cy="-31" r="2.5"/>
+    </g>
+  </g>
+</svg>

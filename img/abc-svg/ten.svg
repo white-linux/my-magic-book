@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="n10-a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF7866"/>
+      <stop offset="0.55" stop-color="#EF4A36"/>
+      <stop offset="1" stop-color="#B82112"/>
+    </linearGradient>
+    <linearGradient id="n10-b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#66B8FF"/>
+      <stop offset="0.55" stop-color="#2D6BEF"/>
+      <stop offset="1" stop-color="#1741A8"/>
+    </linearGradient>
+    <linearGradient id="n10-st" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF07A"/>
+      <stop offset="1" stop-color="#FFB414"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF0F5"/>
+  <ellipse cx="164" cy="252" rx="108" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- Big chunky glossy Numeral 10 (colorful 1 + 0 cleanly centered on left!) -->
+  <text x="108" y="232" text-anchor="middle" font-family="Fredoka, 'Nunito', sans-serif" font-weight="800" font-size="192" fill="#8F160A" opacity="0.22">1</text>
+  <text x="102" y="226" text-anchor="middle" font-family="Fredoka, 'Nunito', sans-serif" font-weight="800" font-size="192" fill="url(#n10-a)" stroke="#8F160A" stroke-width="2" stroke-opacity="0.32" stroke-linejoin="round">1</text>
+  <text x="208" y="232" text-anchor="middle" font-family="Fredoka, 'Nunito', sans-serif" font-weight="800" font-size="192" fill="#123080" opacity="0.22">0</text>
+  <text x="202" y="226" text-anchor="middle" font-family="Fredoka, 'Nunito', sans-serif" font-weight="800" font-size="192" fill="url(#n10-b)" stroke="#123080" stroke-width="2" stroke-opacity="0.32" stroke-linejoin="round">0</text>
+  <!-- 10 bright golden countable stars (2x5 neat column on right!) -->
+  <g fill="url(#n10-st)" stroke="#E09A1A" stroke-width="1" stroke-opacity="0.35" stroke-linejoin="round">
+    <path transform="translate(294 74) scale(0.74)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(334 74) scale(0.74)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(294 114) scale(0.74)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(334 114) scale(0.74)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(294 154) scale(0.74)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(334 154) scale(0.74)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(294 194) scale(0.74)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(334 194) scale(0.74)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(294 234) scale(0.74)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+    <path transform="translate(334 234) scale(0.74)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+  </g>
+</svg>

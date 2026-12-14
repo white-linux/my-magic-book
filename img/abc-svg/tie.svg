@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="tie-red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF6B5B"/>
+      <stop offset="0.52" stop-color="#EF4A36"/>
+      <stop offset="1" stop-color="#B8231A"/>
+    </linearGradient>
+    <clipPath id="tie-blade-clip">
+      <path d="M180 86 L 220 86 L 242 222 L 200 264 L 158 222 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#EBF4FF"/>
+  <ellipse cx="200" cy="272" rx="68" ry="8" fill="#23304D" opacity="0.12"/>
+  <!-- Crisp white shirt collar peeking neatly behind the tie knot (100% instant "TIE" cue!) -->
+  <path d="M150 42 C 172 34, 228 34, 250 42 L 266 72 L 222 92 L 200 72 L 178 92 L 134 72 Z" fill="#FFFFFF" stroke="#B6C6E0" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Subtle tie drop shadow -->
+  <path d="M180 86 L 220 86 L 242 222 L 200 264 L 158 222 Z" fill="#23304D" transform="translate(5 5)" opacity="0.14"/>
+  <!-- Classic pointed necktie blade with cheerful diagonal stripes -->
+  <path d="M180 86 L 220 86 L 242 222 L 200 264 L 158 222 Z" fill="url(#tie-red)"/>
+  <g clip-path="url(#tie-blade-clip)">
+    <g stroke="#FFC93C" stroke-width="14">
+      <line x1="140" y1="138" x2="260" y2="96"/>
+      <line x1="140" y1="184" x2="260" y2="142"/>
+      <line x1="140" y1="230" x2="260" y2="188"/>
+      <line x1="154" y1="272" x2="260" y2="234"/>
+    </g>
+    <g stroke="#2D6BEF" stroke-width="6">
+      <line x1="140" y1="152" x2="260" y2="110"/>
+      <line x1="140" y1="198" x2="260" y2="156"/>
+      <line x1="140" y1="244" x2="260" y2="202"/>
+    </g>
+    <!-- Soft glossy sheen down left side of tie -->
+    <path d="M188 94 L 170 218" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.28"/>
+  </g>
+  <path d="M180 86 L 220 86 L 242 222 L 200 264 L 158 222 Z" fill="none" stroke="#9C1D14" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Neat triangular tie knot at the top -->
+  <path d="M174 52 C 174 44, 226 44, 226 52 L 218 88 L 182 88 Z" fill="url(#tie-red)" stroke="#9C1D14" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M184 56 L 216 56" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.38"/>
+  <!-- Sparkles -->
+  <path d="M104 128 Q 104 136, 112 136 Q 104 136, 104 144 Q 104 136, 96 136 Q 104 136, 104 128 Z" fill="#FFC93C"/>
+  <path d="M298 164 Q 298 171, 305 171 Q 298 171, 298 178 Q 298 171, 291 171 Q 298 171, 298 164 Z" fill="#2D6BEF"/>
+</svg>

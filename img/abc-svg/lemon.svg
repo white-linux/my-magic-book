@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="lemon-skin" cx="0.38" cy="0.32" r="0.75"><stop offset="0" stop-color="#FFF6B8"/><stop offset="0.5" stop-color="#FFE04A"/><stop offset="1" stop-color="#F2B91C"/></radialGradient>
+    <linearGradient id="lemon-leaf" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#168A50"/><stop offset="1" stop-color="#5CCB7E"/></linearGradient>
+  </defs>
+  <path d="M48 104 C 80 36, 250 16, 332 46 C 398 72, 402 198, 356 248 C 310 296, 118 298, 62 262 C 12 230, 18 158, 48 104 Z" fill="#ECE5FF"/>
+  <ellipse cx="194" cy="246" rx="116" ry="10" fill="#23304D" opacity="0.13"/>
+  <g transform="translate(194 160) rotate(-18) scale(0.9)">
+    <path d="M-132 0 C -128 -7, -120 -11, -110 -15 C -96 -68, -40 -86, 0 -86 C 40 -86, 96 -68, 110 -15 C 120 -11, 128 -7, 132 0 C 128 7, 120 11, 110 15 C 96 68, 40 86, 0 86 C -40 86, -96 68, -110 15 C -120 11, -128 7, -132 0 Z" fill="url(#lemon-skin)"/>
+    <path d="M-100 30 C -80 70, -20 84, 30 80 C 70 76, 100 50, 108 18 C 90 56, 50 70, 0 72 C -50 74, -84 56, -100 30 Z" fill="#E8A81A" opacity="0.35"/>
+    <path d="M-84 -36 C -70 -60, -40 -72, -10 -74" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.75"/>
+    <circle cx="-96" cy="-10" r="4" fill="#FFFFFF" opacity="0.6"/>
+    <g fill="#E8A81A" opacity="0.45">
+      <circle cx="-40" cy="10" r="2.2"/><circle cx="-10" cy="-30" r="2.2"/><circle cx="20" cy="20" r="2.2"/><circle cx="50" cy="-20" r="2.2"/><circle cx="70" cy="30" r="2.2"/><circle cx="-60" cy="40" r="2.2"/><circle cx="0" cy="50" r="2.2"/><circle cx="40" cy="55" r="2.2"/><circle cx="80" cy="-5" r="2.2"/><circle cx="-20" cy="20" r="2.2"/><circle cx="30" cy="-50" r="2.2"/><circle cx="-70" cy="0" r="2.2"/>
+    </g>
+    <circle cx="131" cy="0" r="3.5" fill="#B8861A"/>
+  </g>
+  <!-- stem and leaf -->
+  <path d="M303 123 C 310 116, 315 108, 318 98" fill="none" stroke="#8A6A2A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M318 100 C 304 74, 312 44, 352 28 C 364 60, 354 92, 318 100 Z" fill="url(#lemon-leaf)"/>
+  <path d="M320 97 C 330 76, 340 56, 350 34" fill="none" stroke="#DDF6E6" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+</svg>

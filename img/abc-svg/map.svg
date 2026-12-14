@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="mp-p1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF5"/>
+      <stop offset="1" stop-color="#F2EAD5"/>
+    </linearGradient>
+    <linearGradient id="mp-p2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2EAD5"/>
+      <stop offset="1" stop-color="#E3D7BC"/>
+    </linearGradient>
+    <clipPath id="mp-clip">
+      <path d="M68 78 L 156 54 L 244 78 L 332 54 L 332 232 L 244 256 L 156 232 L 68 256 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E8F4FF"/>
+  <ellipse cx="200" cy="268" rx="128" ry="11" fill="#23304D" opacity="0.13"/>
+  <!-- 3-fold accordion paper map base -->
+  <path d="M68 78 L 156 54 L 156 232 L 68 256 Z" fill="url(#mp-p1)"/>
+  <path d="M156 54 L 244 78 L 244 256 L 156 232 Z" fill="url(#mp-p2)"/>
+  <path d="M244 78 L 332 54 L 332 232 L 244 256 Z" fill="url(#mp-p1)"/>
+  <!-- Map geography clipped cleanly inside the 3 folded panels -->
+  <g clip-path="url(#mp-clip)">
+    <!-- Ocean / sea corners -->
+    <path d="M64 188 C 110 176, 148 194, 182 214 L 182 262 L 64 262 Z" fill="#7AC8FF"/>
+    <path d="M236 52 L 336 52 L 336 124 C 298 128, 266 112, 236 92 Z" fill="#7AC8FF"/>
+    <!-- Lush green parks & land regions -->
+    <path d="M72 86 C 112 72, 152 78, 174 114 C 186 138, 156 168, 120 166 C 84 164, 68 134, 72 86 Z" fill="#82DE8E"/>
+    <path d="M196 132 C 232 114, 294 128, 326 162 L 326 236 L 210 248 C 184 214, 178 152, 196 132 Z" fill="#8AE094"/>
+    <!-- Winding blue river across the map -->
+    <path d="M110 218 C 148 188, 166 144, 212 132 C 254 122, 286 96, 312 66" fill="none" stroke="#4DAEFF" stroke-width="14" stroke-linecap="round"/>
+    <!-- Yellow winding road & dashed adventure route -->
+    <path d="M88 122 C 122 146, 174 164, 206 184 C 238 204, 272 184, 286 154" fill="none" stroke="#FFC93C" stroke-width="8" stroke-linecap="round"/>
+    <path d="M88 122 C 122 146, 174 164, 206 184 C 238 204, 272 184, 286 154" fill="none" stroke="#EF4A36" stroke-width="3.5" stroke-dasharray="7 7" stroke-linecap="round"/>
+    <!-- Subtle fold shadows -->
+    <path d="M156 54 L 244 78 L 244 256 L 156 232 Z" fill="#23304D" opacity="0.06"/>
+  </g>
+  <!-- Crisp outer map contour & fold crease lines -->
+  <path d="M68 78 L 156 54 L 244 78 L 332 54 L 332 232 L 244 256 L 156 232 L 68 256 Z" fill="none" stroke="#B5A482" stroke-width="3.5" stroke-linejoin="round"/>
+  <line x1="156" y1="54" x2="156" y2="232" stroke="#B5A482" stroke-width="2.5" opacity="0.7"/>
+  <line x1="244" y1="78" x2="244" y2="256" stroke="#B5A482" stroke-width="2.5" opacity="0.7"/>
+  <!-- Iconic bright red location pin popping cleanly above the route destination! -->
+  <g transform="translate(284 136)">
+    <ellipse cx="0" cy="22" rx="14" ry="5" fill="#23304D" opacity="0.2"/>
+    <path d="M0 20 C -18 -2, -26 -16, -26 -30 C -26 -45, -14 -56, 0 -56 C 14 -56, 26 -45, 26 -30 C 26 -16, 18 -2, 0 20 Z" fill="#EF4A36" stroke="#B52214" stroke-width="3"/>
+    <circle cx="0" cy="-30" r="10" fill="#FFFFFF"/>
+  </g>
+  <!-- Cute little compass rose on bottom-left corner -->
+  <g transform="translate(112 206)">
+    <circle cx="0" cy="0" r="17" fill="#FFFDF7" stroke="#3D4E78" stroke-width="2.5"/>
+    <path d="M0 -13 L 4.5 0 L 0 13 L -4.5 0 Z" fill="#EF4A36"/>
+    <path d="M-13 0 L 0 -4.5 L 13 0 L 0 4.5 Z" fill="#2D6BEF"/>
+    <circle cx="0" cy="0" r="3" fill="#FFC93C"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M84 54 Q 84 61, 91 61 Q 84 61, 84 68 Q 84 61, 77 61 Q 84 61, 84 54 Z" fill="#FFC93C"/>
+</svg>

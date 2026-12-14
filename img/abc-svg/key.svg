@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="key-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9A0"/><stop offset="0.5" stop-color="#FFC93C"/><stop offset="1" stop-color="#EBA11F"/></linearGradient>
+    <radialGradient id="key-bow" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#FFF0B8"/><stop offset="0.55" stop-color="#FFC93C"/><stop offset="1" stop-color="#E89A18"/></radialGradient>
+    <g id="key-shape">
+      <path fill-rule="evenodd" d="M-100 -60 A 60 60 0 1 1 -100 60 A 60 60 0 1 1 -100 -60 Z M -100 -24 A 24 24 0 1 0 -100 24 A 24 24 0 1 0 -100 -24 Z"/>
+      <rect x="-50" y="-11" width="204" height="22" rx="8"/>
+      <rect x="-50" y="-19" width="16" height="38" rx="6"/>
+      <rect x="-26" y="-16" width="10" height="32" rx="4"/>
+      <path d="M100 6 L 152 6 Q 156 6 156 10 L 156 54 Q 156 58 152 58 L 142 58 L 142 44 L 130 44 L 130 62 Q 130 66 126 66 L 116 66 Q 112 66 112 62 L 112 44 L 104 44 Q 100 44 100 40 Z"/>
+    </g>
+  </defs>
+  <path d="M52 92 C 92 30, 254 16, 330 46 C 396 72, 402 196, 356 248 C 310 296, 118 298, 62 262 C 12 228, 16 148, 52 92 Z" fill="#ECE5FF"/>
+  <ellipse cx="200" cy="248" rx="140" ry="9" fill="#23304D" opacity="0.12"/>
+  <g transform="translate(206 140) rotate(-14) scale(1.08)">
+    <use href="#key-shape" transform="translate(3 5)" fill="#C98316"/>
+    <use href="#key-shape" fill="url(#key-gold)"/>
+    <path fill-rule="evenodd" d="M-100 -60 A 60 60 0 1 1 -100 60 A 60 60 0 1 1 -100 -60 Z M -100 -24 A 24 24 0 1 0 -100 24 A 24 24 0 1 0 -100 -24 Z" fill="url(#key-bow)"/>
+    <circle cx="-100" cy="0" r="42" fill="none" stroke="#E39B1B" stroke-width="3" opacity="0.7"/>
+    <circle cx="-100" cy="0" r="26" fill="none" stroke="#C98316" stroke-width="3"/>
+    <path d="M-140 -22 C -134 -40, -120 -50, -104 -52" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+    <path d="M-12 -5 L 140 -5" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+    <path d="M-44 -12 L -44 10" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  </g>
+</svg>

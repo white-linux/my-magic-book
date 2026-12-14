@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="nl-skin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE4CC"/><stop offset="0.6" stop-color="#F4BC94"/><stop offset="1" stop-color="#DF9A6E"/></linearGradient>
+    <linearGradient id="nl-nail" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFC2DA"/><stop offset="0.55" stop-color="#FF78AE"/><stop offset="1" stop-color="#E04686"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E8F0FF"/>
+  <ellipse cx="206" cy="252" rx="112" ry="12" fill="#23304D" opacity="0.12"/>
+
+  <!-- Clean lineless close-up finger with glossy polished pink NAIL -->
+  <g transform="translate(200 156) rotate(-26)">
+    <!-- Finger body -->
+    <path d="M-126 -42 L 66 -42 C 102 -42, 120 -24, 120 0 C 120 24, 102 42, 66 42 L -126 42 Z" fill="url(#nl-skin)"/>
+    <!-- Subtle knuckle crease -->
+    <path d="M-46 -26 C -40 -8, -40 8, -46 26 M-34 -20 C -30 -6, -30 6, -34 20" fill="none" stroke="#D48D64" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+    <!-- Soft golden glow ring around the NAIL -->
+    <ellipse cx="64" cy="0" rx="52" ry="38" fill="#FFF2A6" opacity="0.45"/>
+    <!-- Glossy pink NAIL hero -->
+    <path d="M24 -26 L 76 -26 C 98 -26, 110 -16, 110 0 C 110 16, 98 26, 76 26 L 24 26 C 14 26, 10 16, 10 0 C 10 -16, 14 -26, 24 -26 Z" fill="url(#nl-nail)"/>
+    <!-- Cute pale lunula half-moon at nail base -->
+    <path d="M14 -16 C 26 -14, 30 -6, 30 0 C 30 6, 26 14, 14 16 C 10 10, 10 -10, 14 -16 Z" fill="#FFE6F0" opacity="0.85"/>
+    <!-- Glossy nail shine -->
+    <path d="M38 -15 L 88 -15" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" opacity="0.7"/>
+  </g>
+
+  <!-- Sparkles right next to the glossy nail -->
+  <path d="M264 68 Q 264 76, 272 76 Q 264 76, 264 84 Q 264 76, 256 76 Q 264 76, 264 68 Z" fill="#FFC93C"/>
+  <path d="M314 140 Q 314 146, 320 146 Q 314 146, 314 152 Q 314 146, 308 146 Q 314 146, 314 140 Z" fill="#E2408A"/>
+</svg>

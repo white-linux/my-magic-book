@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="doll-skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FCE0C8"/>
+      <stop offset="1" stop-color="#F2BE96"/>
+    </linearGradient>
+    <linearGradient id="doll-hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D99038"/>
+      <stop offset="1" stop-color="#9E5B1E"/>
+    </linearGradient>
+    <linearGradient id="doll-dress" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B39DFF"/>
+      <stop offset="1" stop-color="#7C4DFF"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#ECE5FF"/>
+  <ellipse cx="200" cy="272" rx="94" ry="9" fill="#23304D" opacity="0.13"/>
+  <!-- Cute braided/puffy yarn pigtails -->
+  <circle cx="122" cy="108" r="24" fill="url(#doll-hair)"/>
+  <circle cx="106" cy="134" r="18" fill="url(#doll-hair)"/>
+  <circle cx="278" cy="108" r="24" fill="url(#doll-hair)"/>
+  <circle cx="294" cy="134" r="18" fill="url(#doll-hair)"/>
+  <!-- Red hair bows -->
+  <path d="M138 84 L 122 72 L 124 94 Z M138 84 L 150 74 L 148 94 Z" fill="#EF4A36"/>
+  <circle cx="138" cy="84" r="5" fill="#FFC93C"/>
+  <path d="M262 84 L 278 72 L 276 94 Z M262 84 L 250 74 L 252 94 Z" fill="#EF4A36"/>
+  <circle cx="262" cy="84" r="5" fill="#FFC93C"/>
+  <!-- Rag-doll arms & legs -->
+  <path d="M158 168 L 116 196" stroke="url(#doll-skin)" stroke-width="22" stroke-linecap="round"/>
+  <path d="M242 168 L 284 196" stroke="url(#doll-skin)" stroke-width="22" stroke-linecap="round"/>
+  <rect x="166" y="218" width="22" height="44" rx="11" fill="#FFFFFF" stroke="#D7E0F2" stroke-width="2"/>
+  <rect x="212" y="218" width="22" height="44" rx="11" fill="#FFFFFF" stroke="#D7E0F2" stroke-width="2"/>
+  <!-- Pink mary-jane shoes -->
+  <ellipse cx="174" cy="260" rx="18" ry="11" fill="#E2408A"/>
+  <ellipse cx="226" cy="260" rx="18" ry="11" fill="#E2408A"/>
+  <!-- Doll dress with white apron & stitched heart -->
+  <path d="M162 150 L 238 150 L 266 232 C 234 242, 166 242, 134 232 Z" fill="url(#doll-dress)"/>
+  <path d="M174 166 L 226 166 L 238 228 C 214 234, 186 234, 162 228 Z" fill="#FFFFFF"/>
+  <!-- Little red heart on apron -->
+  <path d="M200 212 C 188 202, 182 192, 190 186 C 195 182, 200 188, 200 191 C 200 188, 205 182, 210 186 C 218 192, 212 202, 200 212 Z" fill="#EF4A36"/>
+  <!-- Puff sleeves -->
+  <circle cx="154" cy="166" r="16" fill="#B39DFF"/>
+  <circle cx="246" cy="166" r="16" fill="#B39DFF"/>
+  <!-- Round doll head -->
+  <circle cx="200" cy="100" r="56" fill="url(#doll-skin)"/>
+  <!-- Hair cap with scalloped bangs -->
+  <path d="M144 96 C 144 58, 170 40, 200 40 C 230 40, 256 58, 256 96 C 240 82, 224 72, 200 72 C 176 72, 160 82, 144 96 Z" fill="url(#doll-hair)"/>
+  <!-- Button-style cute doll eyes -->
+  <circle cx="178" cy="102" r="7.5" fill="#23304D"/>
+  <circle cx="180.5" cy="99.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="222" cy="102" r="7.5" fill="#23304D"/>
+  <circle cx="224.5" cy="99.5" r="2.6" fill="#FFFFFF"/>
+  <!-- Cute eyelashes -->
+  <path d="M171 95 L 166 91 M229 95 L 234 91" stroke="#23304D" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Rosy cheeks & sweet smile -->
+  <ellipse cx="164" cy="116" rx="10" ry="6" fill="#FF85B8" opacity="0.55"/>
+  <ellipse cx="236" cy="116" rx="10" ry="6" fill="#FF85B8" opacity="0.55"/>
+  <path d="M188 122 C 194 132, 206 132, 212 122" fill="none" stroke="#C2321F" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Sparkles -->
+  <path d="M84 186 Q 84 193, 91 193 Q 84 193, 84 200 Q 84 193, 77 193 Q 84 193, 84 186 Z" fill="#FFC93C"/>
+  <path d="M318 82 Q 318 89, 325 89 Q 318 89, 318 96 Q 318 89, 311 89 Q 318 89, 318 82 Z" fill="#E2408A"/>
+</svg>

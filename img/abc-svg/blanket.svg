@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><pattern id="bl-chk" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="skewX(-14)"><rect width="40" height="40" fill="#EF4A36"/><rect width="20" height="40" fill="#FF8A73" opacity=".55"/><rect width="40" height="20" fill="#FF8A73" opacity=".45"/><rect x="18" width="4" height="40" fill="#FFFFFF" opacity=".6"/><rect y="18" width="40" height="4" fill="#FFFFFF" opacity=".6"/></pattern><linearGradient id="bl-sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000000"/><stop offset="1" stop-color="#000000"/></linearGradient></defs>
+  <path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#FFE3DE"/>
+  <ellipse cx="200" cy="254" rx="160" ry="14" fill="#23304D" opacity="0.13"/>
+  <!-- blanket lying with soft wavy folds -->
+  <path id="bl" d="M66 88 C 130 76, 260 76, 336 92 C 346 130, 340 170, 350 222 C 270 238, 130 240, 50 224 C 60 180, 56 130, 66 88 Z" fill="url(#bl-chk)" stroke="#B5281A" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <!-- soft fold shading -->
+  <path d="M130 84 C 140 130, 128 190, 138 234" fill="none" stroke="#8C1A10" stroke-width="10" opacity=".14" stroke-linecap="round"/>
+  <path d="M250 82 C 262 130, 248 190, 262 232" fill="none" stroke="#8C1A10" stroke-width="10" opacity=".14" stroke-linecap="round"/>
+  <path d="M140 84 C 150 130, 138 190, 148 234" fill="none" stroke="#FFFFFF" stroke-width="5" opacity=".18" stroke-linecap="round"/>
+  <path d="M260 82 C 272 130, 258 190, 272 232" fill="none" stroke="#FFFFFF" stroke-width="5" opacity=".18" stroke-linecap="round"/>
+  <!-- folded-back top corner showing the soft cream side -->
+  <path d="M276 82 C 300 82, 324 86, 336 92 C 340 112, 340 128, 342 140 C 318 128, 296 108, 276 82 Z" fill="#FFF3DC" stroke="#B5281A" stroke-width="1.4" stroke-linejoin="round" stroke-opacity="0.28"/>
+  <path d="M300 96 C 312 110, 324 120, 336 126" fill="none" stroke="#EBD3B5" stroke-width="3" stroke-linecap="round"/>
+  <!-- stitched border -->
+  <path d="M74 98 C 134 88, 258 88, 270 90 M342 150 C 340 180, 338 196, 340 214 C 266 228, 134 230, 60 216 C 68 178, 64 136, 74 98" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-dasharray="6 6" opacity=".85"/>
+  <!-- fringe -->
+  <g stroke="#FFC93C" stroke-width="4" stroke-linecap="round">
+    <path d="M62 224.0 l -2 14"/><path d="M76 224.0 l -2 14"/><path d="M90 224.0 l -2 14"/><path d="M104 224.0 l -2 14"/><path d="M118 224.0 l -2 14"/><path d="M132 224.0 l -2 14"/><path d="M146 224.0 l -2 14"/><path d="M160 224.0 l -2 14"/><path d="M174 224.0 l -2 14"/><path d="M188 224.0 l -2 14"/><path d="M202 224.0 l -2 14"/><path d="M216 224.0 l -2 14"/><path d="M230 224.0 l -2 14"/><path d="M244 224.0 l -2 14"/><path d="M258 224.0 l -2 14"/><path d="M272 224.0 l -2 14"/><path d="M286 224.0 l -2 14"/><path d="M300 224.0 l -2 14"/><path d="M314 224.0 l -2 14"/><path d="M328 224.0 l -2 14"/><path d="M342 224.0 l -2 14"/>
+  </g>
+  <path d="M70 46 Q 70 54, 78 54 Q 70 54, 70 62 Q 70 54, 62 54 Q 70 54, 70 46 Z" fill="#FFC93C"/>
+  <path d="M362 63 Q 362 70, 369 70 Q 362 70, 362 77 Q 362 70, 355 70 Q 362 70, 362 63 Z" fill="#2D6BEF"/>
+</svg>

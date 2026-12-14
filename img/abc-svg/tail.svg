@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="tl3-fur" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF9E44"/>
+      <stop offset="0.52" stop-color="#EB6D26"/>
+      <stop offset="1" stop-color="#C44B14"/>
+    </linearGradient>
+    <linearGradient id="tl3-tail" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFAC52"/>
+      <stop offset="0.5" stop-color="#F07128"/>
+      <stop offset="1" stop-color="#C74C14"/>
+    </linearGradient>
+    <radialGradient id="tl3-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE885" stop-opacity="0.72"/>
+      <stop offset="0.65" stop-color="#FFE885" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFE885" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E8F7EE"/>
+  <ellipse cx="196" cy="264" rx="134" ry="12" fill="#23304D" opacity="0.12"/>
+  <!-- Soft golden spotlight subtly drawing instant focus to the BIG fluffy fox tail -->
+  <ellipse cx="262" cy="176" rx="94" ry="80" fill="url(#tl3-glow)"/>
+
+  <!-- Natural, cohesive sitting golden-orange fox seen gracefully from 3/4 rear view (looking gently over its shoulder!) -->
+  <!-- Cute dark-brown sitting hind & front paws -->
+  <ellipse cx="96" cy="252" rx="18" ry="10" fill="#4A2E20"/>
+  <ellipse cx="152" cy="254" rx="18" ry="10" fill="#4A2E20"/>
+  <!-- Graceful curved fox torso & hip (same natural fur color as the tail!) -->
+  <path d="M84 248 C 72 204, 86 154, 120 144 C 154 134, 178 166, 180 210 C 180 234, 166 250, 146 252 L 96 252 Z" fill="url(#tl3-fur)" stroke="#9E3A10" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Soft fluffy white chest fur peeking on left -->
+  <path d="M84 184 C 98 186, 108 202, 106 222 C 94 224, 84 212, 84 184 Z" fill="#FFF8EC"/>
+  <!-- Back thigh curve for natural animal anatomy -->
+  <path d="M126 196 C 148 192, 168 208, 164 234" fill="none" stroke="#B54614" stroke-width="2.5" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- Fox ears & gentle profile head looking gracefully over its left shoulder -->
+  <!-- Far ear -->
+  <path d="M100 100 L 92 54 L 128 82 Z" fill="url(#tl3-fur)" stroke="#9E3A10" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M103 92 L 99 67 L 120 84 Z" fill="#4A2E20"/>
+  <!-- Fox head -->
+  <path d="M82 118 C 82 90, 108 78, 134 82 C 162 86, 174 108, 166 132 C 158 152, 128 158, 104 148 C 88 142, 74 132, 72 124 C 72 120, 78 118, 82 118 Z" fill="url(#tl3-fur)" stroke="#9E3A10" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Cream lower cheek & cute tiny dark nose tip on left -->
+  <path d="M74 126 C 88 122, 108 128, 120 144 C 102 152, 82 144, 74 126 Z" fill="#FFF8EC"/>
+  <circle cx="74" cy="124" r="5" fill="#2C201B"/>
+  <!-- Gentle happy closed/smiling eye looking back -->
+  <path d="M102 114 Q 110 106, 118 114" fill="none" stroke="#2C201B" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Near ear -->
+  <path d="M134 94 L 154 50 L 166 96 Z" fill="url(#tl3-fur)" stroke="#9E3A10" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M142 90 L 154 64 L 160 92 Z" fill="#4A2E20"/>
+
+  <!-- MAGNIFICENT, NATURAL, EXTRA-FLUFFY BUSHY FOX TAIL flowing smoothly right out of its lower back! -->
+  <path d="M168 228 C 204 230, 236 212, 256 176 C 274 144, 294 114, 326 106 C 344 102, 356 112, 354 128 C 350 162, 328 202, 294 228 C 254 256, 202 260, 164 246 Z" fill="url(#tl3-tail)" stroke="#9E3A10" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Seamless natural orange-to-cream fluffy fur tuft at the tail tip! -->
+  <path d="M294 124 C 306 112, 320 106, 336 106 C 348 108, 356 116, 354 128 C 350 150, 340 174, 322 196 C 314 186, 314 176, 304 174 C 306 160, 296 154, 290 146 C 296 138, 292 132, 294 124 Z" fill="#FFF9EE" stroke="#9E3A10" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Soft natural silky fur highlight curving along the bushy tail -->
+  <path d="M196 234 C 234 230, 266 208, 288 172" fill="none" stroke="#FFCB8A" stroke-width="7" stroke-linecap="round" opacity="0.58"/>
+  <path d="M266 178 C 278 158, 288 142, 300 132" fill="none" stroke="#FFCB8A" stroke-width="4.5" stroke-linecap="round" opacity="0.5"/>
+  <!-- Gentle playful swish curves near the fluffy tail tip -->
+  <path d="M268 102 C 282 86, 302 78, 322 80" fill="none" stroke="#22B26A" stroke-width="3.8" stroke-linecap="round" opacity="0.72"/>
+  <path d="M348 186 C 340 202, 326 218, 310 228" fill="none" stroke="#22B26A" stroke-width="3.5" stroke-linecap="round" opacity="0.65"/>
+  <!-- Sparkles -->
+  <path d="M242 96 Q 242 103, 249 103 Q 242 103, 242 110 Q 242 103, 235 103 Q 242 103, 242 96 Z" fill="#FFC93C"/>
+</svg>

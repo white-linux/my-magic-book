@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><clipPath id="arm-clip"><path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z"/></clipPath><linearGradient id="arm-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE6D0"/><stop offset="1" stop-color="#F5C29B"/></linearGradient><linearGradient id="arm-sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7EDB8F"/><stop offset="1" stop-color="#22B26A"/></linearGradient><linearGradient id="arm-hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A4E36"/><stop offset="1" stop-color="#4B2B1A"/></linearGradient></defs>
+  <path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#FFEFD9"/>
+  <g clip-path="url(#arm-clip)">
+    <rect x="124" y="142" width="34" height="44" rx="14" fill="#F2BA92"/>
+    <path d="M62 300 C 58 214, 84 180, 122 176 C 134 186, 148 186, 160 176 C 186 178, 204 184, 214 196 L 208 236 C 206 258, 208 280, 212 300 Z" fill="url(#arm-sh)"/>
+    <path d="M120 177 C 132 190, 150 190, 162 177" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- the ARM: shoulder, elbow, forearm, fist -->
+  <path d="M206 204 L 304 212 L 318 118" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D99A72" stroke-width="43"/><path d="M206 204 L 304 212 L 318 118" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#F9CDA8" stroke-width="40"/>
+  <path d="M240 197 C 254 190, 272 190, 284 199" fill="none" stroke="#D99A72" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <path d="M309 184 L 315 140" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".35"/>
+  <path d="M292 203 C 298 199, 300 195, 301 189" fill="none" stroke="#D99A72" stroke-width="3" stroke-linecap="round"/>
+  <g transform="translate(6 0)"><rect x="290" y="66" width="52" height="46" rx="19" fill="url(#arm-skin)" stroke="#D99A72" stroke-width="2"/>
+  <path d="M303 69 L 303 86 M316 67 L 316 86 M329 69 L 329 86" stroke="#D99A72" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M292 94 C 300 86, 318 86, 328 92" fill="none" stroke="#D99A72" stroke-width="10" stroke-linecap="round"/>
+  <path d="M292 94 C 300 86, 318 86, 328 92" fill="none" stroke="#FBD3B1" stroke-width="7" stroke-linecap="round"/></g>
+  <!-- short sleeve -->
+  <path d="M160 176 C 186 176, 212 178, 232 182 C 236 198, 235 216, 230 231 C 220 232, 212 232, 204 232 C 190 226, 176 200, 160 176 Z" fill="#62CE83"/><path d="M232 182 C 236 198, 235 216, 230 231 C 222 232, 214 232, 206 232" fill="none" stroke="#168A50" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- other arm, pointing finger -->
+  <path d="M84 206 L 94 266 L 190 262" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D99A72" stroke-width="29"/><path d="M84 206 L 94 266 L 190 262" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#F9CDA8" stroke-width="26"/>
+  <path d="M60 228 C 58 200, 72 184, 94 182 C 108 190, 110 210, 108 232 C 92 238, 74 236, 60 228 Z" fill="url(#arm-sh)" stroke="#168A50" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M222 254 L 258 237" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D99A72" stroke-width="14"/><path d="M222 254 L 258 237" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#F9CDA8" stroke-width="11"/>
+  <rect x="192" y="243" width="38" height="33" rx="14" fill="url(#arm-skin)" stroke="#D99A72" stroke-width="1.8"/>
+  <path d="M213 262 L 226 262 M212 269 L 224 269" stroke="#D99A72" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="89" cy="104" r="11" fill="url(#arm-skin)"/><circle cx="193" cy="104" r="11" fill="url(#arm-skin)"/><ellipse cx="141" cy="100" rx="54" ry="51" fill="url(#arm-skin)"/>
+  <path d="M87 100 C 80 50, 114 32, 143 32 C 176 32, 202 52, 195 100 C 190 80, 178 70, 162 72 C 150 64, 132 64, 120 72 C 104 70, 92 80, 87 100 Z" fill="url(#arm-hair)"/>
+  <ellipse cx="120" cy="104" rx="7" ry="8.5" fill="#23304D"/><circle cx="122.3" cy="101" r="2.5" fill="#fff"/><ellipse cx="162" cy="104" rx="7" ry="8.5" fill="#23304D"/><circle cx="164.3" cy="101" r="2.5" fill="#fff"/><ellipse cx="106" cy="119" rx="9" ry="6" fill="#FF85B8" opacity="0.45"/><ellipse cx="176" cy="119" rx="9" ry="6" fill="#FF85B8" opacity="0.45"/><path d="M129 125 C 135 135, 147 135, 153 125" fill="none" stroke="#23304D" stroke-width="3" stroke-linecap="round"/>
+  <path d="M252 84 Q 252 92, 260 92 Q 252 92, 252 100 Q 252 92, 244 92 Q 252 92, 252 84 Z" fill="#FFC93C"/><path d="M362 163 Q 362 170, 369 170 Q 362 170, 362 177 Q 362 170, 355 170 Q 362 170, 362 163 Z" fill="#2D6BEF"/>
+</svg>

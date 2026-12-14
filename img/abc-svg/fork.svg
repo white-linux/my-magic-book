@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="frk-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#D5E0F2"/>
+      <stop offset="1" stop-color="#8F9EB8"/>
+    </linearGradient>
+  </defs>
+  <path d="M48 84 C 96 24, 282 16, 346 64 C 396 104, 390 218, 338 256 C 282 296, 108 294, 56 250 C 8 208, 8 134, 48 84 Z" fill="#E0EAFF"/>
+  <ellipse cx="202" cy="264" rx="134" ry="10" fill="#23304D" opacity="0.13"/>
+  <g transform="translate(202 150) rotate(-34)">
+    <!-- Fork handle -->
+    <path d="M-18 -9 L 122 -14 C 142 -15, 152 -8, 152 0 C 152 8, 142 15, 122 14 L -18 9 Z" fill="url(#frk-metal)" stroke="#7F8FA8" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M-4 -4 L 126 -6" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+    <!-- Fork neck & 4 clean rounded tines -->
+    <path d="M-18 -9 C -34 -10, -48 -28, -68 -30 L -144 -30 C -152 -30, -152 -19, -144 -19 L -84 -19 L -84 -11 L -144 -11 C -152 -11, -152 0, -144 0 L -84 0 L -84 11 L -144 11 C -152 11, -152 22, -144 22 L -84 22 L -84 30 L -144 30 C -152 30, -152 41, -144 41 L -68 41 C -48 39, -34 10, -18 9 Z" transform="translate(0 -5.5)" fill="url(#frk-metal)" stroke="#7F8FA8" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Shine on tines -->
+    <path d="M-136 -29.5 L -86 -29.5 M-136 -10.5 L -86 -10.5" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M98 114 Q 98 124, 108 124 Q 98 124, 98 134 Q 98 124, 88 124 Q 98 124, 98 114 Z" fill="#FFFFFF"/>
+  <path d="M312 184 Q 312 192, 320 192 Q 312 192, 312 200 Q 312 192, 304 192 Q 312 192, 312 184 Z" fill="#FFC93C"/>
+</svg>

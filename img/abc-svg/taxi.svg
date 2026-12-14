@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="tax-yel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE047"/>
+      <stop offset="0.55" stop-color="#FFC414"/>
+      <stop offset="1" stop-color="#E59B00"/>
+    </linearGradient>
+    <linearGradient id="tax-glass" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#D4F0FF"/>
+      <stop offset="1" stop-color="#6EB5FF"/>
+    </linearGradient>
+    <clipPath id="tax-clip">
+      <path d="M46 196 C 44 176, 54 156, 76 148 L 116 142 L 150 96 C 160 84, 174 78, 194 78 L 250 78 C 268 78, 282 86, 294 102 L 322 142 L 342 148 C 358 154, 366 168, 366 186 L 366 202 C 366 212, 358 218, 348 218 L 62 218 C 52 218, 46 210, 46 196 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Soft sky-blue organic house-style blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E6F4FF"/>
+  <ellipse cx="204" cy="248" rx="156" ry="12" fill="#23304D" opacity="0.14"/>
+
+  <!-- Iconic illuminated TAXI roof sign box (checkered yellow & black, no text) -->
+  <rect x="182" y="54" width="68" height="26" rx="7" fill="#FFE666" stroke="#23304D" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="190" y="61" width="12" height="12" rx="1.5" fill="#23304D"/>
+  <rect x="210" y="61" width="12" height="12" rx="1.5" fill="#23304D"/>
+  <rect x="230" y="61" width="12" height="12" rx="1.5" fill="#23304D"/>
+
+  <!-- Main Yellow Taxi Cab body -->
+  <g clip-path="url(#tax-clip)">
+    <rect x="40" y="74" width="332" height="150" fill="url(#tax-yel)"/>
+    <!-- Lower trim shadow -->
+    <rect x="40" y="200" width="332" height="24" fill="#CC8400"/>
+    <!-- Iconic black-and-white checkered TAXI stripe across side doors! -->
+    <rect x="40" y="162" width="332" height="20" fill="#FFFFFF"/>
+    <g fill="#1F283D">
+      <!-- Top checker row -->
+      <rect x="48" y="162" width="14" height="10"/><rect x="76" y="162" width="14" height="10"/>
+      <rect x="104" y="162" width="14" height="10"/><rect x="132" y="162" width="14" height="10"/>
+      <rect x="160" y="162" width="14" height="10"/><rect x="188" y="162" width="14" height="10"/>
+      <rect x="216" y="162" width="14" height="10"/><rect x="244" y="162" width="14" height="10"/>
+      <rect x="272" y="162" width="14" height="10"/><rect x="300" y="162" width="14" height="10"/>
+      <rect x="328" y="162" width="14" height="10"/><rect x="356" y="162" width="14" height="10"/>
+      <!-- Bottom checker row (offset) -->
+      <rect x="62" y="172" width="14" height="10"/><rect x="90" y="172" width="14" height="10"/>
+      <rect x="118" y="172" width="14" height="10"/><rect x="146" y="172" width="14" height="10"/>
+      <rect x="174" y="172" width="14" height="10"/><rect x="202" y="172" width="14" height="10"/>
+      <rect x="230" y="172" width="14" height="10"/><rect x="258" y="172" width="14" height="10"/>
+      <rect x="286" y="172" width="14" height="10"/><rect x="314" y="172" width="14" height="10"/>
+      <rect x="342" y="172" width="14" height="10"/>
+    </g>
+    <line x1="40" y1="162" x2="372" y2="162" stroke="#1F283D" stroke-width="1" stroke-opacity="0.25"/>
+    <line x1="40" y1="182" x2="372" y2="182" stroke="#1F283D" stroke-width="1" stroke-opacity="0.25"/>
+  </g>
+  <!-- Soft tonal cab rim -->
+  <path d="M46 196 C 44 176, 54 156, 76 148 L 116 142 L 150 96 C 160 84, 174 78, 194 78 L 250 78 C 268 78, 282 86, 294 102 L 322 142 L 342 148 C 358 154, 366 168, 366 186 L 366 202 C 366 212, 358 218, 348 218 L 62 218 C 52 218, 46 210, 46 196 Z" fill="none" stroke="#8C5900" stroke-width="1.2" stroke-opacity="0.22" stroke-linejoin="round"/>
+
+  <!-- Cab Windows -->
+  <path d="M132 142 L 158 102 C 164 94, 172 90, 184 90 L 210 90 L 210 142 Z" fill="url(#tax-glass)" stroke="#23304D" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <path d="M222 90 L 252 90 C 264 90, 274 96, 282 106 L 306 142 L 222 142 Z" fill="url(#tax-glass)" stroke="#23304D" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <!-- Diagonal glass shine -->
+  <g fill="#FFFFFF" opacity="0.55">
+    <path d="M150 140 L 178 92 L 190 92 L 162 140 Z"/>
+    <path d="M236 140 L 264 92 L 276 92 L 248 140 Z"/>
+  </g>
+  <!-- Door handles & side mirror -->
+  <rect x="184" y="150" width="16" height="5" rx="2.5" fill="#23304D"/>
+  <rect x="234" y="150" width="16" height="5" rx="2.5" fill="#23304D"/>
+  <path d="M294 132 L 310 128 C 316 127, 318 133, 314 137 L 300 142 Z" fill="#23304D"/>
+
+  <!-- Headlight, taillight & chrome bumpers -->
+  <ellipse cx="358" cy="174" rx="7" ry="11" fill="#FFF7B8" stroke="#9C6008" stroke-width="1.4" stroke-opacity="0.28"/>
+  <rect x="46" y="164" width="10" height="20" rx="4" fill="#EF4A36" stroke="#9C1C10" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="336" y="200" width="38" height="14" rx="7" fill="#DCE4F2"/>
+  <rect x="38" y="200" width="34" height="14" rx="7" fill="#DCE4F2"/>
+
+  <!-- Wheel wells & chunky tires -->
+  <g clip-path="url(#tax-clip)">
+    <circle cx="116" cy="218" r="36" fill="#1F283D"/>
+    <circle cx="294" cy="218" r="36" fill="#1F283D"/>
+  </g>
+  <g>
+    <circle cx="116" cy="218" r="30" fill="#2B3655" stroke="#141A29" stroke-width="1.2" stroke-opacity="0.22"/>
+    <circle cx="116" cy="218" r="15" fill="#E8EEF8" stroke="#8C99B3" stroke-width="2"/>
+    <circle cx="116" cy="218" r="5.5" fill="#4A556E"/>
+
+    <circle cx="294" cy="218" r="30" fill="#2B3655" stroke="#141A29" stroke-width="1.2" stroke-opacity="0.22"/>
+    <circle cx="294" cy="218" r="15" fill="#E8EEF8" stroke="#8C99B3" stroke-width="2"/>
+    <circle cx="294" cy="218" r="5.5" fill="#4A556E"/>
+  </g>
+</svg>

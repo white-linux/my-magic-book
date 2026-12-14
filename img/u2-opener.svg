@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620">
+  <defs>
+    <linearGradient id="u2-opener-sky" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8E95A3"/>
+      <stop offset="0.28" stop-color="#A9AFBB"/>
+      <stop offset="0.48" stop-color="#A6D6FF"/>
+      <stop offset="1" stop-color="#7CC2FF"/>
+    </linearGradient>
+    <linearGradient id="u2-opener-haze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="u2-opener-smog" x1="0" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6B5E48" stop-opacity="0.35"/>
+      <stop offset="0.6" stop-color="#6B5E48" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#6B5E48" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="u2-opener-sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF6D6"/>
+      <stop offset="0.4" stop-color="#FFE7A0" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#FFE7A0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="u2-opener-far" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B0A794"/>
+      <stop offset="0.3" stop-color="#B8B09C"/>
+      <stop offset="0.46" stop-color="#A9E5B4"/>
+      <stop offset="1" stop-color="#9BE0A9"/>
+    </linearGradient>
+    <linearGradient id="u2-opener-mid" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8F8570"/>
+      <stop offset="0.3" stop-color="#9A8F78"/>
+      <stop offset="0.46" stop-color="#5FCB82"/>
+      <stop offset="1" stop-color="#4CC27A"/>
+    </linearGradient>
+    <linearGradient id="u2-opener-front" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7A6F5A"/>
+      <stop offset="0.3" stop-color="#857A62"/>
+      <stop offset="0.47" stop-color="#34B870"/>
+      <stop offset="1" stop-color="#22B26A"/>
+    </linearGradient>
+    <linearGradient id="u2-opener-river" x1="0" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4E3F22"/>
+      <stop offset="0.27" stop-color="#6B5530"/>
+      <stop offset="0.42" stop-color="#4F8CF5"/>
+      <stop offset="1" stop-color="#8FCBFF"/>
+    </linearGradient>
+    <linearGradient id="u2-opener-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9AA0AE"/>
+      <stop offset="1" stop-color="#6E7586"/>
+    </linearGradient>
+    <linearGradient id="u2-opener-panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4F86F5"/>
+      <stop offset="1" stop-color="#1D3E9A"/>
+    </linearGradient>
+    <linearGradient id="u2-opener-tower" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C9D3E6"/>
+    </linearGradient>
+    <g id="u2-opener-blade">
+      <path d="M-4 0 C-7 -18 -4 -48 0 -62 C3 -48 7 -20 4 0 Z" fill="#FFFFFF" stroke="#B7C1D6" stroke-width="1"/>
+    </g>
+    <g id="u2-opener-rotor">
+      <use href="#u2-opener-blade"/>
+      <use href="#u2-opener-blade" transform="rotate(120)"/>
+      <use href="#u2-opener-blade" transform="rotate(240)"/>
+      <circle r="6" fill="#FFFFFF" stroke="#9AA6BF" stroke-width="1.5"/>
+    </g>
+    <g id="u2-opener-tree">
+      <rect x="-6" y="-10" width="12" height="50" rx="4" fill="#8A5A3C"/>
+      <circle cx="0" cy="-36" r="34" fill="#22B26A"/>
+      <circle cx="-24" cy="-16" r="24" fill="#22B26A"/>
+      <circle cx="24" cy="-14" r="24" fill="#168A50"/>
+      <circle cx="-10" cy="-50" r="14" fill="#7EDB8F" opacity="0.55"/>
+    </g>
+    <g id="u2-opener-pine">
+      <rect x="-3" y="-4" width="6" height="14" fill="#6B3E26"/>
+      <path d="M0 -60 L20 -2 L-20 -2 Z" fill="#168A50"/>
+      <path d="M0 -60 L0 -2 L-20 -2 Z" fill="#22B26A"/>
+    </g>
+  </defs>
+
+  <!-- SKY -->
+  <rect width="1000" height="620" fill="url(#u2-opener-sky)"/>
+  <rect y="120" width="1000" height="260" fill="url(#u2-opener-haze)"/>
+  <circle cx="830" cy="105" r="150" fill="url(#u2-opener-sun)"/>
+  <circle cx="830" cy="105" r="42" fill="#FFD45C"/>
+  <circle cx="830" cy="105" r="34" fill="#FFE27A"/>
+  <circle cx="820" cy="95" r="10" fill="#FFFFFF" opacity="0.45"/>
+  <g fill="#FFFFFF">
+    <path d="M560 96 C560 80 580 72 594 80 C602 62 634 62 642 82 C660 78 674 90 670 104 L566 104 C558 104 556 98 560 96 Z" opacity="0.95"/>
+    <path d="M900 214 C900 204 912 198 922 204 C928 192 948 194 952 206 C964 206 970 214 966 222 L904 222 Z" opacity="0.85"/>
+    <path d="M680 230 C680 222 690 218 698 222 C702 214 718 214 722 224 C730 224 734 230 732 234 L684 234 Z" opacity="0.8"/>
+  </g>
+  <!-- birds -->
+  <g fill="none" stroke="#23304D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.65">
+    <path d="M640 150 q9 -9 18 0 q9 -9 18 0"/>
+    <path d="M690 176 q7 -7 14 0 q7 -7 14 0"/>
+    <path d="M720 136 q6 -6 12 0 q6 -6 12 0"/>
+    <path d="M590 190 q6 -6 12 0 q6 -6 12 0"/>
+  </g>
+
+  <!-- FAR HILLS -->
+  <path d="M0 330 C120 300 220 312 320 322 C420 300 520 292 620 308 C720 282 840 272 1000 296 L1000 420 L0 420 Z" fill="url(#u2-opener-far)"/>
+  <!-- wind turbines -->
+  <g>
+    <path d="M716 298 L720 186 L724 186 L728 298 Z" fill="url(#u2-opener-tower)"/>
+    <rect x="713" y="178" width="18" height="10" rx="4" fill="#FFFFFF"/>
+    <use href="#u2-opener-rotor" transform="translate(720 183) scale(0.85) rotate(15)"/>
+    <path d="M826 284 L831 150 L836 150 L841 284 Z" fill="url(#u2-opener-tower)"/>
+    <rect x="824" y="142" width="22" height="11" rx="5" fill="#FFFFFF"/>
+    <use href="#u2-opener-rotor" transform="translate(831 147) scale(1.05) rotate(60)"/>
+    <path d="M932 290 L936 200 L940 200 L944 290 Z" fill="url(#u2-opener-tower)"/>
+    <rect x="930" y="193" width="16" height="9" rx="4" fill="#FFFFFF"/>
+    <use href="#u2-opener-rotor" transform="translate(936 197) scale(0.7) rotate(95)"/>
+    <path d="M620 308 L623 236 L626 236 L629 308 Z" fill="url(#u2-opener-tower)"/>
+    <use href="#u2-opener-rotor" transform="translate(624 234) scale(0.55) rotate(40)"/>
+  </g>
+  <!-- far pines right -->
+  <use href="#u2-opener-pine" transform="translate(520 330) scale(0.6)"/>
+  <use href="#u2-opener-pine" transform="translate(540 334) scale(0.5)"/>
+  <use href="#u2-opener-pine" transform="translate(880 320) scale(0.55)"/>
+  <use href="#u2-opener-pine" transform="translate(770 318) scale(0.5)"/>
+
+  <!-- MID HILLS -->
+  <path d="M0 400 C150 372 300 382 420 396 C560 362 720 368 840 380 C900 372 960 368 1000 374 L1000 500 L0 500 Z" fill="url(#u2-opener-mid)"/>
+
+  <!-- FACTORY (left) -->
+  <g>
+    <rect x="96" y="186" width="30" height="170" fill="#7E8596"/>
+    <rect x="92" y="180" width="38" height="12" rx="3" fill="#5B6785"/>
+    <rect x="96" y="214" width="30" height="10" fill="#C2321F" opacity="0.8"/>
+    <rect x="96" y="240" width="30" height="10" fill="#C2321F" opacity="0.8"/>
+    <rect x="166" y="150" width="34" height="210" fill="#8A91A2"/>
+    <rect x="162" y="144" width="42" height="12" rx="3" fill="#5B6785"/>
+    <rect x="166" y="180" width="34" height="10" fill="#C2321F" opacity="0.8"/>
+    <rect x="166" y="206" width="34" height="10" fill="#C2321F" opacity="0.8"/>
+    <path d="M30 410 L30 330 L76 304 L76 330 L122 304 L122 330 L168 304 L168 330 L214 304 L214 330 L260 304 L260 410 Z" fill="url(#u2-opener-wall)"/>
+    <path d="M30 330 L76 304 L76 330 L122 304 L122 330 L168 304 L168 330 L214 304 L214 330 L260 304 L260 318 L222 340 L30 340 Z" fill="#5B6785"/>
+    <g fill="#C3CBDC" opacity="0.8">
+      <path d="M76 308 L76 330 L40 330 Z"/><path d="M122 308 L122 330 L86 330 Z"/><path d="M168 308 L168 330 L132 330 Z"/><path d="M214 308 L214 330 L178 330 Z"/><path d="M260 308 L260 330 L224 330 Z"/>
+    </g>
+    <g fill="#4A5266">
+      <rect x="46" y="356" width="28" height="20" rx="2"/><rect x="90" y="356" width="28" height="20" rx="2"/><rect x="134" y="356" width="28" height="20" rx="2"/>
+      <rect x="196" y="360" width="40" height="50" rx="2"/>
+    </g>
+    <g fill="#FFC93C" opacity="0.7"><rect x="50" y="360" width="9" height="12"/><rect x="94" y="360" width="9" height="12"/><rect x="138" y="360" width="9" height="12"/></g>
+    <path d="M196 372 L236 372 M196 384 L236 384 M196 396 L236 396" stroke="#6E7586" stroke-width="2"/>
+  </g>
+  <!-- smoke -->
+  <g>
+    <path d="M70 186 C40 184 30 152 54 140 C44 112 76 96 98 112 C104 84 140 78 156 98 C170 74 210 76 218 102 C246 92 274 112 264 136 C290 144 290 176 262 180 C254 200 220 202 208 188 C190 204 150 202 144 186 C126 200 86 200 70 186 Z" fill="#545C70"/>
+    <path d="M30 110 C6 108 -2 80 18 70 C10 44 40 30 60 44 C66 18 102 12 116 34 C130 10 170 14 176 40 C200 32 226 50 216 72 C238 80 234 108 210 110 C200 126 170 126 160 114 C144 128 108 128 100 114 C84 126 46 126 30 110 Z" fill="#666E82" opacity="0.95"/>
+    <path d="M220 90 C210 70 230 54 250 62 C258 40 292 38 300 60 C322 56 338 74 328 92 C340 104 328 122 310 118 C300 130 274 128 268 118 C252 126 228 116 232 102 C220 102 214 94 220 90 Z" fill="#7A8296" opacity="0.8"/>
+    <path d="M330 60 C328 48 342 40 354 46 C362 34 384 38 386 52 C398 54 402 66 394 74 L338 74 C330 72 326 66 330 60 Z" fill="#8E95A3" opacity="0.6"/>
+    <path d="M60 64 C70 50 90 46 104 52" stroke="#9AA0AE" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <path d="M90 128 C100 116 120 114 132 120" stroke="#7E8596" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <circle cx="111" cy="174" r="14" fill="#545C70"/><circle cx="183" cy="138" r="16" fill="#545C70"/>
+  </g>
+  <rect width="520" height="620" fill="url(#u2-opener-smog)"/>
+  <!-- dead trees -->
+  <g stroke="#6B5A48" stroke-linecap="round" fill="none">
+    <path d="M300 410 L300 350 M300 376 L284 358 M300 366 L316 346 M316 346 L326 342 M284 358 L278 346" stroke-width="5"/>
+    <path d="M360 404 L360 368 M360 382 L350 370 M360 376 L370 362" stroke-width="4"/>
+  </g>
+
+  <!-- SOLAR FIELD (right) -->
+  <g>
+    <g stroke="#5B6785" stroke-width="3">
+      <line x1="720" y1="404" x2="720" y2="412"/><line x1="880" y1="404" x2="880" y2="412"/>
+      <line x1="700" y1="430" x2="700" y2="440"/><line x1="900" y1="430" x2="900" y2="440"/>
+      <line x1="680" y1="460" x2="680" y2="472"/><line x1="920" y1="460" x2="920" y2="472"/>
+    </g>
+    <path d="M708 392 L892 392 L898 404 L702 404 Z" fill="url(#u2-opener-panel)"/>
+    <path d="M690 414 L910 414 L918 430 L682 430 Z" fill="url(#u2-opener-panel)"/>
+    <path d="M670 440 L930 440 L940 460 L660 460 Z" fill="url(#u2-opener-panel)"/>
+    <line x1="702" y1="398" x2="898" y2="398" stroke="#6FA0FF" stroke-width="12" stroke-dasharray="1.5 22" opacity="0.8"/>
+    <line x1="682" y1="422" x2="918" y2="422" stroke="#6FA0FF" stroke-width="16" stroke-dasharray="1.5 25" opacity="0.8"/>
+    <line x1="660" y1="450" x2="940" y2="450" stroke="#6FA0FF" stroke-width="20" stroke-dasharray="1.5 28" opacity="0.8"/>
+    <path d="M708 392 L892 392 M690 414 L910 414 M670 440 L930 440" stroke="#BFE3FF" stroke-width="2"/>
+    <path d="M820 392 L834 392 L826 404 L812 404 Z M806 414 L822 414 L812 430 L796 430 Z M792 440 L810 440 L798 460 L780 460 Z" fill="#FFFFFF" opacity="0.3"/>
+  </g>
+  <!-- right trees -->
+  <use href="#u2-opener-tree" transform="translate(490 410) scale(0.8)"/>
+  <use href="#u2-opener-tree" transform="translate(536 402) scale(0.6)"/>
+  <use href="#u2-opener-tree" transform="translate(940 400) scale(0.7)"/>
+
+  <!-- FOREGROUND -->
+  <path d="M0 480 C200 462 500 462 1000 470 L1000 620 L0 620 Z" fill="url(#u2-opener-front)"/>
+  <!-- river -->
+  <path d="M760 372 C730 390 640 396 590 412 C520 434 560 462 500 484 C430 510 350 520 316 556 C296 578 300 604 310 620 L150 620 C156 590 190 556 240 530 C320 492 420 476 450 460 C490 440 470 420 540 404 C620 386 700 382 744 372 Z" fill="url(#u2-opener-river)"/>
+  <path d="M700 384 C660 392 600 398 570 410 M520 440 C510 452 490 466 460 476 M400 512 C370 520 340 532 324 548" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <path d="M220 580 C240 576 262 578 276 584" stroke="#A8945A" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M190 600 C206 596 222 598 232 602" stroke="#A8945A" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <!-- factory pipe into river -->
+  <path d="M236 396 L276 396 C284 396 288 400 288 408 L288 500" fill="none" stroke="#7E8596" stroke-width="14"/>
+  <rect x="279" y="496" width="18" height="8" rx="2" fill="#5B6785"/>
+  <path d="M282 504 C280 516 284 524 278 534 C288 538 298 536 302 532 C294 524 298 516 294 504 Z" fill="#5E4E30"/>
+  <ellipse cx="290" cy="536" rx="18" ry="4" fill="#4A3F28"/>
+  <!-- WASTE PILE (front left) -->
+  <g>
+    <ellipse cx="96" cy="604" rx="110" ry="12" fill="#23304D" opacity="0.2"/>
+    <path d="M20 604 C6 570 24 532 60 526 C68 512 86 512 92 524 C122 530 136 566 126 604 Z" fill="#2F3850"/>
+    <path d="M58 526 C52 514 58 504 66 504 C70 512 76 512 82 506 C86 514 82 522 76 526 Z" fill="#3A4562"/>
+    <path d="M36 556 C30 572 30 588 34 600" stroke="#5B6785" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <path d="M110 604 C100 576 116 548 148 546 C176 546 196 572 186 604 Z" fill="#6E7586"/>
+    <path d="M140 548 C136 538 142 530 150 530 C152 538 158 538 162 534 C164 542 160 548 154 550 Z" fill="#5B6785"/>
+    <circle cx="190" cy="594" r="18" fill="#23304D"/><circle cx="190" cy="594" r="8" fill="#7A6F5A"/>
+    <g transform="rotate(-18 90 590)">
+      <rect x="56" y="582" width="58" height="18" rx="7" fill="#BFE3FF"/>
+      <rect x="112" y="586" width="10" height="10" rx="2" fill="#22B26A"/>
+      <rect x="74" y="582" width="18" height="18" fill="#6FA0FF" opacity="0.7"/>
+    </g>
+    <rect x="140" y="584" width="16" height="22" rx="3" fill="#EF4A36" transform="rotate(70 148 595)"/>
+    <path d="M150 560 L186 552 L190 576 L154 584 Z" fill="#D99A5E"/>
+    <path d="M150 560 L186 552 L180 544 L146 552 Z" fill="#F2C894"/>
+    <g fill="#23304D"><circle cx="70" cy="490" r="2.5"/><circle cx="100" cy="500" r="2"/><circle cx="130" cy="486" r="2.5"/></g>
+    <path d="M62 494 C70 480 84 498 94 488 C104 478 118 496 128 484" stroke="#5B6785" stroke-width="1.5" fill="none" stroke-dasharray="2 4"/>
+  </g>
+  <!-- right foreground: big tree, bushes, flowers -->
+  <g transform="translate(948 566) scale(0.82)">
+    <path d="M-12 0 L12 0 L16 80 L-18 80 Z" fill="#8A5A3C"/>
+    <circle cx="0" cy="-70" r="62" fill="#22B26A"/>
+    <circle cx="-48" cy="-30" r="44" fill="#22B26A"/>
+    <circle cx="44" cy="-22" r="46" fill="#168A50"/>
+    <circle cx="-24" cy="-100" r="30" fill="#7EDB8F" opacity="0.5"/>
+    <circle cx="20" cy="-44" r="7" fill="#EF4A36"/><circle cx="-30" cy="-60" r="7" fill="#EF4A36"/><circle cx="40" cy="-80" r="6" fill="#EF4A36"/>
+  </g>
+  <path d="M560 560 C556 536 584 528 596 544 C608 530 640 538 636 562 Z" fill="#168A50"/>
+  <path d="M700 600 C694 572 730 562 744 582 C756 566 792 574 786 604 Z" fill="#168A50"/>
+  <g>
+    <g stroke="#168A50" stroke-width="3" stroke-linecap="round">
+      <line x1="470" y1="610" x2="468" y2="580"/><line x1="500" y1="610" x2="504" y2="574"/><line x1="640" y1="612" x2="638" y2="586"/><line x1="820" y1="610" x2="822" y2="584"/>
+    </g>
+    <circle cx="468" cy="578" r="7" fill="#FFC93C"/><circle cx="468" cy="578" r="2.5" fill="#FF9F43"/>
+    <circle cx="504" cy="572" r="7" fill="#FFFFFF"/><circle cx="504" cy="572" r="2.5" fill="#FFC93C"/>
+    <circle cx="638" cy="584" r="7" fill="#FF85B8"/><circle cx="638" cy="584" r="2.5" fill="#FFFFFF"/>
+    <circle cx="822" cy="582" r="7" fill="#FFC93C"/><circle cx="822" cy="582" r="2.5" fill="#FF9F43"/>
+    <g fill="#EF4A36"><circle cx="572" cy="544" r="4"/><circle cx="598" cy="538" r="4"/><circle cx="620" cy="548" r="4"/><circle cx="724" cy="580" r="4"/><circle cx="760" cy="584" r="4"/></g>
+  </g>
+  <g fill="#7EDB8F" opacity="0.8">
+    <path d="M420 560 l5 -16 l4 12 l5 -20 l3 20 l5 -12 l2 16 Z"/>
+    <path d="M860 610 l5 -16 l4 12 l5 -20 l3 20 l5 -12 l2 16 Z"/>
+  </g>
+  <!-- butterflies -->
+  <g fill="#FF85B8"><path d="M540 500 c-8 -8 -12 2 -4 6 c-8 4 -2 12 4 4 c6 8 12 0 4 -4 c8 -4 4 -14 -4 -6 Z"/></g>
+</svg>

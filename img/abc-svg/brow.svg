@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="brw-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+    <linearGradient id="brw-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9D6"/><stop offset="1" stop-color="#F5BF96"/></linearGradient>
+    <linearGradient id="brw-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9E7EFF"/><stop offset="1" stop-color="#6B3CE8"/></linearGradient>
+    <linearGradient id="brw-hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A4E36"/><stop offset="1" stop-color="#4B2B1A"/></linearGradient>
+    <radialGradient id="brw-glow"><stop offset="0" stop-color="#FFF2A0" stop-opacity="0.65"/><stop offset="0.65" stop-color="#FFE066" stop-opacity="0.28"/><stop offset="1" stop-color="#FFE066" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#EAEBFF"/>
+
+  <g clip-path="url(#brw-clip)">
+    <!-- Shoulders & shirt (lineless) -->
+    <path d="M78 332 C 86 248, 128 228, 178 228 C 228 228, 270 248, 278 332 Z" fill="url(#brw-shirt)"/>
+    <rect x="162" y="190" width="32" height="44" rx="14" fill="#F0B58E"/>
+    <path d="M156 228 C 167 240, 189 240, 200 228" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity="0.92"/>
+
+    <!-- Natural gently curved raised arm (fixes sharp 90° pipe elbow!) -->
+    <path d="M236 254 C 288 242, 314 198, 294 134" fill="none" stroke="url(#brw-shirt)" stroke-width="28" stroke-linecap="round"/>
+    <path d="M294 134 L 288 122" stroke="url(#brw-skin)" stroke-width="18" stroke-linecap="round"/>
+
+    <!-- Ears & warm round face -->
+    <circle cx="110" cy="148" r="12" fill="url(#brw-skin)"/>
+    <circle cx="246" cy="148" r="12" fill="url(#brw-skin)"/>
+    <ellipse cx="178" cy="142" rx="70" ry="67" fill="url(#brw-skin)"/>
+
+    <!-- Hair swept back to reveal clear open forehead -->
+    <path d="M107 132 C 102 68, 144 48, 178 48 C 216 48, 254 68, 249 132 C 242 104, 224 88, 196 86 C 174 84, 144 90, 107 132 Z" fill="url(#brw-hair)"/>
+    <path d="M146 66 C 166 58, 192 58, 210 64" fill="none" stroke="#9E6A4B" stroke-width="4.5" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- Soft golden glow highlighting the arched HERO eyebrow -->
+    <ellipse cx="212" cy="118" rx="34" ry="18" fill="url(#brw-glow)"/>
+    <path d="M130 124 C 140 112, 158 112, 166 122" fill="none" stroke="#3B1E0D" stroke-width="9.5" stroke-linecap="round"/>
+    <path d="M190 120 C 202 103, 222 104, 232 118" fill="none" stroke="#3B1E0D" stroke-width="10.5" stroke-linecap="round"/>
+    <path d="M195 117 C 205 107, 218 107, 227 115" fill="none" stroke="#8C5735" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- Friendly eyes, rosy cheeks & smile -->
+    <ellipse cx="150" cy="148" rx="8.5" ry="10" fill="#23304D"/>
+    <circle cx="152.5" cy="144.5" r="3" fill="#FFFFFF"/>
+    <ellipse cx="206" cy="148" rx="8.5" ry="10" fill="#23304D"/>
+    <circle cx="208.5" cy="144.5" r="3" fill="#FFFFFF"/>
+    <ellipse cx="134" cy="168" rx="11" ry="6.5" fill="#FF85B8" opacity="0.45"/>
+    <ellipse cx="222" cy="168" rx="11" ry="6.5" fill="#FF85B8" opacity="0.45"/>
+    <path d="M164 178 C 171 190, 185 190, 192 178" fill="none" stroke="#23304D" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- Soft lineless pointing hand gently pointing right at the eyebrow -->
+    <g transform="translate(234 118) rotate(8) scale(1.02)">
+      <rect x="24" y="-12" width="42" height="32" rx="14" fill="url(#brw-skin)" stroke="#D99A72" stroke-width="1.5"/>
+      <path d="M34 8 C 40 11, 48 11, 54 8 M34 17 C 40 19, 48 19, 54 17" fill="none" stroke="#D99A72" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+      <path d="M30 -10 L 2 -10 C -6 -10, -6 4, 2 4 L 30 4 Z" fill="url(#brw-skin)" stroke="#D99A72" stroke-width="1.5"/>
+      <ellipse cx="5" cy="-3" rx="3.5" ry="4" fill="#FFFFFF" opacity="0.6"/>
+      <path d="M44 -12 C 34 -18, 22 -16, 22 -9 C 24 -4, 36 -4, 46 -6 Z" fill="#F2BC94" stroke="#D99A72" stroke-width="1.2"/>
+    </g>
+
+    <path d="M78 90 Q 78 98, 86 98 Q 78 98, 78 106 Q 78 98, 70 98 Q 78 98, 78 90 Z" fill="#FFC93C"/>
+    <path d="M332 82 Q 332 88, 338 88 Q 332 88, 332 94 Q 332 88, 326 88 Q 332 88, 332 82 Z" fill="#7C4DFF"/>
+  </g>
+</svg>

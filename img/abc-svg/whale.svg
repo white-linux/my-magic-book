@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="whale-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FA0FF"/><stop offset="1" stop-color="#2D6BEF"/></linearGradient>
+    <linearGradient id="whale-tail" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5A8EFF"/><stop offset="1" stop-color="#1D4FC4"/></linearGradient>
+    <linearGradient id="whale-spout" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6FA0FF"/><stop offset="1" stop-color="#BFE3FF"/></linearGradient>
+  </defs>
+  <path d="M40 98 C 78 30, 252 14, 334 46 C 398 74, 400 200, 354 250 C 304 296, 116 296, 60 260 C 10 226, 10 150, 40 98 Z" fill="#E0EAFF"/>
+  <ellipse cx="200" cy="264" rx="130" ry="9" fill="#23304D" opacity="0.12"/>
+  <g transform="translate(0 14)">
+  <!-- spout -->
+  <path d="M146 112 C 144 92, 146 76, 150 62" fill="none" stroke="url(#whale-spout)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M150 64 C 140 44, 116 40, 104 58" fill="none" stroke="#9CC4FF" stroke-width="9" stroke-linecap="round"/>
+  <path d="M150 64 C 162 44, 186 40, 198 58" fill="none" stroke="#9CC4FF" stroke-width="9" stroke-linecap="round"/>
+  <path d="M150 62 C 148 46, 150 34, 154 26" fill="none" stroke="#BFE3FF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M100 70 c -5 7, -5 13, 0 15 c 5 -2, 5 -8, 0 -15 Z" fill="#6FA0FF"/>
+  <path d="M202 70 c -5 7, -5 13, 0 15 c 5 -2, 5 -8, 0 -15 Z" fill="#6FA0FF"/>
+  <circle cx="126" cy="36" r="5" fill="#BFE3FF"/>
+  <circle cx="178" cy="34" r="4" fill="#BFE3FF"/>
+  <!-- tail -->
+  <path d="M332 126 C 322 104, 304 92, 284 92 C 300 82, 324 88, 336 106 C 342 86, 360 74, 378 76 C 366 88, 356 106, 346 130 Z" fill="url(#whale-tail)"/>
+    <!-- body -->
+  <path d="M60 170 C 56 118, 112 92, 178 96 C 236 100, 276 136, 302 144 C 314 138, 322 126, 328 114 L 344 124 C 338 150, 326 172, 304 188 C 262 214, 196 226, 140 222 C 92 218, 64 200, 60 170 Z" fill="url(#whale-body)"/>
+  <path d="M64 186 C 102 200, 188 204, 276 194 C 244 214, 192 224, 140 222 C 100 219, 74 206, 64 186 Z" fill="#E6EEFF"/>
+  <path d="M96 202 C 130 210, 180 212, 226 208 M120 214 C 150 218, 180 218, 206 216" fill="none" stroke="#B8CDF5" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- flipper -->
+  <path d="M168 192 C 176 214, 192 230, 214 232 C 208 214, 196 200, 184 190 Z" fill="url(#whale-tail)"/>
+  <!-- highlight -->
+  <path d="M96 122 C 116 106, 146 100, 172 102" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.4"/>
+  <!-- face -->
+  <circle cx="110" cy="152" r="9" fill="#23304D"/>
+  <circle cx="113.5" cy="148.5" r="3.2" fill="#FFFFFF"/>
+  <ellipse cx="128" cy="172" rx="10" ry="7" fill="#FFB3CF" opacity="0.85"/>
+  <path d="M70 172 C 82 182, 98 184, 110 178" fill="none" stroke="#23304D" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

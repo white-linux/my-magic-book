@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><clipPath id="kettle-clip"><path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z"/></clipPath><radialGradient id="kettle-b" cx="0.32" cy="0.25" r="0.95"><stop offset="0" stop-color="#FF9A80"/><stop offset="1" stop-color="#CE2C1B"/></radialGradient><linearGradient id="kettle-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F7FC"/><stop offset="1" stop-color="#AEBAD2"/></linearGradient><linearGradient id="kettle-h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4B556E"/><stop offset="1" stop-color="#23304D"/></linearGradient></defs>
+  <path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#CFE9F7"/>
+  <ellipse cx="200" cy="264" rx="112" ry="10" fill="#23304D" opacity="0.13"/>
+  <g fill="none" stroke="#8FB4D6" stroke-width="7" stroke-linecap="round"><path d="M62 108 C 50 94, 70 84, 60 66"/><path d="M84 100 C 72 84, 94 72, 82 50"/></g>
+  <!-- handle -->
+  <path d="M134 128 C 122 60, 160 36, 204 36 C 248 36, 286 60, 274 128" fill="none" stroke="#7D8AA8" stroke-width="10" stroke-linecap="round"/><path d="M152 64 C 164 46, 184 38, 204 38 C 224 38, 244 46, 256 64" fill="none" stroke="url(#kettle-h)" stroke-width="20" stroke-linecap="round"/><path d="M168 54 C 180 46, 192 42, 204 42" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".4"/>
+  <!-- spout -->
+  <path d="M134 198 C 108 190, 104 150, 80 134 L 62 136 C 58 128, 62 120, 70 118 L 94 114 C 120 122, 130 146, 150 152 Z" fill="url(#kettle-b)" stroke="#8F1B10" stroke-width="2.6" stroke-linejoin="round"/><path d="M60 137 L 96 113" stroke="url(#kettle-m)" stroke-width="9" stroke-linecap="round"/>
+  <!-- body -->
+  <path d="M150 116 H 258 C 298 136, 318 186, 306 240 C 304 252, 296 258, 284 258 H 124 C 112 258, 104 252, 102 240 C 90 186, 110 136, 150 116 Z" fill="url(#kettle-b)" stroke="#8F1B10" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M102 238 H 306 C 305 252, 297 260, 284 260 H 124 C 111 260, 103 252, 102 238 Z" fill="url(#kettle-m)" stroke="#7D8AA8" stroke-width="2.4"/>
+  <path d="M128 200 C 124 172, 134 148, 154 134" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".6"/><circle cx="130" cy="218" r="4.500" fill="#fff" opacity=".6"/>
+  <!-- lid -->
+  <path d="M150 118 C 156 98, 178 90, 204 90 C 230 90, 252 98, 258 118 Z" fill="url(#kettle-m)" stroke="#7D8AA8" stroke-width="2.4" stroke-linejoin="round"/><path d="M144 118 H 264" stroke="#7D8AA8" stroke-width="7" stroke-linecap="round"/><circle cx="204" cy="82" r="12" fill="url(#kettle-h)"/><circle cx="200" cy="78" r="3" fill="#fff" opacity=".7"/>
+  <g transform="translate(212 188)"><g fill="#fff" opacity=".95"><circle cx="0" cy="-17" r="10"/><circle cx="16" cy="-5" r="10"/><circle cx="10" cy="14" r="10"/><circle cx="-10" cy="14" r="10"/><circle cx="-16" cy="-5" r="10"/></g><circle r="9" fill="#FFC93C"/></g>
+  <path d="M326 84 Q 326 92, 334 92 Q 326 92, 326 100 Q 326 92, 318 92 Q 326 92, 326 84 Z" fill="#FFC93C"/><path d="M340 189 Q 340 196, 347 196 Q 340 196, 340 203 Q 340 196, 333 196 Q 340 196, 340 189 Z" fill="#2D6BEF"/>
+</svg>

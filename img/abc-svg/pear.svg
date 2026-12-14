@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="pear-skin" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#EEF28A"/>
+      <stop offset="0.5" stop-color="#C6DC3E"/>
+      <stop offset="1" stop-color="#8EBB2C"/>
+    </linearGradient>
+    <radialGradient id="pear-blush" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFB020" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFC93C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pear-leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7EDB8F"/>
+      <stop offset="1" stop-color="#22B26A"/>
+    </linearGradient>
+  </defs>
+  <!-- backdrop -->
+  <path d="M60 70 C95 20 190 12 260 22 C330 32 385 80 380 150 C376 220 330 282 240 286 C150 292 60 275 32 205 C10 150 30 110 60 70 Z" fill="#ECE5FF"/>
+  <!-- shadow -->
+  <ellipse cx="204" cy="276" rx="112" ry="11" fill="#23304D" opacity="0.13"/>
+  <!-- pear -->
+  <path d="M200 58 C226 58 238 80 240 106 C242 136 296 158 298 210 C300 256 256 280 200 280 C144 280 100 256 102 210 C104 158 158 136 160 106 C162 80 174 58 200 58 Z" fill="url(#pear-skin)"/>
+  <ellipse cx="170" cy="222" rx="64" ry="50" fill="url(#pear-blush)"/>
+  <path d="M170 92 C166 128 128 150 122 196 C120 214 124 228 130 236 C138 210 140 176 162 144 C176 124 178 104 170 92 Z" fill="#FFFFFF" opacity="0.38"/>
+  <ellipse cx="146" cy="250" rx="7" ry="5" fill="#FFFFFF" opacity="0.35"/>
+  <g fill="#7E9A22" opacity="0.45">
+    <circle cx="214" cy="120" r="1.8"/><circle cx="232" cy="160" r="2"/><circle cx="260" cy="190" r="2"/><circle cx="246" cy="226" r="2"/>
+    <circle cx="276" cy="232" r="1.8"/><circle cx="208" cy="250" r="2"/><circle cx="182" cy="200" r="1.8"/><circle cx="222" cy="200" r="2"/>
+    <circle cx="198" cy="160" r="1.6"/><circle cx="240" cy="256" r="1.8"/><circle cx="170" cy="262" r="1.6"/><circle cx="268" cy="168" r="1.6"/>
+  </g>
+  <!-- stem -->
+  <path d="M199 64 C198 48 202 34 212 22" fill="none" stroke="#8A5A30" stroke-width="7" stroke-linecap="round"/>
+  <!-- leaf -->
+  <path d="M206 42 C222 14 262 6 292 18 C276 46 238 58 206 42 Z" fill="url(#pear-leaf)"/>
+  <path d="M212 40 C238 32 262 24 282 20" fill="none" stroke="#168A50" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

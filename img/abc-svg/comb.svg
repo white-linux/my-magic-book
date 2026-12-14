@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="cmb-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF85B8"/>
+      <stop offset="0.5" stop-color="#E2408A"/>
+      <stop offset="1" stop-color="#B8236A"/>
+    </linearGradient>
+    <linearGradient id="cmb-tooth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E2408A"/>
+      <stop offset="1" stop-color="#9A1B57"/>
+    </linearGradient>
+  </defs>
+  <path d="M48 84 C 96 24, 282 16, 346 64 C 396 104, 390 218, 338 256 C 282 296, 108 294, 56 250 C 8 208, 8 134, 48 84 Z" fill="#ECE5FF"/>
+  <ellipse cx="200" cy="264" rx="134" ry="10" fill="#23304D" opacity="0.13"/>
+  <g transform="translate(200 148) rotate(-26)">
+    <!-- Comb teeth (11 clean rounded teeth) -->
+    <g fill="url(#cmb-tooth)">
+      <rect x="-126" y="-2" width="11" height="66" rx="5.5"/>
+      <rect x="-106" y="-2" width="11" height="66" rx="5.5"/>
+      <rect x="-86" y="-2" width="11" height="66" rx="5.5"/>
+      <rect x="-66" y="-2" width="11" height="66" rx="5.5"/>
+      <rect x="-46" y="-2" width="11" height="66" rx="5.5"/>
+      <rect x="-26" y="-2" width="11" height="66" rx="5.5"/>
+      <rect x="-6" y="-2" width="11" height="66" rx="5.5"/>
+      <rect x="14" y="-2" width="11" height="66" rx="5.5"/>
+      <rect x="34" y="-2" width="11" height="66" rx="5.5"/>
+      <rect x="54" y="-2" width="11" height="66" rx="5.5"/>
+      <rect x="74" y="-2" width="11" height="66" rx="5.5"/>
+    </g>
+    <!-- Comb spine & rounded handle -->
+    <path d="M-136 8 L -136 -18 C -136 -34, -120 -42, -96 -42 L 106 -42 C 134 -42, 152 -28, 152 -10 C 152 8, 136 18, 110 18 L 88 18 L 88 8 Z" fill="url(#cmb-body)"/>
+    <!-- Glossy highlight along spine -->
+    <path d="M-116 -26 L 106 -26" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.38"/>
+    <!-- Decorative hole in handle -->
+    <circle cx="122" cy="-12" r="8" fill="#ECE5FF"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M84 74 Q 84 82, 92 82 Q 84 82, 84 90 Q 84 82, 76 82 Q 84 82, 84 74 Z" fill="#FFC93C"/>
+  <path d="M322 200 Q 322 207, 329 207 Q 322 207, 322 214 Q 322 207, 315 207 Q 322 207, 322 200 Z" fill="#2D6BEF"/>
+</svg>

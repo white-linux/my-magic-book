@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="thd-wood" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F2BF7E"/>
+      <stop offset="0.5" stop-color="#DE9B4E"/>
+      <stop offset="1" stop-color="#B57028"/>
+    </linearGradient>
+    <linearGradient id="thd-blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6CA8FF"/>
+      <stop offset="0.45" stop-color="#2D6BEF"/>
+      <stop offset="1" stop-color="#1B46B0"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF3E0"/>
+  <ellipse cx="188" cy="264" rx="116" ry="11" fill="#23304D" opacity="0.13"/>
+  <!-- Unwinding loose strand of blue sewing thread looping gracefully on the right -->
+  <path d="M226 176 C 276 174, 314 198, 296 224 C 280 248, 236 244, 254 256 C 274 268, 326 258, 342 238" fill="none" stroke="#2D6BEF" stroke-width="6.5" stroke-linecap="round"/>
+  <!-- Bottom wooden spool flange -->
+  <path d="M112 222 L 240 222 L 248 242 C 248 254, 218 262, 176 262 C 134 262, 104 254, 104 242 Z" fill="url(#thd-wood)" stroke="#96581A" stroke-width="2.8" stroke-linejoin="round"/>
+  <ellipse cx="176" cy="222" rx="66" ry="15" fill="#F5CA8C" stroke="#96581A" stroke-width="2.5"/>
+  <!-- Thick cylinder of wound royal-blue thread -->
+  <path d="M126 88 L 226 88 L 226 220 C 226 230, 204 236, 176 236 C 148 236, 126 230, 126 220 Z" fill="url(#thd-blue)" stroke="#193FA3" stroke-width="2.8"/>
+  <!-- Crisp horizontal wound-thread texture lines -->
+  <g fill="none" stroke="#8CC0FF" stroke-width="2.8" stroke-linecap="round" opacity="0.58">
+    <path d="M130 106 Q 176 116, 222 106"/>
+    <path d="M130 124 Q 176 134, 222 124"/>
+    <path d="M130 142 Q 176 152, 222 142"/>
+    <path d="M130 160 Q 176 170, 222 160"/>
+    <path d="M130 178 Q 176 188, 222 178"/>
+    <path d="M130 196 Q 176 206, 222 196"/>
+    <path d="M130 214 Q 176 224, 222 214"/>
+  </g>
+  <!-- Vertical sheen on wound thread -->
+  <path d="M142 98 L 142 216" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.32"/>
+  <!-- Top wooden spool flange & center hole -->
+  <path d="M104 72 L 248 72 L 240 92 C 240 102, 212 108, 176 108 C 140 108, 112 102, 112 92 Z" fill="url(#thd-wood)" stroke="#96581A" stroke-width="2.8" stroke-linejoin="round"/>
+  <ellipse cx="176" cy="70" rx="72" ry="18" fill="#FAD49B" stroke="#96581A" stroke-width="2.8"/>
+  <ellipse cx="176" cy="70" rx="20" ry="6" fill="#7D4612"/>
+  <!-- Sparkles -->
+  <path d="M78 106 Q 78 113, 85 113 Q 78 113, 78 120 Q 78 113, 71 113 Q 78 113, 78 106 Z" fill="#FFC93C"/>
+  <path d="M318 142 Q 318 149, 325 149 Q 318 149, 318 156 Q 318 149, 311 149 Q 318 149, 318 142 Z" fill="#2D6BEF"/>
+</svg>

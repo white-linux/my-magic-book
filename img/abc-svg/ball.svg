@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="ball-clip"><circle cx="200" cy="148" r="118"/></clipPath>
+    <radialGradient id="ball-shade" cx="0.5" cy="0.5" r="0.5" fx="0.34" fy="0.28">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="0.45" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.8" stop-color="#23304D" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#23304D" stop-opacity="0.26"/>
+    </radialGradient>
+  </defs>
+  <path d="M48 88 C 90 26, 268 10, 338 50 C 396 84, 396 208, 350 252 C 298 296, 110 296, 56 258 C 8 222, 12 142, 48 88 Z" fill="#E0EAFF"/>
+  <ellipse cx="204" cy="276" rx="100" ry="10" fill="#23304D" opacity="0.14"/>
+  <g clip-path="url(#ball-clip)">
+    <path d="M176 116 Q 266.6 4.1, 258.8 -193.1 L 485.1 33.2 Q 318.2 138.5, 176 116 Z" fill="#EF4A36"/>
+    <path d="M176 116 Q 318.2 138.5, 485.1 33.2 L 402.3 342.3 Q 227.6 250.4, 176 116 Z" fill="#FFFFFF"/>
+    <path d="M176 116 Q 227.6 250.4, 402.3 342.3 L 93.2 425.1 Q 85.4 227.9, 176 116 Z" fill="#2D6BEF"/>
+    <path d="M176 116 Q 85.4 227.9, 93.2 425.1 L -133.1 198.8 Q 33.8 93.5, 176 116 Z" fill="#FFC93C"/>
+    <path d="M176 116 Q 33.8 93.5, -133.1 198.8 L -50.3 -110.3 Q 124.4 -18.4, 176 116 Z" fill="#FFFFFF"/>
+    <path d="M176 116 Q 124.4 -18.4, -50.3 -110.3 L 258.8 -193.1 Q 266.6 4.1, 176 116 Z" fill="#22B26A"/>
+    <circle cx="200" cy="148" r="118" fill="url(#ball-shade)"/>
+  </g>
+  <circle cx="200" cy="148" r="117" fill="none" stroke="#DDE3EE" stroke-width="2" opacity="0.8"/>
+  <ellipse cx="176" cy="116" rx="17" ry="14" fill="#F4F6FB" stroke="#DDE3EE" stroke-width="2"/>
+  <ellipse cx="172" cy="113" rx="6" ry="4" fill="#FFFFFF"/>
+  <path d="M110 104 C 120 82, 138 66, 156 58" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="100" cy="126" r="5" fill="#FFFFFF" opacity="0.6"/>
+  <path d="M58 70 Q 58 78, 66 78 Q 58 78, 58 86 Q 58 78, 50 78 Q 58 78, 58 70 Z" fill="#FFC93C"/>
+  <path d="M346 214 Q 346 220, 352 220 Q 346 220, 346 226 Q 346 220, 340 220 Q 346 220, 346 214 Z" fill="#EF4A36"/>
+  <path d="M340 64 Q 340 70, 346 70 Q 340 70, 340 76 Q 340 70, 334 70 Q 340 70, 340 64 Z" fill="#22B26A"/>
+</svg>

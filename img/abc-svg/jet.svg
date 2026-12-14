@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="jet-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.65" stop-color="#E6EFFB"/>
+      <stop offset="1" stop-color="#B8CCE8"/>
+    </linearGradient>
+    <linearGradient id="jet-wing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#518DF7"/>
+      <stop offset="1" stop-color="#2257C4"/>
+    </linearGradient>
+    <linearGradient id="jet-flame" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF2A6"/>
+      <stop offset="0.45" stop-color="#FFB02E"/>
+      <stop offset="1" stop-color="#EF4A36"/>
+    </linearGradient>
+    <linearGradient id="jet-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A8E6FF"/>
+      <stop offset="1" stop-color="#2D8AE8"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#DFF1FF"/>
+  <!-- Soft fluffy background clouds -->
+  <g fill="#FFFFFF" opacity="0.82">
+    <circle cx="96" cy="96" r="20"/><circle cx="118" cy="88" r="24"/><circle cx="140" cy="98" r="18"/>
+    <rect x="92" y="96" width="52" height="18" rx="9"/>
+    <circle cx="294" cy="222" r="18"/><circle cx="316" cy="214" r="22"/><circle cx="338" cy="224" r="16"/>
+    <rect x="290" y="222" width="52" height="16" rx="8"/>
+  </g>
+  <!-- Speed contrail lines -->
+  <path d="M46 254 L 116 214" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+  <path d="M68 268 L 130 232" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <!-- Jet plane rotated dynamically soaring upward-right! -->
+  <g transform="translate(204 150) rotate(-28)">
+    <!-- Jet engine exhaust flame -->
+    <path d="M-112 2 C -138 -8, -162 -2, -172 6 C -156 14, -134 16, -112 10 Z" fill="url(#jet-flame)"/>
+    <path d="M-112 4 C -130 -1, -144 3, -150 6 C -140 10, -126 11, -112 8 Z" fill="#FFF8CC"/>
+    <!-- Far upper wing -->
+    <path d="M-8 -16 L -44 -72 L -16 -72 L 38 -18 Z" fill="#2A62CE"/>
+    <!-- Tall sleek vertical tail fin -->
+    <path d="M-104 -10 L -128 -62 L -96 -62 L -60 -16 Z" fill="#EF4A36"/>
+    <path d="M-114 -46 L -90 -46 L -74 -16 L -96 -16 Z" fill="#FFC93C" opacity="0.88"/>
+    <!-- Horizontal tail stabilizer -->
+    <path d="M-106 8 L -132 32 L -108 32 L -74 12 Z" fill="url(#jet-wing)"/>
+    <!-- Sleek fuselage -->
+    <path d="M-112 -8 C -72 -24, 34 -28, 96 -14 C 122 -8, 144 0, 148 6 C 144 12, 120 20, 86 22 C 24 26, -68 22, -112 12 Z" fill="url(#jet-body)" stroke="#9AB5DB" stroke-width="2.5"/>
+    <!-- Sporty red nose cone & side racing stripe -->
+    <path d="M114 -9 C 132 -4, 145 2, 148 6 C 145 10, 132 16, 112 19 C 118 10, 118 0, 114 -9 Z" fill="#EF4A36"/>
+    <path d="M-108 4 C -40 8, 46 8, 114 4 L 114 11 C 46 15, -40 15, -108 10 Z" fill="#EF4A36"/>
+    <!-- Sleek cockpit canopy -->
+    <path d="M44 -18 C 68 -24, 96 -18, 108 -6 C 88 -3, 62 -4, 44 -10 Z" fill="url(#jet-glass)" stroke="#1E5BB8" stroke-width="2"/>
+    <path d="M56 -16 C 70 -19, 86 -16, 95 -10" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.8"/>
+    <!-- Passenger / cabin oval windows -->
+    <g fill="#2D6BEF">
+      <ellipse cx="22" cy="-5" rx="6" ry="4.5"/>
+      <ellipse cx="4" cy="-5" rx="6" ry="4.5"/>
+      <ellipse cx="-14" cy="-5" rx="6" ry="4.5"/>
+      <ellipse cx="-32" cy="-5" rx="6" ry="4.5"/>
+    </g>
+    <!-- Near swept-back wing -->
+    <path d="M24 10 L -38 78 L -6 78 L 62 12 Z" fill="url(#jet-wing)" stroke="#1B46A0" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M30 16 L -16 68" stroke="#8CC2FF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+    <!-- Under-wing jet turbine pod -->
+    <rect x="-26" y="24" width="44" height="18" rx="9" fill="#3D4E78"/>
+    <ellipse cx="18" cy="33" rx="4" ry="8" fill="#FFC93C"/>
+    <rect x="-20" y="27" width="32" height="5" rx="2.5" fill="#7D91BD" opacity="0.6"/>
+    <!-- Tail engine nozzle -->
+    <rect x="-118" y="-5" width="12" height="17" rx="4" fill="#3D4E78"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M332 76 Q 332 83, 339 83 Q 332 83, 332 90 Q 332 83, 325 83 Q 332 83, 332 76 Z" fill="#FFC93C"/>
+  <path d="M72 162 Q 72 168, 78 168 Q 72 168, 72 174 Q 72 168, 66 168 Q 72 168, 72 162 Z" fill="#2D6BEF"/>
+</svg>

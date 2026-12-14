@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="mny-bill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7EE89B"/>
+      <stop offset="0.52" stop-color="#2FC46E"/>
+      <stop offset="1" stop-color="#1A9450"/>
+    </linearGradient>
+    <linearGradient id="mny-coin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF08A"/>
+      <stop offset="0.5" stop-color="#FFC93C"/>
+      <stop offset="1" stop-color="#DB8B12"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E6F8EC"/>
+  <ellipse cx="200" cy="264" rx="126" ry="12" fill="#23304D" opacity="0.13"/>
+  <!-- Stack of crisp green banknotes angled cleanly -->
+  <g transform="translate(182 152) rotate(-8)">
+    <!-- Lower bills in stack -->
+    <rect x="-112" y="-34" width="224" height="114" rx="14" fill="#187A42" stroke="#136335" stroke-width="2.5"/>
+    <rect x="-112" y="-48" width="224" height="114" rx="14" fill="#22A85C" stroke="#157A42" stroke-width="2.5"/>
+    <!-- Top crisp banknote -->
+    <rect x="-112" y="-62" width="224" height="114" rx="14" fill="url(#mny-bill)" stroke="#157A42" stroke-width="3"/>
+    <!-- Decorative banknote inner border & corner medallions -->
+    <rect x="-98" y="-48" width="196" height="86" rx="8" fill="none" stroke="#C8F9D4" stroke-width="3" opacity="0.85"/>
+    <circle cx="-82" cy="-32" r="8" fill="#C8F9D4" opacity="0.65"/>
+    <circle cx="82" cy="-32" r="8" fill="#C8F9D4" opacity="0.65"/>
+    <circle cx="-82" cy="22" r="8" fill="#C8F9D4" opacity="0.65"/>
+    <circle cx="82" cy="22" r="8" fill="#C8F9D4" opacity="0.65"/>
+    <!-- Golden paper currency band wrapped around stack -->
+    <rect x="-26" y="-64" width="52" height="146" rx="5" fill="#FFE066" stroke="#D48814" stroke-width="2.5"/>
+    <!-- Center circle medallion with crisp $ symbol -->
+    <circle cx="0" cy="-5" r="24" fill="#22B26A" stroke="#FFF4B8" stroke-width="3"/>
+    <path d="M0 -18 L 0 8 M7 -11 C 7 -15, -7 -15, -7 -10 C -7 -5, 8 -5, 8 1 C 8 6, -7 6, -7 1" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Stack of shiny golden coins resting at bottom-right -->
+  <g transform="translate(292 224)">
+    <ellipse cx="0" cy="24" rx="34" ry="12" fill="#C77B0C"/>
+    <ellipse cx="0" cy="18" rx="34" ry="12" fill="url(#mny-coin)" stroke="#C77B0C" stroke-width="2"/>
+    <ellipse cx="0" cy="10" rx="34" ry="12" fill="#C77B0C"/>
+    <ellipse cx="0" cy="4" rx="34" ry="12" fill="url(#mny-coin)" stroke="#C77B0C" stroke-width="2"/>
+    <ellipse cx="0" cy="-4" rx="34" ry="12" fill="#C77B0C"/>
+    <ellipse cx="0" cy="-10" rx="34" ry="12" fill="url(#mny-coin)" stroke="#C77B0C" stroke-width="2"/>
+    <ellipse cx="0" cy="-10" rx="22" ry="7" fill="none" stroke="#FFF6C4" stroke-width="2" opacity="0.8"/>
+  </g>
+  <!-- Standing front shiny gold coin -->
+  <g transform="translate(248 232)">
+    <circle cx="0" cy="0" r="28" fill="url(#mny-coin)" stroke="#C77B0C" stroke-width="3"/>
+    <circle cx="0" cy="0" r="20" fill="none" stroke="#FFF4B8" stroke-width="2.5"/>
+    <path d="M0 -11 L 0 11 M6 -6 C 6 -10, -6 -10, -6 -5 C -6 0, 6 0, 6 5 C 6 10, -6 10, -6 6" fill="none" stroke="#B86B08" stroke-width="3.2" stroke-linecap="round"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M84 82 Q 84 90, 92 90 Q 84 90, 84 98 Q 84 90, 76 90 Q 84 90, 84 82 Z" fill="#FFC93C"/>
+  <path d="M326 116 Q 326 123, 333 123 Q 326 123, 326 130 Q 326 123, 319 123 Q 326 123, 326 116 Z" fill="#22B26A"/>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="pny-coat" cx="0.38" cy="0.3" r="0.82"><stop offset="0" stop-color="#F7BA79"/><stop offset="0.58" stop-color="#DE8F47"/><stop offset="1" stop-color="#B86B28"/></radialGradient>
+    <linearGradient id="pny-mane" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE494"/><stop offset="1" stop-color="#E8B03C"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#DDF5E6"/>
+  <ellipse cx="204" cy="264" rx="116" ry="11" fill="#23304D" opacity="0.14"/>
+
+  <!-- Fluffy golden pony tail -->
+  <path d="M286 164 C 322 162, 346 186, 336 220 C 328 242, 304 244, 296 226 C 306 212, 308 192, 286 182 Z" fill="url(#pny-mane)"/>
+
+  <!-- Back legs -->
+  <rect x="172" y="202" width="22" height="54" rx="10" fill="#B86B28"/>
+  <rect x="258" y="202" width="22" height="54" rx="10" fill="#B86B28"/>
+  <rect x="170" y="246" width="26" height="14" rx="6" fill="#4A2E1A"/>
+  <rect x="256" y="246" width="26" height="14" rx="6" fill="#4A2E1A"/>
+
+  <!-- Fluffy golden mane flowing along neck -->
+  <path d="M162 72 C 186 78, 206 106, 202 146 C 188 152, 166 144, 158 124 Z" fill="url(#pny-mane)"/>
+
+  <!-- Plump pony body + soft light belly & hip spots -->
+  <ellipse cx="220" cy="180" rx="74" ry="44" fill="url(#pny-coat)"/>
+  <ellipse cx="222" cy="198" rx="48" ry="18" fill="#FCE2BC" opacity="0.55"/>
+  <circle cx="256" cy="166" r="8" fill="#FCE2BC" opacity="0.45"/>
+  <circle cx="272" cy="176" r="5.5" fill="#FCE2BC" opacity="0.45"/>
+
+  <!-- Front legs -->
+  <rect x="154" y="204" width="24" height="54" rx="11" fill="url(#pny-coat)"/>
+  <rect x="240" y="204" width="24" height="54" rx="11" fill="url(#pny-coat)"/>
+  <rect x="152" y="248" width="28" height="15" rx="6" fill="#3B2314"/>
+  <rect x="238" y="248" width="28" height="15" rx="6" fill="#3B2314"/>
+
+  <!-- Neck & cute rounded ears -->
+  <path d="M132 108 L 172 112 L 190 182 L 146 184 Z" fill="url(#pny-coat)"/>
+  <ellipse cx="122" cy="64" rx="11" ry="18" transform="rotate(-18 122 64)" fill="url(#pny-coat)"/>
+  <ellipse cx="122" cy="66" rx="6" ry="10" transform="rotate(-18 122 66)" fill="#FFA8C4"/>
+  <ellipse cx="160" cy="64" rx="11" ry="18" transform="rotate(14 160 64)" fill="url(#pny-coat)"/>
+  <ellipse cx="160" cy="66" rx="6" ry="10" transform="rotate(14 160 66)" fill="#FFA8C4"/>
+
+  <!-- Friendly storybook pony head + soft cream muzzle -->
+  <ellipse cx="138" cy="100" rx="42" ry="36" fill="url(#pny-coat)"/>
+  <ellipse cx="104" cy="116" rx="28" ry="20" fill="#FFE6C4"/>
+  <circle cx="94" cy="112" r="3" fill="#B86B28"/>
+  <circle cx="110" cy="112" r="3" fill="#B86B28"/>
+  <path d="M94 123 Q 104 130, 114 123" fill="none" stroke="#23304D" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Fluffy golden forelock bangs -->
+  <path d="M122 68 C 138 56, 160 60, 170 76 C 156 80, 142 84, 126 88 C 122 80, 120 74, 122 68 Z" fill="url(#pny-mane)"/>
+
+  <!-- Sparkling eye & rosy cheek -->
+  <circle cx="136" cy="98" r="7.5" fill="#23304D"/>
+  <circle cx="138.5" cy="95.5" r="2.6" fill="#FFFFFF"/>
+  <ellipse cx="146" cy="114" rx="9" ry="5.5" fill="#FF85B8" opacity="0.48"/>
+
+  <path d="M74 84 Q 74 90, 80 90 Q 74 90, 74 96 Q 74 90, 68 90 Q 74 90, 74 84 Z" fill="#FFC93C"/>
+  <path d="M326 98 Q 326 104, 332 104 Q 326 104, 326 110 Q 326 104, 320 104 Q 326 104, 326 98 Z" fill="#E2408A"/>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="ox-coat" cx="0.38" cy="0.3" r="0.82"><stop offset="0" stop-color="#C98A5B"/><stop offset="0.58" stop-color="#9A5B32"/><stop offset="1" stop-color="#6E3B1C"/></radialGradient>
+    <linearGradient id="ox-horn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFDF5"/><stop offset="1" stop-color="#DECAA8"/></linearGradient>
+    <linearGradient id="ox-muzzle" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7C7AE"/><stop offset="1" stop-color="#DF9E7E"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF2DC"/>
+  <ellipse cx="206" cy="264" rx="126" ry="12" fill="#23304D" opacity="0.14"/>
+
+  <!-- Swishing tail -->
+  <path d="M298 164 C 326 176, 334 204, 324 226" fill="none" stroke="#854B27" stroke-width="9" stroke-linecap="round"/>
+  <path d="M324 218 C 336 226, 334 242, 320 244 C 308 238, 310 224, 324 218 Z" fill="#4A2712"/>
+
+  <!-- Sturdy back legs -->
+  <rect x="172" y="202" width="26" height="56" rx="11" fill="#6E3B1C"/>
+  <rect x="264" y="202" width="26" height="56" rx="11" fill="#6E3B1C"/>
+  <rect x="170" y="246" width="30" height="14" rx="6" fill="#2E1B10"/>
+  <rect x="262" y="246" width="30" height="14" rx="6" fill="#2E1B10"/>
+
+  <!-- Broad sturdy ox body + warm shoulder hump -->
+  <ellipse cx="222" cy="174" rx="86" ry="56" fill="url(#ox-coat)"/>
+  <ellipse cx="182" cy="144" rx="46" ry="34" fill="#8C502A"/>
+
+  <!-- Sturdy front legs -->
+  <rect x="148" y="204" width="28" height="56" rx="11" fill="url(#ox-coat)"/>
+  <rect x="242" y="204" width="28" height="56" rx="11" fill="url(#ox-coat)"/>
+  <rect x="146" y="248" width="32" height="15" rx="6" fill="#23140C"/>
+  <rect x="240" y="248" width="32" height="15" rx="6" fill="#23140C"/>
+
+  <!-- Wide sweeping ivory ox horns (firmly anchored!) -->
+  <path d="M114 96 C 80 86, 68 62, 74 42 C 84 58, 98 70, 126 78 Z" fill="url(#ox-horn)"/>
+  <path d="M168 96 C 202 86, 214 62, 208 42 C 198 58, 184 70, 156 78 Z" fill="url(#ox-horn)"/>
+
+  <!-- Connected ears -->
+  <ellipse cx="90" cy="110" rx="20" ry="11" transform="rotate(-16 90 110)" fill="#8C502A"/>
+  <ellipse cx="90" cy="111" rx="12" ry="6" transform="rotate(-16 90 111)" fill="#FFA8C4"/>
+  <ellipse cx="192" cy="110" rx="20" ry="11" transform="rotate(16 192 110)" fill="#8C502A"/>
+  <ellipse cx="192" cy="111" rx="12" ry="6" transform="rotate(16 192 111)" fill="#FFA8C4"/>
+
+  <!-- Friendly storybook ox head + fluffy dark forelock -->
+  <ellipse cx="141" cy="124" rx="48" ry="44" fill="url(#ox-coat)"/>
+  <path d="M118 84 C 130 72, 152 72, 164 84 C 154 96, 128 96, 118 84 Z" fill="#4A2712"/>
+
+  <!-- Big soft snout with golden nose ring -->
+  <ellipse cx="141" cy="148" rx="38" ry="24" fill="url(#ox-muzzle)"/>
+  <ellipse cx="126" cy="144" rx="5.5" ry="4" fill="#8C4E35"/>
+  <ellipse cx="156" cy="144" rx="5.5" ry="4" fill="#8C4E35"/>
+  <circle cx="141" cy="162" r="10" fill="none" stroke="#FFC93C" stroke-width="4.5"/>
+
+  <!-- Friendly eyes & blush -->
+  <circle cx="120" cy="116" r="7" fill="#23304D"/>
+  <circle cx="122" cy="113.5" r="2.4" fill="#FFFFFF"/>
+  <circle cx="162" cy="116" r="7" fill="#23304D"/>
+  <circle cx="164" cy="113.5" r="2.4" fill="#FFFFFF"/>
+  <ellipse cx="106" cy="130" rx="8" ry="5" fill="#FF85B8" opacity="0.4"/>
+  <ellipse cx="176" cy="130" rx="8" ry="5" fill="#FF85B8" opacity="0.4"/>
+
+  <path d="M74 162 Q 74 168, 80 168 Q 74 168, 74 174 Q 74 168, 68 168 Q 74 168, 74 162 Z" fill="#FFC93C"/>
+  <path d="M326 88 Q 326 94, 332 94 Q 326 94, 326 100 Q 326 94, 320 94 Q 326 94, 326 88 Z" fill="#FF9F43"/>
+</svg>

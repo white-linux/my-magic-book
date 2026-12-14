@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="wld-sea" cx="0.35" cy="0.32" r="0.72">
+      <stop offset="0" stop-color="#69C9FF"/>
+      <stop offset="0.55" stop-color="#288CEB"/>
+      <stop offset="1" stop-color="#1456B0"/>
+    </radialGradient>
+    <linearGradient id="wld-land" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6BE078"/>
+      <stop offset="1" stop-color="#29A84F"/>
+    </linearGradient>
+    <clipPath id="wld-clip">
+      <circle cx="200" cy="148" r="102"/>
+    </clipPath>
+  </defs>
+  <!-- Soft deep-sky pastel organic house-style blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E3F0FF"/>
+  <ellipse cx="200" cy="268" rx="92" ry="10" fill="#23304D" opacity="0.14"/>
+
+  <!-- Decorative twinkling stars around the World -->
+  <g fill="#FFC93C">
+    <path d="M74 86 Q 74 96, 84 96 Q 74 96, 74 106 Q 74 96, 64 96 Q 74 96, 74 86 Z"/>
+    <path d="M328 74 Q 328 82, 336 82 Q 328 82, 328 90 Q 328 82, 320 82 Q 328 82, 328 74 Z"/>
+    <path d="M332 204 Q 332 211, 339 211 Q 332 211, 332 218 Q 332 211, 325 211 Q 332 211, 332 204 Z"/>
+    <circle cx="82" cy="206" r="4" fill="#69A7FF"/>
+    <circle cx="310" cy="126" r="3.5" fill="#69A7FF"/>
+  </g>
+
+  <!-- Planet Earth globe -->
+  <circle cx="200" cy="148" r="102" fill="url(#wld-sea)"/>
+
+  <!-- Recognizable stylized green continents clipped to the sphere -->
+  <g clip-path="url(#wld-clip)">
+    <!-- North & South America (left) -->
+    <path d="M108 82 C 126 70, 152 72, 162 88 C 168 100, 156 116, 146 124 C 138 130, 134 142, 144 150 C 162 158, 174 174, 168 196 C 162 216, 146 234, 132 232 C 122 228, 126 206, 122 192 C 118 176, 102 162, 100 140 C 98 118, 96 92, 108 82 Z" fill="url(#wld-land)" stroke="#1E823C" stroke-width="2"/>
+    <!-- Europe & Africa (center-right) -->
+    <path d="M196 66 C 216 58, 246 66, 256 84 C 264 98, 252 114, 240 120 C 254 128, 266 146, 260 172 C 254 198, 236 226, 218 226 C 204 226, 200 204, 196 184 C 192 164, 180 152, 184 134 C 188 120, 202 116, 206 106 C 194 100, 184 78, 196 66 Z" fill="url(#wld-land)" stroke="#1E823C" stroke-width="2"/>
+    <!-- Asia / Australia edge (far right) -->
+    <path d="M266 80 C 284 74, 306 90, 310 116 C 314 136, 296 150, 280 144 C 268 138, 262 120, 264 102 C 265 92, 262 84, 266 80 Z" fill="url(#wld-land)" stroke="#1E823C" stroke-width="2"/>
+    <path d="M274 188 C 288 180, 304 190, 302 208 C 298 222, 280 226, 270 214 C 264 206, 266 194, 274 188 Z" fill="url(#wld-land)" stroke="#1E823C" stroke-width="2"/>
+    <!-- Polar ice cap highlight -->
+    <path d="M150 48 Q 200 62, 250 48 L 250 40 L 150 40 Z" fill="#FFFFFF" opacity="0.6"/>
+    <!-- Soft atmospheric cloud bands -->
+    <g fill="#FFFFFF" opacity="0.65">
+      <rect x="148" y="106" width="54" height="11" rx="5.5"/>
+      <rect x="220" y="160" width="50" height="10" rx="5"/>
+      <rect x="132" y="198" width="44" height="9" rx="4.5"/>
+    </g>
+    <!-- Soft crescent shadow on bottom-right of Earth -->
+    <path d="M266 64 A 102 102 0 0 1 132 230 A 118 118 0 0 0 266 64 Z" fill="#0B2E6B" opacity="0.22"/>
+  </g>
+
+  <!-- Crisp outer border & glossy spherical shine -->
+  <circle cx="200" cy="148" r="102" fill="none" stroke="#164A99" stroke-width="3.2"/>
+  <path d="M132 102 C 144 80, 166 66, 190 62" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.45"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="ice-cream-cone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F8CF8A"/><stop offset="1" stop-color="#E09A48"/></linearGradient>
+    <linearGradient id="ice-cream-rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2B866"/><stop offset="1" stop-color="#D68A3A"/></linearGradient>
+    <radialGradient id="ice-cream-mint" cx="0.4" cy="0.3" r="0.8"><stop offset="0" stop-color="#C9F5D5"/><stop offset="1" stop-color="#5FCF86"/></radialGradient>
+    <radialGradient id="ice-cream-pink" cx="0.4" cy="0.3" r="0.8"><stop offset="0" stop-color="#FFD0E4"/><stop offset="1" stop-color="#FF7EB2"/></radialGradient>
+    <radialGradient id="ice-cream-cherry" cx="0.35" cy="0.3" r="0.8"><stop offset="0" stop-color="#FF8A73"/><stop offset="1" stop-color="#C2321F"/></radialGradient>
+    <clipPath id="ice-cream-clip"><path d="M148 170 L 252 170 L 206 274 Q 200 286 194 274 Z"/></clipPath>
+  </defs>
+  <path d="M60 80 C 100 20, 270 12, 338 54 C 396 90, 392 210, 344 254 C 296 296, 110 294, 60 256 C 14 220, 24 132, 60 80 Z" fill="#ECE5FF"/>
+  <ellipse cx="200" cy="284" rx="46" ry="6" fill="#23304D" opacity="0.12"/>
+  <!-- cone -->
+  <path d="M148 170 L 252 170 L 206 274 Q 200 286 194 274 Z" fill="url(#ice-cream-cone)"/>
+  <g clip-path="url(#ice-cream-clip)" stroke="#C97F33" stroke-width="3" stroke-linecap="round" opacity="0.55">
+    <path d="M130 180 L 230 290 M 155 170 L 255 280 M 180 165 L 270 260 M 205 165 L 280 245 M 110 200 L 200 300"/>
+    <path d="M270 180 L 170 290 M 245 170 L 145 280 M 220 165 L 130 260 M 195 165 L 120 245 M 290 200 L 200 300"/>
+  </g>
+  <path d="M164 182 L 196 260" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+  <rect x="140" y="160" width="120" height="22" rx="11" fill="url(#ice-cream-rim)"/>
+  <!-- bottom scoop -->
+  <path d="M142 164 C 134 126, 162 98, 200 98 C 238 98, 266 126, 258 164 C 256 176, 246 180, 241 172 C 238 188, 222 192, 219 178 C 213 186, 202 186, 197 177 C 190 196, 168 194, 170 176 C 162 182, 146 180, 142 164 Z" fill="url(#ice-cream-mint)"/>
+  <circle cx="170" cy="140" r="2.6" fill="#168A50" opacity="0.6"/><circle cx="232" cy="150" r="2.6" fill="#168A50" opacity="0.6"/><circle cx="214" cy="160" r="2.2" fill="#168A50" opacity="0.6"/><circle cx="186" cy="162" r="2.2" fill="#168A50" opacity="0.6"/><circle cx="244" cy="130" r="2.2" fill="#168A50" opacity="0.6"/>
+  <!-- top scoop -->
+  <path d="M152 112 C 146 74, 170 48, 200 48 C 230 48, 254 74, 248 112 C 246 124, 236 126, 232 118 C 228 132, 212 134, 210 121 C 204 129, 192 129, 188 121 C 182 134, 164 132, 166 118 C 160 122, 154 120, 152 112 Z" fill="url(#ice-cream-pink)"/>
+  <path d="M168 84 C 172 70, 182 62, 194 60" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+  <path d="M158 140 C 160 126, 168 116, 178 112" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+  <!-- sprinkles -->
+  <g stroke-width="4" stroke-linecap="round">
+    <line x1="182" y1="90" x2="189" y2="86" stroke="#2D6BEF"/>
+    <line x1="214" y1="74" x2="220" y2="80" stroke="#FFC93C"/>
+    <line x1="226" y1="98" x2="233" y2="95" stroke="#22B26A"/>
+    <line x1="198" y1="104" x2="203" y2="110" stroke="#7C4DFF"/>
+    <line x1="170" y1="104" x2="176" y2="108" stroke="#FF9F43"/>
+    <line x1="234" y1="76" x2="236" y2="83" stroke="#2D6BEF"/>
+    <line x1="200" y1="80" x2="207" y2="78" stroke="#EF4A36"/>
+  </g>
+  <!-- cherry -->
+  <path d="M206 38 C 208 28, 214 20, 226 16" fill="none" stroke="#168A50" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="204" cy="48" r="14" fill="url(#ice-cream-cherry)"/>
+  <ellipse cx="199" cy="43" rx="4" ry="3" fill="#FFFFFF" opacity="0.7"/>
+</svg>

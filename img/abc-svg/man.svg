@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="mn-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+    <linearGradient id="mn-hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#664028"/><stop offset="0.6" stop-color="#452917"/><stop offset="1" stop-color="#2D190D"/></linearGradient>
+    <linearGradient id="mn-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2C8"/><stop offset="1" stop-color="#F2BC94"/></linearGradient>
+    <linearGradient id="mn-suit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A85F5"/><stop offset="1" stop-color="#224FA8"/></linearGradient>
+    <linearGradient id="mn-tie" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6F59"/><stop offset="1" stop-color="#D93226"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#DCEEFF"/>
+
+  <g clip-path="url(#mn-clip)">
+    <!-- Broad shoulders & smart lineless blue jacket -->
+    <path d="M104 286 C 108 222, 142 196, 200 196 C 258 196, 292 222, 296 286 Z" fill="url(#mn-suit)"/>
+    <!-- White shirt & coral-red tie -->
+    <path d="M174 196 L 200 258 L 226 196 Z" fill="#FFFFFF"/>
+    <path d="M193 206 L 207 206 L 211 248 L 200 264 L 189 248 Z" fill="url(#mn-tie)"/>
+    <path d="M192 198 L 208 198 L 205 210 L 195 210 Z" fill="#EF4A36"/>
+    <!-- Subtle shirt collar & lapel tonal shading (lineless!) -->
+    <path d="M174 196 L 194 202 L 184 218 Z" fill="#EBF2FC"/>
+    <path d="M226 196 L 206 202 L 216 218 Z" fill="#EBF2FC"/>
+    <path d="M172 196 L 156 226 L 172 232 L 196 276 L 174 276 L 146 228 Z" fill="#1C428F" opacity="0.35"/>
+    <path d="M228 196 L 244 226 L 228 232 L 204 276 L 226 276 L 254 228 Z" fill="#1C428F" opacity="0.35"/>
+
+    <!-- Neck -->
+    <rect x="181" y="168" width="38" height="34" rx="14" fill="url(#mn-skin)"/>
+    <path d="M183 182 Q 200 192, 217 182" fill="none" stroke="#DF9F76" stroke-width="5" opacity="0.5"/>
+
+    <!-- Ears & warm oval face -->
+    <circle cx="144" cy="130" r="12" fill="url(#mn-skin)"/>
+    <circle cx="256" cy="130" r="12" fill="url(#mn-skin)"/>
+    <path d="M146 116 C 146 76, 168 62, 200 62 C 232 62, 254 76, 254 116 C 254 158, 232 184, 200 184 C 168 184, 146 158, 146 116 Z" fill="url(#mn-skin)"/>
+
+    <!-- Friendly neat short beard (lineless!) -->
+    <path d="M150 134 C 152 164, 172 185, 200 185 C 228 185, 248 164, 250 134 C 244 148, 234 158, 220 158 C 214 148, 208 145, 200 145 C 192 145, 186 148, 180 158 C 166 158, 156 148, 150 134 Z" fill="url(#mn-hair)"/>
+
+    <!-- Rosy cheeks, eyebrows, sparkling eyes, bright smile -->
+    <ellipse cx="168" cy="138" rx="10" ry="5.5" fill="#FF8AA8" opacity="0.38"/>
+    <ellipse cx="232" cy="138" rx="10" ry="5.5" fill="#FF8AA8" opacity="0.38"/>
+    <path d="M165 108 Q 178 102, 190 107 M210 107 Q 222 102, 235 108" fill="none" stroke="#452917" stroke-width="3.6" stroke-linecap="round"/>
+    <circle cx="178" cy="122" r="7" fill="#23304D"/>
+    <circle cx="222" cy="122" r="7" fill="#23304D"/>
+    <circle cx="175.5" cy="119.5" r="2.4" fill="#FFFFFF"/>
+    <circle cx="219.5" cy="119.5" r="2.4" fill="#FFFFFF"/>
+    <path d="M198 128 C 196 135, 200 139, 205 137" fill="none" stroke="#D99870" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M184 156 Q 200 172, 216 156 Q 200 160, 184 156 Z" fill="#FFFFFF"/>
+
+    <!-- Neat short hair (lineless) -->
+    <path d="M142 122 C 138 78, 160 44, 202 44 C 242 44, 262 74, 258 122 C 254 102, 246 88, 236 82 C 216 88, 184 88, 164 82 C 154 90, 148 104, 142 122 Z" fill="url(#mn-hair)"/>
+    <path d="M170 62 C 188 54, 212 54, 230 62" fill="none" stroke="#8C6245" stroke-width="4.2" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- Sparkles -->
+    <path d="M84 102 Q 84 109, 91 109 Q 84 109, 84 116 Q 84 109, 77 109 Q 84 109, 84 102 Z" fill="#FFC93C"/>
+    <path d="M318 112 Q 318 118, 324 118 Q 318 118, 318 124 Q 318 118, 312 118 Q 318 118, 318 112 Z" fill="#2D6BEF"/>
+  </g>
+</svg>

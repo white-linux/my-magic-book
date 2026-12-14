@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="wtc-strap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3E5C9E"/>
+      <stop offset="0.5" stop-color="#27407A"/>
+      <stop offset="1" stop-color="#1A2C59"/>
+    </linearGradient>
+    <linearGradient id="wtc-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE47A"/>
+      <stop offset="0.5" stop-color="#F5B427"/>
+      <stop offset="1" stop-color="#B8740C"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft pastel lavender-blue organic house-style blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#EAF1FF"/>
+  <ellipse cx="200" cy="274" rx="70" ry="9" fill="#23304D" opacity="0.13"/>
+
+  <!-- Classic Wristwatch angled slightly or clean upright so strap + buckle + watch dial read 100% as WATCH (not clock)! -->
+  <g transform="translate(200 150) rotate(-18)">
+    <!-- Metallic buckle on top strap -->
+    <rect x="-26" y="-128" width="52" height="22" rx="6" fill="none" stroke="url(#wtc-gold)" stroke-width="6"/>
+    <line x1="0" y1="-128" x2="0" y2="-112" stroke="#B8740C" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Top leather watch strap -->
+    <rect x="-24" y="-114" width="48" height="68" rx="6" fill="url(#wtc-strap)" stroke="#132145" stroke-width="1.2" stroke-opacity="0.22"/>
+    <line x1="-16" y1="-108" x2="-16" y2="-52" stroke="#6E8ED4" stroke-width="1.8" stroke-dasharray="4 4"/>
+    <line x1="16" y1="-108" x2="16" y2="-52" stroke="#6E8ED4" stroke-width="1.8" stroke-dasharray="4 4"/>
+    <!-- Keeper loop -->
+    <rect x="-26" y="-86" width="52" height="11" rx="4" fill="#324F8F" stroke="#132145" stroke-width="1.2" stroke-opacity="0.22"/>
+
+    <!-- Bottom leather watch strap with tapered tip & adjustment holes -->
+    <path d="M-24 46 L 24 46 L 24 104 C 24 118, 12 128, 0 128 C -12 128, -24 118, -24 104 Z" fill="url(#wtc-strap)" stroke="#132145" stroke-width="1.2" stroke-opacity="0.22"/>
+    <line x1="-16" y1="54" x2="-16" y2="104" stroke="#6E8ED4" stroke-width="1.8" stroke-dasharray="4 4"/>
+    <line x1="16" y1="54" x2="16" y2="104" stroke="#6E8ED4" stroke-width="1.8" stroke-dasharray="4 4"/>
+    <!-- Strap buckle holes -->
+    <g fill="#EAF1FF" stroke="#132145" stroke-width="1.5">
+      <circle cx="0" cy="76" r="3.2"/>
+      <circle cx="0" cy="92" r="3.2"/>
+      <circle cx="0" cy="108" r="3.2"/>
+    </g>
+
+    <!-- Metallic watch lugs attaching strap to case -->
+    <rect x="-32" y="-58" width="12" height="20" rx="3" fill="url(#wtc-gold)" stroke="#9C6008" stroke-width="1.2" stroke-opacity="0.22"/>
+    <rect x="20" y="-58" width="12" height="20" rx="3" fill="url(#wtc-gold)" stroke="#9C6008" stroke-width="1.2" stroke-opacity="0.22"/>
+    <rect x="-32" y="38" width="12" height="20" rx="3" fill="url(#wtc-gold)" stroke="#9C6008" stroke-width="1.2" stroke-opacity="0.22"/>
+    <rect x="20" y="38" width="12" height="20" rx="3" fill="url(#wtc-gold)" stroke="#9C6008" stroke-width="1.2" stroke-opacity="0.22"/>
+
+    <!-- Side winding crown knob -->
+    <rect x="52" y="-10" width="13" height="20" rx="4" fill="url(#wtc-gold)" stroke="#9C6008" stroke-width="1.2" stroke-opacity="0.22"/>
+    <line x1="56" y1="-5" x2="62" y2="-5" stroke="#9C6008" stroke-width="1.6"/>
+    <line x1="56" y1="0" x2="62" y2="0" stroke="#9C6008" stroke-width="1.6"/>
+    <line x1="56" y1="5" x2="62" y2="5" stroke="#9C6008" stroke-width="1.6"/>
+
+    <!-- Outer golden watch bezel & crisp white dial -->
+    <circle cx="0" cy="0" r="56" fill="url(#wtc-gold)" stroke="#9C6008" stroke-width="1.2" stroke-opacity="0.22"/>
+    <circle cx="0" cy="0" r="46" fill="#FFFFFF" stroke="#D9C8A0" stroke-width="2"/>
+
+    <!-- Hour tick marks (12, 3, 6, 9 bold + minor ticks) -->
+    <g stroke="#23304D" stroke-linecap="round">
+      <line x1="0" y1="-41" x2="0" y2="-33" stroke-width="3.6"/>
+      <line x1="0" y1="33" x2="0" y2="41" stroke-width="3.6"/>
+      <line x1="-41" y1="0" x2="-33" y2="0" stroke-width="3.6"/>
+      <line x1="33" y1="0" x2="41" y2="0" stroke-width="3.6"/>
+      <line x1="20" y1="-35" x2="17" y2="-30" stroke-width="2.2"/>
+      <line x1="35" y1="-20" x2="30" y2="-17" stroke-width="2.2"/>
+      <line x1="35" y1="20" x2="30" y2="17" stroke-width="2.2"/>
+      <line x1="20" y1="35" x2="17" y2="30" stroke-width="2.2"/>
+      <line x1="-20" y1="35" x2="-17" y2="30" stroke-width="2.2"/>
+      <line x1="-35" y1="20" x2="-30" y2="17" stroke-width="2.2"/>
+      <line x1="-35" y1="-20" x2="-30" y2="-17" stroke-width="2.2"/>
+      <line x1="-20" y1="-35" x2="-17" y2="-30" stroke-width="2.2"/>
+    </g>
+
+    <!-- Classic 10:10 watch hands + red second hand -->
+    <line x1="0" y1="0" x2="-18" y2="-14" stroke="#23304D" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="0" y1="0" x2="24" y2="-18" stroke="#23304D" stroke-width="3.4" stroke-linecap="round"/>
+    <line x1="0" y1="8" x2="8" y2="26" stroke="#EF4A36" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="4.5" fill="#EF4A36" stroke="#FFFFFF" stroke-width="1.5"/>
+
+    <!-- Subtle crystal glass highlight -->
+    <path d="M-28 -20 C -20 -32, -6 -38, 10 -36" fill="none" stroke="#9CD8FF" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+  </g>
+</svg>

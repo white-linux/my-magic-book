@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="web-sp" cx="0.38" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#B39DFF"/>
+      <stop offset="0.55" stop-color="#7C4DFF"/>
+      <stop offset="1" stop-color="#5A2FD6"/>
+    </radialGradient>
+  </defs>
+  <path d="M52 84 C 94 24, 272 14, 342 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 14 138, 52 84 Z" fill="#FFE1EE"/>
+  <!-- spider web radial spokes centered at (196, 148) -->
+  <g stroke="#5B6785" stroke-width="3" stroke-linecap="round" opacity="0.75" fill="none">
+    <line x1="196" y1="30" x2="196" y2="266"/>
+    <line x1="78" y1="148" x2="314" y2="148"/>
+    <line x1="112" y1="64" x2="280" y2="232"/>
+    <line x1="280" y1="64" x2="112" y2="232"/>
+    <!-- concentric scalloped rings -->
+    <path d="M196 116 Q 210 124, 219 125 Q 220 134, 228 148 Q 220 162, 219 171 Q 210 172, 196 180 Q 182 172, 173 171 Q 172 162, 164 148 Q 172 134, 173 125 Q 182 124, 196 116 Z"/>
+    <path d="M196 82 Q 222 98, 243 101 Q 246 122, 262 148 Q 246 174, 243 195 Q 222 198, 196 214 Q 170 198, 149 195 Q 146 174, 130 148 Q 146 122, 149 101 Q 170 98, 196 82 Z"/>
+    <path d="M196 46 Q 236 72, 268 76 Q 272 108, 298 148 Q 272 188, 268 220 Q 236 224, 196 250 Q 156 224, 124 220 Q 120 188, 94 148 Q 120 108, 124 76 Q 156 72, 196 46 Z"/>
+  </g>
+  <!-- cute sparkling dewdrops on web -->
+  <circle cx="149" cy="101" r="4.5" fill="#6FA0FF"/>
+  <circle cx="243" cy="195" r="4.5" fill="#6FA0FF"/>
+  <circle cx="124" cy="220" r="4" fill="#6FA0FF"/>
+  <!-- friendly little cartoon spider on bottom right of web -->
+  <g stroke="#23304D" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M250 186 C 234 174, 222 178, 216 190"/>
+    <path d="M250 198 C 230 196, 220 206, 218 218"/>
+    <path d="M254 208 C 238 216, 232 228, 234 240"/>
+    <path d="M294 186 C 310 174, 322 178, 328 190"/>
+    <path d="M294 198 C 314 196, 324 206, 326 218"/>
+    <path d="M290 208 C 306 216, 312 228, 310 240"/>
+  </g>
+  <circle cx="272" cy="198" r="28" fill="url(#web-sp)"/>
+  <circle cx="262" cy="194" r="7.5" fill="#FFFFFF"/>
+  <circle cx="282" cy="194" r="7.5" fill="#FFFFFF"/>
+  <circle cx="263" cy="195" r="4" fill="#23304D"/>
+  <circle cx="283" cy="195" r="4" fill="#23304D"/>
+  <circle cx="264.5" cy="193" r="1.5" fill="#FFFFFF"/>
+  <circle cx="284.5" cy="193" r="1.5" fill="#FFFFFF"/>
+  <path d="M264 210 C 268 216, 276 216, 280 210" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M68 74 Q 68 82, 76 82 Q 68 82, 68 90 Q 68 82, 60 82 Q 68 82, 68 74 Z" fill="#FFC93C"/>
+</svg>

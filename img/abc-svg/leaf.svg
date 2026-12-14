@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="lf-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8AE888"/>
+      <stop offset="0.52" stop-color="#36C46A"/>
+      <stop offset="1" stop-color="#1D9952"/>
+    </linearGradient>
+    <linearGradient id="lf-bot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4AD47A"/>
+      <stop offset="1" stop-color="#178546"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E6F8EA"/>
+  <ellipse cx="206" cy="266" rx="108" ry="10" fill="#23304D" opacity="0.12"/>
+  <!-- Leaf stem -->
+  <path d="M74 238 C 96 226, 114 214, 134 198" fill="none" stroke="#187A42" stroke-width="10" stroke-linecap="round"/>
+  <!-- Upper half of lush green leaf -->
+  <path d="M126 204 C 102 146, 134 86, 206 64 C 254 50, 304 54, 326 60 C 296 108, 250 156, 126 204 Z" fill="url(#lf-top)"/>
+  <!-- Lower half of leaf (subtle two-tone fold depth!) -->
+  <path d="M126 204 C 194 244, 274 222, 308 158 C 324 128, 328 90, 326 60 C 272 118, 212 164, 126 204 Z" fill="url(#lf-bot)"/>
+  <!-- Outer leaf contour -->
+  <path d="M126 204 C 102 146, 134 86, 206 64 C 254 50, 304 54, 326 60 C 328 90, 324 128, 308 158 C 274 222, 194 244, 126 204 Z" fill="none" stroke="#15753E" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Central midrib vein & delicate side veins -->
+  <path d="M126 204 C 188 168, 254 124, 314 68" fill="none" stroke="#C8F7BA" stroke-width="5.5" stroke-linecap="round"/>
+  <g fill="none" stroke="#C8F7BA" stroke-width="3.5" stroke-linecap="round" opacity="0.88">
+    <path d="M174 174 C 166 146, 174 120, 190 100"/>
+    <path d="M218 144 C 214 120, 224 98, 240 82"/>
+    <path d="M262 112 C 260 94, 268 82, 280 72"/>
+    <path d="M182 170 C 210 180, 238 180, 264 166"/>
+    <path d="M226 138 C 250 144, 272 140, 290 128"/>
+  </g>
+  <!-- Cute sparkling morning dewdrop on leaf -->
+  <ellipse cx="164" cy="128" rx="11" ry="8" transform="rotate(-24 164 128)" fill="#9CE5FF" stroke="#4BB6F0" stroke-width="2"/>
+  <circle cx="161" cy="125" r="3" fill="#FFFFFF" opacity="0.9"/>
+  <!-- Sparkles -->
+  <path d="M98 92 Q 98 100, 106 100 Q 98 100, 98 108 Q 98 100, 90 100 Q 98 100, 98 92 Z" fill="#FFC93C"/>
+  <path d="M316 210 Q 316 217, 323 217 Q 316 217, 316 224 Q 316 217, 309 217 Q 316 217, 316 210 Z" fill="#22B26A"/>
+</svg>

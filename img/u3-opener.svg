@@ -1,0 +1,279 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620">
+  <defs>
+    <linearGradient id="u3-opener-wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EDC193"/>
+      <stop offset="1" stop-color="#CF935C"/>
+    </linearGradient>
+    <linearGradient id="u3-opener-mat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B78F2"/>
+      <stop offset="1" stop-color="#1D4FC4"/>
+    </linearGradient>
+    <linearGradient id="u3-opener-paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EEF2FA"/>
+    </linearGradient>
+    <linearGradient id="u3-opener-folder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A9C6FF"/>
+      <stop offset="1" stop-color="#6FA0FF"/>
+    </linearGradient>
+    <linearGradient id="u3-opener-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#E0A42A"/>
+    </linearGradient>
+    <radialGradient id="u3-opener-coffee" cx="0.45" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#A0642E"/>
+      <stop offset="1" stop-color="#5A3318"/>
+    </radialGradient>
+    <radialGradient id="u3-opener-wax" cx="0.38" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#FF8A73"/>
+      <stop offset="0.55" stop-color="#EF4A36"/>
+      <stop offset="1" stop-color="#B02A18"/>
+    </radialGradient>
+    <linearGradient id="u3-opener-leaf" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7EDB8F"/>
+      <stop offset="1" stop-color="#168A50"/>
+    </linearGradient>
+    <linearGradient id="u3-opener-barrel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5B6785"/>
+      <stop offset="0.45" stop-color="#23304D"/>
+      <stop offset="1" stop-color="#151D33"/>
+    </linearGradient>
+    <linearGradient id="u3-opener-skin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F9DCC3"/>
+      <stop offset="1" stop-color="#E9B993"/>
+    </linearGradient>
+    <linearGradient id="u3-opener-sleeve" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4A5C8A"/>
+      <stop offset="1" stop-color="#23304D"/>
+    </linearGradient>
+    <linearGradient id="u3-opener-handle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E0A060"/>
+      <stop offset="1" stop-color="#8E5226"/>
+    </linearGradient>
+    <filter id="u3-opener-sh" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="5" dy="9" stdDeviation="7" flood-color="#23304D" flood-opacity="0.28"/>
+    </filter>
+    <filter id="u3-opener-sh2" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="2" dy="4" stdDeviation="3" flood-color="#23304D" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- wooden desk -->
+  <rect width="1000" height="620" fill="url(#u3-opener-wood)"/>
+  <g fill="none" stroke="#B87A45" stroke-width="3" opacity="0.35" stroke-linecap="round">
+    <path d="M0 30 C 200 20, 420 44, 640 26 S 900 18, 1000 34"/>
+    <path d="M0 150 C 160 140, 300 166, 520 150"/>
+    <path d="M0 300 C 90 296, 140 310, 220 300"/>
+    <path d="M0 470 C 120 462, 260 488, 420 476 S 760 470, 1000 486"/>
+    <path d="M0 600 C 240 590, 500 612, 1000 596"/>
+    <path d="M760 210 C 840 204, 920 218, 1000 210"/>
+    <path d="M840 400 C 900 396, 950 404, 1000 400"/>
+  </g>
+  <g fill="#B87A45" opacity="0.3">
+    <ellipse cx="60" cy="380" rx="18" ry="6"/>
+    <ellipse cx="960" cy="560" rx="22" ry="7"/>
+  </g>
+
+  <!-- desk mat -->
+  <rect x="130" y="40" width="740" height="540" rx="24" fill="url(#u3-opener-mat)" filter="url(#u3-opener-sh2)"/>
+  <rect x="142" y="52" width="716" height="516" rx="16" fill="none" stroke="#6FA0FF" stroke-width="2" stroke-dasharray="8 6" opacity="0.7"/>
+
+  <!-- plant (top-left) -->
+  <g filter="url(#u3-opener-sh)">
+    <circle cx="68" cy="84" r="62" fill="#E07A4A"/>
+    <circle cx="68" cy="84" r="52" fill="#C45F32"/>
+    <circle cx="68" cy="84" r="46" fill="#6B3E26"/>
+    <g fill="url(#u3-opener-leaf)">
+      <path d="M68 84 C 90 50, 130 40, 168 50 C 140 76, 104 90, 68 84 Z"/>
+      <path d="M68 84 C 96 92, 130 118, 140 160 C 104 150, 80 122, 68 84 Z"/>
+      <path d="M68 84 C 74 120, 60 160, 30 184 C 24 146, 40 112, 68 84 Z"/>
+      <path d="M68 84 C 40 70, 20 40, 18 2 C 50 20, 66 50, 68 84 Z"/>
+      <path d="M68 84 C 80 50, 76 20, 60 -10 C 100 10, 96 56, 68 84 Z"/>
+      <path d="M68 84 C 40 96, 10 98, -20 80 C 12 60, 46 66, 68 84 Z"/>
+    </g>
+    <g stroke="#168A50" stroke-width="2" fill="none" opacity="0.6">
+      <path d="M72 82 C 100 66, 130 56, 160 52"/>
+      <path d="M72 88 C 96 104, 120 126, 136 154"/>
+      <path d="M66 90 C 62 120, 52 150, 34 176"/>
+      <path d="M64 80 C 46 60, 30 36, 22 8"/>
+    </g>
+    <circle cx="68" cy="84" r="10" fill="#22B26A"/>
+  </g>
+
+  <!-- glasses -->
+  <g transform="rotate(-12 330 74)" filter="url(#u3-opener-sh2)">
+    <path d="M262 50 C 250 30, 262 20, 280 22 L 380 22 C 398 20, 410 30, 398 50" fill="none" stroke="#23304D" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="290" cy="76" r="34" fill="#BFE3FF" fill-opacity="0.35" stroke="#23304D" stroke-width="6"/>
+    <circle cx="370" cy="76" r="34" fill="#BFE3FF" fill-opacity="0.35" stroke="#23304D" stroke-width="6"/>
+    <path d="M320 68 C 326 60, 334 60, 340 68" fill="none" stroke="#23304D" stroke-width="6" stroke-linecap="round"/>
+    <path d="M272 62 C 278 54, 288 50, 298 52" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    <path d="M352 62 C 358 54, 368 50, 378 52" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  </g>
+
+  <!-- folder (left) -->
+  <g transform="rotate(-7 290 290)">
+    <g filter="url(#u3-opener-sh)">
+      <path d="M170 118 h80 l16 16 h132 a10 10 0 0 1 10 10 v290 a10 10 0 0 1 -10 10 H170 a10 10 0 0 1 -10 -10 V128 a10 10 0 0 1 10 -10 Z" fill="#4F86F5"/>
+    </g>
+    <rect x="186" y="104" width="200" height="270" rx="4" fill="#F4F6FB" transform="rotate(4 286 240)"/>
+    <rect x="180" y="112" width="200" height="270" rx="4" fill="#FFFFFF"/>
+    <g stroke="#9AA6BF" stroke-width="5" stroke-linecap="round">
+      <line x1="200" y1="140" x2="300" y2="140"/>
+      <line x1="200" y1="162" x2="356" y2="162"/>
+      <line x1="200" y1="180" x2="340" y2="180"/>
+    </g>
+    <path d="M160 214 h232 a10 10 0 0 1 10 11 l-10 210 a10 10 0 0 1 -10 9 H172 a10 10 0 0 1 -10 -9 L150 225 a10 10 0 0 1 10 -11 Z" fill="url(#u3-opener-folder)"/>
+    <path d="M168 228 h220" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+    <rect x="214" y="290" width="124" height="60" rx="6" fill="#FFFFFF"/>
+    <rect x="232" y="306" width="88" height="7" rx="3.5" fill="#2D6BEF"/>
+    <rect x="232" y="324" width="60" height="6" rx="3" fill="#DDE3EE"/>
+    <!-- elastic band -->
+    <rect x="356" y="214" width="10" height="240" fill="#1D4FC4" opacity="0.85"/>
+  </g>
+  <!-- paperclips -->
+  <g fill="none" stroke="#C4CCDC" stroke-width="4" stroke-linecap="round">
+    <path d="M404 520 h44 a9 9 0 0 0 0 -18 h-38 a5.5 5.5 0 0 0 0 11 h34" transform="rotate(-20 420 510)"/>
+    <path d="M110 300 v40 a8 8 0 0 0 16 0 v-34 a5 5 0 0 0 -10 0 v30" transform="rotate(25 118 320)"/>
+  </g>
+
+  <!-- passport -->
+  <g transform="rotate(14 200 490)" filter="url(#u3-opener-sh)">
+    <rect x="140" y="410" width="120" height="164" rx="10" fill="#1E2C5C"/>
+    <rect x="146" y="410" width="6" height="164" fill="#151D33" opacity="0.6"/>
+    <circle cx="203" cy="474" r="28" fill="none" stroke="url(#u3-opener-gold)" stroke-width="3.5"/>
+    <ellipse cx="203" cy="474" rx="12" ry="28" fill="none" stroke="url(#u3-opener-gold)" stroke-width="2.5"/>
+    <line x1="175" y1="474" x2="231" y2="474" stroke="url(#u3-opener-gold)" stroke-width="2.5"/>
+    <path d="M180 460 h46 M180 488 h46" stroke="url(#u3-opener-gold)" stroke-width="2"/>
+    <rect x="180" y="528" width="46" height="5" rx="2.5" fill="url(#u3-opener-gold)"/>
+    <rect x="190" y="540" width="26" height="16" rx="3" fill="none" stroke="url(#u3-opener-gold)" stroke-width="2"/>
+  </g>
+
+  <!-- pencil -->
+  <g transform="rotate(-6 340 560)" filter="url(#u3-opener-sh2)">
+    <rect x="250" y="552" width="150" height="14" rx="2" fill="#FFC93C"/>
+    <rect x="250" y="552" width="150" height="5" fill="#FFE08A"/>
+    <path d="M400 552 L 426 559 L 400 566 Z" fill="#F6D0B1"/>
+    <path d="M418 557 L 426 559 L 418 561 Z" fill="#23304D"/>
+    <rect x="236" y="552" width="16" height="14" rx="3" fill="#FF85B8"/>
+    <rect x="248" y="552" width="6" height="14" fill="#C4CCDC"/>
+  </g>
+
+  <!-- stamped paper (right) -->
+  <g transform="rotate(7 760 190)" filter="url(#u3-opener-sh)">
+    <rect x="670" y="60" width="180" height="250" rx="5" fill="url(#u3-opener-paper)"/>
+    <rect x="692" y="84" width="80" height="8" rx="4" fill="#1D4FC4"/>
+    <g stroke="#9AA6BF" stroke-width="4.5" stroke-linecap="round">
+      <line x1="692" y1="110" x2="826" y2="110"/>
+      <line x1="692" y1="126" x2="812" y2="126"/>
+      <line x1="692" y1="142" x2="826" y2="142"/>
+      <line x1="692" y1="158" x2="780" y2="158"/>
+    </g>
+    <g transform="translate(772 240) rotate(-14)" fill="none" stroke="#2D6BEF" opacity="0.85">
+      <circle r="44" stroke-width="5"/>
+      <circle r="35" stroke-width="2.5"/>
+      <circle r="18" stroke-width="3"/>
+      <path d="M0 -11 L3.2 -3.4 L11 -3.4 L4.8 2 L7 10 L0 5.4 L-7 10 L-4.8 2 L-11 -3.4 L-3.2 -3.4 Z" fill="#2D6BEF" stroke="none"/>
+      <g fill="#2D6BEF" stroke="none">
+        <circle cy="-27" r="2.8"/><circle cy="27" r="2.8"/><circle cx="27" r="2.8"/><circle cx="-27" r="2.8"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- coffee -->
+  <g filter="url(#u3-opener-sh)">
+    <circle cx="915" cy="96" r="80" fill="#FFFFFF"/>
+    <circle cx="915" cy="96" r="64" fill="none" stroke="#DDE3EE" stroke-width="3"/>
+    <rect x="830" y="128" width="60" height="22" rx="11" fill="#F4F6FB" transform="rotate(30 860 140)"/>
+    <circle cx="915" cy="96" r="52" fill="#F4F6FB"/>
+  </g>
+  <circle cx="915" cy="96" r="44" fill="url(#u3-opener-coffee)"/>
+  <path d="M915 118 C 890 100, 896 80, 910 84 C 914 85, 915 89, 915 92 C 915 89, 916 85, 920 84 C 934 80, 940 100, 915 118 Z" fill="#E9C9A0"/>
+  <path d="M878 76 C 886 62, 900 54, 914 54" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+  <g transform="rotate(-50 970 170)">
+    <rect x="930" y="164" width="70" height="8" rx="4" fill="#C4CCDC"/>
+    <ellipse cx="1000" cy="168" rx="14" ry="10" fill="#C4CCDC"/>
+  </g>
+
+  <!-- envelope with wax seal -->
+  <g transform="rotate(-12 900 330)" filter="url(#u3-opener-sh)">
+    <rect x="820" y="270" width="180" height="120" rx="6" fill="#FFF8EA"/>
+    <path d="M820 276 L 910 340 L 1000 276" fill="none" stroke="#E2D6BC" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M826 384 L 890 330 M994 384 L 930 330" stroke="#EDE3CC" stroke-width="2.5"/>
+    <g transform="translate(910 336)">
+      <path d="M0 -30 C 8 -32, 14 -26, 20 -24 C 28 -20, 30 -12, 30 -4 C 32 6, 30 14, 24 20 C 18 28, 8 30, 0 30 C -10 32, -18 26, -24 20 C -30 12, -32 4, -30 -4 C -30 -14, -24 -22, -16 -26 C -10 -30, -6 -30, 0 -30 Z" fill="url(#u3-opener-wax)"/>
+      <circle r="19" fill="#D63C28"/>
+      <circle r="19" fill="none" stroke="#9C2414" stroke-width="2"/>
+      <path d="M-9 5 L-10 -5 L-4 0 L0 -8 L4 0 L10 -5 L9 5 Z" fill="#9C2414"/>
+      <path d="M-20 -12 C -16 -20, -8 -24, 0 -24" fill="none" stroke="#FFC2B5" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+    </g>
+  </g>
+
+  <!-- main document being signed -->
+  <g transform="rotate(2 530 300)" filter="url(#u3-opener-sh)">
+    <rect x="410" y="96" width="240" height="414" rx="6" fill="url(#u3-opener-paper)"/>
+  </g>
+  <g transform="rotate(2 530 300)">
+    <circle cx="530" cy="140" r="18" fill="#E0EAFF"/>
+    <path d="M530 128 l4 8.5 9 1 -6.5 6 1.8 9 -8.3 -4.5 -8.3 4.5 1.8 -9 -6.5 -6 9 -1 Z" fill="#2D6BEF"/>
+    <rect x="470" y="172" width="120" height="9" rx="4.5" fill="#2D6BEF"/>
+    <g stroke="#9AA6BF" stroke-width="5" stroke-linecap="round">
+      <line x1="436" y1="206" x2="624" y2="206"/>
+      <line x1="436" y1="224" x2="612" y2="224"/>
+      <line x1="436" y1="242" x2="624" y2="242"/>
+      <line x1="436" y1="260" x2="560" y2="260"/>
+      <line x1="436" y1="290" x2="624" y2="290"/>
+      <line x1="436" y1="308" x2="600" y2="308"/>
+      <line x1="436" y1="326" x2="624" y2="326"/>
+    </g>
+    <g stroke="#DDE3EE" stroke-width="5" stroke-linecap="round">
+      <line x1="436" y1="356" x2="624" y2="356"/>
+      <line x1="436" y1="374" x2="580" y2="374"/>
+    </g>
+    <line x1="436" y1="470" x2="504" y2="470" stroke="#5B6785" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="532" y1="470" x2="628" y2="470" stroke="#5B6785" stroke-width="2.5" stroke-linecap="round"/>
+    <g fill="none" stroke="#5B6785" stroke-width="3" stroke-linecap="round" opacity="0.8">
+      <path d="M440 456 l8 -10 M452 456 l8 -10 M464 456 l8 -10"/>
+    </g>
+  </g>
+  <!-- signature squiggle -->
+  <path d="M540 466 C 544 440, 556 436, 554 452 C 552 468, 546 472, 552 462 C 558 450, 566 444, 568 456 C 570 466, 576 452, 580 448 C 586 444, 586 462, 592 458 C 596 455, 598 452, 600 460" fill="none" stroke="#1D4FC4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- hand with fountain pen (scaled from spot) -->
+  <g transform="translate(371 222) scale(1.1)" filter="url(#u3-opener-sh)">
+    <path d="M296 186 C 330 190, 370 210, 420 226 L 440 400 L 340 400 C 310 300, 284 256, 276 238 Z" fill="url(#u3-opener-sleeve)"/>
+    <path d="M286 190 C 300 192, 310 196, 318 200 C 312 222, 300 244, 290 256 C 282 248, 274 240, 268 232 Z" fill="#FFFFFF"/>
+    <path d="M216 196 C 214 188, 222 182, 234 176 L 262 164 C 270 162, 276 174, 268 180 L 240 196 C 232 200, 220 204, 216 196 Z" fill="#E9B993"/>
+    <g transform="translate(208 218) rotate(-42)">
+      <path d="M0 0 L22 -7 L22 7 Z" fill="url(#u3-opener-gold)"/>
+      <line x1="4" y1="0" x2="20" y2="0" stroke="#A0731A" stroke-width="1.2"/>
+      <rect x="22" y="-8" width="20" height="16" rx="3" fill="#151D33"/>
+      <rect x="40" y="-9.5" width="96" height="19" rx="5" fill="url(#u3-opener-barrel)"/>
+      <rect x="48" y="-6" width="80" height="3" rx="1.5" fill="#FFFFFF" opacity="0.35"/>
+      <rect x="132" y="-10" width="16" height="20" rx="7" fill="#23304D"/>
+      <rect x="70" y="-12" width="58" height="5" rx="2.5" fill="url(#u3-opener-gold)"/>
+      <rect x="66" y="-10" width="5" height="20" fill="url(#u3-opener-gold)"/>
+    </g>
+    <path d="M236 188 C 248 176, 270 170, 286 178 C 300 186, 306 200, 300 220 C 294 240, 280 250, 262 248 C 244 246, 232 236, 228 224 C 224 212, 228 198, 236 188 Z" fill="url(#u3-opener-skin)"/>
+    <path d="M226 212 C 220 214, 220 226, 228 228 C 236 230, 240 222, 236 214 Z" fill="#F2C9A6"/>
+    <path d="M232 226 C 226 230, 230 242, 238 242 C 248 242, 248 232, 242 228 Z" fill="#EDC19C"/>
+    <path d="M244 236 C 240 242, 246 252, 256 250 C 264 248, 262 238, 254 236 Z" fill="#E9B993"/>
+    <path d="M222 207 C 218 203, 220 197, 226 194 L 256 176 C 264 172, 274 180, 268 190 L 236 210 C 230 214, 225 211, 222 207 Z" fill="#F6D0B1"/>
+    <path d="M244 196 C 246 194, 249 194, 251 196" fill="none" stroke="#C98E66" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M262 180 C 272 176, 282 178, 290 186" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+  </g>
+  <!-- ink pad + rubber stamp lying on its side (bottom right) -->
+  <g transform="translate(176 76) rotate(12 750 472)" filter="url(#u3-opener-sh2)">
+    <rect x="700" y="440" width="100" height="64" rx="8" fill="#9AA6BF"/>
+    <rect x="708" y="448" width="84" height="48" rx="5" fill="#1D3A8A"/>
+    <rect x="712" y="452" width="40" height="6" rx="3" fill="#FFFFFF" opacity="0.18"/>
+  </g>
+
+  <g transform="translate(176 96) rotate(-30 730 390)" filter="url(#u3-opener-sh)">
+    <ellipse cx="690" cy="390" rx="26" ry="28" fill="url(#u3-opener-handle)"/>
+    <ellipse cx="682" cy="380" rx="9" ry="6" fill="#FFFFFF" opacity="0.35"/>
+    <path d="M714 380 C 730 382, 744 382, 760 376 L 760 404 C 744 398, 730 398, 714 400 Z" fill="url(#u3-opener-handle)"/>
+    <rect x="758" y="358" width="34" height="64" rx="6" fill="#2D6BEF"/>
+    <rect x="762" y="362" width="6" height="56" rx="3" fill="#FFFFFF" opacity="0.35"/>
+    <rect x="790" y="362" width="10" height="56" rx="2" fill="#1D3A8A"/>
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="egg-white" cx="0.34" cy="0.28" r="0.78">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.62" stop-color="#FFF5E4"/>
+      <stop offset="1" stop-color="#E7D1B5"/>
+    </radialGradient>
+    <radialGradient id="egg-brown" cx="0.34" cy="0.28" r="0.78">
+      <stop offset="0" stop-color="#FCE0BD"/>
+      <stop offset="0.58" stop-color="#E3AC76"/>
+      <stop offset="1" stop-color="#BD7E46"/>
+    </radialGradient>
+  </defs>
+  <!-- Deeper sky-periwinkle pastel backdrop for crisp print contrast behind white egg -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#CFE6FF"/>
+  <ellipse cx="204" cy="264" rx="126" ry="12" fill="#23304D" opacity="0.16"/>
+
+  <!-- Warm cream-white main egg (tall oval) -->
+  <g id="egg-main">
+    <path d="M168 42 C 206 42, 236 112, 236 176 C 236 232, 206 262, 168 262 C 130 262, 100 232, 100 176 C 100 112, 130 42, 168 42 Z" fill="url(#egg-white)"/>
+    <!-- Soft lower rim shading so egg never merges into backdrop -->
+    <path d="M104 186 C 110 236, 136 258, 168 258 C 200 258, 226 236, 232 186 C 216 226, 194 242, 168 242 C 142 242, 120 226, 104 186 Z" fill="#D4B896" opacity="0.45"/>
+    <!-- Glossy highlight -->
+    <path d="M132 104 C 138 78, 150 64, 162 60 C 150 74, 144 96, 142 124 C 138 134, 128 122, 132 104 Z" fill="#FFFFFF" opacity="0.9"/>
+    <ellipse cx="128" cy="148" rx="6" ry="11" fill="#FFFFFF" opacity="0.7"/>
+  </g>
+
+  <!-- Cozy speckled brown egg leaning slightly in front -->
+  <g id="egg-speckled" transform="translate(262 192) rotate(16)">
+    <path d="M0 -72 C 30 -72, 52 -18, 52 28 C 52 66, 28 84, 0 84 C -28 84, -52 66, -52 28 C -52 -18, -30 -72, 0 -72 Z" fill="url(#egg-brown)"/>
+    <path d="M-24 -24 C -20 -44, -10 -54, -2 -58 C -10 -46, -15 -30, -16 -10 C -19 -2, -26 -10, -24 -24 Z" fill="#FFFFFF" opacity="0.5"/>
+    <!-- Cute speckles -->
+    <circle cx="14" cy="-22" r="3.5" fill="#9E6230" opacity="0.55"/>
+    <circle cx="-12" cy="18" r="4" fill="#9E6230" opacity="0.5"/>
+    <circle cx="22" cy="12" r="3" fill="#9E6230" opacity="0.55"/>
+    <circle cx="4" cy="42" r="3.8" fill="#9E6230" opacity="0.45"/>
+    <circle cx="-22" cy="48" r="2.8" fill="#9E6230" opacity="0.5"/>
+    <circle cx="26" cy="40" r="2.6" fill="#9E6230" opacity="0.5"/>
+  </g>
+
+  <!-- Sparkles -->
+  <path d="M72 90 Q 72 97, 79 97 Q 72 97, 72 104 Q 72 97, 65 97 Q 72 97, 72 90 Z" fill="#FFC93C"/>
+  <path d="M330 82 Q 330 88, 336 88 Q 330 88, 330 94 Q 330 88, 324 88 Q 330 88, 330 82 Z" fill="#FF85B8"/>
+</svg>

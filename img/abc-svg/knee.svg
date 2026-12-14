@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><clipPath id="knee-clip"><path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z"/></clipPath><linearGradient id="knee-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE6D0"/><stop offset="1" stop-color="#F5C29B"/></linearGradient><linearGradient id="knee-s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B93FF"/><stop offset="1" stop-color="#1F52C9"/></linearGradient><linearGradient id="knee-r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7A62"/><stop offset="1" stop-color="#D93220"/></linearGradient><linearGradient id="knee-y" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset="1" stop-color="#F5AC1B"/></linearGradient><radialGradient id="knee-k"><stop offset="0" stop-color="#FF8FA8" stop-opacity=".75"/><stop offset="1" stop-color="#FF8FA8" stop-opacity="0"/></radialGradient></defs>
+  <path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#DDF5E4"/>
+  <ellipse cx="226" cy="270" rx="104" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- shin, thigh -->
+  <path d="M66 138 L 218 118 L 208 222" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D99A72" stroke-width="59"/><path d="M66 138 L 218 118 L 208 222" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#F9CDA8" stroke-width="56"/>
+  <path d="M224 160 L 219 206" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".4"/>
+  <!-- knee cap -->
+  <circle cx="220" cy="118" r="30" fill="url(#knee-k)"/><path d="M204 104 C 212 96, 226 96, 234 106 M206 134 C 214 141, 226 140, 233 132" fill="none" stroke="#D99A72" stroke-width="3.4" stroke-linecap="round"/>
+  <!-- shorts -->
+  <g clip-path="url(#knee-clip)"><path d="M0 96 L 144 84 C 152 110, 156 142, 154 170 L 0 196 Z" fill="url(#knee-s)" stroke="#173E9E" stroke-width="2.6" stroke-linejoin="round"/><path d="M130 87 C 138 112, 142 144, 140 171" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round" opacity=".8"/><path d="M40 116 C 66 112, 92 110, 112 112" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".35"/></g>
+  <!-- sock and shoe -->
+  <path d="M178 206 L 238 210 L 236 240 L 178 240 Z" fill="#fff" stroke="#B9C3D8" stroke-width="2.4" stroke-linejoin="round"/><path d="M179 217 L 237 220" stroke="#22B26A" stroke-width="6"/>
+  <path d="M176 232 C 196 240, 220 240, 238 232 C 254 244, 290 242, 298 262 H 176 Z" fill="url(#knee-r)" stroke="#A82414" stroke-width="2.4" stroke-linejoin="round"/><rect x="172" y="258" width="130" height="12" rx="6" fill="#fff" stroke="#B9C3D8" stroke-width="2.2"/><path d="M232 243 L 244 236 M244 247 L 255 240" stroke="#fff" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- pointing hand -->
+  <g transform="translate(-18 3)"><path d="M384 60 L 334 82" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D99A72" stroke-width="33"/><path d="M384 60 L 334 82" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#F9CDA8" stroke-width="30"/>
+  <path d="M352 48 C 372 38, 392 34, 404 36 C 412 50, 412 66, 406 80 C 394 84, 380 90, 368 98 C 358 84, 352 66, 352 48 Z" fill="url(#knee-y)" stroke="#B87A00" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M312 92 L 268 108" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#D99A72" stroke-width="16"/><path d="M312 92 L 268 108" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#F9CDA8" stroke-width="13"/>
+  <rect x="296" y="68" width="46" height="42" rx="17" fill="url(#knee-skin)" stroke="#D99A72" stroke-width="2" transform="rotate(-18 319 89)"/>
+  <path d="M305 99 L 318 94 M309 107 L 321 102" stroke="#D99A72" stroke-width="2.4" stroke-linecap="round"/><path d="M304 84 C 310 78, 320 76, 326 80" fill="none" stroke="#D99A72" stroke-width="2.4" stroke-linecap="round"/></g>
+  <g stroke="#EF4A36" stroke-width="5" stroke-linecap="round"><path d="M222 76 V 62 M190 80 L 184 67 M250 82 L 258 71"/></g>
+  <path d="M110 50 Q 110 58, 118 58 Q 110 58, 110 66 Q 110 58, 102 58 Q 110 58, 110 50 Z" fill="#FFC93C"/><path d="M102 225 Q 102 232, 109 232 Q 102 232, 102 239 Q 102 232, 95 232 Q 102 232, 102 225 Z" fill="#2D6BEF"/>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="mth-hdr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF6859"/>
+      <stop offset="1" stop-color="#D92E20"/>
+    </linearGradient>
+    <linearGradient id="mth-pg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F2F6FC"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft pastel coral-cream organic house-style blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF0EB"/>
+  <ellipse cx="200" cy="266" rx="126" ry="10" fill="#23304D" opacity="0.13"/>
+
+  <!-- Classic Single-MONTH Wall Calendar Sheet (30-day grid, clearly distinct from year.svg!) -->
+  <!-- Subtle paper stack shadow behind -->
+  <rect x="88" y="66" width="232" height="196" rx="16" fill="#DCE4F2"/>
+  <!-- Main crisp white monthly calendar board -->
+  <rect x="82" y="58" width="236" height="198" rx="16" fill="url(#mth-pg)" stroke="#B0BED6" stroke-width="3"/>
+  <!-- Bold red calendar header bar -->
+  <path d="M82 74 C 82 64, 90 58, 98 58 L 302 58 C 310 58, 318 64, 318 74 L 318 106 L 82 106 Z" fill="url(#mth-hdr)" stroke="#A61D12" stroke-width="2.6"/>
+
+  <!-- Metallic spiral binder rings along the top -->
+  <g>
+    <rect x="120" y="42" width="14" height="32" rx="7" fill="#E8EEF8" stroke="#4A5878" stroke-width="2.6"/>
+    <rect x="172" y="42" width="14" height="32" rx="7" fill="#E8EEF8" stroke="#4A5878" stroke-width="2.6"/>
+    <rect x="224" y="42" width="14" height="32" rx="7" fill="#E8EEF8" stroke="#4A5878" stroke-width="2.6"/>
+    <rect x="276" y="42" width="14" height="32" rx="7" fill="#E8EEF8" stroke="#4A5878" stroke-width="2.6"/>
+  </g>
+  <!-- Crisp "30" badge in header? No—clean "1–30" monthly grid speaks for itself! Let's show clean day numbers 1..30 in a 7-column monthly layout! -->
+  <g font-family="Fredoka, 'Nunito', sans-serif" font-weight="700" font-size="13" text-anchor="middle" fill="#2B3A5C">
+    <!-- Subtle weekday header dots (7 days of week) -->
+    <g fill="#B8C6DE">
+      <rect x="102" y="114" width="18" height="5" rx="2.5"/>
+      <rect x="131" y="114" width="18" height="5" rx="2.5"/>
+      <rect x="160" y="114" width="18" height="5" rx="2.5"/>
+      <rect x="189" y="114" width="18" height="5" rx="2.5"/>
+      <rect x="218" y="114" width="18" height="5" rx="2.5"/>
+      <rect x="247" y="114" width="18" height="5" rx="2.5" fill="#F28579"/>
+      <rect x="276" y="114" width="18" height="5" rx="2.5" fill="#F28579"/>
+    </g>
+
+    <!-- Row 1: 1..7 -->
+    <text x="111" y="142">1</text><text x="140" y="142">2</text><text x="169" y="142">3</text>
+    <text x="198" y="142">4</text><text x="227" y="142">5</text>
+    <text x="256" y="142" fill="#E04235">6</text><text x="285" y="142" fill="#E04235">7</text>
+
+    <!-- Row 2: 8..14 -->
+    <text x="111" y="168">8</text><text x="140" y="168">9</text><text x="169" y="168">10</text>
+    <text x="198" y="168">11</text><text x="227" y="168">12</text>
+    <text x="256" y="168" fill="#E04235">13</text><text x="285" y="168" fill="#E04235">14</text>
+
+    <!-- Row 3: 15..21 (with day 18 highlighted in a cheerful red circle!) -->
+    <circle cx="198" cy="189" r="12" fill="#FF5A4E"/>
+    <text x="111" y="194">15</text><text x="140" y="194">16</text><text x="169" y="194">17</text>
+    <text x="198" y="194" fill="#FFFFFF">18</text><text x="227" y="194">19</text>
+    <text x="256" y="194" fill="#E04235">20</text><text x="285" y="194" fill="#E04235">21</text>
+
+    <!-- Row 4: 22..28 -->
+    <text x="111" y="220">22</text><text x="140" y="220">23</text><text x="169" y="220">24</text>
+    <text x="198" y="220">25</text><text x="227" y="220">26</text>
+    <text x="256" y="220" fill="#E04235">27</text><text x="285" y="220" fill="#E04235">28</text>
+
+    <!-- Row 5: 29..30 -->
+    <text x="111" y="244">29</text><text x="140" y="244">30</text><text x="169" y="244">31</text>
+  </g>
+  <!-- Light calendar grid dividers -->
+  <g stroke="#E2E8F5" stroke-width="1.4">
+    <line x1="98" y1="150" x2="302" y2="150"/>
+    <line x1="98" y1="176" x2="302" y2="176"/>
+    <line x1="98" y1="202" x2="302" y2="202"/>
+    <line x1="98" y1="228" x2="302" y2="228"/>
+  </g>
+  <!-- Cute peeled bottom-right corner curl -->
+  <path d="M292 256 L 318 232 L 318 242 C 318 250, 310 256, 302 256 Z" fill="#DCE4F2" stroke="#B0BED6" stroke-width="2" stroke-linejoin="round"/>
+</svg>

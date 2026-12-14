@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="fox-fur" cx="0.38" cy="0.3" r="0.82">
+      <stop offset="0" stop-color="#FFAD5C"/>
+      <stop offset="0.55" stop-color="#EF6236"/>
+      <stop offset="1" stop-color="#D44322"/>
+    </radialGradient>
+    <linearGradient id="fox-cream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FCEAD8"/>
+    </linearGradient>
+  </defs>
+  <path d="M52 84 C 94 24, 272 14, 342 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 14 138, 52 84 Z" fill="#FFE1EE"/>
+  <ellipse cx="204" cy="272" rx="116" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- big fluffy tail -->
+  <path d="M222 252 C 282 268, 340 232, 342 174 C 344 148, 326 134, 304 144 C 284 154, 266 196, 224 218 Z" fill="url(#fox-fur)"/>
+  <path d="M306 144 C 326 134, 344 148, 342 174 C 340 190, 330 202, 316 206 C 314 190, 304 176, 294 170 C 296 158, 300 148, 306 144 Z" fill="url(#fox-cream)"/>
+  <!-- body -->
+  <path d="M134 260 C 122 214, 138 160, 178 144 L 214 144 C 254 160, 266 214, 252 260 C 224 270, 162 270, 134 260 Z" fill="url(#fox-fur)"/>
+  <path d="M196 152 C 218 156, 228 192, 222 238 C 214 256, 178 256, 170 238 C 164 192, 174 156, 196 152 Z" fill="url(#fox-cream)"/>
+  <!-- dark paws -->
+  <ellipse cx="166" cy="260" rx="20" ry="12" fill="#23304D"/>
+  <ellipse cx="226" cy="260" rx="20" ry="12" fill="#23304D"/>
+  <!-- big pointy ears -->
+  <path d="M126 94 L 116 24 C 116 18, 122 16, 128 20 L 178 60 Z" fill="url(#fox-fur)" stroke="#EF6236" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M266 94 L 276 24 C 276 18, 270 16, 264 20 L 214 60 Z" fill="url(#fox-fur)" stroke="#EF6236" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M134 78 L 128 40 L 160 64 Z" fill="#23304D"/>
+  <path d="M258 78 L 264 40 L 232 64 Z" fill="#23304D"/>
+  <!-- head -->
+  <path d="M114 114 C 118 64, 158 50, 196 50 C 234 50, 274 64, 278 114 C 280 144, 232 164, 196 164 C 160 164, 112 144, 114 114 Z" fill="url(#fox-fur)"/>
+  <!-- white fox cheeks -->
+  <path d="M116 118 C 138 112, 166 124, 196 142 C 226 124, 254 112, 276 118 C 272 146, 230 164, 196 164 C 162 164, 120 146, 116 118 Z" fill="url(#fox-cream)"/>
+  <!-- eyes -->
+  <ellipse cx="166" cy="108" rx="8.5" ry="10.5" fill="#23304D"/>
+  <ellipse cx="226" cy="108" rx="8.5" ry="10.5" fill="#23304D"/>
+  <circle cx="169" cy="104" r="3" fill="#FFFFFF"/>
+  <circle cx="229" cy="104" r="3" fill="#FFFFFF"/>
+  <!-- cheeks -->
+  <circle cx="144" cy="128" r="8" fill="#FF85B8" opacity="0.45"/>
+  <circle cx="248" cy="128" r="8" fill="#FF85B8" opacity="0.45"/>
+  <!-- nose & smile -->
+  <ellipse cx="196" cy="134" rx="10" ry="7.5" fill="#23304D"/>
+  <ellipse cx="193" cy="132" rx="3" ry="1.8" fill="#FFFFFF" opacity="0.5"/>
+  <path d="M196 141 L 196 146 M184 148 C 188 154, 194 152, 196 146 C 198 152, 204 154, 208 148" fill="none" stroke="#23304D" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M64 74 Q 64 82, 72 82 Q 64 82, 64 90 Q 64 82, 56 82 Q 64 82, 64 74 Z" fill="#FFC93C"/>
+</svg>

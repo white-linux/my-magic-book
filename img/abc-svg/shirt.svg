@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="sht-main" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6CE0A5"/>
+      <stop offset="0.55" stop-color="#2FC47A"/>
+      <stop offset="1" stop-color="#1E9E60"/>
+    </linearGradient>
+    <linearGradient id="sht-collar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9BF0C4"/>
+      <stop offset="1" stop-color="#4BD48F"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E3F8EC"/>
+  <ellipse cx="200" cy="268" rx="108" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- Inner collar back -->
+  <path d="M162 56 C 176 46, 224 46, 238 56 L 228 84 L 172 84 Z" fill="#177D4B"/>
+  <!-- Short sleeves -->
+  <path d="M128 74 L 68 118 L 96 158 L 136 132 Z" fill="url(#sht-main)"/>
+  <path d="M272 74 L 332 118 L 304 158 L 264 132 Z" fill="url(#sht-main)"/>
+  <!-- Sleeve cuff stitch lines -->
+  <path d="M74 123 L 98 153" stroke="#177D4B" stroke-width="2.5" stroke-dasharray="5 4" opacity="0.5"/>
+  <path d="M326 123 L 302 153" stroke="#177D4B" stroke-width="2.5" stroke-dasharray="5 4" opacity="0.5"/>
+  <!-- Shirt body -->
+  <path d="M126 72 L 166 56 L 200 76 L 234 56 L 274 72 L 270 246 C 270 253, 264 256, 256 256 L 144 256 C 136 256, 130 253, 130 246 Z" fill="url(#sht-main)"/>
+  <!-- Soft fabric highlight -->
+  <path d="M144 96 L 144 232" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.22"/>
+  <!-- Crisp button placket down the middle -->
+  <rect x="190" y="74" width="20" height="182" fill="#22A865" opacity="0.45"/>
+  <line x1="190" y1="74" x2="190" y2="256" stroke="#177D4B" stroke-width="1.8" opacity="0.4"/>
+  <line x1="210" y1="74" x2="210" y2="256" stroke="#177D4B" stroke-width="1.8" opacity="0.4"/>
+  <!-- Pointed shirt collar flaps -->
+  <path d="M164 54 L 198 76 L 176 100 L 146 76 Z" fill="url(#sht-collar)" stroke="#1E9E60" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <path d="M236 54 L 202 76 L 224 100 L 254 76 Z" fill="url(#sht-collar)" stroke="#1E9E60" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <!-- Neat white buttons -->
+  <g fill="#FFFFFF" stroke="#177D4B" stroke-width="1.8">
+    <circle cx="200" cy="96" r="5.2"/>
+    <circle cx="200" cy="130" r="5.2"/>
+    <circle cx="200" cy="164" r="5.2"/>
+    <circle cx="200" cy="198" r="5.2"/>
+    <circle cx="200" cy="232" r="5.2"/>
+  </g>
+  <!-- Cute chest pocket on right side -->
+  <path d="M222 114 L 256 114 L 256 144 L 239 154 L 222 144 Z" fill="#4BD48F" stroke="#177D4B" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <line x1="224" y1="120" x2="254" y2="120" stroke="#FFFFFF" stroke-width="2.2" opacity="0.65"/>
+  <!-- Bottom hem stitch -->
+  <line x1="136" y1="246" x2="264" y2="246" stroke="#177D4B" stroke-width="2" stroke-dasharray="5 4" opacity="0.45"/>
+  <!-- Sparkles -->
+  <path d="M90 198 Q 90 205, 97 205 Q 90 205, 90 212 Q 90 205, 83 205 Q 90 205, 90 198 Z" fill="#FFC93C"/>
+  <path d="M316 74 Q 316 80, 322 80 Q 316 80, 316 86 Q 316 80, 310 80 Q 316 80, 316 74 Z" fill="#22B26A"/>
+</svg>

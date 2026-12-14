@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="yak-fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A5A3C"/>
+      <stop offset="0.6" stop-color="#6B3E26"/>
+      <stop offset="1" stop-color="#4A2918"/>
+    </linearGradient>
+    <linearGradient id="yak-horn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF5E0"/>
+      <stop offset="1" stop-color="#DEC69B"/>
+    </linearGradient>
+  </defs>
+  <path d="M52 84 C 94 24, 272 14, 342 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 14 138, 52 84 Z" fill="#FFE1EE"/>
+  <ellipse cx="204" cy="272" rx="118" ry="11" fill="#23304D" opacity="0.13"/>
+  <!-- fluffy tail -->
+  <path d="M294 176 C 324 180, 334 210, 322 232 C 310 226, 304 206, 290 198 Z" fill="#4A2918"/>
+  <!-- short sturdy legs -->
+  <rect x="136" y="216" width="24" height="48" rx="9" fill="#4A2918"/>
+  <rect x="168" y="220" width="24" height="46" rx="9" fill="#6B3E26"/>
+  <rect x="234" y="216" width="24" height="48" rx="9" fill="#4A2918"/>
+  <rect x="262" y="220" width="24" height="46" rx="9" fill="#6B3E26"/>
+  <rect x="135" y="254" width="26" height="14" rx="5" fill="#23304D"/>
+  <rect x="167" y="256" width="26" height="14" rx="5" fill="#23304D"/>
+  <rect x="233" y="254" width="26" height="14" rx="5" fill="#23304D"/>
+  <rect x="261" y="256" width="26" height="14" rx="5" fill="#23304D"/>
+  <!-- shaggy fluffy yak body -->
+  <path d="M120 138 C 144 102, 236 104, 286 138 C 312 156, 314 206, 294 226 C 280 236, 266 226, 254 234 C 240 242, 224 230, 210 236 C 194 242, 178 230, 162 234 C 146 238, 128 232, 118 220 C 102 200, 102 162, 120 138 Z" fill="url(#yak-fur)"/>
+  <!-- curved horns -->
+  <path d="M114 96 C 80 86, 68 56, 86 38 C 90 54, 100 68, 122 78 Z" fill="url(#yak-horn)"/>
+  <path d="M188 96 C 222 86, 234 56, 216 38 C 212 54, 202 68, 180 78 Z" fill="url(#yak-horn)"/>
+  <!-- ears -->
+  <ellipse cx="98" cy="116" rx="18" ry="10" transform="rotate(-18 98 116)" fill="#6B3E26"/>
+  <ellipse cx="204" cy="116" rx="18" ry="10" transform="rotate(18 204 116)" fill="#6B3E26"/>
+  <!-- big cute head -->
+  <ellipse cx="151" cy="134" rx="56" ry="52" fill="url(#yak-fur)"/>
+  <!-- shaggy bangs tuft -->
+  <path d="M106 106 C 118 76, 184 76, 196 106 C 184 118, 170 108, 160 118 C 150 108, 140 120, 128 112 C 118 120, 110 114, 106 106 Z" fill="#8A5A3C"/>
+  <!-- warm tan muzzle -->
+  <ellipse cx="151" cy="160" rx="34" ry="22" fill="#E6B89C"/>
+  <!-- eyes -->
+  <circle cx="128" cy="134" r="7" fill="#23304D"/>
+  <circle cx="130" cy="131.5" r="2.5" fill="#FFFFFF"/>
+  <circle cx="174" cy="134" r="7" fill="#23304D"/>
+  <circle cx="176" cy="131.5" r="2.5" fill="#FFFFFF"/>
+  <!-- pink cheeks -->
+  <circle cx="110" cy="150" r="7.5" fill="#FF85B8" opacity="0.45"/>
+  <circle cx="192" cy="150" r="7.5" fill="#FF85B8" opacity="0.45"/>
+  <!-- nostrils & smile -->
+  <ellipse cx="138" cy="154" rx="4.5" ry="3" fill="#4A2918"/>
+  <ellipse cx="164" cy="154" rx="4.5" ry="3" fill="#4A2918"/>
+  <path d="M140 168 C 146 175, 156 175, 162 168" fill="none" stroke="#4A2918" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M332 82 Q 332 90, 340 90 Q 332 90, 332 98 Q 332 90, 324 90 Q 332 90, 332 82 Z" fill="#FFC93C"/>
+</svg>

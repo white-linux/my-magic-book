@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="yrd-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9CD8FF"/>
+      <stop offset="1" stop-color="#EBF8FF"/>
+    </linearGradient>
+    <linearGradient id="yrd-grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7EE088"/>
+      <stop offset="1" stop-color="#48B85B"/>
+    </linearGradient>
+    <clipPath id="yrd-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Sunny backyard scene clipped cleanly inside the organic house-style blob -->
+  <g clip-path="url(#yrd-clip)">
+    <rect width="400" height="300" fill="url(#yrd-sky)"/>
+    <!-- Cheerful sun & cloud -->
+    <circle cx="326" cy="78" r="22" fill="#FFD43B"/>
+    <g fill="#FFFFFF" opacity="0.9">
+      <circle cx="104" cy="72" r="14"/><circle cx="122" cy="66" r="18"/><circle cx="140" cy="74" r="13"/>
+      <rect x="100" y="72" width="42" height="12" rx="6"/>
+    </g>
+
+    <!-- Rolling bright green backyard lawn -->
+    <path d="M0 182 Q 200 166, 400 182 L 400 300 L 0 300 Z" fill="url(#yrd-grass)"/>
+    <!-- Winding garden stepping-stone walkway leading into the yard -->
+    <ellipse cx="200" cy="212" rx="18" ry="6" fill="#E8E1D1" stroke="#C4BAA4" stroke-width="1.6"/>
+    <ellipse cx="192" cy="232" rx="22" ry="7" fill="#E8E1D1" stroke="#C4BAA4" stroke-width="1.6"/>
+    <ellipse cx="204" cy="254" rx="26" ry="8" fill="#E8E1D1" stroke="#C4BAA4" stroke-width="1.6"/>
+
+    <!-- Cozy little house sitting back in the yard (left-center) -->
+    <g transform="translate(152 132)">
+      <rect x="-40" y="0" width="80" height="58" rx="2" fill="#FFF3D6" stroke="#C9985B" stroke-width="2.4"/>
+      <path d="M-48 4 L 0 -34 L 48 4 Z" fill="#EB5744" stroke="#9C2214" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+      <rect x="-12" y="24" width="24" height="34" rx="2" fill="#A65E2E" stroke="#6B370E" stroke-width="1.2" stroke-opacity="0.22"/>
+      <rect x="-32" y="14" width="14" height="14" rx="2" fill="#8CD4FF" stroke="#FFFFFF" stroke-width="1.8"/>
+      <rect x="18" y="14" width="14" height="14" rx="2" fill="#8CD4FF" stroke="#FFFFFF" stroke-width="1.8"/>
+    </g>
+
+    <!-- Big leafy backyard tree with a wooden rope SWING on the right! -->
+    <g>
+      <rect x="278" y="130" width="16" height="66" rx="4" fill="#8C5228" stroke="#5E3314" stroke-width="1.2" stroke-opacity="0.22"/>
+      <!-- Strong horizontal branch holding the yard swing -->
+      <path d="M286 148 L 234 148" stroke="#8C5228" stroke-width="8" stroke-linecap="round"/>
+      <!-- Swing ropes & wooden seat -->
+      <line x1="244" y1="150" x2="244" y2="184" stroke="#D9A86C" stroke-width="2.4"/>
+      <line x1="264" y1="150" x2="264" y2="184" stroke="#D9A86C" stroke-width="2.4"/>
+      <rect x="238" y="182" width="32" height="6" rx="2.5" fill="#B86B2B" stroke="#6B370E" stroke-width="1.2" stroke-opacity="0.22"/>
+      <!-- Lush tree foliage -->
+      <circle cx="286" cy="112" r="34" fill="#32B854" stroke="#1B7D34" stroke-width="1.2" stroke-opacity="0.22"/>
+      <circle cx="258" cy="126" r="24" fill="#29A348" stroke="#1B7D34" stroke-width="1.2" stroke-opacity="0.22"/>
+      <circle cx="314" cy="126" r="24" fill="#46CC66" stroke="#1B7D34" stroke-width="1.2" stroke-opacity="0.22"/>
+    </g>
+
+    <!-- Iconic crisp WHITE PICKET FENCE framing the sunny green YARD! -->
+    <g fill="#FFFFFF" stroke="#B8C4D9" stroke-width="2">
+      <!-- Horizontal fence rails (left & right of open walkway) -->
+      <rect x="14" y="206" width="154" height="9" rx="2"/>
+      <rect x="14" y="232" width="154" height="9" rx="2"/>
+      <rect x="232" y="206" width="154" height="9" rx="2"/>
+      <rect x="232" y="232" width="154" height="9" rx="2"/>
+      <!-- Pointed white fence pickets (left side) -->
+      <path d="M36 254 L 36 196 L 44 186 L 52 196 L 52 254 Z"/>
+      <path d="M62 254 L 62 196 L 70 186 L 78 196 L 78 254 Z"/>
+      <path d="M88 254 L 88 196 L 96 186 L 104 196 L 104 254 Z"/>
+      <path d="M114 254 L 114 196 L 122 186 L 130 196 L 130 254 Z"/>
+      <path d="M140 254 L 140 196 L 148 186 L 156 196 L 156 254 Z"/>
+      <!-- Pointed white fence pickets (right side) -->
+      <path d="M244 254 L 244 196 L 252 186 L 260 196 L 260 254 Z"/>
+      <path d="M270 254 L 270 196 L 278 186 L 286 196 L 286 254 Z"/>
+      <path d="M296 254 L 296 196 L 304 186 L 312 196 L 312 254 Z"/>
+      <path d="M322 254 L 322 196 L 330 186 L 338 196 L 338 254 Z"/>
+      <path d="M348 254 L 348 196 L 356 186 L 364 196 L 364 254 Z"/>
+    </g>
+
+    <!-- Cheerful colorful yard flower bushes along the picket fence -->
+    <g>
+      <circle cx="88" cy="252" r="14" fill="#2BA84C"/>
+      <circle cx="110" cy="254" r="13" fill="#3CC45E"/>
+      <circle cx="84" cy="248" r="4.5" fill="#FF6B9E"/>
+      <circle cx="102" cy="248" r="4.5" fill="#FFD43B"/>
+      <circle cx="116" cy="252" r="4.5" fill="#FF6B9E"/>
+
+      <circle cx="290" cy="254" r="13" fill="#3CC45E"/>
+      <circle cx="312" cy="252" r="14" fill="#2BA84C"/>
+      <circle cx="292" cy="250" r="4.5" fill="#FFD43B"/>
+      <circle cx="308" cy="248" r="4.5" fill="#FF5A4E"/>
+      <circle cx="320" cy="252" r="4.5" fill="#FFD43B"/>
+    </g>
+  </g>
+</svg>

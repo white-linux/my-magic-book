@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="house-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9A8"/><stop offset="1" stop-color="#FFC93C"/></linearGradient>
+    <linearGradient id="house-roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8A73"/><stop offset="1" stop-color="#EF4A36"/></linearGradient>
+    <linearGradient id="house-door" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FA0FF"/><stop offset="1" stop-color="#2D6BEF"/></linearGradient>
+    <linearGradient id="house-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E0F1FF"/><stop offset="1" stop-color="#8CC8FF"/></linearGradient>
+    <linearGradient id="house-chim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C2321F"/><stop offset="1" stop-color="#A9281A"/></linearGradient>
+  </defs>
+  <path d="M52 92 C 92 30, 250 14, 330 44 C 396 70, 402 196, 356 250 C 310 298, 120 300, 62 262 C 12 228, 14 146, 52 92 Z" fill="#E0EAFF"/>
+  <ellipse cx="200" cy="268" rx="128" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- smoke -->
+  <circle cx="262" cy="46" r="8" fill="#C9D2E3"/>
+  <circle cx="275" cy="33" r="10" fill="#C9D2E3"/>
+  <circle cx="292" cy="24" r="7" fill="#C9D2E3"/>
+  <!-- chimney -->
+  <rect x="244" y="66" width="30" height="64" rx="3" fill="url(#house-chim)"/>
+  <rect x="239" y="58" width="40" height="14" rx="4" fill="#C2321F"/>
+  <rect x="239" y="58" width="40" height="5" rx="2.5" fill="#E05A44"/>
+  <!-- walls -->
+  <rect x="112" y="128" width="176" height="136" rx="6" fill="url(#house-wall)"/>
+  <rect x="112" y="128" width="176" height="18" fill="#E8A92A" opacity="0.35"/>
+  <!-- roof -->
+  <path d="M200 46 C 206 46, 210 49, 214 53 L 316 132 C 324 138, 320 150, 310 150 L 90 150 C 80 150, 76 138, 84 132 L 186 53 C 190 49, 194 46, 200 46 Z" fill="url(#house-roof)"/>
+  <path d="M96 140 L 304 140" stroke="#C2321F" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+  <path d="M116 124 L 284 124 M 138 107 L 262 107 M 160 90 L 240 90 M 182 73 L 218 73" stroke="#C2321F" stroke-width="2.5" stroke-linecap="round" opacity="0.25"/>
+  <path d="M190 60 L 108 124" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+  <!-- round attic window -->
+  <circle cx="200" cy="104" r="15" fill="#FFFFFF"/>
+  <circle cx="200" cy="104" r="11" fill="url(#house-glass)"/>
+  <path d="M200 93 L 200 115 M 189 104 L 211 104" stroke="#FFFFFF" stroke-width="2.5"/>
+  <!-- windows -->
+  <g>
+    <rect x="128" y="166" width="46" height="44" rx="5" fill="#FFFFFF"/>
+    <rect x="133" y="171" width="36" height="34" rx="3" fill="url(#house-glass)"/>
+    <path d="M151 171 L 151 205 M 133 188 L 169 188" stroke="#FFFFFF" stroke-width="3"/>
+    <path d="M138 196 L 146 176" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+    <rect x="124" y="208" width="54" height="8" rx="4" fill="#FFFFFF"/>
+    <path d="M128 214 Q 136 220, 151 216 Q 166 220, 174 214" fill="#22B26A"/>
+    <circle cx="137" cy="216" r="3" fill="#E2408A"/><circle cx="151" cy="218" r="3" fill="#FF9F43"/><circle cx="165" cy="216" r="3" fill="#E2408A"/>
+  </g>
+  <g>
+    <rect x="226" y="166" width="46" height="44" rx="5" fill="#FFFFFF"/>
+    <rect x="231" y="171" width="36" height="34" rx="3" fill="url(#house-glass)"/>
+    <path d="M249 171 L 249 205 M 231 188 L 267 188" stroke="#FFFFFF" stroke-width="3"/>
+    <path d="M236 196 L 244 176" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+    <rect x="222" y="208" width="54" height="8" rx="4" fill="#FFFFFF"/>
+    <path d="M226 214 Q 234 220, 249 216 Q 264 220, 272 214" fill="#22B26A"/>
+    <circle cx="235" cy="216" r="3" fill="#E2408A"/><circle cx="249" cy="218" r="3" fill="#FF9F43"/><circle cx="263" cy="216" r="3" fill="#E2408A"/>
+  </g>
+  <!-- door -->
+  <path d="M180 264 L 180 194 C 180 180, 189 172, 200 172 C 211 172, 220 180, 220 194 L 220 264 Z" fill="#FFFFFF"/>
+  <path d="M185 264 L 185 195 C 185 184, 192 177, 200 177 C 208 177, 215 184, 215 195 L 215 264 Z" fill="url(#house-door)"/>
+  <path d="M191 200 C 191 190, 209 190, 209 200 L 209 214 L 191 214 Z" fill="#BFE3FF" opacity="0.8"/>
+  <circle cx="209" cy="234" r="3" fill="#FFC93C"/>
+  <!-- step -->
+  <rect x="170" y="260" width="60" height="8" rx="4" fill="#9AA6BF"/>
+</svg>

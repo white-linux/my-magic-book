@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="tiger-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB867"/><stop offset="1" stop-color="#F58A2A"/></linearGradient>
+    <radialGradient id="tiger-head" cx="0.45" cy="0.35" r="0.75"><stop offset="0" stop-color="#FFBE70"/><stop offset="1" stop-color="#F7922F"/></radialGradient>
+    <linearGradient id="tiger-far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F08A2A"/><stop offset="1" stop-color="#DD7418"/></linearGradient>
+  </defs>
+  <path d="M40 92 C 78 30, 250 14, 334 46 C 398 72, 400 200, 356 250 C 306 296, 118 298, 62 262 C 12 228, 10 140, 40 92 Z" fill="#DDF6E6"/>
+  <ellipse cx="222" cy="270" rx="140" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- tail -->
+  <path d="M318 176 C 352 176, 366 140, 352 104" fill="none" stroke="url(#tiger-body)" stroke-width="17" stroke-linecap="round"/>
+  <path d="M341.6 160.2 L 350.4 168.4 M350.8 139.4 L 362.8 141.2 M350.5 121 L 362.5 119.1" stroke="#23304D" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="352" cy="104" r="8.5" fill="#23304D"/>
+  <!-- far legs -->
+  <rect x="198" y="196" width="28" height="66" rx="14" fill="url(#tiger-far)"/>
+  <rect x="300" y="196" width="28" height="66" rx="14" fill="url(#tiger-far)"/>
+  <ellipse cx="212" cy="258" rx="15" ry="7" fill="#FFE9D2"/>
+  <ellipse cx="314" cy="258" rx="15" ry="7" fill="#FFE9D2"/>
+  <!-- body -->
+  <path d="M160 150 C 190 128, 290 128, 320 148 C 344 164, 342 214, 314 226 C 272 242, 200 242, 168 226 C 146 212, 142 168, 160 150 Z" fill="url(#tiger-body)"/>
+  <path d="M180 224 C 214 236, 268 238, 308 226 C 296 218, 252 214, 224 215 C 204 216, 190 219, 180 224 Z" fill="#FFE9D2"/>
+  <!-- body stripes -->
+  <path d="M226 133 C 232 150, 230 168, 220 186 C 226 168, 224 150, 216 135 Z" fill="#23304D"/>
+  <path d="M256 131 C 263 152, 262 172, 252 192 C 256 172, 254 152, 246 132 Z" fill="#23304D"/>
+  <path d="M286 133 C 293 152, 292 170, 284 188 C 287 170, 285 152, 276 134 Z" fill="#23304D"/>
+  <path d="M313 146 C 318 160, 318 176, 312 190 C 313 176, 311 162, 304 148 Z" fill="#23304D"/>
+  <path d="M338 182 C 326 186, 318 194, 316 204 C 322 196, 330 192, 340 192 Z" fill="#23304D"/>
+  <!-- near legs -->
+  <rect x="166" y="198" width="30" height="66" rx="15" fill="url(#tiger-body)"/>
+  <rect x="268" y="198" width="30" height="66" rx="15" fill="url(#tiger-body)"/>
+  <path d="M166 222 l 13 3 M166 236 l 11 2" stroke="#23304D" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M298 222 l -13 3 M298 236 l -11 2" stroke="#23304D" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="181" cy="260" rx="16" ry="7.5" fill="#FFF3E4"/>
+  <ellipse cx="283" cy="260" rx="16" ry="7.5" fill="#FFF3E4"/>
+  <path d="M176 257 v5 M186 257 v5 M278 257 v5 M288 257 v5" stroke="#E2B48A" stroke-width="2" stroke-linecap="round"/>
+  <!-- ears -->
+  <circle cx="92" cy="86" r="22" fill="#F7922F"/>
+  <circle cx="184" cy="86" r="22" fill="#F7922F"/>
+  <circle cx="94" cy="89" r="12" fill="#FFE3DE"/>
+  <circle cx="182" cy="89" r="12" fill="#FFE3DE"/>
+  <!-- head -->
+  <path d="M72 140 C 68 100, 100 74, 138 74 C 176 74, 208 100, 204 140 C 210 150, 202 162, 194 166 C 182 186, 162 194, 138 194 C 114 194, 94 186, 82 166 C 74 162, 66 150, 72 140 Z" fill="url(#tiger-head)"/>
+  <ellipse cx="110" cy="118" rx="17" ry="12" fill="#FFF3E4"/>
+  <ellipse cx="166" cy="118" rx="17" ry="12" fill="#FFF3E4"/>
+  <path d="M84 162 C 92 182, 116 194, 138 194 C 160 194, 184 182, 192 162 C 180 150, 160 146, 138 156 C 116 146, 96 150, 84 162 Z" fill="#FFF3E4"/>
+  <!-- head stripes -->
+  <path d="M132 76 C 134 88, 136 96, 138 102 C 140 96, 142 88, 144 76 Z" fill="#23304D"/>
+  <path d="M112 80 C 116 88, 120 94, 124 98 C 124 92, 122 84, 120 78 Z" fill="#23304D"/>
+  <path d="M164 80 C 160 88, 156 94, 152 98 C 152 92, 154 84, 156 78 Z" fill="#23304D"/>
+  <path d="M71 128 C 80 128, 90 131, 98 136 C 90 137, 80 137, 72 136 Z" fill="#23304D"/>
+  <path d="M72 148 C 80 146, 88 147, 95 150 C 88 153, 80 154, 74 155 Z" fill="#23304D"/>
+  <path d="M205 128 C 196 128, 186 131, 178 136 C 186 137, 196 137, 204 136 Z" fill="#23304D"/>
+  <path d="M204 148 C 196 146, 188 147, 181 150 C 188 153, 196 154, 202 155 Z" fill="#23304D"/>
+  <!-- face -->
+  <circle cx="114" cy="124" r="8.5" fill="#23304D"/>
+  <circle cx="162" cy="124" r="8.5" fill="#23304D"/>
+  <circle cx="117" cy="121" r="3" fill="#FFFFFF"/>
+  <circle cx="165" cy="121" r="3" fill="#FFFFFF"/>
+  <circle cx="98" cy="160" r="8" fill="#FF85B8" opacity="0.5"/>
+  <circle cx="178" cy="160" r="8" fill="#FF85B8" opacity="0.5"/>
+  <path d="M127 146 Q 138 141 149 146 Q 147 155 138 159 Q 129 155 127 146 Z" fill="#E2408A"/>
+  <path d="M138 159 v6 M126 166 Q 132 172 138 165 Q 144 172 150 166" fill="none" stroke="#23304D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="120" cy="166" r="1.6" fill="#C9A27F"/><circle cx="114" cy="160" r="1.6" fill="#C9A27F"/>
+  <circle cx="156" cy="166" r="1.6" fill="#C9A27F"/><circle cx="162" cy="160" r="1.6" fill="#C9A27F"/>
+  <ellipse cx="118" cy="92" rx="14" ry="6" fill="#FFFFFF" opacity="0.25" transform="rotate(-20 118 92)"/>
+</svg>

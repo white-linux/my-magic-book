@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="d-law-col" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.55" stop-color="#E8EDF7"/>
+      <stop offset="1" stop-color="#B9C3D8"/>
+    </linearGradient>
+    <linearGradient id="d-law-roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6FA0FF"/>
+      <stop offset="1" stop-color="#2D6BEF"/>
+    </linearGradient>
+    <linearGradient id="d-law-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9D8F7"/>
+      <stop offset="1" stop-color="#9FB6E8"/>
+    </linearGradient>
+    <linearGradient id="d-law-book" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1D4FC4"/>
+      <stop offset="1" stop-color="#23304D"/>
+    </linearGradient>
+    <linearGradient id="d-law-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#E0A42A"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 90 C 80 24, 262 8, 336 48 C 398 84, 398 208, 350 252 C 298 296, 112 296, 58 258 C 8 224, 6 144, 40 90 Z" fill="#E0EAFF"/>
+  <ellipse cx="200" cy="276" rx="170" ry="10" fill="#23304D" opacity="0.12"/>
+
+  <!-- back wall -->
+  <rect x="70" y="112" width="260" height="120" fill="url(#d-law-wall)"/>
+  <path d="M180 232 V 176 a20 20 0 0 1 40 0 V 232 Z" fill="#1D4FC4"/>
+  <path d="M184 232 V 178 a16 16 0 0 1 32 0 V 232 Z" fill="#23304D" opacity="0.5"/>
+
+  <!-- pediment -->
+  <path d="M52 92 L 200 28 L 348 92 Z" fill="url(#d-law-roof)"/>
+  <path d="M74 86 L 200 38 L 326 86 Z" fill="#E0EAFF"/>
+  <!-- scales emblem in pediment -->
+  <g stroke="#2D6BEF" stroke-width="3" stroke-linecap="round" fill="none">
+    <line x1="200" y1="50" x2="200" y2="80"/>
+    <line x1="180" y1="58" x2="220" y2="58"/>
+    <line x1="192" y1="80" x2="208" y2="80"/>
+    <path d="M180 58 L 172 72 M180 58 L 188 72 M220 58 L 212 72 M220 58 L 228 72"/>
+  </g>
+  <path d="M170 72 a10 6 0 0 0 20 0 Z" fill="#2D6BEF"/>
+  <path d="M210 72 a10 6 0 0 0 20 0 Z" fill="#2D6BEF"/>
+  <circle cx="200" cy="50" r="3.5" fill="#2D6BEF"/>
+  <!-- entablature -->
+  <rect x="48" y="92" width="304" height="12" rx="2" fill="#F4F6FB"/>
+  <rect x="58" y="104" width="284" height="12" fill="#DDE3EE"/>
+  <g fill="#B9C3D8">
+    <rect x="72" y="107" width="8" height="6"/><rect x="104" y="107" width="8" height="6"/>
+    <rect x="136" y="107" width="8" height="6"/><rect x="168" y="107" width="8" height="6"/>
+    <rect x="224" y="107" width="8" height="6"/><rect x="256" y="107" width="8" height="6"/>
+    <rect x="288" y="107" width="8" height="6"/><rect x="320" y="107" width="8" height="6"/>
+  </g>
+
+  <!-- columns -->
+  <g id="d-law-c">
+    <rect x="76" y="116" width="34" height="8" rx="2" fill="#F4F6FB"/>
+    <rect x="80" y="124" width="26" height="100" fill="url(#d-law-col)"/>
+    <g stroke="#C4CCDC" stroke-width="1.5">
+      <line x1="87" y1="128" x2="87" y2="220"/><line x1="93" y1="128" x2="93" y2="220"/><line x1="99" y1="128" x2="99" y2="220"/>
+    </g>
+    <rect x="76" y="222" width="34" height="8" rx="2" fill="#F4F6FB"/>
+  </g>
+  <use href="#d-law-c" x="56"/>
+  <use href="#d-law-c" x="158"/>
+  <use href="#d-law-c" x="214"/>
+  <!-- steps -->
+  <rect x="58" y="230" width="284" height="10" fill="#F4F6FB"/>
+  <rect x="48" y="240" width="304" height="10" fill="#DDE3EE"/>
+  <rect x="38" y="250" width="324" height="14" rx="2" fill="#C4CCDC"/>
+
+  <!-- law book (lying, spine to viewer) -->
+  <g transform="translate(206 206)">
+    <ellipse cx="78" cy="62" rx="90" ry="8" fill="#23304D" opacity="0.2"/>
+    <!-- top cover -->
+    <path d="M14 8 L 150 8 L 160 24 L 4 24 Z" fill="#2D6BEF"/>
+    <path d="M20 12 L 146 12 L 150 18 L 16 18 Z" fill="#6FA0FF" opacity="0.5"/>
+    <!-- page block at right end -->
+    <path d="M150 24 L 160 24 L 166 54 L 156 58 Z" fill="#F4F6FB"/>
+    <g stroke="#DDE3EE" stroke-width="1.2"><line x1="152" y1="32" x2="162" y2="31"/><line x1="153" y1="40" x2="163" y2="39"/><line x1="154" y1="48" x2="165" y2="47"/></g>
+    <!-- spine -->
+    <rect x="0" y="22" width="158" height="38" rx="9" fill="url(#d-law-book)"/>
+    <rect x="6" y="26" width="146" height="5" rx="2.5" fill="#FFFFFF" opacity="0.2"/>
+    <rect x="20" y="22" width="7" height="38" fill="url(#d-law-gold)"/>
+    <rect x="32" y="22" width="3" height="38" fill="url(#d-law-gold)"/>
+    <rect x="123" y="22" width="3" height="38" fill="url(#d-law-gold)"/>
+    <rect x="131" y="22" width="7" height="38" fill="url(#d-law-gold)"/>
+    <rect x="56" y="30" width="46" height="22" rx="3" fill="#EF4A36"/>
+    <rect x="59" y="33" width="40" height="16" rx="2" fill="none" stroke="url(#d-law-gold)" stroke-width="1.5"/>
+    <circle cx="79" cy="41" r="4" fill="url(#d-law-gold)"/>
+    <!-- ribbon -->
+    <path d="M148 56 L 150 74 L 155 69 L 160 74 L 158 54 Z" fill="#EF4A36"/>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><linearGradient id="pupil-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDE1C8"/><stop offset="1" stop-color="#F3C39E"/></linearGradient><linearGradient id="pupil-bag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8A73"/><stop offset="1" stop-color="#C2321F"/></linearGradient><linearGradient id="pupil-jk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B7BE0"/><stop offset="1" stop-color="#2D4FB8"/></linearGradient><linearGradient id="pupil-bk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7EDB8F"/><stop offset="1" stop-color="#168A50"/></linearGradient></defs>
+  <path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#FFF0E0"/>
+  <ellipse cx="200" cy="272" rx="112" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- backpack behind shoulders -->
+  <rect x="110" y="150" width="180" height="112" rx="30" fill="url(#pupil-bag)" stroke="#A8281A" stroke-width="2.5"/>
+  <rect x="122" y="170" width="20" height="60" rx="8" fill="#FF8A73" opacity=".6"/>
+  <!-- blazer -->
+  <path d="M138 164 C 138 150, 262 150, 262 164 L 270 266 L 130 266 Z" fill="url(#pupil-jk)" stroke="#23408F" stroke-width="2.5"/>
+  <path d="M180 154 L 220 154 L 210 230 L 190 230 Z" fill="#FFFFFF"/>
+  <path d="M180 154 L 200 172 L 186 180 Z M220 154 L 200 172 L 214 180 Z" fill="#F4F6FB" stroke="#CBD6EB" stroke-width="1.5"/>
+  <path d="M196 172 L 204 172 L 207 210 L 200 218 L 193 210 Z" fill="#EF4A36"/>
+  <!-- backpack straps -->
+  <path d="M156 156 L 166 266" stroke="#C2321F" stroke-width="12" stroke-linecap="round"/>
+  <path d="M244 156 L 234 266" stroke="#C2321F" stroke-width="12" stroke-linecap="round"/>
+  <!-- books held in front -->
+  <g transform="rotate(-8 200 232)">
+    <rect x="150" y="206" width="104" height="22" rx="5" fill="#FFC93C" stroke="#D69A00" stroke-width="2.4"/>
+    <rect x="146" y="226" width="110" height="26" rx="5" fill="url(#pupil-bk)" stroke="#147A45" stroke-width="2.4"/>
+    <rect x="252" y="228" width="6" height="22" fill="#F4F6FB"/>
+    <rect x="158" y="234" width="38" height="8" rx="3" fill="#FFFFFF" opacity=".7"/>
+  </g>
+  <ellipse cx="152" cy="236" rx="13" ry="11" fill="url(#pupil-skin)"/>
+  <ellipse cx="250" cy="226" rx="13" ry="11" fill="url(#pupil-skin)"/>
+  <!-- neck, head -->
+  <rect x="190" y="132" width="20" height="24" rx="8" fill="url(#pupil-skin)"/>
+  <!-- pigtails -->
+  <circle cx="142" cy="112" r="20" fill="#6B3E26"/><circle cx="258" cy="112" r="20" fill="#6B3E26"/>
+  <circle cx="152" cy="98" r="6" fill="#FF85B8"/><circle cx="248" cy="98" r="6" fill="#FF85B8"/>
+  <ellipse cx="156" cy="100" rx="9" ry="11" fill="url(#pupil-skin)"/><ellipse cx="244" cy="100" rx="9" ry="11" fill="url(#pupil-skin)"/><circle cx="200" cy="100" r="46" fill="url(#pupil-skin)"/>
+  <path d="M154 100 C 150 58, 178 44, 202 46 C 230 48, 252 62, 246 100 C 240 82, 226 70, 210 68 C 204 80, 186 84, 168 82 C 162 88, 158 94, 154 100 Z" fill="#6B3E26"/>
+  <circle cx="182" cy="104" r="6" fill="#23304D"/><circle cx="184" cy="101.5" r="2.2" fill="#fff"/><circle cx="218" cy="104" r="6" fill="#23304D"/><circle cx="220" cy="101.5" r="2.2" fill="#fff"/><circle cx="168" cy="116" r="7.5" fill="#FF85B8" opacity="0.45"/><circle cx="232" cy="116" r="7.5" fill="#FF85B8" opacity="0.45"/><path d="M188 120 C 194 130, 206 130, 212 120" fill="none" stroke="#23304D" stroke-width="3" stroke-linecap="round"/>
+  <path d="M330 76 Q 330 84, 338 84 Q 330 84, 330 92 Q 330 84, 322 84 Q 330 84, 330 76 Z" fill="#FFC93C"/>
+  <path d="M72 105 Q 72 112, 79 112 Q 72 112, 72 119 Q 72 112, 65 112 Q 72 112, 72 105 Z" fill="#2D6BEF"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="n1-num" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF7866"/>
+      <stop offset="0.55" stop-color="#EF4A36"/>
+      <stop offset="1" stop-color="#B82112"/>
+    </linearGradient>
+    <linearGradient id="n1-st" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF07A"/>
+      <stop offset="1" stop-color="#FFB414"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFEFE8"/>
+  <ellipse cx="164" cy="264" rx="68" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- Big chunky glossy Numeral 1 -->
+  <text x="168" y="246" text-anchor="middle" font-family="Fredoka, 'Nunito', sans-serif" font-weight="800" font-size="240" fill="#8F160A" opacity="0.22">1</text>
+  <text x="162" y="240" text-anchor="middle" font-family="Fredoka, 'Nunito', sans-serif" font-weight="800" font-size="240" fill="url(#n1-num)" stroke="#8F160A" stroke-width="2" stroke-opacity="0.32" stroke-linejoin="round">1</text>
+  <!-- 1 big golden countable star -->
+  <g fill="url(#n1-st)" stroke="#E09A1A" stroke-width="1" stroke-opacity="0.35" stroke-linejoin="round">
+    <path transform="translate(292 152) scale(1.45)" d="M0 -22 L 6 -7 L 22 -7 L 9 3 L 14 19 L 0 9 L -14 19 L -9 3 L -22 -7 L -6 -7 Z"/>
+  </g>
+</svg>

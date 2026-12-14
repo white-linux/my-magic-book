@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="jar-glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A8DCFF"/>
+      <stop offset="0.32" stop-color="#E8F6FF"/>
+      <stop offset="0.72" stop-color="#C9EAFF"/>
+      <stop offset="1" stop-color="#89C7F5"/>
+    </linearGradient>
+    <linearGradient id="jar-lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF9B7D"/>
+      <stop offset="0.55" stop-color="#EF5C43"/>
+      <stop offset="1" stop-color="#C43822"/>
+    </linearGradient>
+  </defs>
+  <!-- Warm butter-cream pastel backdrop so luminous sky-glass jar pops cleanly -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF1D6"/>
+  <ellipse cx="200" cy="268" rx="92" ry="11" fill="#23304D" opacity="0.14"/>
+
+  <!-- Glass jar body (lineless luminous glass) -->
+  <path d="M138 90 L 262 90 C 276 106, 286 122, 286 146 L 286 232 C 286 254, 268 266, 244 266 L 156 266 C 132 266, 114 254, 114 232 L 114 146 C 114 122, 124 106, 138 90 Z" fill="url(#jar-glass)"/>
+  <!-- Thick glass base & inner rim depth -->
+  <path d="M126 236 C 148 252, 252 252, 274 236 C 272 252, 258 260, 240 260 L 160 260 C 142 260, 128 252, 126 236 Z" fill="#7ABBE8" opacity="0.65"/>
+  <ellipse cx="200" cy="116" rx="64" ry="10" fill="#FFFFFF" opacity="0.45"/>
+
+  <!-- Cute blank cream paper label on front so jar silhouette reads effortlessly -->
+  <rect x="142" y="152" width="116" height="64" rx="12" fill="#FFFBF2"/>
+  <rect x="150" y="160" width="100" height="48" rx="7" fill="none" stroke="#F0CFA0" stroke-width="2.5"/>
+
+  <!-- Crisp glossy glass reflections -->
+  <path d="M132 136 L 132 226" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" opacity="0.72"/>
+  <path d="M268 144 L 268 214" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Jar neck collar -->
+  <rect x="136" y="76" width="128" height="22" rx="8" fill="#8BC4EE"/>
+  <!-- Cheerful coral-red screw lid -->
+  <rect x="128" y="42" width="144" height="38" rx="12" fill="url(#jar-lid)"/>
+  <g stroke="#FFB8A2" stroke-width="3.5" stroke-linecap="round" opacity="0.7">
+    <line x1="148" y1="50" x2="148" y2="72"/>
+    <line x1="168" y1="50" x2="168" y2="72"/>
+    <line x1="188" y1="50" x2="188" y2="72"/>
+    <line x1="208" y1="50" x2="208" y2="72"/>
+    <line x1="228" y1="50" x2="228" y2="72"/>
+    <line x1="248" y1="50" x2="248" y2="72"/>
+  </g>
+  <path d="M142 49 L 258 49" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Sparkles -->
+  <path d="M84 116 Q 84 123, 91 123 Q 84 123, 84 130 Q 84 123, 77 123 Q 84 123, 84 116 Z" fill="#FFC93C"/>
+  <path d="M318 104 Q 318 110, 324 110 Q 318 110, 318 116 Q 318 110, 312 110 Q 318 110, 318 104 Z" fill="#2D6BEF"/>
+</svg>

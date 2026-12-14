@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 136">
+  <defs>
+    <linearGradient id="ap-p1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE666"/>
+      <stop offset="1" stop-color="#FFC624"/>
+    </linearGradient>
+    <linearGradient id="ap-p2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFCA28"/>
+      <stop offset="1" stop-color="#F0A500"/>
+    </linearGradient>
+    <linearGradient id="ap-er" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF9CC0"/>
+      <stop offset="1" stop-color="#EB5C90"/>
+    </linearGradient>
+    <linearGradient id="ap-fer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F5F8FC"/>
+      <stop offset="0.5" stop-color="#CBD5E6"/>
+      <stop offset="1" stop-color="#8C9AB5"/>
+    </linearGradient>
+    <linearGradient id="ap-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE3BC"/>
+      <stop offset="1" stop-color="#E2AC72"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft pastel twinkling sparkles around the animals & pencil -->
+  <g fill="#FFC93C">
+    <path d="M26 52 Q 26 60, 34 60 Q 26 60, 26 68 Q 26 60, 18 60 Q 26 60, 26 52 Z"/>
+    <path d="M554 44 Q 554 52, 562 52 Q 554 52, 554 60 Q 554 52, 546 52 Q 554 52, 554 44 Z"/>
+    <circle cx="52" cy="112" r="3.5" fill="#FF85B8"/>
+    <circle cx="540" cy="112" r="3.5" fill="#69B5FF"/>
+    <circle cx="176" cy="24" r="3.2" fill="#7EDB8F"/>
+    <circle cx="406" cy="22" r="3.2" fill="#B39DFF"/>
+  </g>
+
+  <!-- Soft shadow underneath the giant pencil -->
+  <ellipse cx="292" cy="124" rx="236" ry="7" fill="#23304D" opacity="0.12"/>
+
+  <!-- === 4 ADORABLE SMILING ANIMALS PEEKING BEHIND & HOLDING THE GIANT PENCIL === -->
+  <!-- 1. Cute Brown Bear (left, cx=116) -->
+  <g transform="translate(116 56)">
+    <circle cx="-24" cy="-26" r="11" fill="#A66538" stroke="#6B3A18" stroke-width="2.2"/>
+    <circle cx="-24" cy="-26" r="5.5" fill="#F2C094"/>
+    <circle cx="24" cy="-26" r="11" fill="#A66538" stroke="#6B3A18" stroke-width="2.2"/>
+    <circle cx="24" cy="-26" r="5.5" fill="#F2C094"/>
+    <ellipse cx="0" cy="-4" rx="30" ry="26" fill="#BA7544" stroke="#6B3A18" stroke-width="2.4"/>
+    <ellipse cx="0" cy="4" rx="14" ry="10" fill="#F7D5B0"/>
+    <ellipse cx="0" cy="0" rx="5.5" ry="3.8" fill="#4A2710"/>
+    <path d="M-5 6 Q 0 10, 5 6" fill="none" stroke="#4A2710" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="-11" cy="-8" r="3.6" fill="#23304D"/><circle cx="-12" cy="-9" r="1.2" fill="#FFFFFF"/>
+    <circle cx="11" cy="-8" r="3.6" fill="#23304D"/><circle cx="10" cy="-9" r="1.2" fill="#FFFFFF"/>
+    <ellipse cx="-18" cy="1" rx="4.5" ry="2.8" fill="#FF8AA8" opacity="0.45"/>
+    <ellipse cx="18" cy="1" rx="4.5" ry="2.8" fill="#FF8AA8" opacity="0.45"/>
+  </g>
+
+  <!-- 2. Cute Fluffy Bunny (center-left, cx=232) -->
+  <g transform="translate(232 56)">
+    <!-- tall bunny ears -->
+    <ellipse cx="-13" cy="-36" rx="9" ry="20" transform="rotate(-10 -13 -36)" fill="#FFFFFF" stroke="#9EB0CC" stroke-width="2.2"/>
+    <ellipse cx="-13" cy="-35" rx="4.5" ry="13" transform="rotate(-10 -13 -35)" fill="#FFB3CC"/>
+    <ellipse cx="13" cy="-36" rx="9" ry="20" transform="rotate(10 13 -36)" fill="#FFFFFF" stroke="#9EB0CC" stroke-width="2.2"/>
+    <ellipse cx="13" cy="-35" rx="4.5" ry="13" transform="rotate(10 13 -35)" fill="#FFB3CC"/>
+    <!-- round white bunny head -->
+    <ellipse cx="0" cy="-4" rx="28" ry="24" fill="#FFFFFF" stroke="#9EB0CC" stroke-width="2.4"/>
+    <circle cx="-10" cy="-7" r="3.6" fill="#23304D"/><circle cx="-11" cy="-8" r="1.2" fill="#FFFFFF"/>
+    <circle cx="10" cy="-7" r="3.6" fill="#23304D"/><circle cx="9" cy="-8" r="1.2" fill="#FFFFFF"/>
+    <ellipse cx="-17" cy="1" rx="5" ry="3" fill="#FF9EB8" opacity="0.5"/>
+    <ellipse cx="17" cy="1" rx="5" ry="3" fill="#FF9EB8" opacity="0.5"/>
+    <path d="M-4 0 L 4 0 L 0 4 Z" fill="#FF7BA8"/>
+    <path d="M-5 6 Q 0 10, 5 6" fill="none" stroke="#6E7C99" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+
+  <!-- 3. Cute Smiling Orange Fox (center-right, cx=350) -->
+  <g transform="translate(350 56)">
+    <!-- pointed fox ears -->
+    <path d="M-24 -12 L -28 -36 L -8 -22 Z" fill="#F27928" stroke="#9E420A" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M-22 -16 L -24 -29 L -13 -21 Z" fill="#FFF3E0"/>
+    <path d="M24 -12 L 28 -36 L 8 -22 Z" fill="#F27928" stroke="#9E420A" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M22 -16 L 24 -29 L 13 -21 Z" fill="#FFF3E0"/>
+    <!-- fox head with white cheek tufts -->
+    <path d="M-30 -2 C -30 -22, -16 -28, 0 -28 C 16 -28, 30 -22, 30 -2 C 26 14, 12 20, 0 20 C -12 20, -26 14, -30 -2 Z" fill="#F27928" stroke="#9E420A" stroke-width="2.4"/>
+    <path d="M-28 -1 C -16 -4, -8 4, 0 16 C 8 4, 16 -4, 28 -1 C 24 14, 12 20, 0 20 C -12 20, -24 14, -28 -1 Z" fill="#FFF8EE"/>
+    <circle cx="-11" cy="-7" r="3.6" fill="#23304D"/><circle cx="-12" cy="-8" r="1.2" fill="#FFFFFF"/>
+    <circle cx="11" cy="-7" r="3.6" fill="#23304D"/><circle cx="10" cy="-8" r="1.2" fill="#FFFFFF"/>
+    <ellipse cx="0" cy="3" rx="4.8" ry="3.4" fill="#23304D"/>
+    <path d="M-5 8 Q 0 12, 5 8" fill="none" stroke="#6E3512" stroke-width="1.9" stroke-linecap="round"/>
+  </g>
+
+  <!-- 4. Cute Playful Golden Kitten/Lion Cub (right, cx=454) -->
+  <g transform="translate(454 56)">
+    <!-- cute cat ears -->
+    <path d="M-22 -14 L -24 -34 L -6 -22 Z" fill="#FFD147" stroke="#A66D0C" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M-20 -17 L -21 -28 L -11 -21 Z" fill="#FFB3CC"/>
+    <path d="M22 -14 L 24 -34 L 6 -22 Z" fill="#FFD147" stroke="#A66D0C" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M20 -17 L 21 -28 L 11 -21 Z" fill="#FFB3CC"/>
+    <!-- round golden kitten head -->
+    <ellipse cx="0" cy="-4" rx="28" ry="24" fill="#FFD147" stroke="#A66D0C" stroke-width="2.4"/>
+    <!-- forehead stripes -->
+    <path d="M-6 -26 L -6 -19 M0 -27 L 0 -18 M6 -26 L 6 -19" stroke="#C97F0C" stroke-width="2.4" stroke-linecap="round"/>
+    <circle cx="-10" cy="-6" r="3.6" fill="#23304D"/><circle cx="-11" cy="-7" r="1.2" fill="#FFFFFF"/>
+    <circle cx="10" cy="-6" r="3.6" fill="#23304D"/><circle cx="9" cy="-7" r="1.2" fill="#FFFFFF"/>
+    <path d="M-3.5 1 L 3.5 1 L 0 4.5 Z" fill="#FF7BA8"/>
+    <path d="M-6 6 Q -3 9, 0 6 Q 3 9, 6 6" fill="none" stroke="#7A4808" stroke-width="1.9" stroke-linecap="round"/>
+    <!-- tiny whiskers -->
+    <path d="M-19 2 L -29 0 M-19 6 L -28 8 M19 2 L 29 0 M19 6 L 28 8" stroke="#A66D0C" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+
+  <!-- === GIANT GLOSSY YELLOW WOODEN PENCIL LABELED "Alphabet" === -->
+  <!-- Pink Eraser (left) -->
+  <path d="M74 64 L 106 64 L 106 118 L 74 118 C 60 118, 54 106, 54 91 C 54 76, 60 64, 74 64 Z" fill="url(#ap-er)" stroke="#A32957" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M68 74 L 96 74" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Silver Metal Ferrule -->
+  <rect x="104" y="63" width="24" height="56" rx="3" fill="url(#ap-fer)" stroke="#526280" stroke-width="2.6"/>
+  <line x1="112" y1="64" x2="112" y2="118" stroke="#6B7C9E" stroke-width="2"/>
+  <line x1="120" y1="64" x2="120" y2="118" stroke="#6B7C9E" stroke-width="2"/>
+
+  <!-- Main Yellow Hexagonal Pencil Body -->
+  <rect x="128" y="63" width="332" height="56" fill="url(#ap-p1)" stroke="#B87608" stroke-width="2.8"/>
+  <!-- 3 subtle pencil bevel facets -->
+  <rect x="129.5" y="64.5" width="329" height="12" fill="#FFF199" opacity="0.65"/>
+  <rect x="129.5" y="104" width="329" height="13.5" fill="#E59800" opacity="0.5"/>
+  <line x1="129" y1="77" x2="459" y2="77" stroke="#E09B12" stroke-width="1.4" opacity="0.45"/>
+  <line x1="129" y1="104" x2="459" y2="104" stroke="#C98008" stroke-width="1.4" opacity="0.45"/>
+
+  <!-- Sharpened Pale-Wood Pencil Cone & Graphite Tip (right) -->
+  <path d="M460 63 L 524 91 L 460 119 C 464 112, 464 104, 460 98 C 465 93, 465 88, 460 83 C 464 77, 464 69, 460 63 Z" fill="url(#ap-wood)" stroke="#9C6024" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M500 80.5 L 524 91 L 500 101.5 C 503 95, 503 87, 500 80.5 Z" fill="#2B3655" stroke="#182038" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M505 86 L 516 90" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Cute little ANIMAL PAWS gripping cleanly over the top edge of the pencil! -->
+  <g stroke-width="2.2">
+    <!-- Bear paws -->
+    <ellipse cx="90" cy="65" rx="10" ry="7" fill="#BA7544" stroke="#6B3A18"/>
+    <ellipse cx="142" cy="65" rx="10" ry="7" fill="#BA7544" stroke="#6B3A18"/>
+    <!-- Bunny paws -->
+    <ellipse cx="206" cy="65" rx="9.5" ry="6.5" fill="#FFFFFF" stroke="#9EB0CC"/>
+    <ellipse cx="258" cy="65" rx="9.5" ry="6.5" fill="#FFFFFF" stroke="#9EB0CC"/>
+    <!-- Fox paws -->
+    <ellipse cx="324" cy="65" rx="9.5" ry="6.5" fill="#F27928" stroke="#9E420A"/>
+    <ellipse cx="376" cy="65" rx="9.5" ry="6.5" fill="#F27928" stroke="#9E420A"/>
+    <!-- Kitten paws -->
+    <ellipse cx="428" cy="65" rx="9.5" ry="6.5" fill="#FFD147" stroke="#A66D0C"/>
+    <ellipse cx="472" cy="69" rx="9.5" ry="6.5" transform="rotate(18 472 69)" fill="#FFD147" stroke="#A66D0C"/>
+  </g>
+
+  <!-- Crisp colorful "Alphabet" title right across the pencil body! -->
+  <text x="294" y="104" text-anchor="middle" font-family="Fredoka, 'Nunito', sans-serif" font-weight="700" font-size="38" letter-spacing="3.5" fill="#23304D" stroke="#FFFFFF" stroke-width="6" paint-order="stroke" stroke-linejoin="round">
+    <tspan fill="#EF4A36">A</tspan><tspan fill="#22B26A">l</tspan><tspan fill="#2D6BEF">p</tspan><tspan fill="#7C4DFF">h</tspan><tspan fill="#E2408A">a</tspan><tspan fill="#EF4A36">b</tspan><tspan fill="#22B26A">e</tspan><tspan fill="#2D6BEF">t</tspan>
+  </text>
+</svg>

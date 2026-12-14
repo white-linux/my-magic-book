@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="purpl-spl" cx="0.36" cy="0.32" r="0.72">
+      <stop offset="0" stop-color="#D47EFF"/>
+      <stop offset="0.54" stop-color="#9A28C9"/>
+      <stop offset="1" stop-color="#61108A"/>
+    </radialGradient>
+    <linearGradient id="purpl-cr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C86AF5"/>
+      <stop offset="0.55" stop-color="#8D1FBC"/>
+      <stop offset="1" stop-color="#580E7D"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF4D4"/>
+  <ellipse cx="198" cy="254" rx="118" ry="12" fill="#23304D" opacity="0.15"/>
+
+  <!-- Lineless glossy paint splash + soft droplets -->
+  <g id="paint-splash">
+    <path d="M190 62 C 220 54, 232 82, 256 78 C 284 74, 306 96, 288 120 C 316 132, 328 168, 296 186 C 308 212, 280 242, 248 228 C 228 254, 184 258, 166 232 C 134 248, 100 226, 114 196 C 82 184, 78 144, 108 128 C 94 98, 124 72, 154 88 C 162 66, 174 66, 190 62 Z" fill="url(#purpl-spl)"/>
+    <circle cx="84" cy="96" r="10.5" fill="#9A28C9"/>
+    <circle cx="322" cy="110" r="9" fill="#9A28C9"/>
+    <circle cx="312" cy="220" r="8" fill="#9A28C9"/>
+    <path d="M138 118 C 154 100, 182 94, 206 98" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.58"/>
+    <circle cx="124" cy="140" r="5.5" fill="#FFFFFF" opacity="0.58"/>
+  </g>
+
+  <!-- Lineless matching storybook crayon with soft cast shadow -->
+  <g id="crayon" transform="translate(256 186) rotate(-38)">
+    <rect x="-78" y="-8" width="152" height="36" rx="10" fill="#23304D" opacity="0.16"/>
+    <path d="M-88 -10 L -60 -17 L -60 17 L -88 10 C -92 8, -92 -8, -88 -10 Z" fill="#C464F2"/>
+    <rect x="-60" y="-18" width="134" height="36" rx="6" fill="url(#purpl-cr)"/>
+    <rect x="-44" y="-18" width="11" height="36" fill="#420863"/>
+    <rect x="44" y="-18" width="11" height="36" fill="#420863"/>
+    <ellipse cx="5" cy="0" rx="24" ry="9.5" fill="#F0CCFF"/>
+    <path d="M-52 -10 L 66 -10" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.48"/>
+  </g>
+
+  <!-- Subtle sparkle -->
+  <path d="M68 206 Q 68 212, 74 212 Q 68 212, 68 218 Q 68 212, 62 212 Q 68 212, 68 206 Z" fill="#FFC93C" opacity="0.85"/>
+</svg>

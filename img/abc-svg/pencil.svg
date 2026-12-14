@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="pnc-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE666"/>
+      <stop offset="0.5" stop-color="#FFB81C"/>
+      <stop offset="1" stop-color="#E08B0E"/>
+    </linearGradient>
+    <linearGradient id="pnc-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#C8D6EB"/>
+      <stop offset="1" stop-color="#8FA4C2"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E8F7EE"/>
+  <ellipse cx="198" cy="264" rx="116" ry="10" fill="#23304D" opacity="0.12"/>
+  <!-- Cute drawn wavy pencil line trailing from the tip -->
+  <path d="M72 246 Q 94 234, 114 246 Q 134 258, 156 246" fill="none" stroke="#3D4E78" stroke-width="4.5" stroke-linecap="round" opacity="0.72"/>
+  <!-- Classic bright yellow wooden pencil angled cleanly -->
+  <g transform="translate(204 146) rotate(-42)">
+    <!-- Pink rubber eraser cap on right end -->
+    <rect x="100" y="-22" width="38" height="44" rx="12" fill="#FF85A1" stroke="#C94164" stroke-width="3"/>
+    <path d="M110 -14 L 128 -14" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <!-- Shiny silver metal ferrule -->
+    <rect x="74" y="-23" width="32" height="46" rx="4" fill="url(#pnc-metal)" stroke="#6C81A3" stroke-width="3"/>
+    <line x1="84" y1="-21" x2="84" y2="21" stroke="#6C81A3" stroke-width="2" opacity="0.55"/>
+    <line x1="94" y1="-21" x2="94" y2="21" stroke="#6C81A3" stroke-width="2" opacity="0.55"/>
+    <!-- Yellow hexagonal wooden barrel (3 facets for instant 3D pencil feel!) -->
+    <rect x="-86" y="-22" width="162" height="44" fill="url(#pnc-body)" stroke="#C4780C" stroke-width="3"/>
+    <rect x="-86" y="-22" width="162" height="14" fill="#FFF08A" opacity="0.72"/>
+    <rect x="-86" y="8" width="162" height="14" fill="#D9830C" opacity="0.45"/>
+    <line x1="-86" y1="-8" x2="74" y2="-8" stroke="#C4780C" stroke-width="2" opacity="0.55"/>
+    <line x1="-86" y1="8" x2="74" y2="8" stroke="#C4780C" stroke-width="2" opacity="0.55"/>
+    <!-- Sharpened tan wood cone & crisp graphite lead tip -->
+    <path d="M-86 -22 L -144 0 L -86 22 C -82 14, -82 -14, -86 -22 Z" fill="#F7D3A3" stroke="#B87A3A" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-124 -7.5 L -144 0 L -124 7.5 C -121 3, -121 -3, -124 -7.5 Z" fill="#2E3B59"/>
+    <path d="M-110 -10 L -90 -16" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M96 86 Q 96 94, 104 94 Q 96 94, 96 102 Q 96 94, 88 94 Q 96 94, 96 86 Z" fill="#FFC93C"/>
+  <path d="M312 184 Q 312 191, 319 191 Q 312 191, 312 198 Q 312 191, 305 191 Q 312 191, 312 184 Z" fill="#22B26A"/>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="e-emit-rock" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A06A48"/>
+      <stop offset="0.55" stop-color="#7E5238"/>
+      <stop offset="1" stop-color="#5A3826"/>
+    </linearGradient>
+    <linearGradient id="e-emit-lava" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE27A"/>
+      <stop offset="0.4" stop-color="#FF9F43"/>
+      <stop offset="1" stop-color="#EF4A36"/>
+    </linearGradient>
+    <radialGradient id="e-emit-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFC93C" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FF9F43" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="e-emit-ash" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9AA6BF"/>
+      <stop offset="1" stop-color="#5B6785"/>
+    </linearGradient>
+    <linearGradient id="e-emit-ash2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A86A3"/>
+      <stop offset="1" stop-color="#3F4A66"/>
+    </linearGradient>
+  </defs>
+  <!-- backdrop -->
+  <path d="M58 70 C96 22 196 12 272 22 C346 32 390 90 382 160 C374 230 322 280 218 284 C126 288 48 266 26 198 C12 152 26 108 58 70 Z" fill="#DDF6E6"/>
+  <!-- ash cloud -->
+  <g>
+    <path d="M150 120 C120 120 104 96 120 78 C100 70 102 40 128 38 C130 16 160 6 178 20 C190 2 224 2 234 22 C254 10 284 22 280 44 C304 46 312 74 292 86 C304 104 284 122 262 116 C252 128 228 128 220 120 Z" fill="url(#e-emit-ash)"/>
+    <path d="M168 122 C146 122 136 104 148 92 C134 84 140 62 160 64 C164 48 186 44 196 56 C206 42 232 46 234 62 C252 58 264 76 254 88 C266 100 252 118 236 114 C228 124 208 126 200 118 Z" fill="url(#e-emit-ash2)"/>
+    <path d="M134 50 C142 36 160 32 172 38" stroke="#C3CBDC" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M238 28 C252 24 266 30 270 40" stroke="#C3CBDC" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <path d="M300 60 C316 56 330 64 330 76 C340 80 338 94 326 94 L300 94 C292 90 294 80 302 78 C296 72 296 64 300 60 Z" fill="#9AA6BF" opacity="0.6"/>
+    <path d="M86 84 C86 74 100 70 108 76 C114 68 128 72 128 82 C136 84 134 96 124 96 L92 96 C84 94 82 88 86 84 Z" fill="#9AA6BF" opacity="0.5"/>
+  </g>
+  <!-- crater glow -->
+  <ellipse cx="200" cy="124" rx="70" ry="40" fill="url(#e-emit-glow)"/>
+  <!-- lava fountain -->
+  <path d="M184 128 C180 112 188 100 196 92 C200 104 206 104 210 94 C216 104 220 116 216 128 Z" fill="url(#e-emit-lava)"/>
+  <!-- lava bombs -->
+  <g fill="#FF9F43">
+    <circle cx="150" cy="96" r="6"/><circle cx="252" cy="88" r="7"/><circle cx="270" cy="112" r="4"/><circle cx="132" cy="114" r="4"/><circle cx="214" cy="70" r="5"/>
+  </g>
+  <g fill="#FFE27A"><circle cx="148" cy="94" r="2.5"/><circle cx="250" cy="86" r="3"/><circle cx="212" cy="68" r="2"/></g>
+  <g stroke="#FF9F43" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.6">
+    <path d="M156 102 C164 112 172 120 180 124"/>
+    <path d="M246 94 C236 106 228 116 220 124"/>
+  </g>
+  <!-- mountain -->
+  <ellipse cx="200" cy="262" rx="176" ry="12" fill="#23304D" opacity="0.14"/>
+  <path d="M30 258 C70 230 120 170 160 128 C168 120 176 120 184 122 L216 122 C224 120 232 120 240 128 C280 170 330 230 370 258 Z" fill="url(#e-emit-rock)"/>
+  <path d="M160 128 C130 160 90 210 52 246" stroke="#C08A66" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <path d="M244 140 C270 170 300 206 330 234" stroke="#4A2E1F" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <!-- crater rim -->
+  <ellipse cx="200" cy="124" rx="40" ry="8" fill="#4A2E1F"/>
+  <ellipse cx="200" cy="124" rx="32" ry="5" fill="#FF9F43"/>
+  <ellipse cx="200" cy="123" rx="22" ry="3" fill="#FFE27A"/>
+  <!-- lava streams -->
+  <path d="M176 126 C170 140 160 150 156 168 C152 186 138 196 132 214 C130 222 138 224 142 216 C150 200 164 190 170 172 C176 154 184 146 186 128 Z" fill="url(#e-emit-lava)"/>
+  <path d="M210 126 C214 142 226 152 230 170 C234 186 250 200 258 218 C262 228 270 226 268 216 C262 198 246 184 242 166 C238 148 226 140 222 126 Z" fill="url(#e-emit-lava)"/>
+  <path d="M196 128 C196 140 192 150 194 162 C195 168 202 168 202 162 C202 150 206 140 204 128 Z" fill="url(#e-emit-lava)"/>
+  <path d="M178 134 C172 146 166 154 162 168" stroke="#FFF3C4" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M214 134 C220 146 228 156 232 170" stroke="#FFF3C4" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <!-- foreground ground + trees -->
+  <path d="M20 258 C80 248 320 248 380 258 C380 270 300 276 200 276 C100 276 20 270 20 258 Z" fill="#22B26A"/>
+  <g>
+    <path d="M52 254 L64 222 L76 254 Z" fill="#168A50"/>
+    <path d="M70 256 L80 232 L90 256 Z" fill="#22B26A"/>
+    <path d="M318 254 L330 220 L342 254 Z" fill="#168A50"/>
+    <path d="M336 256 L346 230 L356 256 Z" fill="#7EDB8F"/>
+    <rect x="62" y="252" width="4" height="6" fill="#6B3E26"/>
+    <rect x="328" y="252" width="4" height="6" fill="#6B3E26"/>
+  </g>
+  <path d="M20 258 C80 248 320 248 380 258" stroke="#7EDB8F" stroke-width="3" fill="none" opacity="0.6"/>
+</svg>

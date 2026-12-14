@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="doc-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+    <linearGradient id="doc-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2C8"/><stop offset="1" stop-color="#F2BF98"/></linearGradient>
+    <linearGradient id="doc-coat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCE8F8"/></linearGradient>
+    <linearGradient id="doc-hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5E3A24"/><stop offset="1" stop-color="#361E11"/></linearGradient>
+  </defs>
+  <!-- Deeper sky-blue pastel blob so white lab coat pops cleanly -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#C9E4FF"/>
+
+  <g clip-path="url(#doc-clip)">
+    <!-- White doctor coat & teal scrubs underneath -->
+    <path d="M122 292 C 126 216, 158 188, 212 188 C 266 188, 298 216, 302 292 Z" fill="url(#doc-coat)"/>
+    <path d="M188 188 L 212 246 L 236 188 Z" fill="#22B26A"/>
+    <!-- Coat lapels -->
+    <path d="M184 188 L 172 222 L 194 232 L 210 250" fill="#EDF4FC"/>
+    <path d="M240 188 L 252 222 L 230 232 L 214 250" fill="#EDF4FC"/>
+    <!-- Pocket with cute red cross -->
+    <rect x="242" y="236" width="28" height="24" rx="6" fill="#E6F0FC"/>
+    <rect x="253" y="242" width="6" height="14" rx="2" fill="#EF4A36"/>
+    <rect x="249" y="246" width="14" height="6" rx="2" fill="#EF4A36"/>
+
+    <!-- Lineless stethoscope -->
+    <path d="M182 188 C 174 224, 192 246, 212 246 C 232 246, 250 224, 242 188" fill="none" stroke="#2D4A7A" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M212 246 L 212 266" stroke="#2D4A7A" stroke-width="6.5" stroke-linecap="round"/>
+    <circle cx="212" cy="270" r="11" fill="#8BA4C9"/>
+    <circle cx="212" cy="270" r="6" fill="#DCE8F8"/>
+
+    <!-- Neck, ears & friendly doctor face -->
+    <rect x="196" y="160" width="32" height="32" rx="14" fill="url(#doc-skin)"/>
+    <circle cx="160" cy="126" r="12" fill="url(#doc-skin)"/>
+    <circle cx="264" cy="126" r="12" fill="url(#doc-skin)"/>
+    <ellipse cx="212" cy="126" rx="52" ry="50" fill="url(#doc-skin)"/>
+    <!-- Neat hair + classic head-mirror band -->
+    <path d="M158 122 C 156 76, 184 62, 214 62 C 244 62, 268 78, 266 122 C 258 100, 240 90, 212 92 C 184 90, 166 100, 158 122 Z" fill="url(#doc-hair)"/>
+    <path d="M162 94 Q 212 84, 262 94" fill="none" stroke="#2D4A7A" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="212" cy="88" r="15" fill="#9BB5DC"/>
+    <circle cx="212" cy="88" r="10.5" fill="#EBF5FF"/>
+    <circle cx="212" cy="88" r="3.5" fill="#2D4A7A"/>
+
+    <!-- Friendly eyes, blush & smile -->
+    <circle cx="192" cy="130" r="6.8" fill="#23304D"/>
+    <circle cx="194" cy="127.5" r="2.3" fill="#FFFFFF"/>
+    <circle cx="232" cy="130" r="6.8" fill="#23304D"/>
+    <circle cx="234" cy="127.5" r="2.3" fill="#FFFFFF"/>
+    <ellipse cx="176" cy="144" rx="9" ry="5.5" fill="#FF85B8" opacity="0.45"/>
+    <ellipse cx="248" cy="144" rx="9" ry="5.5" fill="#FF85B8" opacity="0.45"/>
+    <path d="M198 150 C 204 160, 220 160, 226 150" fill="none" stroke="#23304D" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- Cute medical bag on left -->
+    <g id="med-bag" transform="translate(88 214)">
+      <path d="M18 0 C 18 -14, 46 -14, 46 0" fill="none" stroke="#EF4A36" stroke-width="7" stroke-linecap="round"/>
+      <rect x="0" y="0" width="64" height="50" rx="11" fill="#FFFFFF"/>
+      <rect x="0" y="38" width="64" height="12" rx="6" fill="#DCE8F8"/>
+      <rect x="27" y="10" width="10" height="26" rx="3" fill="#EF4A36"/>
+      <rect x="19" y="18" width="26" height="10" rx="3" fill="#EF4A36"/>
+    </g>
+
+    <!-- Sparkles -->
+    <path d="M84 96 Q 84 103, 91 103 Q 84 103, 84 110 Q 84 103, 77 103 Q 84 103, 84 96 Z" fill="#FFC93C"/>
+    <path d="M322 104 Q 322 110, 328 110 Q 322 110, 322 116 Q 322 110, 316 110 Q 322 110, 322 104 Z" fill="#EF4A36"/>
+  </g>
+</svg>

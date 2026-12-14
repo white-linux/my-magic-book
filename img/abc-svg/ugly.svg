@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="ug-skin" cx="0.4" cy="0.32" r="0.78">
+      <stop offset="0" stop-color="#AEE67A"/>
+      <stop offset="0.58" stop-color="#76C24E"/>
+      <stop offset="1" stop-color="#4D9430"/>
+    </radialGradient>
+    <linearGradient id="ug-tunic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A6744C"/>
+      <stop offset="1" stop-color="#754B2B"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft pastel lavender backdrop (charming storybook contrast, age-appropriate for 5–7) -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#ECE6FF"/>
+  <ellipse cx="200" cy="268" rx="94" ry="10" fill="#23304D" opacity="0.14"/>
+
+  <!-- Goofy friendly storybook ogre/troll bust (lineless, funny not scary!) -->
+  <path d="M120 264 C 126 218, 156 196, 200 196 C 244 196, 274 218, 280 264 Z" fill="url(#ug-tunic)"/>
+  <path d="M174 198 L 200 222 L 226 198" fill="none" stroke="#59351C" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Big goofy pointed ogre ears -->
+  <path d="M126 134 C 90 120, 82 146, 102 162 C 114 170, 128 164, 134 156 Z" fill="url(#ug-skin)"/>
+  <path d="M106 142 C 112 144, 118 148, 122 152" fill="none" stroke="#4D9430" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <path d="M274 134 C 310 120, 318 146, 298 162 C 286 170, 272 164, 266 156 Z" fill="url(#ug-skin)"/>
+  <path d="M294 142 C 288 144, 282 148, 278 152" fill="none" stroke="#4D9430" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Messy funny spiky tuft of purple-brown hair -->
+  <path d="M150 92 C 142 64, 166 56, 178 72 C 184 44, 214 44, 218 72 C 234 56, 256 66, 248 92 Z" fill="#593E5C"/>
+
+  <!-- Lumpy wide friendly ogre head -->
+  <path d="M132 138 C 132 90, 162 72, 200 72 C 238 72, 268 90, 268 138 C 272 184, 244 214, 200 214 C 156 214, 128 184, 132 138 Z" fill="url(#ug-skin)"/>
+  <!-- Funny freckles/warts (gentle & cartoonish) -->
+  <circle cx="154" cy="112" r="5" fill="#4D9430" opacity="0.45"/>
+  <circle cx="248" cy="166" r="6" fill="#4D9430" opacity="0.45"/>
+
+  <!-- Goofy mismatched eyes (one big, one small — unmistakably silly "ugly"!) -->
+  <circle cx="172" cy="134" r="18" fill="#FFFFFF"/>
+  <circle cx="176" cy="136" r="8.5" fill="#23304D"/>
+  <circle cx="179" cy="132.5" r="3" fill="#FFFFFF"/>
+  <circle cx="228" cy="138" r="13" fill="#FFFFFF"/>
+  <circle cx="224" cy="136" r="6.5" fill="#23304D"/>
+  <circle cx="226" cy="133.5" r="2.2" fill="#FFFFFF"/>
+  <!-- Crooked bushy unibrow -->
+  <path d="M148 112 C 172 104, 194 114, 204 116 C 216 118, 234 110, 250 120" fill="none" stroke="#4D3550" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Big goofy bulbous nose -->
+  <ellipse cx="200" cy="154" rx="17" ry="13" fill="#5EA83A"/>
+  <circle cx="193" cy="155" r="3" fill="#3B7020"/>
+  <circle cx="207" cy="155" r="3" fill="#3B7020"/>
+
+  <!-- Silly crooked grin with two cute sticking-up tusks -->
+  <path d="M164 182 C 182 172, 218 174, 236 184 C 228 202, 174 202, 164 182 Z" fill="#5C2634"/>
+  <!-- Cute rounded tusks -->
+  <path d="M174 190 L 180 172 L 188 190 Z" fill="#FFF9E6"/>
+  <path d="M214 192 L 222 174 L 228 192 Z" fill="#FFF9E6"/>
+</svg>

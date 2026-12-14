@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="qs-bub" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7FB0FF"/>
+      <stop offset="1" stop-color="#2D6BEF"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#EAF2FF"/>
+  <ellipse cx="200" cy="268" rx="96" ry="9" fill="#23304D" opacity="0.12"/>
+  <!-- big speech bubble -->
+  <path d="M110 46 H290 a40 40 0 0 1 40 40 V176 a40 40 0 0 1 -40 40 H190 L 140 256 L 150 216 H110 a40 40 0 0 1 -40 -40 V86 a40 40 0 0 1 40 -40 Z" fill="url(#qs-bub)" stroke="#1D4FC4" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M100 70 Q 120 58 150 58" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.45"/>
+  <!-- big question mark -->
+  <path d="M168 104 C 168 76, 232 70, 234 106 C 236 132, 202 136, 202 160" fill="none" stroke="#1D4FC4" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 4)"/>
+  <path d="M168 104 C 168 76, 232 70, 234 106 C 236 132, 202 136, 202 160" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="202" cy="194" r="15" fill="#1D4FC4"/>
+  <circle cx="202" cy="191" r="14" fill="#FFFFFF"/>
+  <!-- little side question marks -->
+  <text x="330" y="250" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="44" fill="#FFC93C">?</text>
+  <text x="52" y="72" font-family="Fredoka, Nunito, sans-serif" font-weight="700" font-size="36" fill="#EF4A36">?</text>
+</svg>

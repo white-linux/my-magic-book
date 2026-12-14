@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="wg-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7461"/><stop offset="0.58" stop-color="#EF3B2D"/><stop offset="1" stop-color="#BA1F14"/></linearGradient>
+    <linearGradient id="wg-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7C986"/><stop offset="1" stop-color="#CF843A"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E3F2FF"/>
+  <ellipse cx="192" cy="256" rx="126" ry="12" fill="#23304D" opacity="0.14"/>
+
+  <!-- Pull handle curving gracefully on right (lineless!) -->
+  <path d="M276 190 L 318 112 C 324 100, 340 100, 346 112" fill="none" stroke="#3B4D7A" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="344" cy="112" rx="14" ry="8" transform="rotate(24 344 112)" fill="#EF3B2D"/>
+
+  <!-- Wooden side-slat rails -->
+  <g fill="#A8601E">
+    <rect x="96" y="108" width="12" height="58" rx="4"/>
+    <rect x="180" y="108" width="12" height="58" rx="4"/>
+    <rect x="262" y="108" width="12" height="58" rx="4"/>
+  </g>
+  <rect x="84" y="114" width="204" height="16" rx="6" fill="url(#wg-wood)"/>
+  <rect x="84" y="138" width="204" height="16" rx="6" fill="url(#wg-wood)"/>
+
+  <!-- Bright red wagon bed -->
+  <path d="M76 160 L 296 160 L 284 218 C 282 224, 276 226, 268 226 L 104 226 C 96 226, 90 224, 88 218 Z" fill="url(#wg-body)"/>
+  <rect x="72" y="156" width="228" height="14" rx="7" fill="#FF8C7A"/>
+  <path d="M98 188 L 274 188" stroke="#FFC93C" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Chunky lineless wheels -->
+  <g id="wheel-left" transform="translate(128 226)">
+    <circle cx="0" cy="0" r="30" fill="#23304D"/>
+    <circle cx="0" cy="0" r="18" fill="#EF3B2D"/>
+    <circle cx="0" cy="0" r="8" fill="#FFC93C"/>
+  </g>
+  <g id="wheel-right" transform="translate(244 226)">
+    <circle cx="0" cy="0" r="30" fill="#23304D"/>
+    <circle cx="0" cy="0" r="18" fill="#EF3B2D"/>
+    <circle cx="0" cy="0" r="8" fill="#FFC93C"/>
+  </g>
+
+  <path d="M84 86 Q 84 93, 91 93 Q 84 93, 84 100 Q 84 93, 77 93 Q 84 93, 84 86 Z" fill="#FFC93C"/>
+</svg>

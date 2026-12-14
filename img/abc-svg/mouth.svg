@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="mth-lip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF7882"/>
+      <stop offset="0.5" stop-color="#EF4A56"/>
+      <stop offset="1" stop-color="#C92E3E"/>
+    </linearGradient>
+    <linearGradient id="mth-tongue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF9EB5"/>
+      <stop offset="1" stop-color="#E25278"/>
+    </linearGradient>
+    <clipPath id="mth-inside">
+      <path d="M88 138 C 136 144, 264 144, 312 138 C 296 210, 104 210, 88 138 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFE6F1"/>
+  <ellipse cx="200" cy="256" rx="122" ry="10" fill="#23304D" opacity="0.11"/>
+  <!-- Outer full smiling lips -->
+  <path d="M62 134 C 94 112, 134 90, 174 96 C 188 98, 194 106, 200 106 C 206 106, 212 98, 226 96 C 266 90, 306 112, 338 134 C 318 220, 264 244, 200 244 C 136 244, 82 220, 62 134 Z" fill="url(#mth-lip)"/>
+  <!-- Open smiling mouth interior -->
+  <path d="M88 138 C 136 144, 264 144, 312 138 C 296 210, 104 210, 88 138 Z" fill="#8C1D2E"/>
+  <g clip-path="url(#mth-inside)">
+    <!-- Bright white upper teeth -->
+    <path d="M88 134 L 312 134 L 304 166 C 260 174, 140 174, 96 166 Z" fill="#FFFFFF"/>
+    <path d="M164 140 L 164 170 M200 140 L 200 172 M236 140 L 236 170" stroke="#E2E8F4" stroke-width="2.5"/>
+    <!-- Cheerful pink tongue -->
+    <ellipse cx="200" cy="206" rx="68" ry="30" fill="url(#mth-tongue)"/>
+    <path d="M200 182 L 200 208" stroke="#C93E64" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+  </g>
+  <!-- Glossy highlights on upper & lower lip -->
+  <path d="M150 222 C 180 232, 220 232, 250 222" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.35"/>
+  <path d="M148 110 C 162 106, 174 108, 184 112" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+  <!-- Sparkles -->
+  <path d="M326 88 Q 326 96, 334 96 Q 326 96, 326 104 Q 326 96, 318 96 Q 326 96, 326 88 Z" fill="#FFC93C"/>
+  <path d="M80 202 Q 80 209, 87 209 Q 80 209, 80 216 Q 80 209, 73 209 Q 80 209, 80 202 Z" fill="#FF85B8"/>
+</svg>

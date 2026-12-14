@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="e-recycle-blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6FA0FF"/>
+      <stop offset="0.55" stop-color="#2D6BEF"/>
+      <stop offset="1" stop-color="#1D4FC4"/>
+    </linearGradient>
+    <linearGradient id="e-recycle-green" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7EDB8F"/>
+      <stop offset="0.55" stop-color="#22B26A"/>
+      <stop offset="1" stop-color="#168A50"/>
+    </linearGradient>
+    <linearGradient id="e-recycle-yellow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFE27A"/>
+      <stop offset="0.55" stop-color="#FFC93C"/>
+      <stop offset="1" stop-color="#E8A820"/>
+    </linearGradient>
+    <linearGradient id="e-recycle-bottle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E0F4FF"/>
+      <stop offset="1" stop-color="#8CC8F0"/>
+    </linearGradient>
+    <g id="e-recycle-wheel">
+      <circle r="9" fill="#23304D"/>
+      <circle r="4" fill="#9AA6BF"/>
+    </g>
+  </defs>
+  <!-- backdrop -->
+  <path d="M60 64 C102 18 200 12 276 24 C348 36 390 94 380 164 C370 234 316 282 212 284 C122 286 44 262 24 194 C12 148 28 104 60 64 Z" fill="#DDF6E6"/>
+  <ellipse cx="200" cy="262" rx="170" ry="11" fill="#23304D" opacity="0.13"/>
+  <!-- recycling arrows -->
+  <circle cx="200" cy="64" r="52" fill="#FFFFFF" opacity="0.7"/>
+  <g fill="none" stroke="#22B26A" stroke-width="12" stroke-linecap="round">
+    <path d="M205.9 30.5 A34 34 0 0 1 233.7 68.7"/>
+    <path d="M226.0 85.9 A34 34 0 0 1 179.1 90.8"/>
+    <path d="M168.1 75.6 A34 34 0 0 1 187.3 32.5"/>
+  </g>
+  <g fill="#22B26A" stroke="#22B26A" stroke-width="3" stroke-linejoin="round">
+    <path d="M220.8 66.9 L229.4 81.0 L246.5 70.5 Z"/>
+    <path d="M187.1 80.5 L170.6 81.0 L171.1 101.0 Z"/>
+    <path d="M192.1 44.5 L200.0 30.0 L182.4 20.4 Z"/>
+  </g>
+  <!-- motion arcs for items -->
+  <path d="M60 92 C70 80 84 78 92 84" stroke="#7EDB8F" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round" fill="none"/>
+  <path d="M344 88 C334 76 318 74 310 80" stroke="#7EDB8F" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round" fill="none"/>
+  <!-- BLUE BIN -->
+  <g>
+    <path d="M42 150 L140 150 L132 250 L50 250 Z" fill="url(#e-recycle-blue)"/>
+    <rect x="36" y="138" width="110" height="16" rx="5" fill="#1D4FC4"/>
+    <rect x="70" y="132" width="42" height="8" rx="4" fill="#1D4FC4"/>
+    <path d="M52 160 L58 240" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.3"/>
+    <!-- bottle icon -->
+    <path d="M86 176 L96 176 L96 184 C102 188 104 192 104 198 L104 228 C104 232 78 232 78 228 L78 198 C78 192 80 188 86 184 Z" fill="#FFFFFF" opacity="0.85"/>
+    <use href="#e-recycle-wheel" transform="translate(60 252)"/>
+    <use href="#e-recycle-wheel" transform="translate(122 252)"/>
+  </g>
+  <!-- GREEN BIN -->
+  <g>
+    <path d="M152 150 L248 150 L240 250 L160 250 Z" fill="url(#e-recycle-green)"/>
+    <rect x="146" y="138" width="108" height="16" rx="5" fill="#168A50"/>
+    <rect x="180" y="132" width="40" height="8" rx="4" fill="#168A50"/>
+    <path d="M162 160 L168 240" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.3"/>
+    <!-- jar icon -->
+    <rect x="186" y="178" width="28" height="8" rx="2" fill="#FFFFFF" opacity="0.85"/>
+    <path d="M184 190 L216 190 C220 190 222 194 222 198 L222 226 C222 230 218 232 214 232 L186 232 C182 232 178 230 178 226 L178 198 C178 194 180 190 184 190 Z" fill="#FFFFFF" opacity="0.85"/>
+    <use href="#e-recycle-wheel" transform="translate(170 252)"/>
+    <use href="#e-recycle-wheel" transform="translate(230 252)"/>
+  </g>
+  <!-- YELLOW BIN -->
+  <g>
+    <path d="M260 150 L358 150 L350 250 L268 250 Z" fill="url(#e-recycle-yellow)"/>
+    <rect x="254" y="138" width="110" height="16" rx="5" fill="#E09A12"/>
+    <rect x="288" y="132" width="42" height="8" rx="4" fill="#E09A12"/>
+    <path d="M270 160 L276 240" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.4"/>
+    <!-- paper icon -->
+    <path d="M294 176 L318 176 L328 186 L328 230 L294 230 Z" fill="#FFFFFF" opacity="0.9"/>
+    <path d="M318 176 L318 186 L328 186 Z" fill="#E8A820"/>
+    <path d="M300 196 L320 196 M300 206 L320 206 M300 216 L314 216" stroke="#E8A820" stroke-width="3" stroke-linecap="round"/>
+    <use href="#e-recycle-wheel" transform="translate(278 252)"/>
+    <use href="#e-recycle-wheel" transform="translate(340 252)"/>
+  </g>
+  <!-- plastic bottle going in -->
+  <g transform="rotate(35 92 104)">
+    <rect x="86" y="62" width="12" height="9" rx="2" fill="#2D6BEF"/>
+    <path d="M86 70 L98 70 L98 78 C108 82 110 88 110 96 L110 132 C110 138 104 140 92 140 C80 140 74 138 74 132 L74 96 C74 88 76 82 86 78 Z" fill="url(#e-recycle-bottle)"/>
+    <rect x="74" y="102" width="36" height="14" fill="#6FA0FF" opacity="0.7"/>
+    <path d="M80 90 L80 130" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.9"/>
+  </g>
+  <!-- paper going in -->
+  <g transform="rotate(-20 306 100)">
+    <path d="M280 72 L322 68 L332 78 L334 126 L284 130 Z" fill="#FFFFFF"/>
+    <path d="M322 68 L324 80 L332 78 Z" fill="#DDE3EE"/>
+    <path d="M290 88 L322 86 M290 98 L324 96 M290 108 L324 106 M290 118 L312 117" stroke="#9AA6BF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M284 130 L334 126 L334 122 L284 126 Z" fill="#DDE3EE"/>
+  </g>
+</svg>

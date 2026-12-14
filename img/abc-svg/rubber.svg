@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="rub-pink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8CA6"/>
+      <stop offset="1" stop-color="#EB5276"/>
+    </linearGradient>
+    <linearGradient id="rub-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6CB2FF"/>
+      <stop offset="1" stop-color="#2D6BEF"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF0F4"/>
+  <ellipse cx="196" cy="252" rx="116" ry="12" fill="#23304D" opacity="0.12"/>
+  <!-- Soft grey pencil zig-zag line being erased at bottom-left -->
+  <path d="M72 246 Q 94 226, 114 244 Q 134 260, 152 238" fill="none" stroke="#9AA6BF" stroke-width="5" stroke-linecap="round" stroke-dasharray="12 6"/>
+  <!-- Tiny cute pink eraser shavings/crumbs -->
+  <g fill="#FF8CA6">
+    <ellipse cx="136" cy="252" rx="6" ry="3.5" transform="rotate(-15 136 252)"/>
+    <ellipse cx="158" cy="258" rx="4.5" ry="2.8" transform="rotate(20 158 258)"/>
+    <ellipse cx="116" cy="256" rx="4" ry="2.5" transform="rotate(10 116 256)"/>
+  </g>
+  <!-- Classic 3D school two-tone pink & blue rubber/eraser rotated dynamically! -->
+  <g transform="translate(206 148) rotate(-32)">
+    <!-- 3D bottom thickness side -->
+    <path d="M-116 24 L -116 42 C -116 52, -108 58, -98 58 L 98 58 C 108 58, 116 52, 116 42 L 116 24 Z" fill="#C9385A"/>
+    <path d="M24 24 L 24 58 L 98 58 C 108 58, 116 52, 116 42 L 116 24 Z" fill="#1D4FC4"/>
+    <!-- Main pink erasing end (left 62%) -->
+    <rect x="-116" y="-44" width="144" height="84" rx="16" fill="url(#rub-pink)" stroke="#BA2B4E" stroke-width="3"/>
+    <!-- Classic blue pen-eraser end (right 38%) -->
+    <path d="M20 -44 L 100 -44 C 109 -44, 116 -37, 116 -28 L 116 24 C 116 33, 109 40, 100 40 L 20 40 Z" fill="url(#rub-blue)" stroke="#1B46B0" stroke-width="3"/>
+    <!-- Crisp white cardboard sleeve band wrapping the middle -->
+    <rect x="-14" y="-46" width="52" height="106" rx="4" fill="#FFFFFF" stroke="#C5D2E8" stroke-width="2.5"/>
+    <rect x="-14" y="40" width="52" height="20" rx="3" fill="#E4ECF7" stroke="#C5D2E8" stroke-width="2"/>
+    <line x1="2" y1="-34" x2="2" y2="28" stroke="#FFC93C" stroke-width="4" stroke-linecap="round"/>
+    <line x1="22" y1="-34" x2="22" y2="28" stroke="#22B26A" stroke-width="4" stroke-linecap="round"/>
+    <!-- Glossy top highlight on pink & blue halves -->
+    <path d="M-100 -30 L -26 -30" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.48"/>
+    <path d="M50 -30 L 98 -30" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.42"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M92 94 Q 92 102, 100 102 Q 92 102, 92 110 Q 92 102, 84 102 Q 92 102, 92 94 Z" fill="#FFC93C"/>
+  <path d="M318 178 Q 318 185, 325 185 Q 318 185, 318 192 Q 318 185, 311 185 Q 318 185, 318 178 Z" fill="#2D6BEF"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="dog-fur" cx="0.4" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#F8DDB0"/>
+      <stop offset="0.6" stop-color="#EEC48C"/>
+      <stop offset="1" stop-color="#DDA86A"/>
+    </radialGradient>
+    <linearGradient id="dog-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A86F48"/>
+      <stop offset="1" stop-color="#7A4A2C"/>
+    </linearGradient>
+    <linearGradient id="dog-pale" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFAF1"/>
+      <stop offset="1" stop-color="#F8E6CC"/>
+    </linearGradient>
+  </defs>
+  <path d="M48 88 C 90 26, 268 12, 338 50 C 396 84, 396 208, 350 252 C 298 296, 110 296, 56 258 C 8 222, 10 142, 48 88 Z" fill="#DDF6E6"/>
+  <ellipse cx="204" cy="274" rx="110" ry="10" fill="#23304D" opacity="0.13"/>
+  <path d="M248 246 C 280 240, 300 220, 306 190" fill="none" stroke="#DDA86A" stroke-width="18" stroke-linecap="round"/>
+  <path d="M140 266 C 122 222, 136 174, 172 154 L 228 154 C 264 174, 278 222, 260 266 C 236 274, 164 274, 140 266 Z" fill="url(#dog-fur)"/>
+  <path d="M200 160 C 226 164, 236 200, 228 238 C 222 258, 178 258, 172 238 C 164 200, 174 164, 200 160 Z" fill="url(#dog-pale)"/>
+  <path d="M166 196 C 164 220, 164 244, 168 258" fill="none" stroke="#D49A5E" stroke-width="3" stroke-linecap="round"/>
+  <path d="M234 196 C 236 220, 236 244, 232 258" fill="none" stroke="#D49A5E" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="176" cy="264" rx="22" ry="13" fill="url(#dog-pale)"/>
+  <ellipse cx="224" cy="264" rx="22" ry="13" fill="url(#dog-pale)"/>
+  <g stroke="#E3C3A6" stroke-width="2" stroke-linecap="round">
+    <path d="M170 258 L 170 268"/><path d="M182 258 L 182 268"/>
+    <path d="M218 258 L 218 268"/><path d="M230 258 L 230 268"/>
+  </g>
+  <path d="M158 154 C 182 168, 218 168, 242 154" fill="none" stroke="#EF4A36" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="200" cy="174" r="9" fill="#FFC93C"/>
+  <circle cx="197" cy="171" r="3" fill="#FFFFFF" opacity="0.7"/>
+  <ellipse cx="200" cy="102" rx="70" ry="62" fill="url(#dog-fur)"/>
+  <path d="M154 66 C 166 52, 186 46, 204 46" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.4"/>
+  <ellipse cx="230" cy="94" rx="22" ry="20" fill="#C98D5E" opacity="0.85"/>
+  <path d="M150 58 C 122 52, 102 84, 104 124 C 106 150, 130 156, 140 136 C 150 114, 162 82, 150 58 Z" fill="url(#dog-ear)"/>
+  <path d="M250 58 C 278 52, 298 84, 296 124 C 294 150, 270 156, 260 136 C 250 114, 238 82, 250 58 Z" fill="url(#dog-ear)"/>
+  <ellipse cx="200" cy="128" rx="36" ry="26" fill="url(#dog-pale)"/>
+  <ellipse cx="172" cy="94" rx="8.5" ry="10.5" fill="#23304D"/>
+  <ellipse cx="230" cy="94" rx="8.5" ry="10.5" fill="#23304D"/>
+  <circle cx="175" cy="89.5" r="3.3" fill="#FFFFFF"/>
+  <circle cx="233" cy="89.5" r="3.3" fill="#FFFFFF"/>
+  <path d="M200 135 C 196 150, 210 154, 212 140 L 212 134 Z" fill="#FF85B8"/>
+  <path d="M200 135 L 212 135 C 212 152, 194 152, 194 138 Z" fill="#FF85B8"/>
+  <path d="M203 138 L 203 146" stroke="#E2408A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M200 120 L 200 130 M 200 130 C 196 137, 187 138, 182 132 M 200 130 C 204 137, 213 138, 218 132" fill="none" stroke="#23304D" stroke-width="2.6" stroke-linecap="round"/>
+  <ellipse cx="200" cy="114" rx="13" ry="9" fill="#23304D"/>
+  <ellipse cx="196" cy="111" rx="4" ry="2.5" fill="#FFFFFF" opacity="0.6"/>
+  <circle cx="156" cy="122" r="8" fill="#FF85B8" opacity="0.45"/>
+  <circle cx="244" cy="122" r="8" fill="#FF85B8" opacity="0.45"/>
+  <path d="M62 72 Q 62 80, 70 80 Q 62 80, 62 88 Q 62 80, 54 80 Q 62 80, 62 72 Z" fill="#FFC93C"/>
+  <path d="M340 92 Q 340 98, 346 98 Q 340 98, 340 104 Q 340 98, 334 98 Q 340 98, 340 92 Z" fill="#2D6BEF"/>
+</svg>

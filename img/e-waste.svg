@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="e-waste-bag1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4A5675"/>
+      <stop offset="1" stop-color="#1E2840"/>
+    </linearGradient>
+    <linearGradient id="e-waste-bag2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9AA6BF"/>
+      <stop offset="1" stop-color="#5B6785"/>
+    </linearGradient>
+    <linearGradient id="e-waste-box" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E9B07A"/>
+      <stop offset="1" stop-color="#C98A50"/>
+    </linearGradient>
+    <linearGradient id="e-waste-can" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8A73"/>
+      <stop offset="0.5" stop-color="#EF4A36"/>
+      <stop offset="1" stop-color="#C2321F"/>
+    </linearGradient>
+    <linearGradient id="e-waste-can2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#DDE3EE"/>
+      <stop offset="0.4" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#9AA6BF"/>
+    </linearGradient>
+    <linearGradient id="e-waste-pet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E0F4FF"/>
+      <stop offset="1" stop-color="#8CC8F0"/>
+    </linearGradient>
+    <g id="e-waste-fly">
+      <ellipse cx="-3" cy="-4" rx="4" ry="2.5" fill="#FFFFFF" opacity="0.85" transform="rotate(-30)"/>
+      <ellipse cx="3" cy="-4" rx="4" ry="2.5" fill="#FFFFFF" opacity="0.85" transform="rotate(30)"/>
+      <ellipse rx="4" ry="3" fill="#23304D"/>
+    </g>
+  </defs>
+  <!-- backdrop -->
+  <path d="M60 72 C98 24 196 12 272 22 C346 32 390 92 382 162 C374 232 322 280 218 284 C126 288 48 266 26 198 C12 152 28 110 60 72 Z" fill="#DDF6E6"/>
+  <ellipse cx="200" cy="262" rx="176" ry="13" fill="#23304D" opacity="0.15"/>
+  <!-- stink lines -->
+  <g stroke="#7EDB8F" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.9">
+    <path d="M150 64 C142 54 158 46 150 36 C142 26 156 18 150 10"/>
+    <path d="M206 54 C198 44 214 36 206 26"/>
+    <path d="M262 70 C254 60 270 52 262 42 C254 32 268 24 262 16"/>
+  </g>
+  <!-- back grey bag -->
+  <g>
+    <path d="M216 100 C252 88 300 96 318 134 C336 172 330 228 300 248 L196 248 C182 210 186 116 216 100 Z" fill="url(#e-waste-bag2)"/>
+    <path d="M246 98 C238 82 242 72 252 70 C256 78 262 80 270 76 C274 86 268 96 262 100 Z" fill="#7A86A3"/>
+    <path d="M232 120 C220 150 218 190 224 230" stroke="#B7C1D6" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M276 116 C290 140 298 170 296 200" stroke="#5B6785" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- back black bag -->
+  <g>
+    <path d="M100 96 C138 80 196 92 210 136 C224 180 216 230 192 250 L76 250 C52 220 58 120 100 96 Z" fill="url(#e-waste-bag1)"/>
+    <path d="M136 92 C126 76 128 62 140 58 C144 68 152 70 162 64 C166 76 160 88 152 94 Z" fill="#3A4562"/>
+    <path d="M146 86 L138 66 M146 86 L158 70" stroke="#23304D" stroke-width="2" stroke-linecap="round"/>
+    <path d="M96 120 C80 150 78 190 86 226" stroke="#7A86A3" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M110 112 C116 108 124 106 132 106" stroke="#9AA6BF" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <path d="M160 120 C176 150 182 186 178 222" stroke="#1E2840" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- cardboard box -->
+  <g transform="rotate(-8 280 214)">
+    <path d="M232 184 L328 184 L328 254 L232 254 Z" fill="url(#e-waste-box)"/>
+    <path d="M232 184 L208 164 L260 164 L280 184 Z" fill="#F2C894"/>
+    <path d="M328 184 L346 158 L298 160 L280 184 Z" fill="#D99A5E"/>
+    <path d="M232 184 L328 184 L328 192 L232 192 Z" fill="#B87A44" opacity="0.6"/>
+    <rect x="270" y="184" width="20" height="70" fill="#E3BC8C" opacity="0.6"/>
+    <path d="M246 214 L262 214 M246 224 L258 224" stroke="#B87A44" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- plastic bottles lying -->
+  <g transform="rotate(-12 100 246)">
+    <path d="M44 236 L126 236 C138 236 144 240 150 244 L162 244 L162 254 L150 254 C144 258 138 262 126 262 L44 262 C38 262 36 258 36 249 C36 240 38 236 44 236 Z" fill="url(#e-waste-pet)"/>
+    <rect x="160" y="241" width="10" height="16" rx="2" fill="#22B26A"/>
+    <rect x="70" y="236" width="30" height="26" fill="#22B26A" opacity="0.75"/>
+    <path d="M48 241 L122 241" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <path d="M110 238 L114 260" stroke="#6FA0FF" stroke-width="1.5" opacity="0.6"/>
+  </g>
+  <g transform="rotate(28 196 214)">
+    <path d="M176 196 L210 196 C214 196 216 200 216 204 L216 236 C216 240 212 242 208 242 L180 242 C176 242 172 240 172 236 L172 204 C172 200 174 196 176 196 Z" fill="url(#e-waste-pet)"/>
+    <path d="M182 196 L188 186 L200 186 L206 196 Z" fill="#BFE3FF"/>
+    <rect x="186" y="180" width="16" height="8" rx="2" fill="#2D6BEF"/>
+    <rect x="172" y="212" width="44" height="12" fill="#6FA0FF" opacity="0.7"/>
+    <path d="M178 202 L178 236" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- cans -->
+  <g transform="rotate(80 304 250)">
+    <rect x="290" y="226" width="28" height="44" rx="5" fill="url(#e-waste-can)"/>
+    <ellipse cx="304" cy="228" rx="14" ry="4" fill="#DDE3EE"/>
+    <rect x="290" y="244" width="28" height="8" fill="#FFFFFF" opacity="0.7"/>
+  </g>
+  <g>
+    <rect x="166" y="232" width="24" height="32" rx="4" fill="url(#e-waste-can2)"/>
+    <ellipse cx="178" cy="233" rx="12" ry="3.5" fill="#9AA6BF"/>
+    <rect x="166" y="244" width="24" height="8" fill="#2D6BEF"/>
+    <path d="M166 256 L174 252 L182 258 L190 254" stroke="#9AA6BF" stroke-width="1.5" fill="none"/>
+  </g>
+  <!-- banana peel -->
+  <g>
+    <path d="M330 262 C336 244 352 238 362 240 C354 246 348 254 346 262 Z" fill="#FFC93C"/>
+    <path d="M336 262 C330 248 320 244 312 246 C318 252 322 258 324 264 Z" fill="#F5B820"/>
+    <path d="M340 262 C344 250 352 242 360 238 L364 240 C356 246 350 254 348 262 Z" fill="#C9822F" opacity="0.5"/>
+  </g>
+  <!-- apple core -->
+  <g>
+    <path d="M30 252 C30 242 44 240 46 248 C44 252 44 256 46 260 C44 268 30 266 30 256 Z" fill="#FFF3D6"/>
+    <path d="M30 248 C26 248 24 252 26 256" stroke="#EF4A36" stroke-width="3" fill="none"/>
+    <path d="M38 240 L40 234" stroke="#6B3E26" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- flies -->
+  <g stroke="#5B6785" stroke-width="1.5" fill="none" stroke-dasharray="2 4" stroke-linecap="round" opacity="0.8">
+    <path d="M98 54 C110 30 130 60 118 70 C108 78 100 40 120 30"/>
+    <path d="M300 54 C290 30 270 62 284 70 C296 76 304 44 290 32"/>
+    <path d="M224 96 C234 80 252 98 244 106"/>
+  </g>
+  <use href="#e-waste-fly" transform="translate(120 30) scale(1.6)"/>
+  <use href="#e-waste-fly" transform="translate(98 56) scale(1.4)"/>
+  <use href="#e-waste-fly" transform="translate(290 32) scale(1.6)"/>
+  <use href="#e-waste-fly" transform="translate(302 58) scale(1.4)"/>
+  <use href="#e-waste-fly" transform="translate(246 106) scale(1.5)"/>
+</svg>

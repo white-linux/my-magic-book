@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="p-insurance-cloud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9AA6BF"/>
+      <stop offset="1" stop-color="#5B6785"/>
+    </linearGradient>
+    <linearGradient id="p-insurance-cloud2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9D1E2"/>
+      <stop offset="1" stop-color="#9AA6BF"/>
+    </linearGradient>
+    <linearGradient id="p-insurance-can" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF85B8"/>
+      <stop offset="1" stop-color="#E2408A"/>
+    </linearGradient>
+    <linearGradient id="p-insurance-can2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E2408A"/>
+      <stop offset="1" stop-color="#B92C6E"/>
+    </linearGradient>
+    <linearGradient id="p-insurance-bolt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE07A"/>
+      <stop offset="1" stop-color="#FF9F43"/>
+    </linearGradient>
+    <linearGradient id="p-insurance-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EEF1F8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- backdrop -->
+  <path d="M34,164 C28,90 96,34 196,30 C300,26 374,88 368,166 C362,240 298,282 200,282 C100,282 40,238 34,164 Z" fill="#FFE1EE"/>
+
+  <!-- rain -->
+  <g stroke="#6FA0FF" stroke-width="3" stroke-linecap="round">
+    <path d="M58,120 l-5,12"/><path d="M44,160 l-5,12"/><path d="M66,186 l-5,12"/>
+    <path d="M48,220 l-5,12"/><path d="M70,240 l-5,12"/><path d="M60,92 l-5,12"/>
+    <path d="M100,62 l-5,12"/><path d="M128,44 l-5,12"/><path d="M150,38 l-5,12"/>
+    <path d="M118,30 l-5,12" opacity=".6"/>
+    <path d="M342,112 l-5,12"/><path d="M356,150 l-5,12"/><path d="M336,180 l-5,12"/>
+    <path d="M354,214 l-5,12"/><path d="M338,244 l-5,12"/><path d="M262,70 l-5,12" opacity=".7"/>
+  </g>
+  <!-- splashes on canopy -->
+  <g stroke="#6FA0FF" stroke-width="2" stroke-linecap="round" fill="none">
+    <path d="M114,82 l-5,-5 M120,80 l0,-7 M126,82 l5,-5"/>
+    <path d="M168,64 l-5,-5 M174,62 l0,-7 M180,64 l5,-5"/>
+    <path d="M300,96 l-5,-5 M306,94 l0,-7 M312,96 l5,-5"/>
+  </g>
+
+  <!-- clouds -->
+  <g transform="translate(0 -8)">
+    <path d="M70,58 C62,58 56,52 58,44 C60,36 70,34 76,38 C80,28 94,26 102,34 C110,30 122,34 122,46 C130,46 134,52 130,58 Z" fill="url(#p-insurance-cloud2)"/>
+    <path d="M232,62 C218,62 210,52 214,42 C218,32 230,30 238,34 C244,20 264,16 276,26 C286,18 304,22 308,38 C322,36 334,46 330,58 C328,62 324,62 320,62 Z" fill="url(#p-insurance-cloud)"/>
+    <path d="M236,38 C240,30 250,28 256,32" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity=".35"/>
+  </g>
+  <!-- dry ground -->
+  <ellipse cx="200" cy="258" rx="128" ry="12" fill="#23304D" opacity=".1"/>
+  <path d="M84,256 C84,248 316,248 316,256 C316,262 84,262 84,256 Z" fill="#DDF6E6"/>
+
+  <!-- umbrella pole -->
+  <path d="M200,80 V246 a11,11 0 0 1 -22,0" fill="none" stroke="#5B6785" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- canopy -->
+  <path d="M74,148 C74,88 130,66 200,66 C270,66 326,88 326,148 Q294,134 263,148 Q232,134 200,148 Q168,134 137,148 Q106,134 74,148 Z" fill="url(#p-insurance-can)"/>
+  <path d="M200,66 C170,80 146,108 137,148 Q106,134 74,148 C74,88 130,66 200,66 Z" fill="url(#p-insurance-can2)"/>
+  <path d="M200,66 C230,80 254,108 263,148 Q294,134 326,148 C326,88 270,66 200,66 Z" fill="url(#p-insurance-can2)"/>
+  <path d="M200,66 C186,90 180,120 182,140" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".35"/>
+  <path d="M110,100 C126,84 150,74 172,71" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity=".3"/>
+  <rect x="196" y="56" width="8" height="12" rx="3" fill="#5B6785"/>
+
+  <!-- lightning (stopped by canopy) -->
+  <path d="M300,48 L284,78 L295,78 L284,100 L314,68 L302,68 L312,48 Z" fill="url(#p-insurance-bolt)"/>
+  <path d="M300,48 L284,78 L289,78 L305,48 Z" fill="#FFFFFF" opacity=".55"/>
+  <g stroke="#FFC93C" stroke-width="2.5" stroke-linecap="round">
+    <path d="M276,100 l-7,-3 M282,108 l-4,5 M292,108 l4,5"/>
+  </g>
+  <!-- small house -->
+  <g>
+    <rect x="102" y="200" width="66" height="54" fill="url(#p-insurance-wall)"/>
+    <path d="M94,204 L135,172 L176,204 Z" fill="#7C4DFF"/>
+    <rect x="92" y="202" width="86" height="6" rx="3" fill="#5A2FD6"/>
+    <rect x="128" y="226" width="16" height="28" rx="2" fill="#E2408A"/>
+    <rect x="110" y="216" width="13" height="13" rx="2" fill="#6FA0FF"/>
+    <rect x="149" y="216" width="13" height="13" rx="2" fill="#6FA0FF"/>
+    <path d="M116.5,216 V229 M110,222.5 H123 M155.5,216 V229 M149,222.5 H162" stroke="#FFFFFF" stroke-width="1.6"/>
+    <rect x="152" y="176" width="9" height="16" fill="#5A2FD6"/>
+  </g>
+
+  <!-- family -->
+  <g>
+    <!-- adult 1 -->
+    <path d="M222,254 V222 C222,212 228,208 236,208 C244,208 250,212 250,222 V254 Z" fill="#2D6BEF"/>
+    <rect x="232" y="200" width="8" height="10" rx="3" fill="#C98D63"/>
+    <circle cx="236" cy="192" r="11" fill="#E0A47A"/>
+    <path d="M225,190 C224,180 232,177 238,178 C246,179 249,186 247,191 C243,185 234,184 225,190 Z" fill="#23304D"/>
+    <!-- adult 2 -->
+    <path d="M276,254 L280,220 C281,212 286,208 294,208 C302,208 307,212 308,220 L312,254 Z" fill="#22B26A"/>
+    <rect x="290" y="200" width="8" height="10" rx="3" fill="#8F5A38"/>
+    <circle cx="294" cy="192" r="11" fill="#A86F48"/>
+    <path d="M283,194 C280,180 288,176 295,177 C303,178 308,184 306,196 C306,204 310,208 312,210 C304,210 302,202 302,192 C298,186 290,186 283,194 Z" fill="#6B3E26"/>
+    <!-- child -->
+    <path d="M256,254 V234 C256,228 260,225 265,225 C270,225 274,228 274,234 V254 Z" fill="#FFC93C"/>
+    <circle cx="265" cy="216" r="9" fill="#F6D0B1"/>
+    <path d="M256,215 C256,207 262,205 266,205 C272,205 275,210 274,215 C270,211 262,210 256,215 Z" fill="#C9822F"/>
+    <!-- hands held -->
+    <path d="M248,228 L258,236 M272,236 L282,228" stroke="#C98D63" stroke-width="4" stroke-linecap="round"/>
+    <!-- eyes -->
+    <g fill="#23304D">
+      <circle cx="232" cy="193" r="1.5"/><circle cx="240" cy="193" r="1.5"/>
+      <circle cx="290" cy="193" r="1.5"/><circle cx="298" cy="193" r="1.5"/>
+      <circle cx="262" cy="217" r="1.3"/><circle cx="268" cy="217" r="1.3"/>
+    </g>
+    <g fill="none" stroke="#23304D" stroke-width="1.3" stroke-linecap="round">
+      <path d="M233,198 Q236,200 239,198"/><path d="M291,198 Q294,200 297,198"/><path d="M263,221 Q265,222.5 267,221"/>
+    </g>
+  </g>
+</svg>

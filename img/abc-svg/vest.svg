@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="vst-main" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3BA38E"/>
+      <stop offset="0.55" stop-color="#227F6D"/>
+      <stop offset="1" stop-color="#14594C"/>
+    </linearGradient>
+    <linearGradient id="vst-back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#144F44"/>
+      <stop offset="1" stop-color="#0D3830"/>
+    </linearGradient>
+    <linearGradient id="vst-trim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#52BDA8"/>
+      <stop offset="1" stop-color="#2A8C7A"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft warm-cream organic house-style blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF2DC"/>
+  <ellipse cx="200" cy="270" rx="84" ry="9" fill="#23304D" opacity="0.12"/>
+
+  <!-- Inner back lining visible through V-neck and wide sleeveless armholes (instant VEST cue!) -->
+  <path d="M150 42 C 174 52, 226 52, 250 42 L 266 130 L 134 130 Z" fill="url(#vst-back)"/>
+
+  <!-- Sleeveless tailored Vest / Waistcoat body (crisp deep curved armholes, NO sleeves!) -->
+  <path d="M148 40 L 116 54 C 118 88, 128 118, 114 148 L 112 246 L 176 264 L 200 246 L 224 264 L 288 246 L 286 148 C 272 118, 282 88, 284 54 L 252 40 L 200 128 Z" fill="url(#vst-main)" stroke="#0E4238" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+
+  <!-- Subtle tailored shoulder & lapel trim along V-neck -->
+  <path d="M148 40 L 200 128 L 252 40" fill="none" stroke="url(#vst-trim)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Crisp armhole piping emphasizing sleeveless cut -->
+  <path d="M116 54 C 118 88, 128 118, 114 148" fill="none" stroke="#52BDA8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M284 54 C 282 88, 272 118, 286 148" fill="none" stroke="#52BDA8" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Center button placket seam -->
+  <line x1="200" y1="128" x2="200" y2="246" stroke="#0E4238" stroke-width="2.6"/>
+
+  <!-- Subtle vertical tailored dart seams -->
+  <path d="M152 138 L 146 244 M248 138 L 254 244" stroke="#124F43" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Four classic warm-gold buttons down the center front -->
+  <g fill="#FFC93C" stroke="#9C6008" stroke-width="2">
+    <circle cx="200" cy="146" r="6.5"/>
+    <circle cx="200" cy="174" r="6.5"/>
+    <circle cx="200" cy="202" r="6.5"/>
+    <circle cx="200" cy="230" r="6.5"/>
+  </g>
+  <!-- Button thread holes -->
+  <g fill="#7A4804">
+    <circle cx="198" cy="146" r="1.2"/><circle cx="202" cy="146" r="1.2"/>
+    <circle cx="198" cy="174" r="1.2"/><circle cx="202" cy="174" r="1.2"/>
+    <circle cx="198" cy="202" r="1.2"/><circle cx="202" cy="202" r="1.2"/>
+    <circle cx="198" cy="230" r="1.2"/><circle cx="202" cy="230" r="1.2"/>
+  </g>
+
+  <!-- Two neat angled welt pockets with decorative breast pocket handkerchief -->
+  <!-- Left breast pocket + cream pocket square -->
+  <path d="M234 150 L 246 138 L 258 150 Z" fill="#FFFDF5" stroke="#D1C7B2" stroke-width="1.4" stroke-linejoin="round"/>
+  <rect x="230" y="148" width="32" height="7" rx="3" fill="#14594C" stroke="#0E4238" stroke-width="1.2" stroke-opacity="0.22"/>
+
+  <!-- Lower waist welt pockets -->
+  <rect x="128" y="200" width="44" height="9" rx="3.5" fill="#14594C" stroke="#0E4238" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="228" y="200" width="44" height="9" rx="3.5" fill="#14594C" stroke="#0E4238" stroke-width="1.2" stroke-opacity="0.22"/>
+
+  <!-- Subtle glossy highlight along left chest -->
+  <path d="M140 72 C 138 94, 140 120, 134 150" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.22"/>
+</svg>

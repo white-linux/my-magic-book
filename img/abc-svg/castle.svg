@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="cs-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3EEFF"/>
+      <stop offset="1" stop-color="#D3C8F2"/>
+    </linearGradient>
+    <linearGradient id="cs-roof" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9B7BFF"/>
+      <stop offset="1" stop-color="#5A2FD6"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E6F3FF"/>
+  <ellipse cx="200" cy="262" rx="140" ry="12" fill="#23304D" opacity="0.13"/>
+  <!-- green hill -->
+  <path d="M58 262 Q 200 236, 342 262 Z" fill="#6BCB77"/>
+  <!-- main wall with battlements -->
+  <path d="M112 136 h18 v-14 h20 v14 h20 v-14 h20 v14 h20 v-14 h20 v14 h20 v-14 h20 v14 h18 v124 H112 Z" fill="url(#cs-wall)" stroke="#8E7CC3" stroke-width="3" stroke-linejoin="round"/>
+  <!-- side towers -->
+  <rect x="78" y="112" width="52" height="148" rx="4" fill="url(#cs-wall)" stroke="#8E7CC3" stroke-width="3"/>
+  <rect x="270" y="112" width="52" height="148" rx="4" fill="url(#cs-wall)" stroke="#8E7CC3" stroke-width="3"/>
+  <path d="M70 114 L 104 52 L 138 114 Z" fill="url(#cs-roof)" stroke="#4523B0" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M262 114 L 296 52 L 330 114 Z" fill="url(#cs-roof)" stroke="#4523B0" stroke-width="3" stroke-linejoin="round"/>
+  <!-- central tall tower -->
+  <rect x="168" y="88" width="64" height="60" rx="4" fill="url(#cs-wall)" stroke="#8E7CC3" stroke-width="3"/>
+  <path d="M158 90 L 200 24 L 242 90 Z" fill="url(#cs-roof)" stroke="#4523B0" stroke-width="3" stroke-linejoin="round"/>
+  <!-- flags -->
+  <line x1="104" y1="52" x2="104" y2="30" stroke="#5A4A8A" stroke-width="3"/>
+  <path d="M104 30 L 124 36 L 104 42 Z" fill="#EF4A36"/>
+  <line x1="296" y1="52" x2="296" y2="30" stroke="#5A4A8A" stroke-width="3"/>
+  <path d="M296 30 L 316 36 L 296 42 Z" fill="#FFC93C"/>
+  <line x1="200" y1="24" x2="200" y2="6" stroke="#5A4A8A" stroke-width="3"/>
+  <path d="M200 6 L 222 12 L 200 18 Z" fill="#22B26A"/>
+  <!-- windows -->
+  <path d="M94 160 v-12 a10 10 0 0 1 20 0 v12 Z" fill="#4A63B8"/>
+  <path d="M286 160 v-12 a10 10 0 0 1 20 0 v12 Z" fill="#4A63B8"/>
+  <path d="M190 128 v-14 a10 10 0 0 1 20 0 v14 Z" fill="#FFD84D"/>
+  <path d="M94 210 v-12 a10 10 0 0 1 20 0 v12 Z" fill="#4A63B8"/>
+  <path d="M286 210 v-12 a10 10 0 0 1 20 0 v12 Z" fill="#4A63B8"/>
+  <!-- big arched wooden door -->
+  <path d="M172 260 v-48 a28 28 0 0 1 56 0 v48 Z" fill="#B8692E" stroke="#7E3F16" stroke-width="3"/>
+  <line x1="200" y1="186" x2="200" y2="260" stroke="#7E3F16" stroke-width="2.5"/>
+  <circle cx="192" cy="228" r="3.5" fill="#FFC93C"/>
+  <circle cx="208" cy="228" r="3.5" fill="#FFC93C"/>
+  <!-- sparkles -->
+  <path d="M60 80 Q 60 88, 68 88 Q 60 88, 60 96 Q 60 88, 52 88 Q 60 88, 60 80 Z" fill="#FFC93C"/>
+  <path d="M346 150 Q 346 157, 353 157 Q 346 157, 346 164 Q 346 157, 339 157 Q 346 157, 346 150 Z" fill="#7C4DFF"/>
+</svg>

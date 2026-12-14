@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="zer-num" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#66C2FF"/>
+      <stop offset="0.5" stop-color="#2D7AF5"/>
+      <stop offset="1" stop-color="#1A4AB8"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft pastel icy-lavender organic house-style blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#EAF4FF"/>
+  <ellipse cx="200" cy="264" rx="84" ry="10" fill="#23304D" opacity="0.14"/>
+
+  <!-- Playful decorative floating sparkles around the big glossy ZERO -->
+  <g fill="#FFC93C">
+    <path d="M88 92 Q 88 102, 98 102 Q 88 102, 88 112 Q 88 102, 78 102 Q 88 102, 88 92 Z"/>
+    <path d="M312 84 Q 312 94, 322 94 Q 312 94, 312 104 Q 312 94, 302 94 Q 312 94, 312 84 Z"/>
+    <path d="M314 202 Q 314 210, 322 210 Q 314 210, 314 218 Q 314 210, 306 210 Q 314 210, 314 202 Z"/>
+    <circle cx="96" cy="206" r="5" fill="#70B8FF"/>
+  </g>
+
+  <!-- Big bold chunky glossy 3D-style Numeral 0 (cleanly paired in style with six.svg!) -->
+  <text x="206" y="238" text-anchor="middle" font-family="Fredoka, 'Nunito', 'Arial Rounded MT Bold', sans-serif" font-weight="800" font-size="242" fill="#113280" opacity="0.22">0</text>
+  <text x="200" y="232" text-anchor="middle" font-family="Fredoka, 'Nunito', 'Arial Rounded MT Bold', sans-serif" font-weight="800" font-size="242" fill="url(#zer-num)" stroke="#113280" stroke-width="2" stroke-opacity="0.32" stroke-linejoin="round">0</text>
+
+  <!-- Glossy curved sheen along the upper-left curve of the 0 -->
+  <path d="M148 110 C 154 84, 174 72, 194 72" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+</svg>

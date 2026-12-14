@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="c-sentence-scale" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9B8FF"/>
+      <stop offset="1" stop-color="#9C78FF"/>
+    </linearGradient>
+    <linearGradient id="c-sentence-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9995C"/>
+      <stop offset="0.5" stop-color="#A86434"/>
+      <stop offset="1" stop-color="#6B3E26"/>
+    </linearGradient>
+    <linearGradient id="c-sentence-handle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C98A52"/>
+      <stop offset="1" stop-color="#6B3E26"/>
+    </linearGradient>
+    <linearGradient id="c-sentence-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#E0A42A"/>
+    </linearGradient>
+    <linearGradient id="c-sentence-block" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8E5226"/>
+      <stop offset="0.4" stop-color="#C98A52"/>
+      <stop offset="1" stop-color="#6B3E26"/>
+    </linearGradient>
+  </defs>
+  <path d="M44 86 C 86 24, 262 8, 336 48 C 398 82, 398 208, 350 252 C 298 296, 112 296, 58 258 C 8 224, 8 140, 44 86 Z" fill="#ECE5FF"/>
+
+  <!-- scales of justice (background) -->
+  <g opacity="0.95">
+    <rect x="194" y="40" width="12" height="190" rx="4" fill="url(#c-sentence-scale)"/>
+    <circle cx="200" cy="36" r="10" fill="#B39DFF"/>
+    <path d="M70 66 C 130 54, 270 54, 330 66" fill="none" stroke="#B39DFF" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="70" cy="66" r="6" fill="#9C78FF"/>
+    <circle cx="330" cy="66" r="6" fill="#9C78FF"/>
+    <g stroke="#B39DFF" stroke-width="2.5">
+      <line x1="70" y1="66" x2="40" y2="130"/><line x1="70" y1="66" x2="100" y2="130"/>
+      <line x1="330" y1="66" x2="300" y2="130"/><line x1="330" y1="66" x2="360" y2="130"/>
+    </g>
+    <path d="M36 130 L 104 130 C 100 152, 84 160, 70 160 C 56 160, 40 152, 36 130 Z" fill="url(#c-sentence-scale)"/>
+    <path d="M296 130 L 364 130 C 360 152, 344 160, 330 160 C 316 160, 300 152, 296 130 Z" fill="url(#c-sentence-scale)"/>
+    <path d="M160 232 C 170 220, 230 220, 240 232 Z" fill="#B39DFF"/>
+  </g>
+  <ellipse cx="206" cy="268" rx="130" ry="10" fill="#23304D" opacity="0.15"/>
+
+  <!-- sound block -->
+  <ellipse cx="200" cy="254" rx="80" ry="16" fill="#6B3E26"/>
+  <rect x="120" y="232" width="160" height="22" fill="url(#c-sentence-block)"/>
+  <ellipse cx="200" cy="232" rx="80" ry="16" fill="#D9995C"/>
+  <ellipse cx="200" cy="232" rx="64" ry="11" fill="none" stroke="#B9773E" stroke-width="2"/>
+  <ellipse cx="200" cy="232" rx="40" ry="7" fill="none" stroke="#C98A52" stroke-width="2"/>
+
+  <!-- impact lines -->
+  <g stroke="#7C4DFF" stroke-width="5" stroke-linecap="round">
+    <line x1="112" y1="212" x2="92" y2="200"/>
+    <line x1="108" y1="232" x2="82" y2="232"/>
+    <line x1="122" y1="194" x2="108" y2="176"/>
+    <line x1="286" y1="212" x2="306" y2="200"/>
+    <line x1="292" y1="232" x2="318" y2="232"/>
+    <line x1="278" y1="194" x2="292" y2="176"/>
+  </g>
+  <g fill="#FFC93C">
+    <path d="M140 240 l3 -9 3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 Z"/>
+    <path d="M262 244 l2 -6 2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 Z"/>
+  </g>
+
+  <!-- gavel striking -->
+  <g transform="translate(0 6) rotate(-24 196 196)">
+    <rect x="214" y="186" width="150" height="16" rx="7" fill="url(#c-sentence-handle)"/>
+    <rect x="220" y="189" width="130" height="4" rx="2" fill="#FFFFFF" opacity="0.3"/>
+    <circle cx="364" cy="194" r="10" fill="#8E5226"/>
+    <rect x="150" y="160" width="74" height="66" rx="14" fill="url(#c-sentence-wood)"/>
+    <rect x="142" y="164" width="16" height="58" rx="6" fill="#8E5226"/>
+    <rect x="216" y="164" width="16" height="58" rx="6" fill="#8E5226"/>
+    <rect x="164" y="160" width="7" height="66" fill="url(#c-sentence-gold)"/>
+    <rect x="203" y="160" width="7" height="66" fill="url(#c-sentence-gold)"/>
+    <rect x="150" y="166" width="74" height="7" rx="3" fill="#FFFFFF" opacity="0.28"/>
+  </g>
+</svg>

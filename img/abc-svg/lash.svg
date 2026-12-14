@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="lsh-lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE6D4"/><stop offset="0.6" stop-color="#F7C5A4"/><stop offset="1" stop-color="#EDA57E"/></linearGradient>
+    <radialGradient id="lsh-shadow" cx="50%" cy="62%" r="55%"><stop offset="0" stop-color="#FF9CC2" stop-opacity="0.55"/><stop offset="0.7" stop-color="#FFB8D4" stop-opacity="0.22"/><stop offset="1" stop-color="#FFB8D4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="lsh-dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#23304D"/><stop offset="1" stop-color="#141D33"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FDECF6"/>
+  <ellipse cx="200" cy="256" rx="118" ry="10" fill="#23304D" opacity="0.1"/>
+
+  <!-- Lineless soft closed-eyelid dome -->
+  <path d="M74 166 C 102 92, 298 92, 326 166 C 276 202, 124 202, 74 166 Z" fill="url(#lsh-lid)"/>
+  <ellipse cx="200" cy="148" rx="108" ry="42" fill="url(#lsh-shadow)"/>
+  <path d="M104 128 C 148 96, 252 96, 296 128" fill="none" stroke="#DFA07A" stroke-width="3.2" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Lush, graceful sweeping eyelashes -->
+  <path d="M98 176 C 84 196, 68 208, 52 212 C 70 218, 92 204, 108 182 Z" fill="url(#lsh-dark)"/>
+  <path d="M128 184 C 116 212, 102 228, 84 238 C 108 240, 128 220, 140 188 Z" fill="url(#lsh-dark)"/>
+  <path d="M162 190 C 156 222, 146 244, 134 258 C 156 254, 170 228, 176 192 Z" fill="url(#lsh-dark)"/>
+  <path d="M196 192 C 198 228, 200 250, 204 266 C 218 252, 218 224, 212 192 Z" fill="url(#lsh-dark)"/>
+  <path d="M230 190 C 238 224, 250 246, 266 258 C 266 238, 254 214, 244 188 Z" fill="url(#lsh-dark)"/>
+  <path d="M262 184 C 276 214, 296 230, 318 238 C 306 218, 290 202, 276 180 Z" fill="url(#lsh-dark)"/>
+  <path d="M294 174 C 314 194, 336 204, 356 206 C 340 190, 322 178, 306 168 Z" fill="url(#lsh-dark)"/>
+
+  <path d="M72 162 C 122 204, 278 204, 328 162" fill="none" stroke="#23304D" stroke-width="11" stroke-linecap="round"/>
+  <path d="M104 176 C 152 194, 248 194, 296 176" fill="none" stroke="#53689E" stroke-width="2.8" stroke-linecap="round" opacity="0.6"/>
+
+  <path d="M76 238 Q 76 245, 83 245 Q 76 245, 76 252 Q 76 245, 69 245 Q 76 245, 76 238 Z" fill="#E2408A"/>
+  <path d="M336 224 Q 336 231, 343 231 Q 336 231, 336 238 Q 336 231, 329 231 Q 336 231, 336 224 Z" fill="#FFC93C"/>
+  <path d="M296 76 Q 296 82, 302 82 Q 296 82, 296 88 Q 296 82, 290 82 Q 296 82, 296 76 Z" fill="#7C4DFF"/>
+</svg>

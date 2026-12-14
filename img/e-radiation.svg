@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="e-radiation-barrel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E8A820"/>
+      <stop offset="0.25" stop-color="#FFE27A"/>
+      <stop offset="0.6" stop-color="#FFC93C"/>
+      <stop offset="1" stop-color="#C98A12"/>
+    </linearGradient>
+    <linearGradient id="e-radiation-rib" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C98A12"/>
+      <stop offset="0.3" stop-color="#FFD45C"/>
+      <stop offset="1" stop-color="#A86F10"/>
+    </linearGradient>
+    <radialGradient id="e-radiation-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#B6FF6A" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#7EDB8F" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7EDB8F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="e-radiation-goo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C8FF5A"/>
+      <stop offset="1" stop-color="#5FD02E"/>
+    </linearGradient>
+    <pattern id="e-radiation-stripes" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="24" height="24" fill="#FFC93C"/>
+      <rect width="12" height="24" fill="#23304D"/>
+    </pattern>
+  </defs>
+  <!-- backdrop -->
+  <path d="M60 70 C98 22 196 12 272 22 C346 32 390 90 382 160 C374 230 322 280 218 284 C126 288 48 266 26 198 C12 152 28 108 60 70 Z" fill="#DDF6E6"/>
+  <!-- glow -->
+  <ellipse cx="230" cy="250" rx="170" ry="46" fill="url(#e-radiation-glow)"/>
+  <!-- warning stripe barrier (ground) -->
+  <g>
+    <rect x="22" y="200" width="70" height="20" rx="4" fill="url(#e-radiation-stripes)"/>
+    <rect x="28" y="220" width="8" height="38" fill="#5B6785"/>
+    <rect x="78" y="220" width="8" height="38" fill="#5B6785"/>
+    <rect x="308" y="200" width="70" height="20" rx="4" fill="url(#e-radiation-stripes)"/>
+    <rect x="314" y="220" width="8" height="38" fill="#5B6785"/>
+    <rect x="364" y="220" width="8" height="38" fill="#5B6785"/>
+  </g>
+  <!-- puddle -->
+  <path d="M150 246 C150 234 196 230 236 232 C280 234 330 236 340 248 C350 262 300 270 250 268 C220 274 170 272 156 262 C146 256 150 250 150 246 Z" fill="url(#e-radiation-goo)"/>
+  <path d="M176 244 C196 238 230 238 250 240" stroke="#EFFFC0" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <ellipse cx="300" cy="256" rx="10" ry="3" fill="#EFFFC0" opacity="0.8"/>
+  <g fill="#C8FF5A"><circle cx="352" cy="262" r="5"/><circle cx="140" cy="262" r="4"/><circle cx="364" cy="252" r="3"/></g>
+  <!-- barrel shadow -->
+  <ellipse cx="200" cy="246" rx="74" ry="10" fill="#23304D" opacity="0.2"/>
+  <!-- barrel -->
+  <g>
+    <path d="M130 56 L270 56 L270 236 C270 248 130 248 130 236 Z" fill="url(#e-radiation-barrel)"/>
+    <ellipse cx="200" cy="56" rx="70" ry="14" fill="#E8A820"/>
+    <ellipse cx="200" cy="56" rx="62" ry="10" fill="#FFD45C"/>
+    <ellipse cx="200" cy="57" rx="56" ry="7.5" fill="#E8A820"/>
+    <circle cx="228" cy="55" r="5" fill="#C98A12"/>
+    <!-- stripe bands -->
+    <path d="M130 74 L270 74 L270 92 C270 98 130 98 130 92 Z" fill="url(#e-radiation-stripes)"/>
+    <path d="M130 200 L270 200 L270 218 C270 224 130 224 130 218 Z" fill="url(#e-radiation-stripes)"/>
+    <path d="M130 92 C130 98 270 98 270 92" stroke="url(#e-radiation-rib)" stroke-width="5" fill="none"/>
+    <path d="M130 74 C130 80 270 80 270 74" stroke="url(#e-radiation-rib)" stroke-width="4" fill="none"/>
+    <path d="M130 218 C130 224 270 224 270 218" stroke="url(#e-radiation-rib)" stroke-width="5" fill="none"/>
+    <path d="M130 200 C130 206 270 206 270 200" stroke="url(#e-radiation-rib)" stroke-width="4" fill="none"/>
+    <path d="M146 104 L146 192" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.4"/>
+    <!-- trefoil -->
+    <circle cx="200" cy="148" r="50" fill="#FFE27A"/>
+    <g fill="#23304D">
+      <circle cx="200" cy="148" r="8"/>
+      <path d="M187.0 148.0 L158.0 148.0 A42 42 0 0 1 179.0 111.6 L193.5 136.7 A13 13 0 0 0 187.0 148.0 Z"/>
+      <path d="M206.5 136.7 L221.0 111.6 A42 42 0 0 1 242.0 148.0 L213.0 148.0 A13 13 0 0 0 206.5 136.7 Z"/>
+      <path d="M206.5 159.3 L221.0 184.4 A42 42 0 0 1 179.0 184.4 L193.5 159.3 A13 13 0 0 0 206.5 159.3 Z"/>
+    </g>
+    <!-- leak -->
+    <path d="M236 224 C238 232 234 240 240 246 L250 246 C250 238 246 232 244 224 Z" fill="url(#e-radiation-goo)"/>
+    <path d="M234 222 C236 216 246 216 248 222 C246 226 236 226 234 222 Z" fill="#5FD02E"/>
+  </g>
+  <!-- glow bubbles + sparkles -->
+  <g fill="#B6FF6A" opacity="0.85">
+    <circle cx="112" cy="226" r="4"/><circle cx="292" cy="222" r="5"/><circle cx="306" cy="200" r="3"/><circle cx="100" cy="206" r="2.5"/>
+  </g>
+  <g stroke="#7EDB8F" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M118 120 C108 128 108 140 116 148" opacity="0.8"/>
+    <path d="M104 110 C88 124 88 146 102 160" opacity="0.5"/>
+    <path d="M282 120 C292 128 292 140 284 148" opacity="0.8"/>
+    <path d="M296 110 C312 124 312 146 298 160" opacity="0.5"/>
+  </g>
+</svg>

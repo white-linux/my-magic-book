@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="isl-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8FD4FF"/>
+      <stop offset="1" stop-color="#E6F6FF"/>
+    </linearGradient>
+    <linearGradient id="isl-sand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#F2B84B"/>
+    </linearGradient>
+    <linearGradient id="isl-sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3FB6F5"/>
+      <stop offset="1" stop-color="#1E6FD9"/>
+    </linearGradient>
+    <clipPath id="isl-clip">
+      <path d="M44 82 C 90 22, 282 14, 348 58 C 398 92, 394 214, 344 254 C 292 294, 106 294, 54 254 C 6 218, 6 138, 44 82 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#isl-clip)">
+    <rect width="400" height="300" fill="url(#isl-sky)"/>
+    <!-- Cheerful sun & clouds -->
+    <circle cx="318" cy="70" r="28" fill="#FFC93C"/>
+    <circle cx="318" cy="70" r="38" fill="#FFE680" opacity="0.28"/>
+    <path d="M68 78 C 68 66, 86 62, 94 70 C 102 56, 126 58, 130 72 C 140 72, 144 84, 132 86 L 74 86 C 64 86, 62 80, 68 78 Z" fill="#FFFFFF" opacity="0.9"/>
+    <!-- Turquoise ocean surrounding the island -->
+    <rect x="0" y="206" width="400" height="94" fill="url(#isl-sea)"/>
+    <!-- Golden sandy tropical island mound -->
+    <path d="M74 226 C 98 178, 302 178, 326 226 C 280 244, 120 244, 74 226 Z" fill="url(#isl-sand)"/>
+    <!-- Tall curved palm tree trunk (left-center) -->
+    <path d="M182 196 C 172 156, 166 120, 186 92" fill="none" stroke="#B57542" stroke-width="16" stroke-linecap="round"/>
+    <path d="M174 176 L 188 172 M170 152 L 184 148 M172 128 L 186 126" stroke="#8C5328" stroke-width="3" stroke-linecap="round"/>
+    <!-- Smaller curved palm tree trunk (right) -->
+    <path d="M236 196 C 246 164, 256 144, 246 122" fill="none" stroke="#B57542" stroke-width="12" stroke-linecap="round"/>
+    <!-- Lush green palm fronds (big palm) -->
+    <path d="M186 92 C 148 72, 114 84, 102 108 C 128 96, 158 98, 186 92 Z" fill="#22B26A"/>
+    <path d="M186 92 C 166 56, 130 48, 108 66 C 138 66, 164 76, 186 92 Z" fill="#4AD17E"/>
+    <path d="M186 92 C 214 54, 250 56, 266 78 C 238 72, 210 80, 186 92 Z" fill="#4AD17E"/>
+    <path d="M186 92 C 226 78, 256 96, 264 122 C 238 104, 212 100, 186 92 Z" fill="#22B26A"/>
+    <path d="M186 92 C 166 106, 144 124, 138 144 C 158 128, 174 114, 186 92 Z" fill="#168A50"/>
+    <!-- Coconuts -->
+    <circle cx="180" cy="100" r="8" fill="#7D4A24"/>
+    <circle cx="192" cy="102" r="8" fill="#6B3E26"/>
+    <!-- Lush palm fronds (second palm) -->
+    <path d="M246 122 C 220 106, 198 114, 190 132 C 210 124, 228 124, 246 122 Z" fill="#168A50"/>
+    <path d="M246 122 C 266 96, 294 102, 304 120 C 284 114, 264 116, 246 122 Z" fill="#4AD17E"/>
+    <path d="M246 122 C 276 116, 298 130, 302 150 C 282 134, 264 130, 246 122 Z" fill="#22B26A"/>
+    <!-- Sparkling waves lapping around island -->
+    <path d="M52 232 Q 110 218, 172 234 T 292 234 T 360 228" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.82"/>
+    <path d="M84 256 Q 140 246, 200 256 T 318 256" fill="none" stroke="#BFE8FF" stroke-width="4.5" stroke-linecap="round" opacity="0.72"/>
+  </g>
+</svg>

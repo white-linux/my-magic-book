@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="win-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#87CEFF"/>
+      <stop offset="1" stop-color="#E6F7FF"/>
+    </linearGradient>
+    <linearGradient id="win-wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D48B48"/>
+      <stop offset="0.55" stop-color="#B06828"/>
+      <stop offset="1" stop-color="#854816"/>
+    </linearGradient>
+    <linearGradient id="win-curt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7BA9"/>
+      <stop offset="0.55" stop-color="#F05288"/>
+      <stop offset="1" stop-color="#C93268"/>
+    </linearGradient>
+    <clipPath id="win-pane">
+      <rect x="114" y="64" width="172" height="170" rx="6"/>
+    </clipPath>
+  </defs>
+  <!-- Soft warm-yellow organic house-style blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF4DB"/>
+  <ellipse cx="200" cy="266" rx="124" ry="9" fill="#23304D" opacity="0.12"/>
+
+  <!-- Outer wooden window casing -->
+  <rect x="102" y="52" width="196" height="194" rx="10" fill="url(#win-wood)" stroke="#6B370E" stroke-width="1.2" stroke-opacity="0.22"/>
+
+  <!-- Sunny outside view seen clearly through the window glass! -->
+  <g clip-path="url(#win-pane)">
+    <rect x="114" y="64" width="172" height="170" fill="url(#win-sky)"/>
+    <!-- bright sun -->
+    <circle cx="248" cy="100" r="18" fill="#FFD43B"/>
+    <!-- fluffy white cloud -->
+    <g fill="#FFFFFF" opacity="0.95">
+      <circle cx="146" cy="106" r="13"/><circle cx="162" cy="100" r="16"/><circle cx="178" cy="107" r="12"/>
+      <rect x="142" y="106" width="38" height="10" rx="5"/>
+    </g>
+    <!-- rolling green hills outside -->
+    <path d="M110 198 Q 160 166, 218 194 Q 258 176, 294 196 L 294 240 L 110 240 Z" fill="#6BCB77"/>
+    <path d="M110 212 Q 200 192, 294 214 L 294 240 L 110 240 Z" fill="#4BB55B"/>
+    <!-- diagonal glass sheen streaks -->
+    <g fill="#FFFFFF" opacity="0.32">
+      <path d="M126 142 L 172 64 L 188 64 L 142 142 Z"/>
+      <path d="M210 234 L 266 148 L 280 148 L 224 234 Z"/>
+    </g>
+  </g>
+
+  <!-- Crisp 4-pane wooden mullions (cross frame) -->
+  <rect x="114" y="64" width="172" height="170" rx="4" fill="none" stroke="#6B370E" stroke-width="2.5"/>
+  <rect x="194" y="62" width="12" height="174" fill="url(#win-wood)" stroke="#6B370E" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="112" y="142" width="176" height="12" fill="url(#win-wood)" stroke="#6B370E" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- Cute metallic latch handle -->
+  <rect x="197" y="160" width="6" height="16" rx="3" fill="#FFC93C" stroke="#9C6008" stroke-width="1.2" stroke-opacity="0.22"/>
+
+  <!-- Curtain rod across top -->
+  <rect x="74" y="42" width="252" height="8" rx="4" fill="#7D4922" stroke="#4F2B10" stroke-width="1.2" stroke-opacity="0.22"/>
+  <circle cx="72" cy="46" r="7" fill="#FFC93C" stroke="#9C6008" stroke-width="1.2" stroke-opacity="0.22"/>
+  <circle cx="328" cy="46" r="7" fill="#FFC93C" stroke="#9C6008" stroke-width="1.2" stroke-opacity="0.22"/>
+
+  <!-- Tied-back cheerful pink curtains framing both sides -->
+  <!-- Left curtain -->
+  <path d="M84 46 L 144 46 C 142 104, 128 134, 114 156 C 126 184, 128 214, 120 242 L 82 242 C 80 184, 80 112, 84 46 Z" fill="url(#win-curt)" stroke="#9C1D4B" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <path d="M98 52 C 98 106, 98 148, 96 238" fill="none" stroke="#FFA3C4" stroke-width="3" opacity="0.55"/>
+  <rect x="82" y="152" width="34" height="8" rx="4" fill="#FFC93C" stroke="#9C6008" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- Right curtain -->
+  <path d="M316 46 L 256 46 C 258 104, 272 134, 286 156 C 274 184, 272 214, 280 242 L 318 242 C 320 184, 320 112, 316 46 Z" fill="url(#win-curt)" stroke="#9C1D4B" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <path d="M302 52 C 302 106, 302 148, 304 238" fill="none" stroke="#FFA3C4" stroke-width="3" opacity="0.55"/>
+  <rect x="284" y="152" width="34" height="8" rx="4" fill="#FFC93C" stroke="#9C6008" stroke-width="1.2" stroke-opacity="0.22"/>
+
+  <!-- Sturdy wooden windowsill -->
+  <rect x="78" y="238" width="244" height="18" rx="6" fill="url(#win-wood)" stroke="#6B370E" stroke-width="1.2" stroke-opacity="0.22"/>
+  <path d="M90 244 L 310 244" stroke="#F0B578" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- Little potted plant sitting on the windowsill -->
+  <g transform="translate(242 238)">
+    <path d="M-14 -24 L 14 -24 L 10 0 L -10 0 Z" fill="#E66440" stroke="#9C381C" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+    <rect x="-16" y="-28" width="32" height="6" rx="2.5" fill="#F27A57" stroke="#9C381C" stroke-width="1.2" stroke-opacity="0.22"/>
+    <path d="M0 -28 L 0 -46" stroke="#22A858" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M0 -34 C -12 -42, -16 -34, -8 -28 Z" fill="#4BD166" stroke="#1A7A3A" stroke-width="1.2" stroke-opacity="0.22"/>
+    <path d="M0 -34 C 12 -42, 16 -34, 8 -28 Z" fill="#4BD166" stroke="#1A7A3A" stroke-width="1.2" stroke-opacity="0.22"/>
+    <circle cx="0" cy="-50" r="8" fill="#FF5A4E" stroke="#B02016" stroke-width="1.2" stroke-opacity="0.22"/>
+    <circle cx="0" cy="-50" r="3.5" fill="#FFE066"/>
+  </g>
+</svg>

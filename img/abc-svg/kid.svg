@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="kd-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2C8"/><stop offset="1" stop-color="#F2BF98"/></linearGradient>
+    <linearGradient id="kd-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5AA2FF"/><stop offset="1" stop-color="#255CD4"/></linearGradient>
+    <linearGradient id="kd-cap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8C5A"/><stop offset="1" stop-color="#EF4A36"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E3F0FF"/>
+  <ellipse cx="200" cy="272" rx="84" ry="10" fill="#23304D" opacity="0.14"/>
+
+  <!-- Playful jumping/waving happy KID (matching boy.svg & girl.svg proportions!) -->
+  <rect x="174" y="216" width="16" height="44" rx="8" fill="url(#kd-skin)"/>
+  <rect x="210" y="216" width="16" height="44" rx="8" fill="url(#kd-skin)"/>
+  <ellipse cx="178" cy="262" rx="18" ry="10" fill="#EF4A36"/>
+  <ellipse cx="222" cy="262" rx="18" ry="10" fill="#EF4A36"/>
+  <rect x="164" y="264" width="28" height="4" rx="2" fill="#FFFFFF"/>
+  <rect x="208" y="264" width="28" height="4" rx="2" fill="#FFFFFF"/>
+
+  <!-- Cheerful raised arms -->
+  <path d="M164 166 C 140 156, 124 140, 118 122" fill="none" stroke="url(#kd-skin)" stroke-width="15" stroke-linecap="round"/>
+  <path d="M236 166 C 260 156, 276 140, 282 122" fill="none" stroke="url(#kd-skin)" stroke-width="15" stroke-linecap="round"/>
+
+  <!-- Denim shorts & striped t-shirt -->
+  <path d="M164 200 L 236 200 L 240 230 L 206 230 L 200 216 L 194 230 L 160 230 Z" fill="#2D4A8A"/>
+  <path d="M164 158 C 164 148, 236 148, 236 158 L 238 206 L 162 206 Z" fill="url(#kd-shirt)"/>
+  <rect x="163" y="174" width="74" height="12" fill="#FFC93C"/>
+  <path d="M180 150 Q 200 164, 220 150" fill="#FFFFFF" opacity="0.88"/>
+
+  <!-- Neck, ears & cheerful kid head -->
+  <rect x="190" y="138" width="20" height="18" rx="8" fill="url(#kd-skin)"/>
+  <ellipse cx="150" cy="106" rx="9" ry="11" fill="url(#kd-skin)"/>
+  <ellipse cx="250" cy="106" rx="9" ry="11" fill="url(#kd-skin)"/>
+  <circle cx="200" cy="104" r="45" fill="url(#kd-skin)"/>
+
+  <!-- Cute playful red & yellow baseball cap -->
+  <path d="M154 92 C 154 50, 246 50, 246 92 Z" fill="url(#kd-cap)"/>
+  <ellipse cx="200" cy="92" rx="58" ry="10" fill="#FFC93C"/>
+  <circle cx="200" cy="54" r="6" fill="#FFC93C"/>
+
+  <!-- Sparkling eyes, blush & big joyful smile -->
+  <circle cx="182" cy="108" r="6.5" fill="#23304D"/><circle cx="184" cy="105.5" r="2.3" fill="#FFFFFF"/>
+  <circle cx="218" cy="108" r="6.5" fill="#23304D"/><circle cx="220" cy="105.5" r="2.3" fill="#FFFFFF"/>
+  <circle cx="168" cy="120" r="8" fill="#FF85B8" opacity="0.45"/>
+  <circle cx="232" cy="120" r="8" fill="#FF85B8" opacity="0.45"/>
+  <path d="M184 123 C 191 136, 209 136, 216 123" fill="none" stroke="#23304D" stroke-width="3.2" stroke-linecap="round"/>
+
+  <path d="M78 86 Q 78 93, 85 93 Q 78 93, 78 100 Q 78 93, 71 93 Q 78 93, 78 86 Z" fill="#FFC93C"/>
+  <path d="M322 168 Q 322 174, 328 174 Q 322 174, 322 180 Q 322 174, 316 174 Q 322 174, 322 168 Z" fill="#22B26A"/>
+</svg>

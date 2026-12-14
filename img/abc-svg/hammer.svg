@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="hm-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5C075"/><stop offset="0.55" stop-color="#D98B3E"/><stop offset="1" stop-color="#A65E1E"/></linearGradient>
+    <linearGradient id="hm-head" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9CB0CC"/><stop offset="0.55" stop-color="#607596"/><stop offset="1" stop-color="#374969"/></linearGradient>
+    <linearGradient id="hm-grip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4B669E"/><stop offset="1" stop-color="#253863"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF0E0"/>
+  <ellipse cx="204" cy="258" rx="114" ry="11" fill="#23304D" opacity="0.14"/>
+
+  <!-- Lineless friendly claw HAMMER -->
+  <g transform="translate(202 152) rotate(-42)">
+    <!-- Handle -->
+    <rect x="-132" y="-12" width="218" height="24" rx="11" fill="url(#hm-wood)"/>
+    <path d="M-54 -5 L 62 -5" stroke="#FFE6BA" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+    <!-- Comfy navy rubber grip -->
+    <rect x="-134" y="-14" width="76" height="28" rx="12" fill="url(#hm-grip)"/>
+    <g stroke="#7A95C9" stroke-width="3" stroke-linecap="round" opacity="0.55">
+      <line x1="-114" y1="-9" x2="-114" y2="9"/>
+      <line x1="-100" y1="-9" x2="-100" y2="9"/>
+      <line x1="-86" y1="-9" x2="-86" y2="9"/>
+      <line x1="-72" y1="-9" x2="-72" y2="9"/>
+    </g>
+    <!-- Steel hammer head + curved claw -->
+    <path d="M48 -24 L 90 -24 L 90 -44 C 90 -56, 74 -72, 44 -82 C 62 -62, 64 -44, 52 -32 L 48 -24 Z" fill="url(#hm-head)"/>
+    <rect x="46" y="-30" width="48" height="92" rx="10" fill="url(#hm-head)"/>
+    <!-- Flat striking face cap -->
+    <rect x="40" y="54" width="60" height="18" rx="7" fill="#BACAE0"/>
+    <path d="M56 -18 L 56 44" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity="0.38"/>
+  </g>
+
+  <path d="M88 102 Q 88 109, 95 109 Q 88 109, 88 116 Q 88 109, 81 109 Q 88 109, 88 102 Z" fill="#FFC93C"/>
+  <path d="M316 184 Q 316 190, 322 190 Q 316 190, 316 196 Q 316 190, 310 190 Q 316 190, 316 184 Z" fill="#EF4A36"/>
+</svg>

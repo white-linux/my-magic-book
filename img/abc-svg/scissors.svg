@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="scs-blade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#D5E0F2"/>
+      <stop offset="1" stop-color="#8F9EB8"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E0EAFF"/>
+  <ellipse cx="204" cy="264" rx="132" ry="10" fill="#23304D" opacity="0.12"/>
+  <!-- Upper blade (going up-right) -->
+  <path d="M168 158 L 326 70 C 338 64, 348 74, 340 86 L 194 180 Z" fill="url(#scs-blade)" stroke="#7F8FA8" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M210 142 L 322 78" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.8"/>
+  <!-- Lower blade (going down-right) -->
+  <path d="M168 142 L 326 230 C 338 236, 348 226, 340 214 L 194 120 Z" fill="url(#scs-blade)" stroke="#7F8FA8" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M210 158 L 322 222" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.7"/>
+  <!-- Two clean ergonomic blue finger handles -->
+  <path d="M142 114 L 184 142" stroke="#2D6BEF" stroke-width="18" stroke-linecap="round"/>
+  <ellipse cx="106" cy="98" rx="38" ry="27" transform="rotate(18 106 98)" fill="none" stroke="#2D6BEF" stroke-width="18"/>
+  <ellipse cx="106" cy="98" rx="38" ry="27" transform="rotate(18 106 98)" fill="none" stroke="#6FA0FF" stroke-width="5" opacity="0.55"/>
+  <path d="M142 186 L 184 158" stroke="#2D6BEF" stroke-width="18" stroke-linecap="round"/>
+  <ellipse cx="106" cy="202" rx="38" ry="27" transform="rotate(-18 106 202)" fill="none" stroke="#2D6BEF" stroke-width="18"/>
+  <ellipse cx="106" cy="202" rx="38" ry="27" transform="rotate(-18 106 202)" fill="none" stroke="#6FA0FF" stroke-width="5" opacity="0.55"/>
+  <!-- Center metallic pivot screw -->
+  <circle cx="192" cy="150" r="10" fill="#FFFFFF" stroke="#64739A" stroke-width="3.5"/>
+  <circle cx="192" cy="150" r="4" fill="#64739A"/>
+  <!-- Sparkle -->
+  <path d="M312 138 Q 312 146, 320 146 Q 312 146, 312 154 Q 312 146, 304 146 Q 312 146, 312 138 Z" fill="#FFC93C"/>
+</svg>

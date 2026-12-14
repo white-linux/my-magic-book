@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="sky-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3BA4F5"/>
+      <stop offset="0.55" stop-color="#78C8FF"/>
+      <stop offset="1" stop-color="#D4F0FF"/>
+    </linearGradient>
+    <clipPath id="sky-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#sky-clip)">
+    <rect width="400" height="300" fill="url(#sky-bg)"/>
+    <!-- Soft distant low cloud horizon band at bottom -->
+    <path d="M0 248 Q 70 220, 140 242 Q 210 214, 286 240 Q 344 222, 400 242 L 400 300 L 0 300 Z" fill="#FFFFFF" opacity="0.65"/>
+    <!-- Big fluffy white cloud (left-upper) -->
+    <g>
+      <circle cx="106" cy="112" r="28" fill="#E3F2FF" transform="translate(0 5)"/>
+      <circle cx="142" cy="96" r="36" fill="#E3F2FF" transform="translate(0 5)"/>
+      <circle cx="182" cy="110" r="28" fill="#E3F2FF" transform="translate(0 5)"/>
+      <rect x="98" y="112" width="90" height="28" rx="14" fill="#E3F2FF" transform="translate(0 5)"/>
+      <circle cx="106" cy="112" r="28" fill="#FFFFFF"/>
+      <circle cx="142" cy="96" r="36" fill="#FFFFFF"/>
+      <circle cx="182" cy="110" r="28" fill="#FFFFFF"/>
+      <rect x="98" y="112" width="90" height="28" rx="14" fill="#FFFFFF"/>
+    </g>
+    <!-- Fluffy white cloud (right-mid) -->
+    <g>
+      <circle cx="242" cy="176" r="26" fill="#E3F2FF" transform="translate(0 5)"/>
+      <circle cx="278" cy="158" r="36" fill="#E3F2FF" transform="translate(0 5)"/>
+      <circle cx="318" cy="172" r="28" fill="#E3F2FF" transform="translate(0 5)"/>
+      <rect x="234" y="176" width="92" height="28" rx="14" fill="#E3F2FF" transform="translate(0 5)"/>
+      <circle cx="242" cy="176" r="26" fill="#FFFFFF"/>
+      <circle cx="278" cy="158" r="36" fill="#FFFFFF"/>
+      <circle cx="318" cy="172" r="28" fill="#FFFFFF"/>
+      <rect x="234" y="176" width="92" height="28" rx="14" fill="#FFFFFF"/>
+    </g>
+    <!-- Small drifting cloud (bottom-left) -->
+    <g opacity="0.92">
+      <circle cx="104" cy="212" r="20" fill="#FFFFFF"/>
+      <circle cx="130" cy="204" r="24" fill="#FFFFFF"/>
+      <circle cx="154" cy="214" r="18" fill="#FFFFFF"/>
+      <rect x="98" y="212" width="62" height="18" rx="9" fill="#FFFFFF"/>
+    </g>
+    <!-- Cheerful soaring birds high in the blue sky -->
+    <g fill="none" stroke="#1E5CA8" stroke-width="3.5" stroke-linecap="round">
+      <path d="M236 86 Q 246 74, 256 86 Q 266 74, 276 86"/>
+      <path d="M286 106 Q 294 96, 302 106 Q 310 96, 318 106"/>
+      <path d="M188 158 Q 195 150, 202 158 Q 209 150, 216 158"/>
+    </g>
+    <!-- Soft bright sky sparkles -->
+    <path d="M214 58 Q 214 66, 222 66 Q 214 66, 214 74 Q 214 66, 206 66 Q 214 66, 214 58 Z" fill="#FFFFFF" opacity="0.9"/>
+    <path d="M326 68 Q 326 74, 332 74 Q 326 74, 326 80 Q 326 74, 320 74 Q 326 74, 326 68 Z" fill="#FFF2A6"/>
+  </g>
+</svg>

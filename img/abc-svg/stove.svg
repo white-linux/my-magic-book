@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="stove-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D6DEEC"/>
+    </linearGradient>
+    <linearGradient id="stove-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5B6785"/>
+      <stop offset="1" stop-color="#3A4562"/>
+    </linearGradient>
+    <linearGradient id="stove-pot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF8A73"/>
+      <stop offset="0.5" stop-color="#EF4A36"/>
+      <stop offset="1" stop-color="#C2321F"/>
+    </linearGradient>
+    <linearGradient id="stove-flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#2D6BEF"/>
+      <stop offset="1" stop-color="#8CC8FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M48 86 C 92 26, 278 16, 346 58 C 398 92, 394 214, 346 256 C 294 296, 104 296, 52 256 C 6 220, 10 142, 48 86 Z" fill="#E0EAFF"/>
+  <ellipse cx="200" cy="276" rx="136" ry="9" fill="#23304D" opacity="0.13"/>
+  <!-- back guard -->
+  <path d="M112 90 L 288 90 C 294 90, 298 94, 298 100 L 298 118 L 102 118 L 102 100 C 102 94, 106 90, 112 90 Z" fill="url(#stove-front)" stroke="#8C99B4" stroke-width="2.4"/>
+  <!-- hob (top, in perspective) -->
+  <path d="M102 116 L 298 116 L 330 170 L 70 170 Z" fill="url(#stove-top)" stroke="#2F3854" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <!-- burners -->
+  <g fill="#23304D" stroke="#9AA6BF" stroke-width="2.4">
+    <ellipse cx="150" cy="130" rx="26" ry="7"/>
+    <ellipse cx="250" cy="130" rx="26" ry="7"/>
+    <ellipse cx="136" cy="154" rx="34" ry="9"/>
+  </g>
+  <ellipse cx="150" cy="130" rx="10" ry="2.8" fill="#5B6785"/>
+  <ellipse cx="250" cy="130" rx="10" ry="2.8" fill="#5B6785"/>
+  <!-- blue gas flames on the front left burner -->
+  <g fill="url(#stove-flame)">
+    <path d="M106 154 C 104 146, 108 140, 110 134 C 112 140, 116 146, 114 154 Z"/>
+    <path d="M117 151 C 115 142, 119 136, 121 128 C 124 136, 128 142, 126 151 Z"/>
+    <path d="M130 150 C 128 140, 133 132, 136 124 C 139 132, 144 140, 142 150 Z"/>
+    <path d="M146 151 C 144 142, 148 136, 151 128 C 153 136, 157 142, 155 151 Z"/>
+    <path d="M158 154 C 156 146, 160 140, 162 134 C 164 140, 168 146, 166 154 Z"/>
+  </g>
+  <g fill="#CFE8FF" opacity="0.9">
+    <path d="M120 150 C 119 145, 121 141, 122 137 C 123 141, 125 145, 124 150 Z"/>
+    <path d="M133 149 C 132 143, 135 138, 136 134 C 138 138, 140 143, 139 149 Z"/>
+    <path d="M148 150 C 147 145, 149 141, 150 137 C 151 141, 153 145, 152 150 Z"/>
+  </g>
+  <!-- red pot on the front right burner -->
+  <ellipse cx="262" cy="156" rx="46" ry="10" fill="#23304D" opacity="0.5"/>
+  <path d="M220 100 L 304 100 L 304 150 C 304 160, 220 160, 220 150 Z" fill="url(#stove-pot)" stroke="#9E2414" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="204" y="108" width="18" height="9" rx="4.5" fill="#23304D"/>
+  <rect x="302" y="108" width="18" height="9" rx="4.5" fill="#23304D"/>
+  <ellipse cx="262" cy="100" rx="44" ry="10" fill="#FF8A73" stroke="#9E2414" stroke-width="1.2" stroke-opacity="0.22"/>
+  <ellipse cx="262" cy="96" rx="9" ry="5" fill="#23304D"/>
+  <path d="M230 116 L 230 146" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <!-- steam -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round">
+    <path d="M246 80 C 236 70, 254 62, 244 50"/>
+    <path d="M276 78 C 266 66, 286 58, 274 44"/>
+  </g>
+  <!-- front -->
+  <rect x="70" y="170" width="260" height="96" rx="8" fill="url(#stove-front)" stroke="#8C99B4" stroke-width="2.4"/>
+  <g fill="#F4F6FB" stroke="#5B6785" stroke-width="2.4">
+    <circle cx="106" cy="188" r="9"/><circle cx="136" cy="188" r="9"/>
+    <circle cx="264" cy="188" r="9"/><circle cx="294" cy="188" r="9"/>
+  </g>
+  <g stroke="#3E4A68" stroke-width="2.6" stroke-linecap="round">
+    <line x1="106" y1="188" x2="106" y2="181"/><line x1="136" y1="188" x2="141" y2="183"/>
+    <line x1="264" y1="188" x2="264" y2="181"/><line x1="294" y1="188" x2="294" y2="181"/>
+  </g>
+  <rect x="104" y="204" width="192" height="54" rx="8" fill="#3E4A68" stroke="#2F3854" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="116" y="214" width="168" height="36" rx="6" fill="#5B6785"/>
+  <path d="M124 248 L 150 216 L 164 216 L 138 248 Z" fill="#FFFFFF" opacity="0.15"/>
+  <rect x="150" y="198" width="100" height="8" rx="4" fill="#C9D2E3" stroke="#7D8AA6" stroke-width="1.6"/>
+  <!-- sparkles -->
+  <path d="M74 98 Q 74 107, 83 107 Q 74 107, 74 116 Q 74 107, 65 107 Q 74 107, 74 98 Z" fill="#FFC93C"/>
+  <path d="M340 128 Q 340 135, 347 135 Q 340 135, 340 142 Q 340 135, 333 135 Q 340 135, 340 128 Z" fill="#2D6BEF"/>
+</svg>

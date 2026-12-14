@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="book-cov" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7EDB8F"/>
+      <stop offset="0.45" stop-color="#22B26A"/>
+      <stop offset="1" stop-color="#168A50"/>
+    </linearGradient>
+    <linearGradient id="book-spine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#116E3F"/>
+      <stop offset="1" stop-color="#1A9959"/>
+    </linearGradient>
+    <linearGradient id="book-pages" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#ECE7DA"/>
+    </linearGradient>
+  </defs>
+  <path d="M52 76 C 102 22, 294 18, 348 70 C 396 118, 386 226, 334 262 C 278 298, 108 294, 56 252 C 8 210, 12 124, 52 76 Z" fill="#FFF3D6"/>
+  <ellipse cx="204" cy="268" rx="124" ry="10" fill="#23304D" opacity="0.14"/>
+  <!-- Back cover & page block -->
+  <rect x="108" y="54" width="194" height="206" rx="18" fill="#168A50"/>
+  <!-- Cream pages sticking out at bottom/right -->
+  <path d="M114 234 L 294 234 C 294 246, 286 254, 274 254 L 122 254 C 110 254, 104 246, 104 238 Z" fill="url(#book-pages)"/>
+  <line x1="124" y1="242" x2="282" y2="242" stroke="#D5CEBF" stroke-width="2" stroke-linecap="round"/>
+  <line x1="124" y1="248" x2="278" y2="248" stroke="#D5CEBF" stroke-width="2" stroke-linecap="round"/>
+  <!-- Red bookmark ribbon -->
+  <path d="M238 242 L 260 242 L 260 278 L 249 269 L 238 278 Z" fill="#EF4A36"/>
+  <!-- Front cover -->
+  <path d="M116 42 L 284 42 C 296 42, 304 50, 304 62 L 304 220 C 304 232, 296 240, 284 240 L 116 240 C 102 240, 96 230, 96 218 L 96 64 C 96 50, 104 42, 116 42 Z" fill="url(#book-cov)"/>
+  <!-- Spine left band -->
+  <path d="M116 42 L 134 42 L 134 240 L 116 240 C 102 240, 96 230, 96 218 L 96 64 C 96 50, 104 42, 116 42 Z" fill="url(#book-spine)"/>
+  <!-- Spine highlight line -->
+  <line x1="136" y1="48" x2="136" y2="234" stroke="#FFFFFF" stroke-width="3" opacity="0.3"/>
+  <!-- Decorative framed cover panel (no text!) -->
+  <rect x="156" y="72" width="124" height="134" rx="16" fill="#FFFFFF" opacity="0.22"/>
+  <!-- Golden star emblem -->
+  <path d="M218 96 L 228 118 L 252 121 L 234 137 L 239 161 L 218 149 L 197 161 L 202 137 L 184 121 L 208 118 Z" fill="#FFC93C"/>
+  <path d="M218 103 L 224 117 L 218 126 Z" fill="#FFF2A6" opacity="0.7"/>
+  <!-- Decorative stripes below star -->
+  <rect x="176" y="176" width="84" height="8" rx="4" fill="#FFFFFF" opacity="0.75"/>
+  <rect x="192" y="191" width="52" height="7" rx="3.5" fill="#FFE066" opacity="0.85"/>
+  <!-- Sparkles -->
+  <path d="M74 72 Q 74 79, 81 79 Q 74 79, 74 86 Q 74 79, 67 79 Q 74 79, 74 72 Z" fill="#2D6BEF"/>
+  <path d="M336 92 Q 336 99, 343 99 Q 336 99, 336 106 Q 336 99, 329 99 Q 336 99, 336 92 Z" fill="#FF9F43"/>
+</svg>

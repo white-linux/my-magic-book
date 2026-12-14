@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="veg-carrot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFA53B"/>
+      <stop offset="0.6" stop-color="#F77B1E"/>
+      <stop offset="1" stop-color="#D9530F"/>
+    </linearGradient>
+    <radialGradient id="veg-tom" cx="0.35" cy="0.3" r="0.72">
+      <stop offset="0" stop-color="#FF7866"/>
+      <stop offset="0.55" stop-color="#EB3826"/>
+      <stop offset="1" stop-color="#B51B0E"/>
+    </radialGradient>
+    <linearGradient id="veg-egg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9A5CFF"/>
+      <stop offset="0.55" stop-color="#6B2FD1"/>
+      <stop offset="1" stop-color="#45198F"/>
+    </linearGradient>
+    <linearGradient id="veg-pep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE052"/>
+      <stop offset="0.65" stop-color="#F7B81D"/>
+      <stop offset="1" stop-color="#D48806"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft mint organic house-style blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E3FAEA"/>
+  <ellipse cx="200" cy="256" rx="136" ry="16" fill="#23304D" opacity="0.13"/>
+
+  <!-- 1. Fresh Broccoli (back left) -->
+  <g transform="translate(124 148)">
+    <!-- thick pale-green broccoli stem -->
+    <path d="M-16 14 L -12 66 C -11 72, 11 72, 12 66 L 16 14 Z" fill="#8CD66B" stroke="#4D8C35" stroke-width="1.2" stroke-opacity="0.22"/>
+    <path d="M-6 20 L -4 56 M6 20 L 4 56" stroke="#6AB34B" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- fluffy dark-green broccoli florets -->
+    <g fill="#2E9E47" stroke="#1E7030" stroke-width="2.5">
+      <circle cx="-30" cy="-2" r="24"/>
+      <circle cx="30" cy="-2" r="24"/>
+      <circle cx="-18" cy="-24" r="24"/>
+      <circle cx="18" cy="-24" r="24"/>
+      <circle cx="0" cy="-32" r="26"/>
+      <circle cx="0" cy="-4" r="26"/>
+    </g>
+    <!-- soft highlight puffs -->
+    <g fill="#54C96C" opacity="0.55">
+      <circle cx="-18" cy="-30" r="10"/>
+      <circle cx="4" cy="-38" r="11"/>
+      <circle cx="22" cy="-26" r="9"/>
+      <circle cx="-26" cy="-8" r="8"/>
+    </g>
+  </g>
+
+  <!-- 2. Glossy Purple Eggplant (back right) -->
+  <g transform="translate(274 152) rotate(18)">
+    <path d="M-12 -64 C 8 -68, 22 -46, 26 -14 C 32 24, 34 62, 4 72 C -26 80, -40 46, -34 8 C -28 -26, -24 -60, -12 -64 Z" fill="url(#veg-egg)" stroke="#32116B" stroke-width="1.2" stroke-opacity="0.22"/>
+    <!-- glossy highlight -->
+    <path d="M-16 -24 C -20 4, -22 30, -14 48" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+    <!-- green calyx cap & stem -->
+    <path d="M-20 -52 C -14 -68, 12 -68, 18 -46 C 10 -42, 4 -50, 0 -40 C -5 -50, -12 -44, -20 -52 Z" fill="#32A852" stroke="#1E7030" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+    <path d="M-2 -62 C -2 -76, 6 -82, 12 -80" fill="none" stroke="#1E7030" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- 3. Bright Yellow Bell Pepper (center-back) -->
+  <g transform="translate(206 160)">
+    <path d="M-32 -26 C -42 -6, -40 34, -22 46 C -12 52, -4 48, 0 46 C 4 48, 12 52, 22 46 C 40 34, 42 -6, 32 -26 C 24 -38, 10 -34, 0 -30 C -10 -34, -24 -38, -32 -26 Z" fill="url(#veg-pep)" stroke="#A36604" stroke-width="1.2" stroke-opacity="0.22"/>
+    <path d="M-12 -30 C -16 -6, -16 26, -8 44 M12 -30 C 16 -6, 16 26, 8 44" fill="none" stroke="#D9900B" stroke-width="2" opacity="0.6"/>
+    <path d="M-24 -16 C -28 2, -26 20, -18 30" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+    <path d="M0 -30 C 0 -44, 6 -52, 13 -50" fill="none" stroke="#228B3E" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- 4. Plump Red Tomato (front left) -->
+  <g transform="translate(116 218)">
+    <ellipse cx="0" cy="4" rx="44" ry="37" fill="url(#veg-tom)" stroke="#8F1309" stroke-width="1.2" stroke-opacity="0.22"/>
+    <path d="M-26 -8 C -22 -20, -10 -24, -2 -24" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity="0.45"/>
+    <!-- crisp green star calyx -->
+    <path d="M0 -30 L -18 -38 L -8 -24 L -24 -18 L -6 -19 L 0 -10 L 6 -19 L 24 -18 L 8 -24 L 18 -38 Z" fill="#2BB34B" stroke="#1B7530" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+    <path d="M0 -28 C 0 -38, 4 -44, 8 -45" fill="none" stroke="#1B7530" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 5. Crisp Orange Carrot with lush leafy top (front center-right) -->
+  <g transform="translate(226 226) rotate(-14)">
+    <!-- leafy carrot greens on right -->
+    <g fill="#2FB853" stroke="#1C7834" stroke-width="2">
+      <path d="M62 -4 C 80 -28, 102 -26, 94 -12 C 86 -2, 74 0, 62 -4 Z"/>
+      <path d="M64 0 C 88 -12, 110 0, 98 10 C 86 16, 74 10, 64 0 Z"/>
+      <path d="M62 6 C 82 14, 96 30, 82 32 C 70 32, 64 18, 62 6 Z"/>
+    </g>
+    <!-- carrot body -->
+    <path d="M-76 4 C -78 -2, -72 -6, -60 -9 L 48 -24 C 66 -26, 72 -10, 72 0 C 72 10, 66 26, 48 24 L -60 9 C -72 6, -78 4, -76 4 Z" fill="url(#veg-carrot)" stroke="#A63A08" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+    <!-- characteristic carrot ridges -->
+    <path d="M-32 -8 L -32 4 M-4 -14 L -4 2 M24 -16 L 24 0 M46 -12 L 46 6 M10 4 L 10 14" stroke="#B8430A" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
+    <!-- top shine -->
+    <path d="M-44 -5 L 38 -15" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.4"/>
+  </g>
+</svg>

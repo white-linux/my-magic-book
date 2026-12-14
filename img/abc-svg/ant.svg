@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="ant-red" cx="0.36" cy="0.3" r="0.78"><stop offset="0" stop-color="#FF7F6B"/><stop offset="0.56" stop-color="#EF4030"/><stop offset="1" stop-color="#B81E12"/></radialGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#DCF5E8"/>
+  <ellipse cx="200" cy="258" rx="126" ry="12" fill="#23304D" opacity="0.14"/>
+
+  <!-- Cute sturdy rounded ant legs (lineless warm dark-crimson, not spindly black sticks!) -->
+  <g fill="none" stroke="#8C2218" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M168 188 L 136 222 L 116 250"/>
+    <path d="M204 190 L 194 226 L 182 252"/>
+    <path d="M236 188 L 256 224 L 274 250"/>
+    <path d="M196 188 L 214 224 L 228 250"/>
+    <path d="M242 184 L 280 218 L 302 246"/>
+    <path d="M158 184 L 122 214 L 96 244"/>
+  </g>
+
+  <!-- Plump glossy 3-segment cartoon ANT body -->
+  <ellipse cx="122" cy="176" rx="54" ry="42" transform="rotate(-12 122 176)" fill="url(#ant-red)"/>
+  <path d="M90 156 C 106 144, 130 142, 148 148" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  <ellipse cx="204" cy="182" rx="34" ry="28" fill="url(#ant-red)"/>
+
+  <!-- Friendly antennae with cute little round tips -->
+  <path d="M266 112 C 258 84, 242 74, 228 78" fill="none" stroke="#9E2418" stroke-width="6.5" stroke-linecap="round"/>
+  <circle cx="226" cy="78" r="8" fill="#EF4030"/>
+  <path d="M292 114 C 306 86, 326 78, 340 84" fill="none" stroke="#9E2418" stroke-width="6.5" stroke-linecap="round"/>
+  <circle cx="342" cy="84" r="8" fill="#EF4030"/>
+
+  <!-- Big cute smiling ant head -->
+  <circle cx="274" cy="150" r="46" fill="url(#ant-red)"/>
+  <circle cx="258" cy="144" r="8.5" fill="#23304D"/><circle cx="260.5" cy="141.5" r="2.8" fill="#FFFFFF"/>
+  <circle cx="294" cy="144" r="8.5" fill="#23304D"/><circle cx="296.5" cy="141.5" r="2.8" fill="#FFFFFF"/>
+  <ellipse cx="244" cy="160" rx="8.5" ry="5" fill="#FF94B8" opacity="0.5"/>
+  <ellipse cx="306" cy="160" rx="8.5" ry="5" fill="#FF94B8" opacity="0.5"/>
+  <path d="M264 166 C 271 176, 285 176, 292 166" fill="none" stroke="#23304D" stroke-width="3.2" stroke-linecap="round"/>
+
+  <path d="M74 96 Q 74 103, 81 103 Q 74 103, 74 110 Q 74 103, 67 103 Q 74 103, 74 96 Z" fill="#FFC93C"/>
+</svg>

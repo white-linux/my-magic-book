@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="tree-leaf" gradientUnits="userSpaceOnUse" x1="150" y1="24" x2="240" y2="200"><stop offset="0" stop-color="#7EDB8F"/><stop offset="0.55" stop-color="#3CC174"/><stop offset="1" stop-color="#22B26A"/></linearGradient>
+    <linearGradient id="tree-trunk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A86F48"/><stop offset="0.6" stop-color="#8A5634"/><stop offset="1" stop-color="#6B3E26"/></linearGradient>
+  </defs>
+  <path d="M46 96 C 84 30, 254 12, 336 48 C 398 76, 398 206, 352 252 C 302 296, 116 296, 60 260 C 10 226, 12 146, 46 96 Z" fill="#E0EAFF"/>
+  <ellipse cx="200" cy="268" rx="96" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- trunk -->
+  <path d="M176 266 C 186 256, 188 236, 187 200 L 186 168 L 214 168 L 213 200 C 212 236, 214 256, 224 266 Z" fill="url(#tree-trunk)"/>
+  <path d="M192 196 C 194 214, 194 236, 192 252" fill="none" stroke="#C99169" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <path d="M206 222 C 207 232, 207 242, 206 250" fill="none" stroke="#5A321E" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <path d="M200 186 C 186 172, 172 162, 156 156" fill="none" stroke="#8A5634" stroke-width="9" stroke-linecap="round"/>
+  <path d="M202 180 C 214 168, 226 160, 244 154" fill="none" stroke="#7A4A2C" stroke-width="8" stroke-linecap="round"/>
+  <!-- canopy back -->
+  <g fill="#168A50">
+    <circle cx="200" cy="90" r="66"/>
+    <circle cx="136" cy="128" r="50"/>
+    <circle cx="264" cy="128" r="50"/>
+    <circle cx="160" cy="166" r="40"/>
+    <circle cx="240" cy="166" r="40"/>
+    <circle cx="200" cy="150" r="56"/>
+  </g>
+  <!-- canopy front -->
+  <g fill="url(#tree-leaf)">
+    <circle cx="198" cy="86" r="62"/>
+    <circle cx="134" cy="122" r="46"/>
+    <circle cx="260" cy="122" r="46"/>
+    <circle cx="160" cy="158" r="36"/>
+    <circle cx="238" cy="158" r="36"/>
+    <circle cx="199" cy="140" r="52"/>
+  </g>
+  <!-- lobe volume arcs -->
+  <g fill="none" stroke="#9BE6AA" stroke-width="3.5" stroke-linecap="round" opacity="0.8">
+    <path d="M100 116 A 36 36 0 0 1 128 88"/>
+    <path d="M232 98 A 36 36 0 0 1 252 86"/>
+    <path d="M136 152 A 28 28 0 0 1 152 132"/>
+    <path d="M160 116 A 44 44 0 0 1 182 96"/>
+  </g>
+  <g fill="none" stroke="#1E9E5C" stroke-width="3" stroke-linecap="round" opacity="0.55">
+    <path d="M160 178 A 40 40 0 0 0 196 190"/>
+    <path d="M240 176 A 38 38 0 0 0 268 156"/>
+    <path d="M110 150 A 40 40 0 0 0 132 166"/>
+    <path d="M276 140 A 40 40 0 0 0 298 120"/>
+  </g>
+  <!-- highlights -->
+  <g fill="#B6F0C2" opacity="0.7">
+    <path d="M160 64 C 168 46, 188 38, 206 40 C 196 50, 180 58, 160 64 Z"/>
+    <path d="M102 112 C 106 98, 118 88, 132 86 C 124 96, 114 104, 102 112 Z"/>
+    <path d="M236 96 C 242 86, 254 80, 266 80 C 258 88, 248 92, 236 96 Z"/>
+  </g>
+  <g fill="#DDF6E6">
+    <ellipse cx="180" cy="80" rx="7" ry="4" transform="rotate(-30 180 80)"/>
+    <ellipse cx="214" cy="66" rx="6" ry="3.5" transform="rotate(-25 214 66)"/>
+    <ellipse cx="128" cy="138" rx="6" ry="3.5" transform="rotate(-30 128 138)"/>
+    <ellipse cx="268" cy="134" rx="6" ry="3.5" transform="rotate(20 268 134)"/>
+    <ellipse cx="200" cy="150" rx="6" ry="3.5" transform="rotate(-20 200 150)"/>
+  </g>
+  <!-- grass -->
+  <path d="M164 266 C 166 258, 168 254, 172 250 C 172 256, 172 260, 174 266 Z M178 266 C 178 260, 176 254, 172 250" fill="#22B26A"/>
+  <path d="M222 266 C 224 258, 228 252, 234 250 C 232 256, 232 260, 232 266 Z M236 266 C 238 262, 240 258, 244 256 C 242 260, 242 264, 242 266 Z" fill="#22B26A"/>
+</svg>

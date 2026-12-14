@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="unv2-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#AEE0FF"/>
+      <stop offset="1" stop-color="#EDF8FF"/>
+    </linearGradient>
+    <linearGradient id="unv2-brick" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D46952"/>
+      <stop offset="0.6" stop-color="#B84B37"/>
+      <stop offset="1" stop-color="#9A3827"/>
+    </linearGradient>
+    <linearGradient id="unv2-brick-mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DF7B63"/>
+      <stop offset="1" stop-color="#B54A36"/>
+    </linearGradient>
+    <linearGradient id="unv2-roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4B6699"/>
+      <stop offset="1" stop-color="#283C63"/>
+    </linearGradient>
+    <linearGradient id="unv2-win" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#A6DCFF"/>
+      <stop offset="1" stop-color="#5FA8F0"/>
+    </linearGradient>
+    <clipPath id="unv2-clip">
+      <path d="M40 84 C 86 22, 280 14, 348 56 C 398 90, 396 212, 348 254 C 296 296, 102 296, 50 256 C 4 220, 4 140, 40 84 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Sky, clouds, green campus quad & stone walkway clipped to house-style blob -->
+  <g clip-path="url(#unv2-clip)">
+    <rect width="400" height="300" fill="url(#unv2-sky)"/>
+    <g fill="#FFFFFF" opacity="0.88">
+      <circle cx="84" cy="64" r="14"/><circle cx="102" cy="58" r="18"/><circle cx="120" cy="66" r="13"/>
+      <rect x="80" y="64" width="44" height="12" rx="6"/>
+      <circle cx="294" cy="60" r="12"/><circle cx="310" cy="55" r="15"/><circle cx="326" cy="62" r="11"/>
+      <rect x="290" y="60" width="38" height="10" rx="5"/>
+    </g>
+    <path d="M0 218 Q 200 208, 400 218 L 400 300 L 0 300 Z" fill="#6BCB77"/>
+    <!-- Broad campus paved quad walkway -->
+    <path d="M168 226 L 232 226 L 274 300 L 126 300 Z" fill="#EAE4D5"/>
+    <path d="M168 226 L 126 300 M232 226 L 274 300" stroke="#CFC5AE" stroke-width="2.5"/>
+  </g>
+
+  <!-- Leafy campus oak trees behind the side wings -->
+  <g>
+    <rect x="36" y="204" width="8" height="24" rx="2" fill="#8C5630"/>
+    <circle cx="40" cy="188" r="19" fill="#32A852"/>
+    <circle cx="28" cy="196" r="13" fill="#279144"/>
+    <circle cx="50" cy="195" r="13" fill="#44BD63"/>
+
+    <rect x="356" y="204" width="8" height="24" rx="2" fill="#8C5630"/>
+    <circle cx="360" cy="188" r="19" fill="#32A852"/>
+    <circle cx="372" cy="196" r="13" fill="#279144"/>
+    <circle cx="350" cy="195" r="13" fill="#44BD63"/>
+  </g>
+
+  <!-- Wide 3-story red-brick University campus wings -->
+  <rect x="44" y="118" width="312" height="110" rx="3" fill="url(#unv2-brick)" stroke="#7A281A" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- White stone horizontal floor bands (clearly 3 academic stories!) -->
+  <rect x="43" y="153" width="314" height="4.5" fill="#F8F3E8"/>
+  <rect x="43" y="189" width="314" height="4.5" fill="#F8F3E8"/>
+  <!-- Slate-blue hipped academic roof with white cornice -->
+  <path d="M36 120 L 58 96 L 342 96 L 364 120 Z" fill="url(#unv2-roof)" stroke="#1C2B4A" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <rect x="38" y="116" width="324" height="6" rx="2" fill="#FAF6EC" stroke="#B8AF9C" stroke-width="1.4"/>
+
+  <!-- 18 crisp multi-story campus windows (3 floors x 3 windows per wing) -->
+  <g stroke="#FAF6EC" stroke-width="2.2">
+    <!-- Left wing: Floor 3, Floor 2, Floor 1 -->
+    <rect x="57" y="128" width="20" height="21" rx="2" fill="url(#unv2-win)"/>
+    <rect x="87" y="128" width="20" height="21" rx="2" fill="url(#unv2-win)"/>
+    <rect x="117" y="128" width="20" height="21" rx="2" fill="url(#unv2-win)"/>
+
+    <rect x="57" y="162" width="20" height="22" rx="2" fill="url(#unv2-win)"/>
+    <rect x="87" y="162" width="20" height="22" rx="2" fill="url(#unv2-win)"/>
+    <rect x="117" y="162" width="20" height="22" rx="2" fill="url(#unv2-win)"/>
+
+    <rect x="57" y="198" width="20" height="22" rx="2" fill="url(#unv2-win)"/>
+    <rect x="87" y="198" width="20" height="22" rx="2" fill="url(#unv2-win)"/>
+    <rect x="117" y="198" width="20" height="22" rx="2" fill="url(#unv2-win)"/>
+
+    <!-- Right wing: Floor 3, Floor 2, Floor 1 -->
+    <rect x="263" y="128" width="20" height="21" rx="2" fill="url(#unv2-win)"/>
+    <rect x="293" y="128" width="20" height="21" rx="2" fill="url(#unv2-win)"/>
+    <rect x="323" y="128" width="20" height="21" rx="2" fill="url(#unv2-win)"/>
+
+    <rect x="263" y="162" width="20" height="22" rx="2" fill="url(#unv2-win)"/>
+    <rect x="293" y="162" width="20" height="22" rx="2" fill="url(#unv2-win)"/>
+    <rect x="323" y="162" width="20" height="22" rx="2" fill="url(#unv2-win)"/>
+
+    <rect x="263" y="198" width="20" height="22" rx="2" fill="url(#unv2-win)"/>
+    <rect x="293" y="198" width="20" height="22" rx="2" fill="url(#unv2-win)"/>
+    <rect x="323" y="198" width="20" height="22" rx="2" fill="url(#unv2-win)"/>
+  </g>
+  <!-- Window crossbars -->
+  <g stroke="#FAF6EC" stroke-width="1.4" opacity="0.9">
+    <path d="M67 128 v21 M97 128 v21 M127 128 v21 M67 162 v22 M97 162 v22 M127 162 v22 M67 198 v22 M97 198 v22 M127 198 v22"/>
+    <path d="M273 128 v21 M303 128 v21 M333 128 v21 M273 162 v22 M303 162 v22 M333 162 v22 M273 198 v22 M303 198 v22 M333 198 v22"/>
+  </g>
+
+  <!-- Central University Clock Tower (classic Oxford/Ivy-League brick tower, NOT a temple dome!) -->
+  <rect x="172" y="48" width="56" height="54" rx="2" fill="url(#unv2-brick-mid)" stroke="#7A281A" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- White stone trim at top of clock tower -->
+  <rect x="167" y="45" width="66" height="6" rx="2" fill="#FAF6EC" stroke="#B8AF9C" stroke-width="1.4"/>
+  <!-- Slate-blue steep pyramid tower roof + pennant flag -->
+  <path d="M167 46 L 200 18 L 233 46 Z" fill="url(#unv2-roof)" stroke="#1C2B4A" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <line x1="200" y1="18" x2="200" y2="7" stroke="#283C63" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M200 8 L 222 13 L 200 18 Z" fill="#FFC93C" stroke="#B8740C" stroke-width="1.4" stroke-linejoin="round"/>
+  <!-- Crisp round University Clock Face -->
+  <circle cx="200" cy="72" r="15" fill="#FFFFFF" stroke="#283C63" stroke-width="1.4" stroke-opacity="0.28"/>
+  <circle cx="200" cy="72" r="12" fill="none" stroke="#E2E8F5" stroke-width="1"/>
+  <line x1="200" y1="72" x2="200" y2="62.5" stroke="#23304D" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="200" y1="72" x2="207.5" y2="72" stroke="#D94532" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="200" cy="72" r="2.2" fill="#23304D"/>
+
+  <!-- Central main academic entrance pavilion (brick with neat stone trim, NO Greek temple columns) -->
+  <rect x="148" y="98" width="104" height="130" rx="3" fill="url(#unv2-brick-mid)" stroke="#7A281A" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- White stone corner pilasters & cornice -->
+  <rect x="144" y="95" width="112" height="7" rx="2" fill="#FAF6EC" stroke="#B8AF9C" stroke-width="1.5"/>
+  <rect x="150" y="102" width="8" height="126" fill="#FAF6EC" opacity="0.9"/>
+  <rect x="242" y="102" width="8" height="126" fill="#FAF6EC" opacity="0.9"/>
+
+  <!-- Iconic Navy & Gold UNIVERSITY CREST featuring a large Graduation Mortarboard Cap -->
+  <rect x="166" y="110" width="68" height="40" rx="8" fill="#1F3466" stroke="#FFC93C" stroke-width="2.8"/>
+  <!-- Graduation mortarboard cap emblem -->
+  <path d="M200 116 L 223 125 L 200 134 L 177 125 Z" fill="#FFC93C" stroke="#FFF4B8" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M188 130 L 188 139 Q 200 144, 212 139 L 212 130" fill="#E59819"/>
+  <line x1="221" y1="125" x2="221" y2="139" stroke="#FFE680" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="221" cy="140.5" r="2.6" fill="#FFE680"/>
+
+  <!-- Grand arched University main glass-and-oak double doors -->
+  <path d="M174 228 v-42 a26 26 0 0 1 52 0 v42 Z" fill="#FAF6EC" stroke="#B8AF9C" stroke-width="2"/>
+  <path d="M179 228 v-38 a21 21 0 0 1 42 0 v38 Z" fill="#7A4422" stroke="#4D2912" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- Arched fanlight transom window above doors -->
+  <path d="M181 188 a19 19 0 0 1 38 0 Z" fill="url(#unv2-win)" stroke="#FAF6EC" stroke-width="1.6"/>
+  <line x1="200" y1="169" x2="200" y2="188" stroke="#FAF6EC" stroke-width="1.6"/>
+  <!-- Glass door panes -->
+  <rect x="184" y="194" width="12" height="18" rx="2" fill="url(#unv2-win)"/>
+  <rect x="204" y="194" width="12" height="18" rx="2" fill="url(#unv2-win)"/>
+  <line x1="200" y1="188" x2="200" y2="228" stroke="#4D2912" stroke-width="2.2"/>
+  <circle cx="195" cy="216" r="2" fill="#FFC93C"/>
+  <circle cx="205" cy="216" r="2" fill="#FFC93C"/>
+
+  <!-- Clean stone entrance steps (modest modern campus entrance) -->
+  <rect x="166" y="225" width="68" height="6" rx="2" fill="#F4EFE4" stroke="#B8AF9C" stroke-width="1.4"/>
+  <rect x="158" y="230" width="84" height="6" rx="2" fill="#E8E1D1" stroke="#B8AF9C" stroke-width="1.4"/>
+
+  <!-- Low trimmed campus hedges beside the entrance -->
+  <g fill="#2CB55B" stroke="#1E8A42" stroke-width="1.6">
+    <ellipse cx="110" cy="228" rx="28" ry="10"/>
+    <ellipse cx="290" cy="228" rx="28" ry="10"/>
+  </g>
+
+  <!-- Two happy University students in graduation mortarboard caps on the campus walkway! -->
+  <!-- Student 1 (left): wearing graduation gown + cap, holding textbooks -->
+  <g transform="translate(148 260)">
+    <ellipse cx="0" cy="20" rx="14" ry="4" fill="#23304D" opacity="0.2"/>
+    <!-- legs/shoes -->
+    <rect x="-6.5" y="6" width="5" height="13" rx="2" fill="#1F2C4D"/>
+    <rect x="1.5" y="6" width="5" height="13" rx="2" fill="#1F2C4D"/>
+    <!-- navy academic gown -->
+    <path d="M-11 -16 Q 0 -19, 11 -16 L 14 10 L -14 10 Z" fill="#253C75" stroke="#16254D" stroke-width="1.2" stroke-opacity="0.22"/>
+    <!-- gold academic stole -->
+    <path d="M-5 -16 L -3 6 M5 -16 L 3 6" stroke="#FFC93C" stroke-width="3" stroke-linecap="round"/>
+    <!-- head & cheerful smile -->
+    <circle cx="0" cy="-26" r="9.5" fill="#F7C7A3" stroke="#C98F68" stroke-width="1.3"/>
+    <path d="M-8 -28 Q -6 -35, 0 -35 Q 7 -35, 8 -28" fill="#4A2F1B"/>
+    <circle cx="-3.2" cy="-26.5" r="1.4" fill="#1E2B4A"/>
+    <circle cx="3.2" cy="-26.5" r="1.4" fill="#1E2B4A"/>
+    <path d="M-3 -22 Q 0 -19.5, 3 -22" fill="none" stroke="#8C4834" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- square mortarboard graduation cap -->
+    <path d="M0 -42 L 15 -36 L 0 -31 L -15 -36 Z" fill="#1F3466" stroke="#122042" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+    <line x1="13" y1="-36" x2="13" y2="-27" stroke="#FFC93C" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="13" cy="-26.5" r="1.8" fill="#FFC93C"/>
+    <!-- colorful books held in hand -->
+    <rect x="7" y="-8" width="13" height="6" rx="1.5" fill="#EF5A45" stroke="#9C2014" stroke-width="1.2" stroke-opacity="0.22"/>
+    <rect x="8" y="-3" width="12" height="5.5" rx="1.5" fill="#3B82F6" stroke="#1D4ED8" stroke-width="1.2" stroke-opacity="0.22"/>
+  </g>
+
+  <!-- Student 2 (right): wearing graduation gown + cap, holding rolled diploma -->
+  <g transform="translate(252 260)">
+    <ellipse cx="0" cy="20" rx="14" ry="4" fill="#23304D" opacity="0.2"/>
+    <!-- legs/shoes -->
+    <rect x="-6.5" y="6" width="5" height="13" rx="2" fill="#1F2C4D"/>
+    <rect x="1.5" y="6" width="5" height="13" rx="2" fill="#1F2C4D"/>
+    <!-- long brown hair behind shoulders -->
+    <path d="M-10 -28 C -13 -18, -12 -10, -8 -8 L 8 -8 C 12 -10, 13 -18, 10 -28 Z" fill="#6B3E22"/>
+    <!-- navy academic gown -->
+    <path d="M-11 -16 Q 0 -19, 11 -16 L 14 10 L -14 10 Z" fill="#253C75" stroke="#16254D" stroke-width="1.2" stroke-opacity="0.22"/>
+    <!-- gold academic stole -->
+    <path d="M-5 -16 L -3 6 M5 -16 L 3 6" stroke="#FFC93C" stroke-width="3" stroke-linecap="round"/>
+    <!-- head & cheerful smile -->
+    <circle cx="0" cy="-26" r="9.5" fill="#F7C7A3" stroke="#C98F68" stroke-width="1.3"/>
+    <path d="M-9 -27 Q -4 -35, 0 -35 Q 5 -35, 9 -27 Q 4 -30, 0 -30 Q -4 -30, -9 -27 Z" fill="#6B3E22"/>
+    <circle cx="-3.2" cy="-26" r="1.4" fill="#1E2B4A"/>
+    <circle cx="3.2" cy="-26" r="1.4" fill="#1E2B4A"/>
+    <path d="M-3 -21.8 Q 0 -19.2, 3 -21.8" fill="none" stroke="#8C4834" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- square mortarboard graduation cap -->
+    <path d="M0 -42 L 15 -36 L 0 -31 L -15 -36 Z" fill="#1F3466" stroke="#122042" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+    <line x1="-13" y1="-36" x2="-13" y2="-27" stroke="#FFC93C" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="-13" cy="-26.5" r="1.8" fill="#FFC93C"/>
+    <!-- raised rolled white diploma tied with red ribbon -->
+    <g transform="translate(-14 -8) rotate(-32)">
+      <rect x="-8" y="-3" width="16" height="6" rx="2.5" fill="#FFFDF5" stroke="#B8AF9C" stroke-width="1.2"/>
+      <rect x="-1.5" y="-3.2" width="3" height="6.4" fill="#EF4444"/>
+    </g>
+  </g>
+</svg>

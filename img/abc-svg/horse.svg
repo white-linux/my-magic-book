@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="hrs-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D98A4E"/>
+      <stop offset="0.55" stop-color="#B86530"/>
+      <stop offset="1" stop-color="#8F481E"/>
+    </linearGradient>
+    <linearGradient id="hrs-mane" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5C2D16"/>
+      <stop offset="1" stop-color="#33170A"/>
+    </linearGradient>
+  </defs>
+  <path d="M42 90 C 86 26, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 4 146, 42 90 Z" fill="#FFF3D6"/>
+  <ellipse cx="204" cy="268" rx="136" ry="11" fill="#23304D" opacity="0.13"/>
+  <!-- Flowing horse tail -->
+  <path d="M306 146 C 344 142, 368 172, 356 216 C 346 210, 338 202, 332 190 C 334 208, 326 222, 316 226 C 308 204, 308 176, 306 146 Z" fill="url(#hrs-mane)"/>
+  <!-- Legs & hooves -->
+  <rect x="148" y="186" width="20" height="76" rx="9" fill="url(#hrs-body)"/>
+  <rect x="180" y="192" width="19" height="70" rx="9" fill="#9A5022"/>
+  <rect x="262" y="186" width="20" height="76" rx="9" fill="url(#hrs-body)"/>
+  <rect x="292" y="192" width="19" height="70" rx="9" fill="#9A5022"/>
+  <rect x="146" y="248" width="24" height="16" rx="6" fill="#23304D"/>
+  <rect x="178" y="248" width="23" height="16" rx="6" fill="#23304D"/>
+  <rect x="260" y="248" width="24" height="16" rx="6" fill="#23304D"/>
+  <rect x="290" y="248" width="23" height="16" rx="6" fill="#23304D"/>
+  <!-- Horse body -->
+  <rect x="134" y="128" width="184" height="78" rx="38" fill="url(#hrs-body)"/>
+  <!-- Cute saddle blanket -->
+  <path d="M194 128 L 254 128 L 258 172 C 238 182, 210 182, 190 172 Z" fill="#2D6BEF"/>
+  <path d="M196 158 L 254 158" stroke="#FFC93C" stroke-width="5"/>
+  <!-- Mane along neck -->
+  <path d="M138 66 C 166 72, 186 102, 184 134 C 166 130, 152 124, 140 112 Z" fill="url(#hrs-mane)"/>
+  <!-- Neck -->
+  <path d="M104 82 C 122 66, 154 74, 168 106 L 178 158 L 128 164 Z" fill="url(#hrs-body)"/>
+  <!-- Pointy ears -->
+  <path d="M112 68 L 106 38 L 128 58 Z" fill="url(#hrs-body)"/>
+  <path d="M130 64 L 136 36 L 148 62 Z" fill="url(#hrs-body)"/>
+  <!-- Forelock tuft -->
+  <path d="M106 60 C 98 46, 126 42, 132 62 Z" fill="url(#hrs-mane)"/>
+  <!-- Horse head & muzzle -->
+  <path d="M84 96 C 92 64, 136 56, 152 80 C 160 94, 152 118, 134 126 L 90 138 C 72 142, 60 130, 64 114 C 68 102, 78 98, 84 96 Z" fill="url(#hrs-body)"/>
+  <!-- Soft cream muzzle tip -->
+  <path d="M64 114 C 68 102, 82 98, 94 104 L 98 134 C 76 142, 60 132, 64 114 Z" fill="#F5D3B3"/>
+  <circle cx="76" cy="116" r="4" fill="#5C2D16"/>
+  <path d="M72 128 C 78 134, 88 132, 92 126" fill="none" stroke="#5C2D16" stroke-width="2.8" stroke-linecap="round"/>
+  <!-- Friendly eye -->
+  <circle cx="116" cy="92" r="6.5" fill="#23304D"/>
+  <circle cx="118" cy="89.5" r="2.3" fill="#FFFFFF"/>
+  <!-- Sparkles -->
+  <path d="M332 72 Q 332 79, 339 79 Q 332 79, 332 86 Q 332 79, 325 79 Q 332 79, 332 72 Z" fill="#22B26A"/>
+  <path d="M62 72 Q 62 78, 68 78 Q 62 78, 62 84 Q 62 78, 56 78 Q 62 78, 62 72 Z" fill="#FFC93C"/>
+</svg>

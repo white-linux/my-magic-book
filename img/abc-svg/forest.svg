@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="frs-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BFE6FF"/>
+      <stop offset="1" stop-color="#EBF8FF"/>
+    </linearGradient>
+    <linearGradient id="frs-ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8EE07C"/>
+      <stop offset="1" stop-color="#22B26A"/>
+    </linearGradient>
+    <clipPath id="frs-clip">
+      <path d="M44 82 C 90 22, 282 14, 348 58 C 398 92, 394 214, 344 254 C 292 294, 106 294, 54 254 C 6 218, 6 138, 44 82 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frs-clip)">
+    <rect width="400" height="300" fill="url(#frs-sky)"/>
+    <!-- Distant forest canopy silhouette -->
+    <path d="M0 194 Q 56 116, 118 156 Q 178 96, 240 152 Q 304 106, 366 154 L 400 194 L 400 300 L 0 300 Z" fill="#6BCB77" opacity="0.65"/>
+    <!-- Back row pine trees -->
+    <rect x="132" y="154" width="12" height="58" fill="#8C5328"/>
+    <path d="M138 66 L 176 140 L 100 140 Z M138 98 L 182 170 L 94 170 Z" fill="#168A50"/>
+    <rect x="262" y="150" width="12" height="62" fill="#8C5328"/>
+    <path d="M268 58 L 308 134 L 228 134 Z M268 94 L 314 166 L 222 166 Z" fill="#168A50"/>
+    <!-- Lush green forest floor & winding dirt path -->
+    <path d="M0 202 Q 200 182, 400 202 L 400 300 L 0 300 Z" fill="url(#frs-ground)"/>
+    <path d="M188 196 C 176 226, 214 250, 198 292 L 240 292 C 248 248, 206 222, 212 196 Z" fill="#EBD0A4"/>
+    <!-- Foreground left leafy tree -->
+    <rect x="76" y="168" width="16" height="72" rx="4" fill="#9A5D30"/>
+    <circle cx="84" cy="146" r="40" fill="#22B26A"/>
+    <circle cx="62" cy="158" r="28" fill="#22B26A"/>
+    <circle cx="106" cy="156" r="28" fill="#4AD17E"/>
+    <circle cx="80" cy="128" r="26" fill="#4AD17E"/>
+    <!-- Foreground center-right tall pine tree -->
+    <rect x="206" y="160" width="16" height="68" rx="4" fill="#8C5328"/>
+    <path d="M214 54 L 254 128 L 174 128 Z" fill="#4AD17E"/>
+    <path d="M214 88 L 260 162 L 168 162 Z" fill="#22B26A"/>
+    <path d="M214 124 L 266 196 L 162 196 Z" fill="#168A50"/>
+    <!-- Foreground right leafy tree -->
+    <rect x="314" y="172" width="16" height="68" rx="4" fill="#9A5D30"/>
+    <circle cx="322" cy="148" r="38" fill="#22B26A"/>
+    <circle cx="300" cy="160" r="26" fill="#4AD17E"/>
+    <circle cx="342" cy="156" r="26" fill="#168A50"/>
+    <!-- Little red-capped forest mushrooms & bushes -->
+    <rect x="130" y="242" width="8" height="14" rx="3" fill="#FFF3D6"/>
+    <path d="M120 244 C 120 230, 148 230, 148 244 Z" fill="#EF4A36"/>
+    <circle cx="130" cy="238" r="2.2" fill="#FFFFFF"/><circle cx="140" cy="239" r="2" fill="#FFFFFF"/>
+    <rect x="282" y="246" width="8" height="12" rx="3" fill="#FFF3D6"/>
+    <path d="M273 248 C 273 236, 299 236, 299 248 Z" fill="#EF4A36"/>
+    <circle cx="284" cy="242" r="2" fill="#FFFFFF"/>
+  </g>
+</svg>

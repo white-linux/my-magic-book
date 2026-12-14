@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="unicorn-w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#ECE8F8"/></linearGradient>
+    <linearGradient id="unicorn-far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6E1F4"/><stop offset="1" stop-color="#D6D0EC"/></linearGradient>
+    <linearGradient id="unicorn-horn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE9A3"/><stop offset="1" stop-color="#F5A623"/></linearGradient>
+    <linearGradient id="unicorn-rain" gradientUnits="userSpaceOnUse" x1="150" y1="34" x2="222" y2="170"><stop offset="0" stop-color="#FFB3D1"/><stop offset="0.2" stop-color="#FFB3D1"/><stop offset="0.2" stop-color="#FFD3A8"/><stop offset="0.4" stop-color="#FFD3A8"/><stop offset="0.4" stop-color="#FFF0A0"/><stop offset="0.6" stop-color="#FFF0A0"/><stop offset="0.6" stop-color="#BDF0CF"/><stop offset="0.8" stop-color="#BDF0CF"/><stop offset="0.8" stop-color="#BFE3FF"/><stop offset="1" stop-color="#BFE3FF"/></linearGradient>
+    <linearGradient id="unicorn-tail" gradientUnits="userSpaceOnUse" x1="330" y1="150" x2="350" y2="250"><stop offset="0" stop-color="#FFB3D1"/><stop offset="0.25" stop-color="#FFB3D1"/><stop offset="0.25" stop-color="#FFF0A0"/><stop offset="0.5" stop-color="#FFF0A0"/><stop offset="0.5" stop-color="#BFE3FF"/><stop offset="0.75" stop-color="#BFE3FF"/><stop offset="0.75" stop-color="#D7C9FF"/><stop offset="1" stop-color="#D7C9FF"/></linearGradient>
+    <g id="unicorn-sil">
+      <path d="M150 176 C 142 140, 136 120, 128 104 L 176 84 C 184 116, 196 136, 214 146 Z"/>
+      <ellipse cx="238" cy="176" rx="82" ry="44"/>
+      <rect x="168" y="196" width="26" height="62" rx="12"/>
+      <rect x="276" y="196" width="26" height="62" rx="12"/>
+      <circle cx="140" cy="88" r="42"/>
+      <ellipse cx="102" cy="110" rx="36" ry="27" transform="rotate(-12 102 110)"/>
+    </g>
+  </defs>
+  <path d="M40 96 C 78 30, 252 14, 334 46 C 398 74, 400 200, 354 250 C 304 296, 116 296, 60 260 C 10 226, 10 148, 40 96 Z" fill="#ECE5FF"/>
+  <ellipse cx="226" cy="268" rx="124" ry="9" fill="#23304D" opacity="0.12"/>
+  <!-- tail -->
+  <path d="M312 160 C 338 146, 368 158, 366 188 C 364 212, 346 222, 352 250 C 330 240, 324 214, 332 198 C 338 186, 328 176, 314 176 Z" fill="url(#unicorn-tail)"/>
+  <path d="M330 160 C 346 164, 356 178, 354 194 M340 212 C 338 222, 340 232, 344 240" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <!-- far legs -->
+  <rect x="198" y="198" width="24" height="60" rx="12" fill="url(#unicorn-far)"/>
+  <rect x="302" y="196" width="24" height="60" rx="12" fill="url(#unicorn-far)"/>
+  <path d="M198 248 h24 v4 a 6 6 0 0 1 -6 6 h-12 a 6 6 0 0 1 -6 -6 Z" fill="#9B83F0"/>
+  <path d="M302 246 h24 v4 a 6 6 0 0 1 -6 6 h-12 a 6 6 0 0 1 -6 -6 Z" fill="#9B83F0"/>
+  <!-- white silhouette with soft outline -->
+  <use href="#unicorn-sil" fill="none" stroke="#C9C0E6" stroke-width="3.5" stroke-linejoin="round"/>
+  <use href="#unicorn-sil" fill="url(#unicorn-w)"/>
+  <!-- hooves near -->
+  <path d="M168 246 h26 v6 a 6 6 0 0 1 -6 6 h-14 a 6 6 0 0 1 -6 -6 Z" fill="#B39DFF"/>
+  <path d="M276 246 h26 v6 a 6 6 0 0 1 -6 6 h-14 a 6 6 0 0 1 -6 -6 Z" fill="#B39DFF"/>
+  <!-- mane -->
+  <path d="M132 56 C 140 36, 168 30, 184 44 C 200 46, 212 62, 204 76 C 220 84, 224 102, 212 112 C 228 122, 230 140, 218 148 C 230 154, 228 164, 218 164 C 208 156, 198 146, 188 130 C 180 116, 176 100, 172 84 C 166 70, 156 62, 146 64 C 140 70, 132 66, 132 56 Z" fill="url(#unicorn-rain)"/>
+  <path d="M184 52 C 196 60, 198 72, 194 80 M200 92 C 208 100, 210 110, 204 118 M206 128 C 214 136, 216 146, 210 154" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+  <!-- ear -->
+  <path d="M148 56 C 150 40, 158 28, 170 22 C 175 38, 172 52, 164 64 Z" fill="url(#unicorn-w)" stroke="#C9C0E6" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M154 54 C 157 44, 161 36, 167 31 C 169 42, 167 52, 162 59 Z" fill="#FFC4DA"/>
+  <!-- forelock -->
+  <path d="M144 54 C 130 52, 118 60, 118 74 C 126 66, 136 66, 144 70 C 150 64, 150 58, 144 54 Z" fill="#FFB3D1"/>
+  <!-- horn -->
+  <path d="M110 62 L 96 12 L 130 52 Z" fill="url(#unicorn-horn)"/>
+  <path d="M102 33 L 114 30 M106 45 L 122 41 M99 22 L 106 21" stroke="#E08E10" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+  <!-- face -->
+  <circle cx="128" cy="90" r="8.5" fill="#23304D"/>
+  <circle cx="131" cy="87" r="3" fill="#FFFFFF"/>
+  <path d="M120 80 l -5 -5 M126 78 l -2 -6" stroke="#23304D" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="114" cy="110" r="8" fill="#FF85B8" opacity="0.45"/>
+  <circle cx="78" cy="106" r="2.8" fill="#9AA6BF"/>
+  <path d="M82 122 Q 90 128, 98 122" fill="none" stroke="#23304D" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- body sheen -->
+  <ellipse cx="266" cy="150" rx="34" ry="7" fill="#FFFFFF" opacity="0.9"/>
+  <path d="M226 210 C 246 216, 276 216, 296 208" fill="none" stroke="#DCD5F0" stroke-width="3" stroke-linecap="round"/>
+</svg>

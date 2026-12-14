@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="fr-ban" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF078"/>
+      <stop offset="0.6" stop-color="#FFD43B"/>
+      <stop offset="1" stop-color="#E8A414"/>
+    </linearGradient>
+    <radialGradient id="fr-app" cx="0.35" cy="0.3" r="0.72">
+      <stop offset="0" stop-color="#FF7466"/>
+      <stop offset="0.55" stop-color="#E83323"/>
+      <stop offset="1" stop-color="#B0190C"/>
+    </radialGradient>
+    <radialGradient id="fr-ora" cx="0.35" cy="0.32" r="0.72">
+      <stop offset="0" stop-color="#FFC44D"/>
+      <stop offset="0.6" stop-color="#FA8B1E"/>
+      <stop offset="1" stop-color="#D66208"/>
+    </radialGradient>
+    <radialGradient id="fr-grp" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0" stop-color="#BA82FF"/>
+      <stop offset="0.55" stop-color="#7B3FE4"/>
+      <stop offset="1" stop-color="#4D1E9E"/>
+    </radialGradient>
+  </defs>
+  <!-- Soft warm-peach organic house-style blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF1DC"/>
+  <ellipse cx="200" cy="256" rx="136" ry="16" fill="#23304D" opacity="0.13"/>
+
+  <!-- 1. Bunch of Yellow Bananas (back left/top) -->
+  <g transform="translate(154 114)">
+    <!-- back banana -->
+    <path d="M-76 58 C -66 2, -16 -38, 36 -48 C 46 -50, 52 -42, 48 -32 C 12 -14, -28 24, -46 66 C -54 74, -76 72, -76 58 Z" fill="#F2BE1A" stroke="#A67408" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+    <!-- front banana -->
+    <path d="M-54 68 C -42 14, 6 -28, 52 -42 C 62 -44, 68 -36, 62 -26 C 24 -2, -10 34, -22 76 C -30 84, -54 82, -54 68 Z" fill="url(#fr-ban)" stroke="#A67408" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+    <path d="M-38 56 C -26 18, 8 -14, 42 -28" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.55"/>
+    <!-- brown banana stem -->
+    <path d="M38 -48 L 58 -56 L 64 -44 L 48 -36 Z" fill="#8C5926" stroke="#5E3814" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  </g>
+
+  <!-- 2. Juicy Bunch of Purple Grapes (back right) -->
+  <g transform="translate(274 152)">
+    <path d="M4 -64 C 8 -80, 20 -86, 28 -82" fill="none" stroke="#6B421D" stroke-width="5" stroke-linecap="round"/>
+    <path d="M6 -64 C -14 -76, -30 -64, -20 -48 C -6 -48, 4 -54, 6 -64 Z" fill="#32B854" stroke="#1D7A35" stroke-width="1.2" stroke-opacity="0.22"/>
+    <g stroke="#3E1482" stroke-width="2">
+      <!-- row 1 (top) -->
+      <circle cx="-22" cy="-34" r="15" fill="url(#fr-grp)"/>
+      <circle cx="0" cy="-36" r="15" fill="url(#fr-grp)"/>
+      <circle cx="22" cy="-34" r="15" fill="url(#fr-grp)"/>
+      <!-- row 2 -->
+      <circle cx="-26" cy="-12" r="15" fill="url(#fr-grp)"/>
+      <circle cx="-4" cy="-12" r="15" fill="url(#fr-grp)"/>
+      <circle cx="18" cy="-12" r="15" fill="url(#fr-grp)"/>
+      <!-- row 3 -->
+      <circle cx="-15" cy="10" r="15" fill="url(#fr-grp)"/>
+      <circle cx="8" cy="10" r="15" fill="url(#fr-grp)"/>
+      <!-- row 4 (bottom tip) -->
+      <circle cx="-3" cy="30" r="14" fill="url(#fr-grp)"/>
+    </g>
+    <!-- tiny white glossy highlights -->
+    <g fill="#FFFFFF" opacity="0.5">
+      <circle cx="-27" cy="-39" r="3.5"/><circle cx="-5" cy="-41" r="3.5"/><circle cx="17" cy="-39" r="3.5"/>
+      <circle cx="-31" cy="-17" r="3.5"/><circle cx="-9" cy="-17" r="3.5"/><circle cx="13" cy="-17" r="3.5"/>
+      <circle cx="-20" cy="5" r="3.5"/><circle cx="3" cy="5" r="3.5"/><circle cx="-8" cy="25" r="3.2"/>
+    </g>
+  </g>
+
+  <!-- 3. Glossy Red Apple (front left) -->
+  <g transform="translate(116 206)">
+    <path d="M0 -34 C -20 -46, -46 -32, -46 -4 C -46 26, -26 48, -10 46 C -4 45, 0 42, 0 42 C 0 42, 4 45, 10 46 C 26 48, 46 26, 46 -4 C 46 -32, 20 -46, 0 -34 Z" fill="url(#fr-app)" stroke="#8A1308" stroke-width="1.2" stroke-opacity="0.22"/>
+    <path d="M-28 -14 C -30 0, -26 16, -18 24" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity="0.45"/>
+    <path d="M0 -32 C 0 -46, 5 -54, 10 -56" fill="none" stroke="#6E411C" stroke-width="5" stroke-linecap="round"/>
+    <path d="M4 -42 C 18 -56, 36 -50, 32 -36 C 20 -32, 10 -36, 4 -42 Z" fill="#32B854" stroke="#1D7A35" stroke-width="1.2" stroke-opacity="0.22"/>
+  </g>
+
+  <!-- 4. Bright Round Orange (front center) -->
+  <g transform="translate(202 214)">
+    <circle cx="0" cy="0" r="42" fill="url(#fr-ora)" stroke="#A64604" stroke-width="1.2" stroke-opacity="0.22"/>
+    <path d="M-24 -16 C -18 -26, -6 -30, 4 -28" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity="0.45"/>
+    <!-- subtle citrus pores -->
+    <g fill="#C95906" opacity="0.45">
+      <circle cx="18" cy="14" r="1.8"/><circle cx="26" cy="4" r="1.8"/><circle cx="14" cy="24" r="1.8"/>
+      <circle cx="24" cy="20" r="1.6"/><circle cx="-12" cy="26" r="1.8"/><circle cx="-22" cy="18" r="1.6"/>
+    </g>
+    <circle cx="0" cy="-38" r="5" fill="#2A9E47"/>
+    <path d="M2 -38 C 16 -50, 32 -46, 28 -34 C 18 -30, 8 -34, 2 -38 Z" fill="#32B854" stroke="#1D7A35" stroke-width="1.2" stroke-opacity="0.22"/>
+  </g>
+
+  <!-- 5. Sweet Ripe Strawberry (front right) -->
+  <g transform="translate(284 224) rotate(12)">
+    <path d="M0 -24 C 24 -26, 34 -6, 26 16 C 18 34, 6 44, 0 44 C -6 44, -18 34, -26 16 C -34 -6, -24 -26, 0 -24 Z" fill="#F02E38" stroke="#99121B" stroke-width="1.2" stroke-opacity="0.22"/>
+    <!-- golden seeds -->
+    <g fill="#FFE066">
+      <ellipse cx="-12" cy="-6" rx="1.8" ry="3"/><ellipse cx="0" cy="-4" rx="1.8" ry="3"/><ellipse cx="12" cy="-6" rx="1.8" ry="3"/>
+      <ellipse cx="-14" cy="10" rx="1.8" ry="3"/><ellipse cx="-2" cy="12" rx="1.8" ry="3"/><ellipse cx="10" cy="10" rx="1.8" ry="3"/>
+      <ellipse cx="-6" cy="26" rx="1.8" ry="3"/><ellipse cx="6" cy="26" rx="1.8" ry="3"/>
+    </g>
+    <!-- green berry leaves -->
+    <path d="M0 -22 L -20 -30 L -10 -16 L -22 -12 L -6 -12 L 0 -6 L 6 -12 L 22 -12 L 10 -16 L 20 -30 Z" fill="#2EB850" stroke="#1A7A32" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  </g>
+</svg>

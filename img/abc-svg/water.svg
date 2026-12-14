@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="wat-liq" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8CE0FF"/>
+      <stop offset="0.5" stop-color="#38B6FF"/>
+      <stop offset="1" stop-color="#1884DB"/>
+    </linearGradient>
+    <linearGradient id="wat-drop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B0ECFF"/>
+      <stop offset="0.5" stop-color="#38B6FF"/>
+      <stop offset="1" stop-color="#1473CC"/>
+    </linearGradient>
+    <linearGradient id="wat-glass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#E6F8FF" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#B5E5FF" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft icy-aqua organic house-style blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E3F8FF"/>
+  <ellipse cx="182" cy="264" rx="76" ry="11" fill="#23304D" opacity="0.13"/>
+
+  <!-- Crystal-clear glass tumbler filled with sparkling fresh WATER -->
+  <g transform="translate(182 158)">
+    <!-- Back rim of glass -->
+    <ellipse cx="0" cy="-94" rx="68" ry="14" fill="#DDF5FF" stroke="#6FB5DE" stroke-width="2.6"/>
+
+    <!-- Shimmering blue water inside the glass -->
+    <path d="M-58 -52 C -30 -44, 30 -44, 58 -52 L 45 84 C 44 96, -44 96, -45 84 Z" fill="url(#wat-liq)"/>
+    <!-- Top water surface ellipse -->
+    <ellipse cx="0" cy="-52" rx="58" ry="12" fill="#A8EAFF" stroke="#38B6FF" stroke-width="2"/>
+    <!-- Gentle surface ripple highlight -->
+    <ellipse cx="-8" cy="-52" rx="30" ry="5" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.75"/>
+
+    <!-- Sparkling water bubbles inside -->
+    <g fill="#FFFFFF" opacity="0.75">
+      <circle cx="-22" cy="24" r="6"/>
+      <circle cx="18" cy="46" r="5"/>
+      <circle cx="24" cy="-6" r="4"/>
+      <circle cx="-10" cy="64" r="4"/>
+      <circle cx="6" cy="14" r="3.5"/>
+    </g>
+
+    <!-- Thick glass base & transparent outer glass wall -->
+    <path d="M-68 -94 L -50 88 C -48 104, 48 104, 50 88 L 68 -94" fill="url(#wat-glass)" stroke="#4C9FD1" stroke-width="3.2" stroke-linejoin="round"/>
+    <!-- Glass rim front curve -->
+    <path d="M-68 -94 A 68 14 0 0 0 68 -94" fill="none" stroke="#4C9FD1" stroke-width="3.2"/>
+    <!-- Thick glass bottom cushion -->
+    <path d="M-47 78 C -24 88, 24 88, 47 78 L 49 88 C 46 102, -46 102, -49 88 Z" fill="#C9EEFF" opacity="0.75"/>
+    <!-- Vertical glossy glass reflections -->
+    <path d="M-54 -70 L -42 70" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.65"/>
+    <path d="M46 -70 L 36 68" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+  </g>
+
+  <!-- Big iconic sparkling WATER DROPLET beside the glass (instant WATER cue!) -->
+  <g transform="translate(296 178)">
+    <ellipse cx="0" cy="78" rx="28" ry="7" fill="#23304D" opacity="0.12"/>
+    <path d="M0 -42 C 20 -6, 38 14, 38 36 C 38 58, 22 72, 0 72 C -22 72, -38 58, -38 36 C -38 14, -20 -6, 0 -42 Z" fill="url(#wat-drop)" stroke="#125FA8" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M-16 14 C -22 26, -22 42, -14 52" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.7"/>
+    <circle cx="-12" cy="4" r="3.5" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+
+  <!-- Tiny splash drops & sparkles -->
+  <g fill="#38B6FF">
+    <path d="M276 86 C 282 96, 286 102, 286 108 C 286 114, 282 118, 276 118 C 270 118, 266 114, 266 108 C 266 102, 270 96, 276 86 Z" stroke="#125FA8" stroke-width="2"/>
+  </g>
+  <path d="M90 108 Q 90 116, 98 116 Q 90 116, 90 124 Q 90 116, 82 116 Q 90 116, 90 108 Z" fill="#38B6FF" opacity="0.7"/>
+</svg>

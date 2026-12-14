@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><linearGradient id="pan-in" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5B6785"/><stop offset="1" stop-color="#2F3854"/></linearGradient><linearGradient id="pan-rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9AA6BF"/><stop offset="1" stop-color="#3E4A68"/></linearGradient><linearGradient id="pan-hd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2BC74"/><stop offset="1" stop-color="#B06A22"/></linearGradient><linearGradient id="pan-sp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6CC8C"/><stop offset="1" stop-color="#C98A44"/></linearGradient></defs>
+  <path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#FFF0E0"/>
+  <ellipse cx="190" cy="248" rx="150" ry="18" fill="#23304D" opacity="0.13"/>
+  <!-- handle -->
+  <path d="M262 176 L 352 132 C 362 128, 372 140, 364 148 L 278 204 Z" fill="url(#pan-hd)" stroke="#8A4C22" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <circle cx="350" cy="142" r="4.5" fill="#8A4C22"/>
+  <path d="M262 176 L 286 166 L 292 190 L 274 202 Z" fill="#5B6785" stroke="#2F3854" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- pan body (side wall) -->
+  <path d="M60 182 C 60 236, 300 236, 300 182 L 296 202 C 288 240, 72 240, 64 202 Z" fill="#2F3854"/>
+  <path d="M60 182 C 62 214, 298 214, 300 182 L 298 196 C 290 236, 70 236, 62 196 Z" fill="url(#pan-rim)"/>
+  <!-- rim + inside -->
+  <ellipse cx="180" cy="182" rx="120" ry="44" fill="#7D8AA6" stroke="#3E4A68" stroke-width="1.2" stroke-opacity="0.22"/>
+  <ellipse cx="180" cy="184" rx="108" ry="37" fill="url(#pan-in)"/>
+  <path d="M108 172 C 130 158, 172 152, 210 156" fill="none" stroke="#9AA6BF" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+  <ellipse cx="226" cy="196" rx="26" ry="7" fill="#9AA6BF" opacity=".25"/>
+  <!-- steam -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round">
+    <path d="M150 140 C 140 126, 160 116, 150 100"/>
+    <path d="M186 134 C 176 118, 198 108, 186 90"/>
+    <path d="M222 140 C 212 126, 232 116, 222 100"/>
+  </g>
+  <!-- wooden spatula -->
+  <g transform="rotate(-28 92 112)">
+    <rect x="86" y="40" width="12" height="84" rx="6" fill="url(#pan-sp)" stroke="#9C5B1A" stroke-width="1.2" stroke-opacity="0.22"/>
+    <path d="M78 118 L 106 118 C 110 140, 106 158, 92 160 C 78 158, 74 140, 78 118 Z" fill="url(#pan-sp)" stroke="#9C5B1A" stroke-width="1.2" stroke-opacity="0.22"/>
+  </g>
+  <path d="M324 76 Q 324 84, 332 84 Q 324 84, 324 92 Q 324 84, 316 84 Q 324 84, 324 76 Z" fill="#FFC93C"/>
+  <path d="M80 207 Q 80 214, 87 214 Q 80 214, 80 221 Q 80 214, 73 214 Q 80 214, 80 207 Z" fill="#2D6BEF"/>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="qu-skin1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2C8"/><stop offset="1" stop-color="#F2BF98"/></linearGradient>
+    <linearGradient id="qu-skin2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8B48E"/><stop offset="1" stop-color="#C98D66"/></linearGradient>
+    <linearGradient id="qu-booth" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7861"/><stop offset="1" stop-color="#D93826"/></linearGradient>
+  </defs>
+  <!-- Soft pastel butter-cream backdrop -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF3DC"/>
+  <ellipse cx="200" cy="256" rx="154" ry="12" fill="#23304D" opacity="0.14"/>
+
+  <!-- Cozy ticket booth on the right -->
+  <g id="ticket-booth">
+    <rect x="288" y="84" width="76" height="168" rx="12" fill="url(#qu-booth)"/>
+    <!-- Awning roof -->
+    <path d="M278 88 L 374 88 L 366 64 C 364 58, 358 56, 350 56 L 302 56 C 294 56, 288 58, 286 64 Z" fill="#FFC93C"/>
+    <path d="M282 88 C 282 96, 298 96, 298 88 C 298 96, 314 96, 314 88 C 314 96, 330 96, 330 88 C 330 96, 346 96, 346 88 C 346 96, 362 96, 362 88 Z" fill="#EF4A36"/>
+    <!-- Window & counter shelf -->
+    <rect x="300" y="106" width="52" height="58" rx="8" fill="#D4EEFF"/>
+    <path d="M306 112 L 326 112 L 306 138 Z" fill="#FFFFFF" opacity="0.55"/>
+    <rect x="280" y="164" width="84" height="12" rx="6" fill="#F2B84B"/>
+    <rect x="300" y="186" width="52" height="54" rx="6" fill="#C42D1C" opacity="0.55"/>
+  </g>
+
+  <!-- Child 1 (front of queue, green hoodie, facing ticket booth) -->
+  <g id="kid-1" transform="translate(238 0)">
+    <rect x="-12" y="212" width="10" height="36" rx="5" fill="#2B3D63"/>
+    <rect x="2" y="212" width="10" height="36" rx="5" fill="#2B3D63"/>
+    <ellipse cx="-6" cy="248" rx="9" ry="5" fill="#EF4A36"/>
+    <ellipse cx="9" cy="248" rx="9" ry="5" fill="#EF4A36"/>
+    <path d="M-18 164 C -18 156, 18 156, 18 164 L 20 216 L -20 216 Z" fill="#22B26A"/>
+    <path d="M12 172 L 30 166" stroke="url(#qu-skin1)" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="0" cy="134" r="24" fill="url(#qu-skin1)"/>
+    <path d="M-24 134 C -26 106, -4 102, 14 108 C 22 112, 26 122, 24 130 C 14 120, -4 120, -14 132 Z" fill="#5C3218"/>
+    <circle cx="10" cy="134" r="3.4" fill="#23304D"/>
+    <circle cx="11.2" cy="132.8" r="1.1" fill="#FFFFFF"/>
+    <circle cx="4" cy="142" r="4" fill="#FF85B8" opacity="0.45"/>
+    <path d="M10 144 Q 16 148, 20 143" fill="none" stroke="#23304D" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Child 2 (pink dress + pigtails) -->
+  <g id="kid-2" transform="translate(178 4)">
+    <circle cx="-22" cy="126" r="11" fill="#8A4B26"/>
+    <circle cx="14" cy="120" r="10" fill="#8A4B26"/>
+    <rect x="-10" y="214" width="8" height="30" rx="4" fill="url(#qu-skin2)"/>
+    <rect x="4" y="214" width="8" height="30" rx="4" fill="url(#qu-skin2)"/>
+    <ellipse cx="-5" cy="244" rx="8" ry="4.5" fill="#7C4DFF"/>
+    <ellipse cx="9" cy="244" rx="8" ry="4.5" fill="#7C4DFF"/>
+    <path d="M-16 162 L 16 162 L 24 220 C 10 225, -10 225, -24 220 Z" fill="#E2408A"/>
+    <circle cx="0" cy="136" r="22" fill="url(#qu-skin2)"/>
+    <path d="M-22 136 C -24 112, -2 108, 16 116 C 22 120, 24 128, 22 134 C 12 124, -4 124, -14 134 Z" fill="#8A4B26"/>
+    <circle cx="9" cy="136" r="3.2" fill="#23304D"/>
+    <circle cx="10.2" cy="134.8" r="1" fill="#FFFFFF"/>
+    <circle cx="3" cy="143" r="3.6" fill="#FF85B8" opacity="0.45"/>
+    <path d="M9 145 Q 14 149, 18 144" fill="none" stroke="#23304D" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Child 3 (sunny yellow sweater) -->
+  <g id="kid-3" transform="translate(122 2)">
+    <rect x="-11" y="212" width="9" height="34" rx="4.5" fill="#3B4D75"/>
+    <rect x="2" y="212" width="9" height="34" rx="4.5" fill="#3B4D75"/>
+    <ellipse cx="-6" cy="246" rx="8.5" ry="4.5" fill="#2D6BEF"/>
+    <ellipse cx="8" cy="246" rx="8.5" ry="4.5" fill="#2D6BEF"/>
+    <path d="M-17 162 C -17 154, 17 154, 17 162 L 19 216 L -19 216 Z" fill="#FFB82E"/>
+    <circle cx="0" cy="135" r="23" fill="url(#qu-skin1)"/>
+    <path d="M-23 134 C -25 108, -2 104, 15 112 C 22 116, 25 124, 23 132 C 14 122, -4 122, -14 132 Z" fill="#C9732A"/>
+    <circle cx="9.5" cy="135" r="3.2" fill="#23304D"/>
+    <circle cx="10.7" cy="133.8" r="1" fill="#FFFFFF"/>
+    <circle cx="3.5" cy="143" r="3.8" fill="#FF85B8" opacity="0.45"/>
+    <path d="M9 145 Q 15 149, 19 144" fill="none" stroke="#23304D" stroke-width="2.1" stroke-linecap="round"/>
+  </g>
+
+  <!-- Child 4 (back of queue, blue t-shirt + cap) -->
+  <g id="kid-4" transform="translate(66 0)">
+    <rect x="-11" y="212" width="9" height="36" rx="4.5" fill="#23304D"/>
+    <rect x="2" y="212" width="9" height="36" rx="4.5" fill="#23304D"/>
+    <ellipse cx="-6" cy="248" rx="8.5" ry="4.5" fill="#22B26A"/>
+    <ellipse cx="8" cy="248" rx="8.5" ry="4.5" fill="#22B26A"/>
+    <path d="M-17 162 C -17 154, 17 154, 17 162 L 19 216 L -19 216 Z" fill="#2D6BEF"/>
+    <circle cx="0" cy="135" r="23" fill="url(#qu-skin1)"/>
+    <!-- Cute cap -->
+    <path d="M-24 128 C -24 106, 22 106, 24 128 Z" fill="#7C4DFF"/>
+    <path d="M8 124 L 32 126 C 32 130, 26 132, 8 130 Z" fill="#5A2ECC"/>
+    <circle cx="9.5" cy="137" r="3.2" fill="#23304D"/>
+    <circle cx="10.7" cy="135.8" r="1" fill="#FFFFFF"/>
+    <circle cx="3.5" cy="145" r="3.8" fill="#FF85B8" opacity="0.45"/>
+    <path d="M9 147 Q 15 151, 19 146" fill="none" stroke="#23304D" stroke-width="2.1" stroke-linecap="round"/>
+  </g>
+</svg>

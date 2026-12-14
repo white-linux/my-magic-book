@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="hsp-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4ECF8"/>
+    </linearGradient>
+    <linearGradient id="hsp-roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6FA0FF"/>
+      <stop offset="1" stop-color="#2D6BEF"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E0EAFF"/>
+  <ellipse cx="200" cy="264" rx="146" ry="11" fill="#23304D" opacity="0.14"/>
+  <!-- Side wings -->
+  <rect x="74" y="130" width="252" height="126" rx="10" fill="#DCE6F5" stroke="#B8C7E0" stroke-width="2.5"/>
+  <rect x="68" y="122" width="264" height="14" rx="6" fill="url(#hsp-roof)"/>
+  <!-- Center taller hospital tower -->
+  <rect x="132" y="88" width="136" height="168" rx="10" fill="url(#hsp-wall)" stroke="#B8C7E0" stroke-width="2.5"/>
+  <rect x="124" y="80" width="152" height="16" rx="7" fill="url(#hsp-roof)"/>
+  <!-- Prominent red medical cross badge on roof -->
+  <circle cx="200" cy="56" r="28" fill="#FFFFFF" stroke="#EF4A36" stroke-width="4"/>
+  <rect x="193" y="38" width="14" height="36" rx="3" fill="#EF4A36"/>
+  <rect x="182" y="49" width="36" height="14" rx="3" fill="#EF4A36"/>
+  <!-- Side wing windows -->
+  <rect x="88" y="152" width="28" height="30" rx="5" fill="#7FD3FF"/>
+  <rect x="88" y="198" width="28" height="30" rx="5" fill="#7FD3FF"/>
+  <rect x="284" y="152" width="28" height="30" rx="5" fill="#7FD3FF"/>
+  <rect x="284" y="198" width="28" height="30" rx="5" fill="#7FD3FF"/>
+  <!-- Center tower windows -->
+  <rect x="150" y="114" width="38" height="32" rx="6" fill="#7FD3FF"/>
+  <rect x="212" y="114" width="38" height="32" rx="6" fill="#7FD3FF"/>
+  <rect x="150" y="158" width="38" height="28" rx="6" fill="#7FD3FF"/>
+  <rect x="212" y="158" width="38" height="28" rx="6" fill="#7FD3FF"/>
+  <!-- Glass entrance doors & awning -->
+  <rect x="166" y="198" width="68" height="58" rx="6" fill="#2D6BEF"/>
+  <rect x="172" y="204" width="26" height="52" rx="3" fill="#BFE8FF"/>
+  <rect x="202" y="204" width="26" height="52" rx="3" fill="#BFE8FF"/>
+  <rect x="158" y="192" width="84" height="12" rx="5" fill="#EF4A36"/>
+  <!-- Little bushes by entrance -->
+  <circle cx="122" cy="248" r="14" fill="#22B26A"/>
+  <circle cx="278" cy="248" r="14" fill="#22B26A"/>
+</svg>

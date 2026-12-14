@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="stu-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+    <linearGradient id="stu-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2C8"/><stop offset="1" stop-color="#F2BF98"/></linearGradient>
+    <linearGradient id="stu-sweater" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#64A3FF"/><stop offset="1" stop-color="#2D6BEF"/></linearGradient>
+    <linearGradient id="stu-cap" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3B4D7A"/><stop offset="1" stop-color="#1D294A"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E6EEFF"/>
+
+  <g clip-path="url(#stu-clip)">
+    <!-- Red backpack straps peeking behind shoulders -->
+    <rect x="128" y="196" width="144" height="84" rx="28" fill="#EF4A36"/>
+    <!-- Student blue sweater shoulders -->
+    <path d="M126 292 C 130 218, 158 190, 200 190 C 242 190, 270 218, 274 292 Z" fill="url(#stu-sweater)"/>
+    <path d="M174 190 L 200 216 L 226 190 Z" fill="#FFFFFF"/>
+    <path d="M195 198 L 205 198 L 207 222 L 200 229 L 193 222 Z" fill="#EF4A36"/>
+    <!-- Backpack straps over shoulders -->
+    <path d="M150 196 L 146 250 M 250 196 L 254 250" stroke="#EF4A36" stroke-width="14" stroke-linecap="round"/>
+
+    <!-- Neck, ears & friendly student face -->
+    <rect x="184" y="164" width="32" height="30" rx="14" fill="url(#stu-skin)"/>
+    <circle cx="148" cy="134" r="12" fill="url(#stu-skin)"/>
+    <circle cx="252" cy="134" r="12" fill="url(#stu-skin)"/>
+    <ellipse cx="200" cy="132" rx="52" ry="48" fill="url(#stu-skin)"/>
+    <!-- Warm brown hair under graduation cap -->
+    <path d="M148 126 C 148 90, 252 90, 252 126 C 238 106, 218 102, 200 108 C 182 102, 162 106, 148 126 Z" fill="#5C341D"/>
+
+    <!-- Lineless Graduation Mortarboard Cap + Golden Tassel -->
+    <path d="M164 84 L 236 84 L 232 106 C 214 114, 186 114, 168 106 Z" fill="#23304D"/>
+    <path d="M200 44 L 284 74 L 200 102 L 116 74 Z" fill="url(#stu-cap)"/>
+    <circle cx="200" cy="74" r="6" fill="#FFC93C"/>
+    <path d="M200 74 Q 248 76, 266 96 L 266 132" fill="none" stroke="#FFC93C" stroke-width="4.5" stroke-linecap="round"/>
+    <ellipse cx="266" cy="136" rx="6" ry="9" fill="#FFB020"/>
+
+    <!-- Cute round glasses + sparkling eyes + smile -->
+    <circle cx="178" cy="136" r="16" fill="#FFFFFF" opacity="0.35"/>
+    <circle cx="222" cy="136" r="16" fill="#FFFFFF" opacity="0.35"/>
+    <circle cx="178" cy="136" r="16" fill="none" stroke="#3B4D7A" stroke-width="3.6"/>
+    <circle cx="222" cy="136" r="16" fill="none" stroke="#3B4D7A" stroke-width="3.6"/>
+    <line x1="194" y1="136" x2="206" y2="136" stroke="#3B4D7A" stroke-width="3.4"/>
+    <circle cx="178" cy="136" r="6" fill="#23304D"/>
+    <circle cx="180" cy="134" r="2" fill="#FFFFFF"/>
+    <circle cx="222" cy="136" r="6" fill="#23304D"/>
+    <circle cx="224" cy="134" r="2" fill="#FFFFFF"/>
+    <ellipse cx="160" cy="150" rx="8.5" ry="5" fill="#FF85B8" opacity="0.45"/>
+    <ellipse cx="240" cy="150" rx="8.5" ry="5" fill="#FF85B8" opacity="0.45"/>
+    <path d="M188 156 C 194 166, 206 166, 212 156" fill="none" stroke="#23304D" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Stack of colourful textbooks held in front -->
+    <g id="books" transform="translate(148 232)">
+      <rect x="0" y="0" width="104" height="22" rx="6" fill="#22B26A"/>
+      <rect x="6" y="4" width="92" height="14" rx="3" fill="#FFFDF7"/>
+      <rect x="-4" y="22" width="112" height="22" rx="6" fill="#FFC93C"/>
+      <rect x="2" y="26" width="100" height="14" rx="3" fill="#FFFDF7"/>
+      <!-- Hands hugging the books -->
+      <ellipse cx="8" cy="24" rx="14" ry="11" fill="url(#stu-skin)"/>
+      <ellipse cx="96" cy="24" rx="14" ry="11" fill="url(#stu-skin)"/>
+    </g>
+
+    <!-- Sparkles -->
+    <path d="M84 114 Q 84 121, 91 121 Q 84 121, 84 128 Q 84 121, 77 121 Q 84 121, 84 114 Z" fill="#FFC93C"/>
+    <path d="M318 118 Q 318 124, 324 124 Q 318 124, 318 130 Q 318 124, 312 124 Q 318 124, 318 118 Z" fill="#2D6BEF"/>
+  </g>
+</svg>

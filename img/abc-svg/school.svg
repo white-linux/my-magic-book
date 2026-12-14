@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="sc2-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BCE4FF"/>
+      <stop offset="1" stop-color="#EDF8FF"/>
+    </linearGradient>
+    <linearGradient id="sc2-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFCA8C"/>
+      <stop offset="0.6" stop-color="#F5A664"/>
+      <stop offset="1" stop-color="#E38946"/>
+    </linearGradient>
+    <linearGradient id="sc2-mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE4B8"/>
+      <stop offset="1" stop-color="#F7C27E"/>
+    </linearGradient>
+    <linearGradient id="sc2-roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#EF5A45"/>
+      <stop offset="1" stop-color="#C42E1D"/>
+    </linearGradient>
+    <linearGradient id="sc2-win" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#9CD8FF"/>
+      <stop offset="1" stop-color="#58A8F5"/>
+    </linearGradient>
+    <clipPath id="sc2-clip">
+      <path d="M40 84 C 86 22, 280 14, 348 56 C 398 90, 396 212, 348 254 C 296 296, 102 296, 50 256 C 4 220, 4 140, 40 84 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Background sky & lawn clipped cleanly inside the organic house-style blob -->
+  <g clip-path="url(#sc2-clip)">
+    <rect width="400" height="300" fill="url(#sc2-sky)"/>
+    <g fill="#FFFFFF" opacity="0.88">
+      <circle cx="88" cy="74" r="16"/><circle cx="108" cy="68" r="20"/><circle cx="128" cy="76" r="14"/>
+      <rect x="84" y="74" width="48" height="14" rx="7"/>
+    </g>
+    <path d="M0 228 Q 200 216, 400 228 L 400 300 L 0 300 Z" fill="#6BCB77"/>
+    <path d="M168 236 L 232 236 L 264 300 L 136 300 Z" fill="#EFE7D5"/>
+    <path d="M168 236 L 136 300 M232 236 L 264 300" stroke="#D4C7AD" stroke-width="2.5"/>
+  </g>
+
+  <!-- School building & flagpole drawn unclipped so the roof bell tower & waving flag are 100% crisp and clear! -->
+  <!-- WIDE 2-story classic school building wings -->
+  <rect x="44" y="130" width="312" height="110" rx="4" fill="url(#sc2-wall)" stroke="#B86228" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="42" y="182" width="316" height="6" fill="#FFF7EB"/>
+  <path d="M34 132 L 58 104 L 342 104 L 366 132 Z" fill="url(#sc2-roof)" stroke="#9C2014" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+
+  <!-- 12 grid-paned classroom windows (2 floors x 3 windows per wing) -->
+  <g stroke="#FFFFFF" stroke-width="2.4">
+    <rect x="55" y="144" width="23" height="27" rx="3" fill="url(#sc2-win)"/>
+    <rect x="86" y="144" width="23" height="27" rx="3" fill="url(#sc2-win)"/>
+    <rect x="117" y="144" width="23" height="27" rx="3" fill="url(#sc2-win)"/>
+    <rect x="55" y="196" width="23" height="27" rx="3" fill="url(#sc2-win)"/>
+    <rect x="86" y="196" width="23" height="27" rx="3" fill="url(#sc2-win)"/>
+    <rect x="117" y="196" width="23" height="27" rx="3" fill="url(#sc2-win)"/>
+    <rect x="260" y="144" width="23" height="27" rx="3" fill="url(#sc2-win)"/>
+    <rect x="291" y="144" width="23" height="27" rx="3" fill="url(#sc2-win)"/>
+    <rect x="322" y="144" width="23" height="27" rx="3" fill="url(#sc2-win)"/>
+    <rect x="260" y="196" width="23" height="27" rx="3" fill="url(#sc2-win)"/>
+    <rect x="291" y="196" width="23" height="27" rx="3" fill="url(#sc2-win)"/>
+    <rect x="322" y="196" width="23" height="27" rx="3" fill="url(#sc2-win)"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-width="1.8" opacity="0.88">
+    <path d="M66.5 144 v27 M55 157.5 h23 M97.5 144 v27 M86 157.5 h23 M128.5 144 v27 M117 157.5 h23"/>
+    <path d="M66.5 196 v27 M55 209.5 h23 M97.5 196 v27 M86 209.5 h23 M128.5 196 v27 M117 209.5 h23"/>
+    <path d="M271.5 144 v27 M260 157.5 h23 M302.5 144 v27 M291 157.5 h23 M333.5 144 v27 M322 157.5 h23"/>
+    <path d="M271.5 196 v27 M260 209.5 h23 M302.5 196 v27 M291 209.5 h23 M333.5 196 v27 M322 209.5 h23"/>
+  </g>
+
+  <!-- Central protruding school entrance pavilion -->
+  <rect x="148" y="112" width="104" height="128" fill="url(#sc2-mid)" stroke="#B86228" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- Rooftop school bell cupola with clearly visible golden bell + waving blue flag -->
+  <rect x="180" y="52" width="40" height="34" rx="4" fill="#FFF7EB" stroke="#B86228" stroke-width="1.4" stroke-opacity="0.28"/>
+  <path d="M189 82 v-14 a11 11 0 0 1 22 0 v14 Z" fill="#BCE4FF"/>
+  <path d="M193 78 C 193 67, 207 67, 207 78 Z" fill="#FFC93C" stroke="#C4780C" stroke-width="1.8"/>
+  <circle cx="200" cy="79.5" r="2.6" fill="#B86228"/>
+  <path d="M173 54 L 200 34 L 227 54 Z" fill="url(#sc2-roof)" stroke="#9C2014" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <line x1="200" y1="34" x2="200" y2="12" stroke="#3D4E78" stroke-width="3" stroke-linecap="round"/>
+  <path d="M200 13 L 228 20 L 200 28 Z" fill="#2D6BEF" stroke="#1D4FC4" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+
+  <!-- Classical triangular pediment with crisp round school clock -->
+  <path d="M138 118 L 200 78 L 262 118 Z" fill="url(#sc2-roof)" stroke="#9C2014" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <path d="M150 116 L 200 85 L 250 116 Z" fill="#FFF7EB"/>
+  <circle cx="200" cy="105" r="13.5" fill="#FFFFFF" stroke="#2D6BEF" stroke-width="1.4" stroke-opacity="0.28"/>
+  <line x1="200" y1="105" x2="200" y2="96" stroke="#23304D" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="200" y1="105" x2="207" y2="105" stroke="#EF4A36" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="200" cy="105" r="2" fill="#23304D"/>
+
+  <!-- White portico columns & open-book school crest above wooden double doors -->
+  <rect x="152" y="120" width="12" height="116" rx="3" fill="#FFFFFF" stroke="#C5D2E8" stroke-width="2"/>
+  <rect x="236" y="120" width="12" height="116" rx="3" fill="#FFFFFF" stroke="#C5D2E8" stroke-width="2"/>
+  <rect x="170" y="132" width="60" height="24" rx="5" fill="#2D6BEF" stroke="#FFFFFF" stroke-width="2"/>
+  <path d="M200 139 C 194 136, 186 136, 182 139 L 182 150 C 186 147, 194 147, 200 150 C 206 147, 214 147, 218 150 L 218 139 C 214 136, 206 136, 200 139 Z" fill="#FFFFFF"/>
+  <line x1="200" y1="139" x2="200" y2="150" stroke="#2D6BEF" stroke-width="1.8"/>
+
+  <!-- Double wooden school doors & wide stone steps -->
+  <rect x="174" y="170" width="52" height="66" rx="4" fill="#A65824" stroke="#733912" stroke-width="1.2" stroke-opacity="0.22"/>
+  <line x1="200" y1="170" x2="200" y2="236" stroke="#733912" stroke-width="2.5"/>
+  <rect x="180" y="178" width="14" height="20" rx="2" fill="#9CD8FF"/>
+  <rect x="206" y="178" width="14" height="20" rx="2" fill="#9CD8FF"/>
+  <circle cx="194" cy="208" r="2.5" fill="#FFC93C"/>
+  <circle cx="206" cy="208" r="2.5" fill="#FFC93C"/>
+  <rect x="156" y="232" width="88" height="8" rx="2" fill="#E6ECF5" stroke="#B8C6DC" stroke-width="1.5"/>
+  <rect x="148" y="239" width="104" height="8" rx="2" fill="#DDE5F0" stroke="#B8C6DC" stroke-width="1.5"/>
+
+  <!-- Two cute schoolchildren seen cleanly from behind with bright backpacks walking into school! -->
+  <!-- Boy walking into school (blue shirt + yellow backpack on back) -->
+  <g transform="translate(174 268)">
+    <ellipse cx="0" cy="14" rx="12" ry="3.5" fill="#23304D" opacity="0.18"/>
+    <rect x="-6" y="2" width="4.8" height="12" rx="2" fill="#2D3E66"/>
+    <rect x="1.2" y="2" width="4.8" height="12" rx="2" fill="#2D3E66"/>
+    <rect x="-9" y="-17" width="18" height="21" rx="6" fill="#2D6BEF"/>
+    <!-- backpack worn squarely on back -->
+    <rect x="-7.5" y="-15" width="15" height="16" rx="4" fill="#FFC93C" stroke="#C4780C" stroke-width="1.5"/>
+    <line x1="-5" y1="-9" x2="5" y2="-9" stroke="#C4780C" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- back of head (full brown hair + cute side ears) -->
+    <circle cx="-9" cy="-26" r="2.5" fill="#F7C7A3"/>
+    <circle cx="9" cy="-26" r="2.5" fill="#F7C7A3"/>
+    <circle cx="0" cy="-27" r="9.5" fill="#5C3A21"/>
+  </g>
+  <!-- Girl walking into school (pink dress + bright red backpack + ponytail on back of head) -->
+  <g transform="translate(226 268)">
+    <ellipse cx="0" cy="14" rx="12" ry="3.5" fill="#23304D" opacity="0.18"/>
+    <rect x="-5.8" y="2" width="4.4" height="12" rx="2" fill="#F7C7A3"/>
+    <rect x="1.4" y="2" width="4.4" height="12" rx="2" fill="#F7C7A3"/>
+    <path d="M-8 -17 h16 l4 21 h-24 Z" fill="#E2408A"/>
+    <!-- backpack worn squarely on back -->
+    <rect x="-7.5" y="-15" width="15" height="15" rx="4" fill="#EF4A36" stroke="#A62014" stroke-width="1.2" stroke-opacity="0.22"/>
+    <line x1="-5" y1="-9" x2="5" y2="-9" stroke="#FFD6D1" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- back of head with cute pigtails -->
+    <circle cx="-10" cy="-26" r="4.2" fill="#7D4E2D"/>
+    <circle cx="10" cy="-26" r="4.2" fill="#7D4E2D"/>
+    <circle cx="0" cy="-27" r="9.5" fill="#7D4E2D"/>
+    <circle cx="-7.5" cy="-26" r="1.8" fill="#FF78AD"/>
+    <circle cx="7.5" cy="-26" r="1.8" fill="#FF78AD"/>
+  </g>
+</svg>

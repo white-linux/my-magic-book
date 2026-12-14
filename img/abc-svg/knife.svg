@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="knf-blade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#D8E2F2"/>
+      <stop offset="1" stop-color="#96A5BF"/>
+    </linearGradient>
+    <linearGradient id="knf-handle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7EDB8F"/>
+      <stop offset="1" stop-color="#22B26A"/>
+    </linearGradient>
+  </defs>
+  <path d="M48 84 C 96 24, 282 16, 346 64 C 396 104, 390 218, 338 256 C 282 296, 108 294, 56 250 C 8 208, 8 134, 48 84 Z" fill="#FFF3D6"/>
+  <ellipse cx="202" cy="264" rx="134" ry="10" fill="#23304D" opacity="0.13"/>
+  <g transform="translate(202 150) rotate(-34)">
+    <!-- Table knife blade (rounded safe top, crisp lower edge) -->
+    <path d="M-156 -4 C -156 -22, -124 -26, -78 -26 L 16 -24 L 16 14 L -94 14 C -130 14, -156 10, -156 -4 Z" fill="url(#knf-blade)" stroke="#7F8FA8" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Blade bevel line & glossy highlight -->
+    <path d="M-140 4 L 12 4" stroke="#B7C4DA" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-128 -14 L 4 -14" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity="0.88"/>
+    <!-- Metallic bolster collar -->
+    <rect x="12" y="-14" width="14" height="28" rx="4" fill="#B7C4DA" stroke="#7F8FA8" stroke-width="2.5"/>
+    <!-- Friendly green rounded handle with rivets -->
+    <path d="M26 -13 L 132 -15 C 148 -15, 156 -8, 156 0 C 156 8, 148 15, 132 15 L 26 13 Z" fill="url(#knf-handle)" stroke="#168A50" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M38 -6 L 134 -7" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.45"/>
+    <circle cx="58" cy="0" r="4.5" fill="#E6EEF9" stroke="#168A50" stroke-width="1.5"/>
+    <circle cx="114" cy="0" r="4.5" fill="#E6EEF9" stroke="#168A50" stroke-width="1.5"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M104 114 Q 104 123, 113 123 Q 104 123, 104 132 Q 104 123, 95 123 Q 104 123, 104 114 Z" fill="#FFFFFF"/>
+  <path d="M312 184 Q 312 192, 320 192 Q 312 192, 312 200 Q 312 192, 304 192 Q 312 192, 312 184 Z" fill="#FFC93C"/>
+</svg>

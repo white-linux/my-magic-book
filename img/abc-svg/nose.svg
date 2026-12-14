@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="ns-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+    <linearGradient id="ns-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9D6"/><stop offset="1" stop-color="#F5BF96"/></linearGradient>
+    <linearGradient id="ns-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#60D6C6"/><stop offset="1" stop-color="#1E9E91"/></linearGradient>
+    <linearGradient id="ns-hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A5233"/><stop offset="1" stop-color="#5C311B"/></linearGradient>
+    <radialGradient id="ns-glow"><stop offset="0" stop-color="#FFF2A0" stop-opacity="0.95"/><stop offset="0.65" stop-color="#FFE066" stop-opacity="0.45"/><stop offset="1" stop-color="#FFE066" stop-opacity="0"/></radialGradient>
+  </defs>
+  <!-- Friendly warm storybook child gently booping/pointing at their NOSE (replaces uncanny floating profile slab!) -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#DFF5FA"/>
+
+  <g clip-path="url(#ns-clip)">
+    <!-- Shoulders & teal sweater -->
+    <path d="M78 332 C 86 248, 128 228, 178 228 C 228 228, 270 248, 278 332 Z" fill="url(#ns-shirt)"/>
+    <rect x="162" y="190" width="32" height="44" rx="14" fill="#F0B58E"/>
+    <path d="M156 228 C 167 240, 189 240, 200 228" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity="0.92"/>
+
+    <!-- Ears & warm round face -->
+    <circle cx="110" cy="146" r="12" fill="url(#ns-skin)"/>
+    <circle cx="246" cy="146" r="12" fill="url(#ns-skin)"/>
+    <ellipse cx="178" cy="140" rx="70" ry="67" fill="url(#ns-skin)"/>
+
+    <!-- Cute soft hair -->
+    <path d="M107 136 C 102 72, 144 54, 178 54 C 216 54, 254 72, 249 136 C 240 112, 222 100, 200 104 C 186 96, 170 96, 156 104 C 134 100, 116 112, 107 136 Z" fill="url(#ns-hair)"/>
+    <path d="M146 68 C 166 60, 192 60, 210 66" fill="none" stroke="#B07450" stroke-width="4.5" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Eyes looking slightly playfully down at their own nose -->
+    <path d="M140 122 Q 150 116, 160 121 M196 121 Q 206 116, 216 122" fill="none" stroke="#6E4026" stroke-width="2.8" stroke-linecap="round"/>
+    <ellipse cx="150" cy="138" rx="8.5" ry="10" fill="#23304D"/>
+    <circle cx="153.5" cy="135.5" r="2.8" fill="#FFFFFF"/>
+    <ellipse cx="206" cy="138" rx="8.5" ry="10" fill="#23304D"/>
+    <circle cx="203.5" cy="135.5" r="2.8" fill="#FFFFFF"/>
+    <ellipse cx="132" cy="162" rx="10" ry="6" fill="#FF85B8" opacity="0.45"/>
+    <ellipse cx="224" cy="162" rx="10" ry="6" fill="#FF85B8" opacity="0.45"/>
+
+    <!-- HERO: Cute prominent button NOSE with soft golden glow -->
+    <circle cx="178" cy="158" r="24" fill="url(#ns-glow)"/>
+    <ellipse cx="178" cy="161" rx="14.5" ry="10.5" fill="#D97C5B" opacity="0.45"/>
+    <ellipse cx="178" cy="157" rx="14.5" ry="11.5" fill="#EE9170"/>
+    <ellipse cx="174" cy="153" rx="5.5" ry="3.5" fill="#FFFFFF" opacity="0.7"/>
+    <!-- Happy smile -->
+    <path d="M164 180 C 171 190, 185 190, 192 180" fill="none" stroke="#23304D" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- Curved arm + soft lineless hand gently touching/pointing right at the NOSE tip -->
+    <path d="M242 256 C 294 246, 304 212, 260 176" fill="none" stroke="url(#ns-shirt)" stroke-width="28" stroke-linecap="round"/>
+    <g transform="translate(198 162) rotate(14) scale(0.96)">
+      <rect x="24" y="-12" width="42" height="32" rx="14" fill="url(#ns-skin)" stroke="#D99A72" stroke-width="1.5"/>
+      <path d="M34 8 C 40 11, 48 11, 54 8 M34 17 C 40 19, 48 19, 54 17" fill="none" stroke="#D99A72" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+      <path d="M30 -10 L 2 -10 C -6 -10, -6 4, 2 4 L 30 4 Z" fill="url(#ns-skin)" stroke="#D99A72" stroke-width="1.5"/>
+      <ellipse cx="5" cy="-3" rx="3.5" ry="4" fill="#FFFFFF" opacity="0.6"/>
+      <path d="M44 -12 C 34 -18, 22 -16, 22 -9 C 24 -4, 36 -4, 46 -6 Z" fill="#F2BC94" stroke="#D99A72" stroke-width="1.2"/>
+    </g>
+
+    <path d="M78 90 Q 78 98, 86 98 Q 78 98, 78 106 Q 78 98, 70 98 Q 78 98, 78 90 Z" fill="#FFC93C"/>
+    <path d="M324 92 Q 324 98, 330 98 Q 324 98, 324 104 Q 324 98, 318 98 Q 324 98, 324 92 Z" fill="#1E9E91"/>
+  </g>
+</svg>

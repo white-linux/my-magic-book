@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="chk-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+    <linearGradient id="chk-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE9D6"/><stop offset="1" stop-color="#F5BF96"/></linearGradient>
+    <linearGradient id="chk-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB15C"/><stop offset="1" stop-color="#F2791D"/></linearGradient>
+    <linearGradient id="chk-hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A4E36"/><stop offset="1" stop-color="#4B2B1A"/></linearGradient>
+    <radialGradient id="chk-blush"><stop offset="0" stop-color="#FF6F8E" stop-opacity="0.78"/><stop offset="0.65" stop-color="#FF8FA3" stop-opacity="0.38"/><stop offset="1" stop-color="#FF8FA3" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFE8F0"/>
+
+  <g clip-path="url(#chk-clip)">
+    <!-- Lineless shoulders & orange sweater -->
+    <path d="M74 336 C 82 252, 124 230, 178 230 C 232 230, 274 252, 282 336 Z" fill="url(#chk-shirt)"/>
+    <rect x="162" y="188" width="32" height="46" rx="14" fill="#F0B58E"/>
+    <path d="M156 230 C 168 242, 188 242, 200 230" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity="0.92"/>
+
+    <!-- Ears & puffed cute round cheeks face (lineless!) -->
+    <circle cx="108" cy="144" r="12" fill="url(#chk-skin)"/>
+    <circle cx="248" cy="144" r="12" fill="url(#chk-skin)"/>
+    <ellipse cx="178" cy="138" rx="71" ry="67" fill="url(#chk-skin)"/>
+    <circle cx="124" cy="172" r="28" fill="url(#chk-skin)"/>
+    <circle cx="232" cy="172" r="28" fill="url(#chk-skin)"/>
+
+    <!-- Soft hair -->
+    <path d="M105 140 C 98 76, 144 56, 180 58 C 222 58, 258 80, 250 140 C 242 116, 224 102, 202 106 C 188 98, 168 98, 154 106 C 132 102, 114 116, 105 140 Z" fill="url(#chk-hair)"/>
+    <path d="M146 72 C 166 64, 192 64, 210 70" fill="none" stroke="#9E6A4B" stroke-width="4.5" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- Eyes, cute puffed rosy cheeks & o-mouth -->
+    <path d="M141 124 Q 150 118, 160 123 M196 123 Q 206 118, 215 124" fill="none" stroke="#7A4E36" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="150" cy="143" rx="9" ry="10.5" fill="#23304D"/>
+    <circle cx="153" cy="139.5" r="3.2" fill="#FFFFFF"/>
+    <ellipse cx="206" cy="143" rx="9" ry="10.5" fill="#23304D"/>
+    <circle cx="209" cy="139.5" r="3.2" fill="#FFFFFF"/>
+    <circle cx="122" cy="174" r="21" fill="url(#chk-blush)"/>
+    <ellipse cx="116" cy="164" rx="7" ry="4" transform="rotate(-24 116 164)" fill="#FFFFFF" opacity="0.8"/>
+    <circle cx="234" cy="174" r="21" fill="url(#chk-blush)"/>
+    <ellipse cx="228" cy="164" rx="7" ry="4" transform="rotate(-24 228 164)" fill="#FFFFFF" opacity="0.8"/>
+    <ellipse cx="178" cy="182" rx="7.5" ry="6" fill="#D9485F"/>
+
+    <!-- Natural gently curved arm + lineless pointing hand touching CHEEK -->
+    <path d="M244 260 C 296 254, 318 228, 304 190" fill="none" stroke="url(#chk-shirt)" stroke-width="28" stroke-linecap="round"/>
+    <g transform="translate(254 180) rotate(12) scale(0.9)">
+      <rect x="24" y="-12" width="42" height="32" rx="14" fill="url(#chk-skin)"/>
+      <path d="M34 8 C 40 11, 48 11, 54 8 M34 17 C 40 19, 48 19, 54 17" fill="none" stroke="#E0A27A" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+      <path d="M30 -10 L 2 -10 C -6 -10, -6 4, 2 4 L 30 4 Z" fill="url(#chk-skin)"/>
+      <ellipse cx="5" cy="-3" rx="3.5" ry="4" fill="#FFFFFF" opacity="0.6"/>
+      <path d="M44 -12 C 34 -18, 22 -16, 22 -9 C 24 -4, 36 -4, 46 -6 Z" fill="#F2BC94"/>
+    </g>
+
+    <path d="M78 90 Q 78 98, 86 98 Q 78 98, 78 106 Q 78 98, 70 98 Q 78 98, 78 90 Z" fill="#FFC93C"/>
+    <path d="M80 200 Q 80 206, 86 206 Q 80 206, 80 212 Q 80 206, 74 206 Q 80 206, 80 200 Z" fill="#E2408A"/>
+  </g>
+</svg>

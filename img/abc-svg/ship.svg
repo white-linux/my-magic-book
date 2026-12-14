@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="shp-hull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A4A73"/>
+      <stop offset="1" stop-color="#1E2847"/>
+    </linearGradient>
+    <linearGradient id="shp-red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF7866"/>
+      <stop offset="1" stop-color="#D93626"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E0EAFF"/>
+  <!-- Puffy white steam clouds from smokestacks -->
+  <circle cx="176" cy="54" r="14" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="194" cy="48" r="18" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="216" cy="44" r="14" fill="#FFFFFF" opacity="0.85"/>
+  <!-- Two classic red-and-navy ship smokestacks -->
+  <path d="M148 118 L 154 74 L 182 74 L 186 118 Z" fill="#EF4A36"/>
+  <rect x="152" y="74" width="30" height="12" rx="3" fill="#23304D"/>
+  <path d="M202 118 L 208 78 L 236 78 L 240 118 Z" fill="#EF4A36"/>
+  <rect x="206" y="78" width="30" height="12" rx="3" fill="#23304D"/>
+  <!-- White upper passenger decks -->
+  <rect x="122" y="108" width="166" height="36" rx="10" fill="#FFFFFF" stroke="#C5CFE2" stroke-width="2.5"/>
+  <rect x="96" y="138" width="218" height="38" rx="10" fill="#F4F7FC" stroke="#C5CFE2" stroke-width="2.5"/>
+  <!-- Cabin windows -->
+  <rect x="138" y="118" width="22" height="14" rx="4" fill="#6FA0FF"/>
+  <rect x="172" y="118" width="22" height="14" rx="4" fill="#6FA0FF"/>
+  <rect x="206" y="118" width="22" height="14" rx="4" fill="#6FA0FF"/>
+  <rect x="240" y="118" width="22" height="14" rx="4" fill="#6FA0FF"/>
+  <!-- Round brass portholes on lower deck -->
+  <circle cx="122" cy="157" r="7" fill="#6FA0FF" stroke="#2D6BEF" stroke-width="1.2" stroke-opacity="0.22"/>
+  <circle cx="152" cy="157" r="7" fill="#6FA0FF" stroke="#2D6BEF" stroke-width="1.2" stroke-opacity="0.22"/>
+  <circle cx="182" cy="157" r="7" fill="#6FA0FF" stroke="#2D6BEF" stroke-width="1.2" stroke-opacity="0.22"/>
+  <circle cx="212" cy="157" r="7" fill="#6FA0FF" stroke="#2D6BEF" stroke-width="1.2" stroke-opacity="0.22"/>
+  <circle cx="242" cy="157" r="7" fill="#6FA0FF" stroke="#2D6BEF" stroke-width="1.2" stroke-opacity="0.22"/>
+  <circle cx="272" cy="157" r="7" fill="#6FA0FF" stroke="#2D6BEF" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- Bold ocean ship hull -->
+  <path d="M54 172 L 346 172 L 320 236 L 84 236 Z" fill="url(#shp-hull)"/>
+  <path d="M72 208 L 332 208 L 320 236 L 84 236 Z" fill="url(#shp-red)"/>
+  <path d="M62 184 L 340 184" stroke="#FFC93C" stroke-width="4.5"/>
+  <!-- Rolling bright blue ocean waves across bottom -->
+  <path d="M40 236 Q 66 220, 92 236 T 144 236 T 196 236 T 248 236 T 300 236 T 356 236 L 356 260 C 304 282, 96 282, 40 260 Z" fill="#2D8CF0"/>
+  <path d="M52 246 Q 76 234, 100 246 T 148 246 T 196 246 T 244 246 T 292 246 T 344 246" fill="none" stroke="#BFE8FF" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

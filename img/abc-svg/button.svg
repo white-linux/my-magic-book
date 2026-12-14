@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="btn-red" cx="0.35" cy="0.32" r="0.72">
+      <stop offset="0" stop-color="#FF8273"/>
+      <stop offset="0.55" stop-color="#F04638"/>
+      <stop offset="1" stop-color="#B51E14"/>
+    </radialGradient>
+    <radialGradient id="btn-in" cx="0.4" cy="0.38" r="0.7">
+      <stop offset="0" stop-color="#FF6A5C"/>
+      <stop offset="1" stop-color="#CC291D"/>
+    </radialGradient>
+    <radialGradient id="btn-teal" cx="0.35" cy="0.32" r="0.72">
+      <stop offset="0" stop-color="#7AE6D4"/>
+      <stop offset="0.55" stop-color="#2BB5A0"/>
+      <stop offset="1" stop-color="#177A6C"/>
+    </radialGradient>
+  </defs>
+  <!-- Soft warm-peach organic house-style blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF3E0"/>
+  <ellipse cx="182" cy="264" rx="92" ry="10" fill="#23304D" opacity="0.13"/>
+  <ellipse cx="294" cy="258" rx="46" ry="7" fill="#23304D" opacity="0.11"/>
+
+  <!-- Smaller cute teal 2-hole button leaning playfully on the right -->
+  <g transform="translate(296 202) rotate(14)">
+    <circle cx="0" cy="0" r="46" fill="url(#btn-teal)" stroke="#0E574C" stroke-width="1.2" stroke-opacity="0.22"/>
+    <circle cx="0" cy="0" r="34" fill="none" stroke="#8CF2E0" stroke-width="2.6" opacity="0.7"/>
+    <circle cx="-11" cy="0" r="5.5" fill="#FFF3E0" stroke="#0E574C" stroke-width="1.4" stroke-opacity="0.28"/>
+    <circle cx="11" cy="0" r="5.5" fill="#FFF3E0" stroke="#0E574C" stroke-width="1.4" stroke-opacity="0.28"/>
+    <!-- stitch thread connecting the 2 holes -->
+    <line x1="-11" y1="0" x2="11" y2="0" stroke="#FFFDF5" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M-24 -18 C -16 -28, -4 -32, 8 -30" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- Hero Big Glossy Coral-Red 4-Hole Garment BUTTON! -->
+  <g transform="translate(178 152)">
+    <!-- Raised beveled outer rim -->
+    <circle cx="0" cy="0" r="96" fill="url(#btn-red)" stroke="#8A140B" stroke-width="1.2" stroke-opacity="0.22"/>
+    <!-- Recessed inner dish -->
+    <circle cx="0" cy="0" r="74" fill="url(#btn-in)" stroke="#FFA89E" stroke-width="3.2" opacity="0.9"/>
+    <circle cx="0" cy="0" r="74" fill="none" stroke="#991A10" stroke-width="2" opacity="0.5"/>
+    <!-- Glossy curved rim highlight -->
+    <path d="M-66 -44 C -46 -74, -10 -86, 26 -80" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+    <circle cx="-74" cy="-22" r="4.5" fill="#FFFFFF" opacity="0.5"/>
+
+    <!-- Four crisp sewing buttonholes -->
+    <g fill="#FFF3E0" stroke="#7A120A" stroke-width="2.6">
+      <circle cx="-22" cy="-22" r="10"/>
+      <circle cx="22" cy="-22" r="10"/>
+      <circle cx="-22" cy="22" r="10"/>
+      <circle cx="22" cy="22" r="10"/>
+    </g>
+
+    <!-- Classic crossed cream sewing threads (X-stitch!) -->
+    <line x1="-22" y1="-22" x2="22" y2="22" stroke="#D9C6A0" stroke-width="11" stroke-linecap="round"/>
+    <line x1="-22" y1="-22" x2="22" y2="22" stroke="#FFFDF5" stroke-width="7" stroke-linecap="round"/>
+    <line x1="22" y1="-22" x2="-22" y2="22" stroke="#D9C6A0" stroke-width="11" stroke-linecap="round"/>
+    <line x1="22" y1="-22" x2="-22" y2="22" stroke="#FFFDF5" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>

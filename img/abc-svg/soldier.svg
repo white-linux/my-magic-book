@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="sol-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2C8"/><stop offset="1" stop-color="#F2BF98"/></linearGradient>
+    <linearGradient id="sol-uni" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#62AD54"/><stop offset="1" stop-color="#3B7A30"/></linearGradient>
+    <linearGradient id="sol-helm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#559E48"/><stop offset="1" stop-color="#2E6324"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E8F6E2"/>
+  <ellipse cx="200" cy="272" rx="84" ry="10" fill="#23304D" opacity="0.14"/>
+
+  <!-- Legs & sturdy boots -->
+  <rect x="174" y="210" width="20" height="48" rx="9" fill="#3B7A30"/>
+  <rect x="206" y="210" width="20" height="48" rx="9" fill="#3B7A30"/>
+  <ellipse cx="180" cy="262" rx="18" ry="10" fill="#3D2618"/>
+  <ellipse cx="220" cy="262" rx="18" ry="10" fill="#3D2618"/>
+
+  <!-- Left arm at side + right arm saluting cleanly -->
+  <path d="M164 156 C 148 172, 148 194, 156 206" fill="none" stroke="url(#sol-uni)" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="158" cy="210" r="10" fill="url(#sol-skin)"/>
+  <path d="M236 156 C 266 146, 272 118, 250 100" fill="none" stroke="url(#sol-uni)" stroke-width="18" stroke-linecap="round"/>
+  <ellipse cx="246" cy="96" rx="13" ry="9" transform="rotate(-24 246 96)" fill="url(#sol-skin)"/>
+
+  <!-- Friendly soldier jacket -->
+  <path d="M162 146 C 162 138, 238 138, 238 146 L 242 214 L 158 214 Z" fill="url(#sol-uni)"/>
+  <!-- Shoulder epaulets -->
+  <rect x="158" y="140" width="22" height="8" rx="4" fill="#FFC93C"/>
+  <rect x="220" y="140" width="22" height="8" rx="4" fill="#FFC93C"/>
+  <!-- Belt & gold buckle -->
+  <rect x="159" y="190" width="82" height="14" rx="4" fill="#4A2E1B"/>
+  <rect x="188" y="188" width="24" height="18" rx="4" fill="#FFC93C"/>
+  <rect x="194" y="193" width="12" height="8" rx="2" fill="#4A2E1B"/>
+  <!-- Gold chest pockets & medal -->
+  <rect x="170" y="160" width="18" height="16" rx="4" fill="#2E6324" opacity="0.5"/>
+  <rect x="212" y="160" width="18" height="16" rx="4" fill="#2E6324" opacity="0.5"/>
+  <circle cx="179" cy="156" r="5" fill="#FFC93C"/>
+
+  <!-- Neck, ears & smiling face -->
+  <rect x="190" y="130" width="20" height="16" rx="7" fill="url(#sol-skin)"/>
+  <circle cx="156" cy="104" r="10" fill="url(#sol-skin)"/>
+  <circle cx="244" cy="104" r="10" fill="url(#sol-skin)"/>
+  <circle cx="200" cy="102" r="42" fill="url(#sol-skin)"/>
+
+  <!-- Smooth rounded soldier helmet with golden star -->
+  <path d="M150 96 C 150 48, 250 48, 250 96 Z" fill="url(#sol-helm)"/>
+  <ellipse cx="200" cy="96" rx="54" ry="8" fill="#28591F"/>
+  <path d="M200 62 L 204 71 L 214 72 L 206 78 L 209 88 L 200 82 L 191 88 L 194 78 L 186 72 L 196 71 Z" fill="#FFC93C"/>
+
+  <!-- Eyes, blush & cheerful smile -->
+  <circle cx="184" cy="108" r="6" fill="#23304D"/>
+  <circle cx="186" cy="106" r="2" fill="#FFFFFF"/>
+  <circle cx="216" cy="108" r="6" fill="#23304D"/>
+  <circle cx="218" cy="106" r="2" fill="#FFFFFF"/>
+  <ellipse cx="171" cy="118" rx="7.5" ry="4.5" fill="#FF85B8" opacity="0.45"/>
+  <ellipse cx="229" cy="118" rx="7.5" ry="4.5" fill="#FF85B8" opacity="0.45"/>
+  <path d="M189 122 C 195 130, 205 130, 211 122" fill="none" stroke="#23304D" stroke-width="2.8" stroke-linecap="round"/>
+
+  <!-- Sparkles -->
+  <path d="M84 96 Q 84 103, 91 103 Q 84 103, 84 110 Q 84 103, 77 103 Q 84 103, 84 96 Z" fill="#FFC93C"/>
+  <path d="M318 112 Q 318 118, 324 118 Q 318 118, 318 124 Q 318 118, 312 118 Q 318 118, 318 112 Z" fill="#559E48"/>
+</svg>

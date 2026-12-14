@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="h-diet-plate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DDE3EE"/>
+    </linearGradient>
+    <linearGradient id="h-diet-well" x1="1" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EEF1F7"/>
+    </linearGradient>
+    <linearGradient id="h-diet-salmon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB08F"/>
+      <stop offset="1" stop-color="#F26B4E"/>
+    </linearGradient>
+    <linearGradient id="h-diet-metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F4F6FB"/>
+      <stop offset="0.5" stop-color="#DDE3EE"/>
+      <stop offset="1" stop-color="#9AA6BF"/>
+    </linearGradient>
+    <radialGradient id="h-diet-orange" cx="0.4" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#FFD9A8"/>
+      <stop offset="1" stop-color="#FF9F43"/>
+    </radialGradient>
+    <clipPath id="h-diet-clip"><circle cx="200" cy="150" r="94"/></clipPath>
+  </defs>
+  <!-- backdrop -->
+  <path d="M60 70 C95 20 190 12 260 22 C330 32 385 80 380 150 C376 220 330 282 240 286 C150 292 60 275 32 205 C10 150 30 110 60 70 Z" fill="#FFE3DE"/>
+  <!-- shadow -->
+  <ellipse cx="208" cy="268" rx="120" ry="12" fill="#23304D" opacity="0.12"/>
+  <!-- plate -->
+  <circle cx="204" cy="156" r="118" fill="#23304D" opacity="0.10"/>
+  <circle cx="200" cy="150" r="116" fill="url(#h-diet-plate)"/>
+  <circle cx="200" cy="150" r="100" fill="#DDE3EE"/>
+  <circle cx="200" cy="150" r="96" fill="url(#h-diet-well)"/>
+  <g clip-path="url(#h-diet-clip)">
+    <!-- greens: top-left -->
+    <path d="M110 120 C112 90 140 70 170 76 C165 95 150 118 110 120 Z" fill="#7EDB8F"/>
+    <path d="M118 150 C112 128 125 110 150 104 C150 125 140 142 118 150 Z" fill="#22B26A"/>
+    <path d="M136 118 L162 84" stroke="#168A50" stroke-width="2" stroke-linecap="round"/>
+    <g>
+      <rect x="160" y="118" width="10" height="24" rx="4" fill="#7EDB8F"/>
+      <circle cx="152" cy="114" r="12" fill="#22B26A"/>
+      <circle cx="168" cy="106" r="13" fill="#22B26A"/>
+      <circle cx="180" cy="118" r="11" fill="#168A50"/>
+      <circle cx="164" cy="120" r="10" fill="#168A50"/>
+      <circle cx="165" cy="102" r="5" fill="#7EDB8F" opacity="0.7"/>
+      <circle cx="149" cy="110" r="4" fill="#7EDB8F" opacity="0.7"/>
+    </g>
+    <g>
+      <rect x="127" y="133" width="8" height="18" rx="3" fill="#7EDB8F"/>
+      <circle cx="125" cy="130" r="9" fill="#22B26A"/>
+      <circle cx="138" cy="128" r="9" fill="#168A50"/>
+      <circle cx="131" cy="122" r="8" fill="#22B26A"/>
+    </g>
+    <!-- peas -->
+    <circle cx="186" cy="138" r="5" fill="#7EDB8F"/>
+    <circle cx="176" cy="142" r="5" fill="#22B26A"/>
+    <circle cx="187" cy="128" r="4" fill="#22B26A"/>
+    <!-- rice: top-right -->
+    <path d="M206 140 C204 104 222 80 252 78 C282 80 296 110 294 140 Z" fill="#FFF8E8"/>
+    <path d="M206 140 C206 120 214 104 228 96 C222 112 222 128 226 140 Z" fill="#F3E6C8"/>
+    <g fill="#E8D7B0">
+      <ellipse cx="232" cy="104" rx="4" ry="2" transform="rotate(-30 232 104)"/>
+      <ellipse cx="252" cy="94" rx="4" ry="2" transform="rotate(20 252 94)"/>
+      <ellipse cx="268" cy="108" rx="4" ry="2" transform="rotate(-10 268 108)"/>
+      <ellipse cx="246" cy="118" rx="4" ry="2" transform="rotate(40 246 118)"/>
+      <ellipse cx="278" cy="124" rx="4" ry="2" transform="rotate(-40 278 124)"/>
+      <ellipse cx="236" cy="130" rx="4" ry="2" transform="rotate(10 236 130)"/>
+      <ellipse cx="262" cy="132" rx="4" ry="2" transform="rotate(-20 262 132)"/>
+      <ellipse cx="284" cy="104" rx="3.5" ry="2" transform="rotate(30 284 104)"/>
+    </g>
+    <path d="M240 86 C250 82 262 82 270 86" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- salmon: bottom-right -->
+    <path d="M210 176 C218 160 250 156 278 162 C296 166 300 184 292 200 C282 222 246 230 222 220 C206 212 204 190 210 176 Z" fill="url(#h-diet-salmon)"/>
+    <path d="M222 172 C232 186 232 204 226 216" stroke="#FFE3DE" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M244 166 C254 182 254 204 246 222" stroke="#FFE3DE" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M266 164 C276 180 276 200 268 216" stroke="#FFE3DE" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M286 172 C292 184 290 196 286 204" stroke="#FFE3DE" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M216 178 C228 166 252 162 272 165" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <!-- lemon wedge + herb -->
+    <path d="M262 232 A22 22 0 0 1 300 214 L280 232 Z" fill="#FFC93C"/>
+    <path d="M266 230 A17 17 0 0 1 295 216" stroke="#FFF3C4" stroke-width="2.5" fill="none"/>
+    <path d="M252 168 C256 158 266 156 270 160 C266 166 258 170 252 168 Z" fill="#22B26A"/>
+    <path d="M262 170 C268 162 278 162 280 168 C274 172 268 172 262 170 Z" fill="#168A50"/>
+    <!-- grapes -->
+    <g transform="translate(-2 -46)">
+      <circle cx="128" cy="222" r="8" fill="#7C4DFF"/>
+      <circle cx="142" cy="228" r="8" fill="#5A2FD6"/>
+      <circle cx="132" cy="236" r="8" fill="#7C4DFF"/>
+      <circle cx="148" cy="240" r="7" fill="#5A2FD6"/>
+      <circle cx="118" cy="232" r="7" fill="#5A2FD6"/>
+      <circle cx="126" cy="219" r="2.5" fill="#B39DFF"/>
+      <circle cx="130" cy="233" r="2.5" fill="#B39DFF"/>
+      <circle cx="140" cy="225" r="2.5" fill="#B39DFF"/>
+    </g>
+    <g transform="translate(12 -8)">
+    <!-- fruit: bottom-left -->
+    <circle cx="150" cy="190" r="26" fill="#FF9F43"/>
+    <circle cx="150" cy="190" r="22" fill="url(#h-diet-orange)"/>
+    <g stroke="#FFE7C7" stroke-width="2" stroke-linecap="round">
+      <line x1="150" y1="190" x2="150" y2="170"/>
+      <line x1="150" y1="190" x2="167" y2="180"/>
+      <line x1="150" y1="190" x2="167" y2="200"/>
+      <line x1="150" y1="190" x2="150" y2="210"/>
+      <line x1="150" y1="190" x2="133" y2="200"/>
+      <line x1="150" y1="190" x2="133" y2="180"/>
+    </g>
+    <circle cx="150" cy="190" r="3" fill="#FFE7C7"/>
+    </g>
+    <!-- strawberries -->
+    <g transform="translate(0 2)"><path d="M178 196 C190 192 198 200 196 212 C194 224 184 232 180 232 C174 230 166 220 166 210 C166 200 170 197 178 196 Z" fill="#EF4A36"/>
+    <path d="M170 200 C176 194 186 194 192 198 C186 202 178 202 170 200 Z" fill="#22B26A"/>
+    <g fill="#FFE3DE"><circle cx="176" cy="210" r="1.4"/><circle cx="186" cy="208" r="1.4"/><circle cx="182" cy="218" r="1.4"/><circle cx="174" cy="220" r="1.4"/><circle cx="190" cy="216" r="1.4"/></g>
+    <path d="M172 206 C172 212 174 216 176 218" stroke="#FF8A73" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(-36 -4) rotate(-15 180 212)">
+      <path d="M178 196 C190 192 198 200 196 212 C194 224 184 232 180 232 C174 230 166 220 166 210 C166 200 170 197 178 196 Z" fill="#C2321F"/>
+      <path d="M170 200 C176 194 186 194 192 198 C186 202 178 202 170 200 Z" fill="#168A50"/>
+      <g fill="#FFE3DE"><circle cx="176" cy="210" r="1.4"/><circle cx="186" cy="208" r="1.4"/><circle cx="182" cy="218" r="1.4"/><circle cx="174" cy="220" r="1.4"/></g>
+    </g>
+    <g fill="#2D6BEF"><circle cx="122" cy="200" r="6"/><circle cx="134" cy="206" r="6"/><circle cx="118" cy="212" r="5"/></g>
+    <g fill="#6FA0FF"><circle cx="120" cy="198" r="2"/><circle cx="132" cy="204" r="2"/></g>
+  </g>
+  <!-- dividers -->
+  <g stroke="#DDE3EE" stroke-width="5" stroke-linecap="round">
+    <line x1="200" y1="56" x2="200" y2="244"/>
+    <line x1="106" y1="150" x2="294" y2="150"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.9">
+    <line x1="198.5" y1="58" x2="198.5" y2="242"/>
+    <line x1="108" y1="148.5" x2="292" y2="148.5"/>
+  </g>
+  <!-- rim highlight -->
+  <path d="M120 82 C140 58 170 44 200 42" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.9"/>
+  <!-- fork -->
+  <g>
+    <rect x="44" y="140" width="10" height="120" rx="5" fill="url(#h-diet-metal)"/>
+    <path d="M34 50 L34 96 C34 112 42 120 49 122 C56 120 64 112 64 96 L64 50 L59 50 L59 96 L55 96 L55 50 L51 50 L51 96 L47 96 L47 50 L43 50 L43 96 L39 96 L39 50 Z" fill="url(#h-diet-metal)"/>
+    <rect x="45" y="116" width="8" height="34" rx="4" fill="url(#h-diet-metal)"/>
+    <rect x="46" y="150" width="3" height="100" rx="1.5" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+  <!-- knife -->
+  <g>
+    <path d="M346 46 C362 52 368 80 366 128 L346 130 Z" fill="url(#h-diet-metal)"/>
+    <path d="M348 52 C356 60 358 86 358 124" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <rect x="345" y="126" width="16" height="134" rx="7" fill="#EF4A36"/>
+    <rect x="348" y="132" width="4" height="120" rx="2" fill="#FF8A73"/>
+    <circle cx="353" cy="236" r="2.5" fill="#C2321F"/>
+    <circle cx="353" cy="150" r="2.5" fill="#C2321F"/>
+  </g>
+</svg>

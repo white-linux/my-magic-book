@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="plt-outer" cx="0.4" cy="0.32" r="0.72">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.68" stop-color="#EDF4FF"/>
+      <stop offset="1" stop-color="#B9CEEC"/>
+    </radialGradient>
+    <radialGradient id="plt-well" cx="0.45" cy="0.4" r="0.65">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.75" stop-color="#F5F9FF"/>
+      <stop offset="1" stop-color="#C6D9F2"/>
+    </radialGradient>
+  </defs>
+  <!-- Rich mint-teal pastel backdrop for strong white ceramic plate contrast -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#C9EFE0"/>
+  <ellipse cx="200" cy="240" rx="134" ry="20" fill="#23304D" opacity="0.16"/>
+
+  <!-- Ceramic plate underside thickness -->
+  <ellipse cx="200" cy="176" rx="142" ry="76" fill="#9BB5DC"/>
+  <!-- Main glazed white plate surface -->
+  <ellipse cx="200" cy="166" rx="142" ry="76" fill="url(#plt-outer)"/>
+  <!-- Cheerful painted blue decorative rim ring -->
+  <ellipse cx="200" cy="166" rx="126" ry="65" fill="none" stroke="#4C86E8" stroke-width="5.5"/>
+  <ellipse cx="200" cy="166" rx="116" ry="58" fill="none" stroke="#99BDF5" stroke-width="2.5" stroke-dasharray="6 8"/>
+  <!-- Recessed center well -->
+  <ellipse cx="200" cy="168" rx="94" ry="46" fill="url(#plt-well)"/>
+  <path d="M120 162 C 138 134, 262 134, 280 162" fill="none" stroke="#BCD1EE" stroke-width="3" opacity="0.7"/>
+  <!-- Glossy porcelain reflection -->
+  <path d="M116 142 C 142 124, 186 118, 224 122" fill="none" stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="round" opacity="0.88"/>
+
+  <!-- Sparkles -->
+  <path d="M74 102 Q 74 109, 81 109 Q 74 109, 74 116 Q 74 109, 67 109 Q 74 109, 74 102 Z" fill="#FFC93C"/>
+  <path d="M328 96 Q 328 102, 334 102 Q 328 102, 328 108 Q 328 102, 322 102 Q 328 102, 328 96 Z" fill="#4C86E8"/>
+</svg>

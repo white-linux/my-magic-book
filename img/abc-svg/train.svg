@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="train-red" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8A73"/>
+      <stop offset="0.5" stop-color="#EF4A36"/>
+      <stop offset="1" stop-color="#C2321F"/>
+    </linearGradient>
+    <linearGradient id="train-blue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6FA0FF"/>
+      <stop offset="0.55" stop-color="#2D6BEF"/>
+      <stop offset="1" stop-color="#1D4FC4"/>
+    </linearGradient>
+    <linearGradient id="train-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE066"/>
+      <stop offset="1" stop-color="#FF9F43"/>
+    </linearGradient>
+    <linearGradient id="train-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#BFE3FF"/>
+    </linearGradient>
+    <radialGradient id="train-hub" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#9AA6BF"/>
+    </radialGradient>
+  </defs>
+  <!-- Soft pastel backdrop -->
+  <path d="M40 94 C 84 26, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 4 148, 40 94 Z" fill="#E0EAFF"/>
+  <ellipse cx="200" cy="266" rx="156" ry="10" fill="#23304D" opacity="0.14"/>
+  <!-- Fluffy steam puffs -->
+  <g fill="#FFFFFF" opacity="0.92">
+    <circle cx="272" cy="74" r="14"/>
+    <circle cx="252" cy="60" r="18"/>
+    <circle cx="226" cy="54" r="16"/>
+    <circle cx="204" cy="62" r="12"/>
+  </g>
+  <!-- Chimney / smokestack -->
+  <path d="M262 128 L 266 90 L 298 90 L 302 128 Z" fill="#23304D"/>
+  <rect x="256" y="80" width="52" height="14" rx="7" fill="url(#train-gold)"/>
+  <!-- Steam dome -->
+  <path d="M196 128 C 196 102, 236 102, 236 128 Z" fill="url(#train-gold)"/>
+  <!-- Rear cab -->
+  <rect x="64" y="88" width="112" height="122" rx="12" fill="url(#train-red)"/>
+  <!-- Cab roof -->
+  <path d="M52 94 C 52 80, 62 72, 76 72 L 166 72 C 180 72, 188 80, 188 94 Z" fill="url(#train-blue)"/>
+  <path d="M74 80 L 166 80" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.45"/>
+  <!-- Cab window -->
+  <rect x="84" y="106" width="72" height="54" rx="10" fill="url(#train-glass)"/>
+  <path d="M96 154 L 118 112 L 130 112 L 108 154 Z" fill="#FFFFFF" opacity="0.65"/>
+  <!-- Boiler barrel -->
+  <rect x="172" y="124" width="144" height="86" rx="14" fill="url(#train-blue)"/>
+  <path d="M184 136 L 304 136" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+  <!-- Gold boiler bands -->
+  <rect x="206" y="124" width="10" height="86" fill="url(#train-gold)"/>
+  <rect x="260" y="124" width="10" height="86" fill="url(#train-gold)"/>
+  <!-- Front boiler nose & headlamp -->
+  <path d="M312 128 C 328 128, 336 144, 336 167 C 336 190, 328 206, 312 206 Z" fill="#23304D"/>
+  <ellipse cx="332" cy="158" rx="9" ry="13" fill="#FFE066"/>
+  <ellipse cx="333" cy="155" rx="4" ry="6" fill="#FFFFFF" opacity="0.8"/>
+  <!-- Cowcatcher / front bumper -->
+  <path d="M318 206 L 352 206 L 368 242 L 318 242 Z" fill="url(#train-red)"/>
+  <line x1="330" y1="212" x2="340" y2="238" stroke="#FFE066" stroke-width="4" stroke-linecap="round"/>
+  <line x1="344" y1="212" x2="356" y2="238" stroke="#FFE066" stroke-width="4" stroke-linecap="round"/>
+  <!-- Chassis base bar -->
+  <rect x="50" y="204" width="276" height="22" rx="9" fill="#23304D"/>
+  <rect x="54" y="207" width="268" height="6" rx="3" fill="url(#train-gold)"/>
+  <!-- Wheels -->
+  <circle cx="102" cy="232" r="34" fill="#23304D"/>
+  <circle cx="102" cy="232" r="24" fill="url(#train-red)"/>
+  <circle cx="102" cy="232" r="10" fill="url(#train-hub)"/>
+
+  <circle cx="184" cy="234" r="30" fill="#23304D"/>
+  <circle cx="184" cy="234" r="20" fill="url(#train-red)"/>
+  <circle cx="184" cy="234" r="9" fill="url(#train-hub)"/>
+
+  <circle cx="252" cy="238" r="26" fill="#23304D"/>
+  <circle cx="252" cy="238" r="17" fill="url(#train-red)"/>
+  <circle cx="252" cy="238" r="8" fill="url(#train-hub)"/>
+
+  <circle cx="308" cy="240" r="24" fill="#23304D"/>
+  <circle cx="308" cy="240" r="15" fill="url(#train-red)"/>
+  <circle cx="308" cy="240" r="7" fill="url(#train-hub)"/>
+
+  <!-- Wheel connecting rod -->
+  <rect x="98" y="229" width="158" height="9" rx="4.5" fill="url(#train-gold)"/>
+  <circle cx="102" cy="233.5" r="4" fill="#23304D"/>
+  <circle cx="184" cy="233.5" r="4" fill="#23304D"/>
+  <circle cx="252" cy="233.5" r="4" fill="#23304D"/>
+  <!-- Sparkles -->
+  <path d="M352 64 Q 352 71, 359 71 Q 352 71, 352 78 Q 352 71, 345 71 Q 352 71, 352 64 Z" fill="#FFC93C"/>
+  <path d="M52 54 Q 52 60, 58 60 Q 52 60, 52 66 Q 52 60, 46 60 Q 52 60, 52 54 Z" fill="#22B26A"/>
+</svg>

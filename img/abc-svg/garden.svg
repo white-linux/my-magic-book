@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="gdn-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BFE3FF"/>
+      <stop offset="1" stop-color="#E6F4FF"/>
+    </linearGradient>
+    <linearGradient id="gdn-grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7EDB8F"/>
+      <stop offset="1" stop-color="#22B26A"/>
+    </linearGradient>
+    <linearGradient id="gdn-bush" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4AD17E"/>
+      <stop offset="1" stop-color="#168A50"/>
+    </linearGradient>
+    <clipPath id="gdn-clip">
+      <path d="M44 82 C 90 22, 282 14, 348 58 C 398 92, 394 214, 344 254 C 292 294, 106 294, 54 254 C 6 218, 6 138, 44 82 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#gdn-clip)">
+    <!-- Sky -->
+    <rect x="0" y="0" width="400" height="300" fill="url(#gdn-sky)"/>
+    <!-- Cheerful sun -->
+    <circle cx="322" cy="72" r="28" fill="#FFC93C"/>
+    <circle cx="322" cy="72" r="36" fill="#FFC93C" opacity="0.22"/>
+    <!-- Fluffy cloud -->
+    <path d="M74 80 C 74 68, 92 64, 100 72 C 106 58, 130 60, 134 74 C 144 74, 148 88, 136 90 L 80 90 C 70 90, 68 82, 74 80 Z" fill="#FFFFFF" opacity="0.92"/>
+    <!-- Lush garden bushes behind fence -->
+    <circle cx="96" cy="148" r="46" fill="url(#gdn-bush)"/>
+    <circle cx="152" cy="142" r="38" fill="#22B26A"/>
+    <circle cx="268" cy="144" r="42" fill="#22B26A"/>
+    <circle cx="322" cy="152" r="46" fill="url(#gdn-bush)"/>
+    <!-- White picket fence -->
+    <rect x="34" y="144" width="332" height="10" fill="#E6EEF9"/>
+    <rect x="34" y="172" width="332" height="10" fill="#E6EEF9"/>
+    <path d="M54 196 L 54 134 L 66 122 L 78 134 L 78 196 Z" fill="#FFFFFF" stroke="#D5DFEE" stroke-width="2"/>
+    <path d="M96 196 L 96 134 L 108 122 L 120 134 L 120 196 Z" fill="#FFFFFF" stroke="#D5DFEE" stroke-width="2"/>
+    <path d="M138 196 L 138 134 L 150 122 L 162 134 L 162 196 Z" fill="#FFFFFF" stroke="#D5DFEE" stroke-width="2"/>
+    <path d="M180 196 L 180 134 L 192 122 L 204 134 L 204 196 Z" fill="#FFFFFF" stroke="#D5DFEE" stroke-width="2"/>
+    <path d="M222 196 L 222 134 L 234 122 L 246 134 L 246 196 Z" fill="#FFFFFF" stroke="#D5DFEE" stroke-width="2"/>
+    <path d="M264 196 L 264 134 L 276 122 L 288 134 L 288 196 Z" fill="#FFFFFF" stroke="#D5DFEE" stroke-width="2"/>
+    <path d="M306 196 L 306 134 L 318 122 L 330 134 L 330 196 Z" fill="#FFFFFF" stroke="#D5DFEE" stroke-width="2"/>
+    <!-- Green garden lawn -->
+    <path d="M0 190 Q 200 166, 400 190 L 400 300 L 0 300 Z" fill="url(#gdn-grass)"/>
+    <!-- Stepping-stone path -->
+    <ellipse cx="204" cy="204" rx="18" ry="7" fill="#F2E2C9"/>
+    <ellipse cx="196" cy="226" rx="24" ry="9" fill="#F2E2C9"/>
+    <ellipse cx="208" cy="254" rx="30" ry="11" fill="#F2E2C9"/>
+    <!-- Left flower bed (tulips & daisies) -->
+    <path d="M98 242 L 98 202 M136 248 L 136 212 M68 232 L 68 204" stroke="#168A50" stroke-width="5" stroke-linecap="round"/>
+    <path d="M98 230 C 82 224, 80 212, 96 216 Z" fill="#168A50"/>
+    <!-- Red tulip -->
+    <path d="M84 194 C 84 210, 112 210, 112 194 L 106 184 L 98 192 L 90 184 Z" fill="#EF4A36"/>
+    <!-- Pink daisy -->
+    <circle cx="136" cy="204" r="14" fill="#E2408A"/>
+    <circle cx="136" cy="204" r="6" fill="#FFC93C"/>
+    <!-- Yellow tulip -->
+    <path d="M56 198 C 56 210, 80 210, 80 198 L 75 190 L 68 196 L 61 190 Z" fill="#FFC93C"/>
+    <!-- Right flower bed -->
+    <path d="M274 246 L 274 206 M314 238 L 314 198 M344 230 L 344 206" stroke="#168A50" stroke-width="5" stroke-linecap="round"/>
+    <path d="M314 226 C 330 220, 332 208, 316 212 Z" fill="#168A50"/>
+    <!-- Purple flower -->
+    <circle cx="274" cy="198" r="14" fill="#7C4DFF"/>
+    <circle cx="274" cy="198" r="6" fill="#FFE066"/>
+    <!-- Orange tulip -->
+    <path d="M300 190 C 300 206, 328 206, 328 190 L 322 180 L 314 188 L 306 180 Z" fill="#FF9F43"/>
+    <!-- White daisy -->
+    <circle cx="344" cy="198" r="11" fill="#FFFFFF"/>
+    <circle cx="344" cy="198" r="5" fill="#FFC93C"/>
+    <!-- Cute butterfly -->
+    <g transform="translate(212 108) rotate(-14)">
+      <ellipse cx="-10" cy="-6" rx="11" ry="8" fill="#FF85B8"/>
+      <ellipse cx="10" cy="-6" rx="11" ry="8" fill="#FF85B8"/>
+      <ellipse cx="-8" cy="6" rx="8" ry="6" fill="#FFC93C"/>
+      <ellipse cx="8" cy="6" rx="8" ry="6" fill="#FFC93C"/>
+      <rect x="-2.5" y="-10" width="5" height="20" rx="2.5" fill="#23304D"/>
+    </g>
+  </g>
+</svg>

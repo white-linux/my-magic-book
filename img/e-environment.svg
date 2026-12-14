@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="e-environment-ocean" cx="0.38" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#8FC0FF"/>
+      <stop offset="0.6" stop-color="#2D6BEF"/>
+      <stop offset="1" stop-color="#1D4FC4"/>
+    </radialGradient>
+    <linearGradient id="e-environment-land" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7EDB8F"/>
+      <stop offset="1" stop-color="#22B26A"/>
+    </linearGradient>
+    <linearGradient id="e-environment-skinA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C08358"/>
+      <stop offset="1" stop-color="#93603C"/>
+    </linearGradient>
+    <linearGradient id="e-environment-skinB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBDCC2"/>
+      <stop offset="1" stop-color="#EDB98F"/>
+    </linearGradient>
+    <clipPath id="e-environment-clip"><circle cx="200" cy="116" r="82"/></clipPath>
+    <g id="e-environment-leaf">
+      <path d="M0 0 C-10 -12 -10 -32 0 -44 C10 -32 10 -12 0 0 Z"/>
+    </g>
+  </defs>
+  <!-- backdrop -->
+  <path d="M60 66 C100 20 200 12 276 24 C348 36 390 94 380 164 C370 234 316 282 212 284 C122 286 44 262 24 194 C12 148 28 104 60 66 Z" fill="#DDF6E6"/>
+  <circle cx="200" cy="116" r="100" fill="#FFFFFF" opacity="0.55"/>
+  <!-- leaves behind -->
+  <g fill="#22B26A">
+    <use href="#e-environment-leaf" transform="translate(112 88) rotate(-60)"/>
+    <use href="#e-environment-leaf" transform="translate(120 60) rotate(-30)"/>
+    <use href="#e-environment-leaf" transform="translate(288 88) rotate(60)"/>
+    <use href="#e-environment-leaf" transform="translate(280 60) rotate(30)"/>
+  </g>
+  <g fill="#7EDB8F">
+    <use href="#e-environment-leaf" transform="translate(116 120) rotate(-85) scale(0.85)"/>
+    <use href="#e-environment-leaf" transform="translate(284 120) rotate(85) scale(0.85)"/>
+    <use href="#e-environment-leaf" transform="translate(152 44) rotate(-14) scale(0.7)"/>
+    <use href="#e-environment-leaf" transform="translate(248 44) rotate(14) scale(0.7)"/>
+  </g>
+  <g stroke="#168A50" stroke-width="1.5" stroke-linecap="round">
+    <line x1="112" y1="88" x2="74" y2="66"/>
+    <line x1="288" y1="88" x2="326" y2="66"/>
+    <line x1="120" y1="60" x2="98" y2="22"/>
+    <line x1="280" y1="60" x2="302" y2="22"/>
+  </g>
+  <!-- globe -->
+  <circle cx="200" cy="116" r="82" fill="url(#e-environment-ocean)"/>
+  <g clip-path="url(#e-environment-clip)">
+    <!-- north america -->
+    <path d="M126 70 C140 50 174 44 196 52 C206 56 204 66 196 70 C188 74 192 84 200 86 C204 96 194 104 184 102 C176 112 168 122 172 132 C164 128 154 118 150 106 C140 104 128 96 126 86 C122 80 122 74 126 70 Z" fill="url(#e-environment-land)"/>
+    <!-- south america -->
+    <path d="M178 136 C188 130 204 134 210 144 C214 156 206 168 200 180 C196 192 190 202 184 200 C182 186 178 172 172 160 C168 150 170 140 178 136 Z" fill="url(#e-environment-land)"/>
+    <!-- europe / africa -->
+    <path d="M232 62 C242 54 262 54 270 62 C266 70 258 72 252 76 C262 78 274 84 280 96 C286 112 280 128 270 140 C264 152 262 168 252 176 C246 170 246 158 240 148 C234 138 226 128 230 116 C222 112 220 100 226 92 C230 84 238 80 232 72 Z" fill="url(#e-environment-land)"/>
+    <path d="M276 140 C282 136 288 142 284 150 C280 152 276 148 276 140 Z" fill="#7EDB8F"/>
+    <!-- clouds -->
+    <path d="M140 128 C150 122 168 124 178 128" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <path d="M216 52 C228 46 246 46 256 50" stroke="#FFFFFF" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <path d="M224 166 C236 162 250 164 260 168" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <!-- terminator shade -->
+    <path d="M118 116 A82 82 0 1 0 282 116 A82 82 0 1 0 118 116 Z M100 100 A86 86 0 1 0 272 100 A86 86 0 1 0 100 100 Z" fill="#1D3E9A" fill-rule="evenodd" opacity="0.22"/>
+  </g>
+  <path d="M146 66 C160 50 180 42 200 42" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="148" cy="86" r="5" fill="#FFFFFF" opacity="0.5"/>
+  <!-- LEFT HAND (darker skin) -->
+  <g>
+    <path d="M100 236 C86 256 66 276 52 300 L130 300 C146 280 166 262 186 252 Z" fill="url(#e-environment-skinA)"/>
+    <path d="M44 300 C58 276 74 258 92 242 L118 268 C108 278 100 290 96 300 Z" fill="#22B26A"/>
+    <path d="M88 246 L120 272" stroke="#168A50" stroke-width="5" stroke-linecap="round"/>
+    <path d="M206 244 C182 256 134 256 104 236 C90 226 84 204 92 180 C96 168 108 162 118 168 C126 174 124 190 132 200 C148 216 178 222 206 220 Z" fill="url(#e-environment-skinA)"/>
+    <path d="M96 196 C102 200 108 204 114 206 M98 214 C106 218 114 220 120 220 M106 230 C114 232 122 232 128 232" stroke="#7A4A2A" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <path d="M140 220 C150 206 160 196 172 194 C178 194 180 200 176 206 C170 214 162 222 156 230 Z" fill="#C08358"/>
+    <path d="M168 198 C172 197 175 199 174 202" stroke="#E0A47A" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M100 186 C102 178 108 172 114 172" stroke="#D8996C" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- RIGHT HAND (lighter skin) -->
+  <g>
+    <path d="M300 236 C314 256 334 276 348 300 L270 300 C254 280 234 262 214 252 Z" fill="url(#e-environment-skinB)"/>
+    <path d="M356 300 C342 276 326 258 308 242 L282 268 C292 278 300 290 304 300 Z" fill="#2D6BEF"/>
+    <path d="M312 246 L280 272" stroke="#1D4FC4" stroke-width="5" stroke-linecap="round"/>
+    <path d="M194 244 C218 256 266 256 296 236 C310 226 316 204 308 180 C304 168 292 162 282 168 C274 174 276 190 268 200 C252 216 222 222 194 220 Z" fill="url(#e-environment-skinB)"/>
+    <path d="M304 196 C298 200 292 204 286 206 M302 214 C294 218 286 220 280 220 M294 230 C286 232 278 232 272 232" stroke="#D8996C" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.7"/>
+    <path d="M260 220 C250 206 240 196 228 194 C222 194 220 200 224 206 C230 214 238 222 244 230 Z" fill="#F3C9A6"/>
+    <path d="M232 198 C228 197 225 199 226 202" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.8"/>
+    <path d="M300 186 C298 178 292 172 286 172" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <!-- small floating leaves + sparkles -->
+  <g fill="#22B26A">
+    <use href="#e-environment-leaf" transform="translate(60 160) rotate(-120) scale(0.45)"/>
+    <use href="#e-environment-leaf" transform="translate(340 160) rotate(120) scale(0.45)"/>
+  </g>
+  <g fill="#FFC93C">
+    <path d="M70 120 l3 -8 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 Z"/>
+    <path d="M330 116 l2.5 -6 l2.5 6 l6 2.5 l-6 2.5 l-2.5 6 l-2.5 -6 l-6 -2.5 Z"/>
+  </g>
+</svg>

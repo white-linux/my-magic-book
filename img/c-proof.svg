@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="c-proof-card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EEF0FA"/>
+    </linearGradient>
+    <linearGradient id="c-proof-bag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#D9E6F5" stop-opacity="0.75"/>
+    </linearGradient>
+    <linearGradient id="c-proof-key" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE08A"/>
+      <stop offset="1" stop-color="#D99A20"/>
+    </linearGradient>
+    <linearGradient id="c-proof-fp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9C78FF"/>
+      <stop offset="1" stop-color="#5A2FD6"/>
+    </linearGradient>
+    <radialGradient id="c-proof-lens" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#BFE3FF" stop-opacity="0.35"/>
+    </radialGradient>
+  </defs>
+  <path d="M40 92 C 80 26, 262 8, 336 48 C 398 82, 398 208, 350 252 C 298 296, 112 296, 58 258 C 8 224, 6 146, 40 92 Z" fill="#ECE5FF"/>
+  <ellipse cx="200" cy="276" rx="160" ry="10" fill="#23304D" opacity="0.13"/>
+
+  <!-- fingerprint card -->
+  <g transform="rotate(-6 128 150)">
+    <rect x="40" y="40" width="176" height="220" rx="12" fill="#C9BCF5" transform="translate(5 6)"/>
+    <rect x="40" y="40" width="176" height="220" rx="12" fill="url(#c-proof-card)"/>
+    <path d="M-1.8 8.8A7 9.1 0 0 1 -0.0 -9.1A7 9.1 0 0 1 1.8 8.8M-5.9 16.5A14 18.2 0 0 1 -0.7 -18.2A14 18.2 0 0 1 7.2 15.6M-12.0 22.4A21 27.3 0 0 1 -8.1 -25.2M-2.1 -27.2A21 27.3 0 0 1 20.7 -4.9A21 27.3 0 0 1 5.4 26.4M-7.2 35.2A28 36.4 0 0 1 -3.9 -36.0A28 36.4 0 0 1 14.4 31.2M-14.8 41.2A35 45.5 0 0 1 3.1 -45.3A35 45.5 0 0 1 9.1 43.9M-24.1 44.7A42 54.6 0 0 1 -28.6 -39.9M-18.3 -49.2A42 54.6 0 0 1 36.9 -26.0A42 54.6 0 0 1 21.6 46.8M-12.7 61.5A49 63.7 0 0 1 -0.0 -63.7A49 63.7 0 0 1 12.7 61.5M-23.7 66.0A56 72.8 0 0 1 -20.2 -67.9M-3.8 -72.6A56 72.8 0 0 1 28.8 62.4M-36.1 67.1A63 81.9 0 0 1 10.9 -80.7A63 81.9 0 0 1 16.3 79.1M-18.1 87.9A70 91.0 0 0 1 -52.2 -60.6M-36.1 -78.0A70 91.0 0 0 1 60.0 -46.9A70 91.0 0 0 1 36.1 78.0" transform="translate(128 146)" fill="none" stroke="url(#c-proof-fp)" stroke-width="4.2" stroke-linecap="round"/>
+    <rect x="62" y="238" width="70" height="6" rx="3" fill="#DDE3EE"/>
+    <rect x="146" y="238" width="48" height="6" rx="3" fill="#DDE3EE"/>
+  </g>
+
+  <!-- evidence bag -->
+  <g transform="rotate(8 286 170)">
+    <rect x="216" y="70" width="140" height="190" rx="8" fill="#23304D" opacity="0.12" transform="translate(5 6)"/>
+    <rect x="216" y="70" width="140" height="190" rx="8" fill="url(#c-proof-bag)" stroke="#B9C6DC" stroke-width="2"/>
+    <rect x="216" y="70" width="140" height="22" rx="6" fill="#FFFFFF" opacity="0.8"/>
+    <rect x="216" y="88" width="140" height="6" fill="#EF4A36"/>
+    <rect x="230" y="104" width="112" height="42" rx="4" fill="#FFFFFF" stroke="#DDE3EE" stroke-width="1.5"/>
+    <rect x="230" y="104" width="112" height="12" rx="4" fill="#7C4DFF"/>
+    <rect x="238" y="124" width="70" height="4" rx="2" fill="#9AA6BF"/>
+    <rect x="238" y="134" width="50" height="4" rx="2" fill="#DDE3EE"/>
+    <!-- key inside -->
+    <g transform="rotate(-36 286 204)">
+      <circle cx="252" cy="204" r="20" fill="url(#c-proof-key)"/>
+      <circle cx="248" cy="204" r="7" fill="#EAF0FA"/>
+      <rect x="268" y="198" width="66" height="12" rx="4" fill="url(#c-proof-key)"/>
+      <path d="M312 210 v12 h7 v-12 M322 210 v9 h7 v-9" fill="#D99A20"/>
+      <rect x="272" y="200" width="56" height="3" rx="1.5" fill="#FFF3C4" opacity="0.8"/>
+    </g>
+    <!-- plastic shine -->
+    <path d="M228 160 L 238 160 L 226 246 L 222 246 Z" fill="#FFFFFF" opacity="0.7"/>
+    <path d="M342 154 C 344 190, 342 220, 338 248" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+  </g>
+
+  <!-- magnifying glass over fingerprint -->
+  <g transform="rotate(38 190 180)">
+    <rect x="183" y="214" width="16" height="64" rx="7" fill="#5A2FD6"/>
+    <rect x="186" y="220" width="4" height="50" rx="2" fill="#B39DFF" opacity="0.7"/>
+    <rect x="180" y="204" width="22" height="16" rx="4" fill="#9AA6BF"/>
+  </g>
+  <circle cx="160" cy="160" r="46" fill="url(#c-proof-lens)"/>
+  <circle cx="160" cy="160" r="46" fill="none" stroke="#23304D" stroke-width="9"/>
+  <circle cx="160" cy="160" r="46" fill="none" stroke="#5B6785" stroke-width="3"/>
+  <path d="M130 140 C 136 128, 148 122, 160 122" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+</svg>

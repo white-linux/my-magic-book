@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="juice-juice" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFC24D"/><stop offset="0.55" stop-color="#FF9F43"/><stop offset="1" stop-color="#F57F25"/></linearGradient>
+    <linearGradient id="juice-glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/><stop offset="1" stop-color="#DDEFFF" stop-opacity="0.9"/></linearGradient>
+    <radialGradient id="juice-flesh" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FFE7A0"/><stop offset="1" stop-color="#FFB547"/></radialGradient>
+    <clipPath id="juice-clip"><path d="M142 72 L 258 72 L 246 252 Q 245 258 238 258 L 162 258 Q 155 258 154 252 Z"/></clipPath>
+  </defs>
+  <path d="M56 88 C 96 26, 262 14, 334 50 C 396 82, 398 204, 350 250 C 302 294, 114 296, 60 258 C 12 224, 20 140, 56 88 Z" fill="#DDF6E6"/>
+  <ellipse cx="200" cy="270" rx="76" ry="8" fill="#23304D" opacity="0.13"/>
+  <!-- glass back -->
+  <path d="M136 62 L 264 62 L 250 258 Q 249 268 238 268 L 162 268 Q 151 268 150 258 Z" fill="url(#juice-glass)"/>
+  <!-- straw -->
+  <path d="M214 230 L 236 48 L 280 26" fill="none" stroke="#EF4A36" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M214 230 L 236 48 L 280 26" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-dasharray="9 9" stroke-linejoin="round"/>
+  <!-- juice -->
+  <g clip-path="url(#juice-clip)">
+    <rect x="130" y="100" width="140" height="170" fill="url(#juice-juice)" opacity="0.93"/>
+    <ellipse cx="200" cy="100" rx="60" ry="7" fill="#FFD27A"/>
+    <circle cx="176" cy="150" r="3" fill="#FFE7A0" opacity="0.8"/>
+    <circle cx="190" cy="196" r="2.5" fill="#FFE7A0" opacity="0.8"/>
+    <circle cx="232" cy="170" r="3" fill="#FFE7A0" opacity="0.7"/>
+    <circle cx="170" cy="226" r="2.5" fill="#FFE7A0" opacity="0.8"/>
+    <circle cx="226" cy="124" r="2" fill="#FFE7A0" opacity="0.8"/>
+  </g>
+  <!-- glass base and rim -->
+  <path d="M154 248 L 246 248 L 245 258 Q 244 262 238 262 L 162 262 Q 156 262 155 258 Z" fill="#FFFFFF" opacity="0.55"/>
+  <path d="M136 62 L 264 62 L 250 258 Q 249 268 238 268 L 162 268 Q 151 268 150 258 Z" fill="none" stroke="#B9D6F2" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="200" cy="62" rx="64" ry="5" fill="none" stroke="#B9D6F2" stroke-width="3"/>
+  <path d="M152 84 L 162 236" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+  <path d="M168 84 L 170 104" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <!-- orange slice on rim -->
+  <g transform="translate(140 64)">
+    <path d="M0 0 m -40 0 a 40 40 0 1 1 80 0 a 40 40 0 1 1 -80 0" fill="#FF8A1E"/>
+    <circle cx="0" cy="0" r="34" fill="#FFF1C9"/>
+    <circle cx="0" cy="0" r="30" fill="url(#juice-flesh)"/>
+    <g stroke="#FFF1C9" stroke-width="3" stroke-linecap="round">
+      <line x1="0" y1="-29" x2="0" y2="29"/><line x1="-29" y1="0" x2="29" y2="0"/>
+      <line x1="-20.5" y1="-20.5" x2="20.5" y2="20.5"/><line x1="-20.5" y1="20.5" x2="20.5" y2="-20.5"/>
+    </g>
+    <circle cx="0" cy="0" r="4" fill="#FFF1C9"/>
+    <path d="M-24 -24 C -16 -32, -6 -36, 4 -36" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  </g>
+</svg>

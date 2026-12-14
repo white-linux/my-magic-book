@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="cow-body-clip">
+      <ellipse cx="222" cy="176" rx="84" ry="52"/>
+    </clipPath>
+    <radialGradient id="cow-coat" cx="0.38" cy="0.3" r="0.82">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.62" stop-color="#F7F4EE"/>
+      <stop offset="1" stop-color="#DCD6CA"/>
+    </radialGradient>
+    <linearGradient id="cow-muzzle" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD4E2"/>
+      <stop offset="1" stop-color="#F79DBB"/>
+    </linearGradient>
+  </defs>
+  <!-- Lush pastel meadow-green backdrop so white cow pops cleanly -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#C9F0D8"/>
+  <ellipse cx="204" cy="264" rx="124" ry="12" fill="#23304D" opacity="0.14"/>
+
+  <!-- Cute swishing tail -->
+  <path d="M298 164 C 324 176, 332 204, 322 226" fill="none" stroke="#DFD9CC" stroke-width="9" stroke-linecap="round"/>
+  <path d="M322 218 C 334 226, 332 242, 318 244 C 306 238, 308 224, 322 218 Z" fill="#23304D"/>
+
+  <!-- Back legs -->
+  <rect x="172" y="204" width="24" height="54" rx="11" fill="#D9D3C7"/>
+  <rect x="266" y="204" width="24" height="54" rx="11" fill="#D9D3C7"/>
+  <rect x="170" y="246" width="28" height="14" rx="6" fill="#23304D"/>
+  <rect x="264" y="246" width="28" height="14" rx="6" fill="#23304D"/>
+
+  <!-- Plump cow body + clipped organic black spots -->
+  <ellipse cx="222" cy="176" rx="84" ry="52" fill="url(#cow-coat)"/>
+  <g clip-path="url(#cow-body-clip)" fill="#23304D">
+    <ellipse cx="212" cy="154" rx="28" ry="22" transform="rotate(-14 212 154)"/>
+    <ellipse cx="272" cy="182" rx="24" ry="20" transform="rotate(18 272 182)"/>
+    <circle cx="174" cy="196" r="16"/>
+  </g>
+  <!-- Cute pink udder tucked underneath -->
+  <ellipse cx="238" cy="222" rx="22" ry="13" fill="#FFA8C4"/>
+
+  <!-- Front legs -->
+  <rect x="150" y="206" width="26" height="54" rx="11" fill="url(#cow-coat)"/>
+  <rect x="244" y="206" width="26" height="54" rx="11" fill="url(#cow-coat)"/>
+  <rect x="148" y="248" width="30" height="15" rx="6" fill="#23304D"/>
+  <rect x="242" y="248" width="30" height="15" rx="6" fill="#23304D"/>
+
+  <!-- Red collar + golden cowbell -->
+  <path d="M124 162 Q 152 178, 180 164" fill="none" stroke="#EF4A36" stroke-width="11" stroke-linecap="round"/>
+  <path d="M140 174 L 156 174 L 160 192 L 136 192 Z" fill="#FFC93C"/>
+  <circle cx="148" cy="193" r="4" fill="#D98B0A"/>
+
+  <!-- Connected warm horns (firmly seated on head!) -->
+  <path d="M108 82 C 96 62, 106 46, 122 50 C 118 62, 120 72, 126 82 Z" fill="#F0C98D"/>
+  <path d="M168 82 C 180 62, 170 46, 154 50 C 158 62, 156 72, 150 82 Z" fill="#F0C98D"/>
+
+  <!-- Connected floppy cow ears -->
+  <ellipse cx="88" cy="100" rx="22" ry="12" transform="rotate(-18 88 100)" fill="#23304D"/>
+  <ellipse cx="88" cy="102" rx="13" ry="6.5" transform="rotate(-18 88 102)" fill="#FFA8C4"/>
+  <ellipse cx="188" cy="100" rx="22" ry="12" transform="rotate(18 188 100)" fill="#EAE5DB"/>
+  <ellipse cx="188" cy="102" rx="13" ry="6.5" transform="rotate(18 188 102)" fill="#FFA8C4"/>
+
+  <!-- Friendly storybook cow head -->
+  <ellipse cx="138" cy="116" rx="46" ry="42" fill="url(#cow-coat)"/>
+  <!-- Cute spot over left eye -->
+  <ellipse cx="118" cy="104" rx="20" ry="18" fill="#23304D"/>
+  <!-- Big soft pink snout -->
+  <ellipse cx="138" cy="140" rx="38" ry="24" fill="url(#cow-muzzle)"/>
+  <ellipse cx="122" cy="136" rx="5.5" ry="4" fill="#B84B6E"/>
+  <ellipse cx="154" cy="136" rx="5.5" ry="4" fill="#B84B6E"/>
+  <path d="M126 150 Q 138 158, 150 150" fill="none" stroke="#23304D" stroke-width="2.8" stroke-linecap="round"/>
+
+  <!-- Sparkling eyes -->
+  <circle cx="118" cy="106" r="7" fill="#FFFFFF"/>
+  <circle cx="118" cy="106" r="5" fill="#23304D"/>
+  <circle cx="120" cy="104" r="2" fill="#FFFFFF"/>
+  <circle cx="158" cy="106" r="6.8" fill="#23304D"/>
+  <circle cx="160" cy="104" r="2.2" fill="#FFFFFF"/>
+
+  <!-- Sparkles -->
+  <path d="M72 162 Q 72 168, 78 168 Q 72 168, 72 174 Q 72 168, 66 168 Q 72 168, 72 162 Z" fill="#FFC93C"/>
+  <path d="M328 86 Q 328 92, 334 92 Q 328 92, 328 98 Q 328 92, 322 92 Q 328 92, 328 86 Z" fill="#22B26A"/>
+</svg>

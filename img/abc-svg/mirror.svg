@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="mir-frame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE066"/>
+      <stop offset="0.5" stop-color="#FF9F43"/>
+      <stop offset="1" stop-color="#EF4A36"/>
+    </linearGradient>
+    <linearGradient id="mir-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2F8FF"/>
+      <stop offset="0.45" stop-color="#BFE3FF"/>
+      <stop offset="1" stop-color="#6FA0FF"/>
+    </linearGradient>
+  </defs>
+  <path d="M52 78 C 102 22, 294 18, 348 70 C 396 118, 386 226, 334 262 C 278 298, 108 294, 56 252 C 8 210, 12 124, 52 78 Z" fill="#FFE1EE"/>
+  <ellipse cx="200" cy="272" rx="92" ry="10" fill="#23304D" opacity="0.14"/>
+  <!-- Stand base -->
+  <path d="M138 256 C 148 242, 252 242, 262 256 L 266 266 C 266 270, 262 272, 256 272 L 144 272 C 138 272, 134 270, 134 266 Z" fill="#C97A40"/>
+  <rect x="190" y="220" width="20" height="32" rx="6" fill="#FF9F43"/>
+  <!-- Decorative side stand arms -->
+  <path d="M116 144 C 116 208, 152 232, 200 232 C 248 232, 284 208, 284 144" fill="none" stroke="#C97A40" stroke-width="10" stroke-linecap="round"/>
+  <!-- Outer oval mirror frame -->
+  <ellipse cx="200" cy="134" rx="76" ry="96" fill="url(#mir-frame)"/>
+  <!-- Inner rim -->
+  <ellipse cx="200" cy="134" rx="62" ry="82" fill="#FFF8E0"/>
+  <!-- Reflective glass -->
+  <ellipse cx="200" cy="134" rx="57" ry="77" fill="url(#mir-glass)"/>
+  <!-- Crisp diagonal mirror reflections -->
+  <path d="M158 148 L 210 68 L 228 74 L 172 162 Z" fill="#FFFFFF" opacity="0.65"/>
+  <path d="M180 186 L 238 96 L 248 104 L 190 194 Z" fill="#FFFFFF" opacity="0.45"/>
+  <!-- Top gem / bow accent -->
+  <circle cx="200" cy="42" r="9" fill="#E2408A"/>
+  <circle cx="200" cy="42" r="4" fill="#FFFFFF" opacity="0.6"/>
+  <!-- Sparkles -->
+  <path d="M266 72 Q 266 82, 276 82 Q 266 82, 266 92 Q 266 82, 256 82 Q 266 82, 266 72 Z" fill="#FFFFFF"/>
+  <path d="M108 78 Q 108 86, 116 86 Q 108 86, 108 94 Q 108 86, 100 86 Q 108 86, 108 78 Z" fill="#FFC93C"/>
+  <path d="M306 168 Q 306 175, 313 175 Q 306 175, 306 182 Q 306 175, 299 175 Q 306 175, 306 168 Z" fill="#2D6BEF"/>
+</svg>

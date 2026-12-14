@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><clipPath id="afraid-clip"><path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z"/></clipPath><linearGradient id="afraid-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBEBDD"/><stop offset="1" stop-color="#EFCDB2"/></linearGradient><linearGradient id="afraid-sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B39DFF"/><stop offset="1" stop-color="#7C4DFF"/></linearGradient><linearGradient id="afraid-hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A4E36"/><stop offset="1" stop-color="#4B2B1A"/></linearGradient></defs>
+  <path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#E4E9FB"/>
+  <g clip-path="url(#afraid-clip)">
+    <rect x="182" y="156" width="36" height="40" rx="14" fill="#E9C2A4"/>
+    <path d="M112 300 C 112 226, 142 196, 180 190 C 192 200, 208 200, 220 190 C 258 196, 288 226, 288 300 Z" fill="url(#afraid-sh)"/>
+    <path d="M178 191 C 190 204, 210 204, 222 191" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- hair standing on end -->
+  <path d="M140 100 L 132 62 L 152 72 L 152 34 L 174 54 L 186 18 L 202 48 L 222 20 L 230 54 L 252 36 L 250 72 L 268 64 L 260 100 Z" fill="url(#afraid-hair)" stroke="#4B2B1A" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="142" cy="116" r="11" fill="url(#afraid-skin)"/><circle cx="258" cy="116" r="11" fill="url(#afraid-skin)"/><ellipse cx="200" cy="112" rx="60" ry="58" fill="url(#afraid-skin)"/>
+  <path d="M142 96 C 146 70, 166 56, 200 56 C 234 56, 254 70, 258 96 C 246 78, 226 72, 200 72 C 174 72, 154 78, 142 96 Z" fill="url(#afraid-hair)"/>
+  <path d="M160 88 Q 170 76, 186 79 M240 88 Q 230 76, 214 79" fill="none" stroke="#4B2B1A" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="177" cy="106" rx="16" ry="18" fill="#fff" stroke="#9AA6BF" stroke-width="2"/><circle cx="177" cy="108" r="5.5" fill="#23304D"/><circle cx="178.8" cy="106" r="1.8" fill="#fff"/><ellipse cx="223" cy="106" rx="16" ry="18" fill="#fff" stroke="#9AA6BF" stroke-width="2"/><circle cx="223" cy="108" r="5.5" fill="#23304D"/><circle cx="224.8" cy="106" r="1.8" fill="#fff"/>
+  <path d="M180 150 Q 186 137, 200 137 Q 214 137, 220 150 Q 213 146, 207 150 Q 200 154, 193 150 Q 187 146, 180 150 Z" fill="#8E2436" stroke="#23304D" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- arms, hands on the cheeks -->
+  <g clip-path="url(#afraid-clip)"><path d="M132 320 C 108 258, 110 206, 134 178" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#5A2FD6" stroke-width="30"/><path d="M132 320 C 108 258, 110 206, 134 178" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8B62FF" stroke-width="27"/><path d="M268 320 C 292 258, 290 206, 266 178" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#5A2FD6" stroke-width="30"/><path d="M268 320 C 292 258, 290 206, 266 178" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#8B62FF" stroke-width="27"/></g>
+  <g fill="none" stroke-linecap="round"><path d="M138 160 L 148 128 M146 164 L 159 134 M153 168 L 167 144" stroke="#D99A72" stroke-width="14"/><ellipse cx="143" cy="166" rx="16" ry="15" fill="#F5D9C2" stroke="#D99A72" stroke-width="2"/><path d="M138 160 L 148 128 M146 164 L 159 134 M153 168 L 167 144" stroke="#F5D9C2" stroke-width="10.5"/></g>
+  <g transform="translate(400 0) scale(-1 1)" fill="none" stroke-linecap="round"><path d="M138 160 L 148 128 M146 164 L 159 134 M153 168 L 167 144" stroke="#D99A72" stroke-width="14"/><ellipse cx="143" cy="166" rx="16" ry="15" fill="#F5D9C2" stroke="#D99A72" stroke-width="2"/><path d="M138 160 L 148 128 M146 164 L 159 134 M153 168 L 167 144" stroke="#F5D9C2" stroke-width="10.5"/></g>
+  <!-- sweat drops and shaking lines -->
+  <path transform="translate(112 84) scale(1)" d="M0 -12 C 7 -2, 9 3, 9 7 C 9 13, 4 16, 0 16 C -4 16, -9 13, -9 7 C -9 3, -7 -2, 0 -12 Z" fill="#6FA0FF"/><path transform="translate(290 88) scale(1)" d="M0 -12 C 7 -2, 9 3, 9 7 C 9 13, 4 16, 0 16 C -4 16, -9 13, -9 7 C -9 3, -7 -2, 0 -12 Z" fill="#6FA0FF"/><path transform="translate(304 124) scale(0.75)" d="M0 -12 C 7 -2, 9 3, 9 7 C 9 13, 4 16, 0 16 C -4 16, -9 13, -9 7 C -9 3, -7 -2, 0 -12 Z" fill="#6FA0FF"/>
+  <path d="M84 150 Q 76 160, 84 170 Q 92 180, 84 190 Q 76 200, 84 210 M316 150 Q 324 160, 316 170 Q 308 180, 316 190 Q 324 200, 316 210" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+</svg>

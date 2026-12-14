@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="hr4-main" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0" stop-color="#E8A04C"/>
+      <stop offset="0.45" stop-color="#BC6A26"/>
+      <stop offset="1" stop-color="#874214"/>
+    </linearGradient>
+    <linearGradient id="hr4-deep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9A4E18"/>
+      <stop offset="1" stop-color="#612B0B"/>
+    </linearGradient>
+    <linearGradient id="hr4-gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFE4A0"/>
+      <stop offset="1" stop-color="#F2B15C"/>
+    </linearGradient>
+    <linearGradient id="hr4-skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDE1C8"/>
+      <stop offset="1" stop-color="#F2BF98"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft pastel backdrop -->
+  <path d="M44 86 C 90 24, 276 14, 346 56 C 398 88, 396 212, 348 254 C 296 296, 104 296, 50 256 C 4 220, 8 140, 44 86 Z" fill="#FFE3DE"/>
+  <ellipse cx="194" cy="272" rx="134" ry="10" fill="#23304D" opacity="0.11"/>
+
+  <!-- Natural warm side-profile silhouette (cheek, cute little nose, neck & soft collar — alive & natural!) -->
+  <path d="M58 266 C 68 232, 98 220, 134 222 C 162 224, 184 236, 192 266 Z" fill="#7EDB8F"/>
+  <rect x="114" y="188" width="32" height="42" rx="14" fill="url(#hr4-skin)"/>
+  <!-- Side profile face looking left -->
+  <path d="M120 74 C 152 74, 174 102, 170 142 C 166 178, 140 202, 108 200 C 88 198, 76 184, 74 166 C 64 160, 62 152, 70 142 C 66 122, 82 74, 120 74 Z" fill="url(#hr4-skin)"/>
+  <!-- Gentle closed eyelash & soft smile in side profile -->
+  <path d="M84 134 C 89 138, 96 138, 100 134" fill="none" stroke="#23304D" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="94" cy="150" r="7" fill="#FF85B8" opacity="0.4"/>
+  <path d="M77 166 C 83 171, 90 170, 94 166" fill="none" stroke="#23304D" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Lower flowing shadow waves of long billowing hair -->
+  <path d="M148 110 C 194 96, 246 116, 286 150 C 316 176, 344 176, 362 162 C 354 196, 326 226, 282 228 C 242 230, 212 206, 178 214 C 152 220, 134 202, 134 174 Z" fill="url(#hr4-deep)"/>
+  <path d="M168 156 C 206 168, 242 206, 286 218 C 312 224, 336 214, 350 202 C 336 238, 298 258, 254 252 C 216 246, 186 224, 154 226 Z" fill="url(#hr4-deep)" opacity="0.9"/>
+
+  <!-- Main crown & huge sweeping flowing hair waves occupying most of the frame -->
+  <path d="M74 126 C 72 68, 118 38, 170 46 C 218 54, 244 88, 284 106 C 316 120, 344 114, 366 96 C 358 134, 330 162, 288 164 C 316 172, 340 168, 360 156 C 344 192, 306 212, 260 204 C 222 198, 198 172, 162 174 C 144 175, 130 164, 128 148 C 126 130, 126 116, 112 106 C 98 116, 86 124, 74 126 Z" fill="url(#hr4-main)"/>
+
+  <!-- Soft tucked lock framing side of head & natural ear peeking out -->
+  <ellipse cx="122" cy="144" rx="10" ry="13" fill="url(#hr4-skin)"/>
+  <path d="M120 138 C 118 143, 120 148, 124 149" fill="none" stroke="#E0A47A" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Extra floating wispy curl tips for unmistakably natural hair feel -->
+  <path d="M236 74 C 274 72, 314 78, 342 62 C 330 88, 302 104, 268 102 Z" fill="url(#hr4-main)"/>
+  <path d="M262 196 C 296 206, 330 226, 346 246 C 314 250, 282 238, 254 218 Z" fill="url(#hr4-main)"/>
+
+  <!-- Rich flowing hair-strand flow lines & glossy golden shine -->
+  <path d="M108 76 C 148 54, 198 62, 238 92 C 272 118, 306 128, 342 116" fill="none" stroke="url(#hr4-gold)" stroke-width="8" stroke-linecap="round" opacity="0.72"/>
+  <path d="M148 98 C 190 92, 234 114, 272 140 C 298 158, 326 160, 346 148" fill="none" stroke="url(#hr4-gold)" stroke-width="6.5" stroke-linecap="round" opacity="0.65"/>
+  <path d="M158 134 C 198 136, 234 164, 272 182 C 298 194, 324 190, 342 178" fill="none" stroke="#7A3A10" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+  <path d="M174 166 C 212 178, 244 212, 286 226 C 306 232, 324 228, 336 220" fill="none" stroke="url(#hr4-gold)" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+  <path d="M126 78 C 166 64, 212 78, 250 112" fill="none" stroke="#7A3A10" stroke-width="3.5" stroke-linecap="round" opacity="0.4"/>
+
+  <!-- Cute soft hair tie / little flower clip tucked into the side hair -->
+  <circle cx="152" cy="116" r="10" fill="#E2408A"/>
+  <circle cx="162" cy="124" r="9" fill="#FF85B8"/>
+  <circle cx="156" cy="120" r="5" fill="#FFE066"/>
+
+  <!-- Subtle sparkles -->
+  <path d="M352 68 Q 352 75, 359 75 Q 352 75, 352 82 Q 352 75, 345 75 Q 352 75, 352 68 Z" fill="#FFC93C"/>
+  <path d="M292 48 Q 292 54, 298 54 Q 292 54, 292 60 Q 292 54, 286 54 Q 292 54, 292 48 Z" fill="#E2408A"/>
+</svg>

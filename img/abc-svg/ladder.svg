@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="lad-wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F2B86B"/><stop offset="0.55" stop-color="#D98B3E"/><stop offset="1" stop-color="#AD621E"/></linearGradient>
+    <linearGradient id="lad-rung" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7C986"/><stop offset="1" stop-color="#C97C30"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E3F0FF"/>
+  <ellipse cx="200" cy="270" rx="102" ry="11" fill="#23304D" opacity="0.14"/>
+
+  <!-- Warm lineless wooden LADDER angled playfully -->
+  <g transform="translate(200 152) rotate(10)">
+    <!-- Rungs with soft shadow under each rung -->
+    <g fill="url(#lad-rung)">
+      <rect x="-46" y="-86" width="92" height="15" rx="6"/>
+      <rect x="-46" y="-44" width="92" height="15" rx="6"/>
+      <rect x="-46" y="-2" width="92" height="15" rx="6"/>
+      <rect x="-46" y="40" width="92" height="15" rx="6"/>
+      <rect x="-46" y="82" width="92" height="15" rx="6"/>
+    </g>
+    <!-- Soft highlights on rungs -->
+    <g stroke="#FFE5B8" stroke-width="2.6" stroke-linecap="round" opacity="0.65">
+      <line x1="-38" y1="-82" x2="38" y2="-82"/>
+      <line x1="-38" y1="-40" x2="38" y2="-40"/>
+      <line x1="-38" y1="2" x2="38" y2="2"/>
+      <line x1="-38" y1="44" x2="38" y2="44"/>
+      <line x1="-38" y1="86" x2="38" y2="86"/>
+    </g>
+    <!-- Left & right wooden rails -->
+    <rect x="-58" y="-122" width="20" height="244" rx="9" fill="url(#lad-wood)"/>
+    <rect x="38" y="-122" width="20" height="244" rx="9" fill="url(#lad-wood)"/>
+    <!-- Wood rail shine -->
+    <line x1="-52" y1="-112" x2="-52" y2="112" stroke="#FFE5B8" stroke-width="3.5" stroke-linecap="round" opacity="0.5"/>
+    <line x1="44" y1="-112" x2="44" y2="112" stroke="#FFE5B8" stroke-width="3.5" stroke-linecap="round" opacity="0.5"/>
+    <!-- Rubber safety feet -->
+    <rect x="-60" y="110" width="24" height="14" rx="5" fill="#3B4D7A"/>
+    <rect x="36" y="110" width="24" height="14" rx="5" fill="#3B4D7A"/>
+  </g>
+
+  <path d="M84 96 Q 84 103, 91 103 Q 84 103, 84 110 Q 84 103, 77 103 Q 84 103, 84 96 Z" fill="#FFC93C"/>
+  <path d="M316 178 Q 316 184, 322 184 Q 316 184, 316 190 Q 316 184, 310 184 Q 316 184, 316 178 Z" fill="#2D6BEF"/>
+</svg>

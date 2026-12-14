@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="ig-dome-clip">
+      <path d="M68 242 C 68 134, 122 68, 200 68 C 278 68, 332 134, 332 242 Z"/>
+    </clipPath>
+    <linearGradient id="ig-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#A8D4FF"/>
+      <stop offset="1" stop-color="#D2EAFF"/>
+    </linearGradient>
+    <radialGradient id="ig-ice" cx="0.38" cy="0.28" r="0.78">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.6" stop-color="#E6F3FF"/>
+      <stop offset="1" stop-color="#B3D6FA"/>
+    </radialGradient>
+    <linearGradient id="ig-door" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A447A"/>
+      <stop offset="1" stop-color="#17284F"/>
+    </linearGradient>
+  </defs>
+  <!-- Rich arctic pastel sky backdrop for crisp print contrast -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="url(#ig-sky)"/>
+  <!-- Snowy ground drift -->
+  <ellipse cx="200" cy="252" rx="148" ry="22" fill="#EEF7FF"/>
+  <ellipse cx="200" cy="248" rx="136" ry="12" fill="#23304D" opacity="0.14"/>
+
+  <!-- Main ice dome (lineless soft-gradient volume) -->
+  <path d="M68 242 C 68 134, 122 68, 200 68 C 278 68, 332 134, 332 242 Z" fill="url(#ig-ice)"/>
+  <!-- Ice-block grid courses clipped cleanly to dome -->
+  <g clip-path="url(#ig-dome-clip)" fill="none" stroke="#99C2ED" stroke-width="3.2" stroke-linecap="round">
+    <path d="M60 112 Q 200 100, 340 112"/>
+    <path d="M60 154 Q 200 144, 340 154"/>
+    <path d="M60 198 Q 200 190, 340 198"/>
+    <line x1="164" y1="68" x2="152" y2="108"/>
+    <line x1="236" y1="68" x2="248" y2="108"/>
+    <line x1="126" y1="110" x2="112" y2="152"/>
+    <line x1="200" y1="106" x2="200" y2="150"/>
+    <line x1="274" y1="110" x2="288" y2="152"/>
+    <line x1="102" y1="152" x2="90" y2="196"/>
+    <line x1="160" y1="148" x2="154" y2="194"/>
+    <line x1="240" y1="148" x2="246" y2="194"/>
+    <line x1="298" y1="152" x2="310" y2="196"/>
+    <line x1="118" y1="196" x2="112" y2="244"/>
+    <line x1="282" y1="196" x2="288" y2="244"/>
+  </g>
+  <!-- Glossy curved highlight on left dome -->
+  <path d="M108 136 C 122 104, 148 86, 178 82" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Rounded arched tunnel entrance -->
+  <path d="M148 242 L 148 184 C 148 150, 252 150, 252 184 L 252 242 Z" fill="#C4E0FC"/>
+  <path d="M164 242 L 164 190 C 164 166, 236 166, 236 190 L 236 242 Z" fill="url(#ig-door)"/>
+  <!-- Subtle warm lantern glow inside doorway -->
+  <ellipse cx="200" cy="238" rx="28" ry="8" fill="#FFE08A" opacity="0.35"/>
+
+  <!-- Soft falling snow dots -->
+  <circle cx="96" cy="72" r="5" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="308" cy="76" r="6" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="72" cy="118" r="4" fill="#FFFFFF" opacity="0.75"/>
+  <circle cx="332" cy="126" r="4.5" fill="#FFFFFF" opacity="0.75"/>
+</svg>

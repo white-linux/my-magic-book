@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="kite-red" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A73"/><stop offset="1" stop-color="#EF4A36"/></linearGradient>
+    <linearGradient id="kite-yel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE08A"/><stop offset="1" stop-color="#FFB627"/></linearGradient>
+    <linearGradient id="kite-red2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F25C45"/><stop offset="1" stop-color="#C2321F"/></linearGradient>
+    <linearGradient id="kite-yel2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD25E"/><stop offset="1" stop-color="#F2A11C"/></linearGradient>
+  </defs>
+  <path d="M48 100 C 80 34, 250 14, 330 44 C 398 70, 404 194, 358 246 C 312 294, 118 298, 62 262 C 12 230, 18 156, 48 100 Z" fill="#E0EAFF"/>
+  <!-- string -->
+  <path d="M212 100 C 160 150, 110 200, 52 268" fill="none" stroke="#23304D" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+  <!-- tail -->
+  <path d="M188 216 C 198 246, 236 234, 256 254 C 276 274, 308 260, 336 278" fill="none" stroke="#23304D" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+  <g transform="translate(215 241) rotate(-15) scale(1.15)"><path d="M0 0 L -14 -9 L -14 9 Z" fill="#2D6BEF"/><path d="M0 0 L 14 -9 L 14 9 Z" fill="#2D6BEF"/><circle r="3.5" fill="#1D4FC4"/></g>
+  <g transform="translate(262 259) rotate(35) scale(1.15)"><path d="M0 0 L -14 -9 L -14 9 Z" fill="#22B26A"/><path d="M0 0 L 14 -9 L 14 9 Z" fill="#22B26A"/><circle r="3.5" fill="#168A50"/></g>
+  <g transform="translate(308 268) rotate(-5) scale(1.15)"><path d="M0 0 L -14 -9 L -14 9 Z" fill="#7C4DFF"/><path d="M0 0 L 14 -9 L 14 9 Z" fill="#7C4DFF"/><circle r="3.5" fill="#5A2FD6"/></g>
+  <!-- kite -->
+  <g transform="translate(214 98) rotate(12) scale(1.1)">
+    <path d="M0 -72 L -68 0 L 0 0 Z" fill="url(#kite-red)"/>
+    <path d="M0 -72 L 68 0 L 0 0 Z" fill="url(#kite-yel)"/>
+    <path d="M-68 0 L 0 112 L 0 0 Z" fill="url(#kite-yel2)"/>
+    <path d="M68 0 L 0 112 L 0 0 Z" fill="url(#kite-red2)"/>
+    <path d="M0 -66 L 0 106 M -62 0 L 62 0" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/>
+    <path d="M-10 -52 L -48 -10" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+    <circle r="5" fill="#FFFFFF"/>
+    <circle r="2.2" fill="#23304D"/>
+  </g>
+</svg>

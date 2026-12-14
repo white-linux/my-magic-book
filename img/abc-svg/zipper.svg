@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="zip-fab" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4B8BFF"/>
+      <stop offset="1" stop-color="#2257C4"/>
+    </linearGradient>
+    <linearGradient id="zip-met" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF0A0"/>
+      <stop offset="0.5" stop-color="#F5B82E"/>
+      <stop offset="1" stop-color="#B8740C"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft mint-cream organic house-style blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E8F6FF"/>
+  <ellipse cx="200" cy="272" rx="92" ry="9" fill="#23304D" opacity="0.13"/>
+
+  <!-- Left & Right blue fabric jacket tape panels opening cleanly in a V at the top! -->
+  <path d="M96 42 L 154 42 C 166 90, 178 124, 194 148 L 194 256 L 136 256 L 136 154 C 118 124, 106 88, 96 42 Z" fill="url(#zip-fab)" stroke="#153A8A" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <path d="M304 42 L 246 42 C 234 90, 222 124, 206 148 L 206 256 L 264 256 L 264 154 C 282 124, 294 88, 304 42 Z" fill="url(#zip-fab)" stroke="#153A8A" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+
+  <!-- Neat white dashed stitching along fabric tape edges -->
+  <path d="M112 50 C 122 92, 134 126, 150 152 L 150 248" fill="none" stroke="#A6CAFF" stroke-width="2.4" stroke-dasharray="6 5" stroke-linecap="round"/>
+  <path d="M288 50 C 278 92, 266 126, 250 152 L 250 248" fill="none" stroke="#A6CAFF" stroke-width="2.4" stroke-dasharray="6 5" stroke-linecap="round"/>
+
+  <!-- Gleaming interlocking golden metallic ZIPPER TEETH! -->
+  <g fill="url(#zip-met)" stroke="#8C5608" stroke-width="2">
+    <!-- Open Left teeth (descending along left diagonal) -->
+    <rect x="148" y="48" width="16" height="8" rx="3" transform="rotate(-14 156 52)"/>
+    <rect x="154" y="66" width="16" height="8" rx="3" transform="rotate(-16 162 70)"/>
+    <rect x="160" y="84" width="16" height="8" rx="3" transform="rotate(-18 168 88)"/>
+    <rect x="168" y="102" width="16" height="8" rx="3" transform="rotate(-22 176 106)"/>
+    <rect x="176" y="120" width="16" height="8" rx="3" transform="rotate(-26 184 124)"/>
+
+    <!-- Open Right teeth (descending along right diagonal) -->
+    <rect x="236" y="48" width="16" height="8" rx="3" transform="rotate(14 244 52)"/>
+    <rect x="230" y="66" width="16" height="8" rx="3" transform="rotate(16 238 70)"/>
+    <rect x="224" y="84" width="16" height="8" rx="3" transform="rotate(18 232 88)"/>
+    <rect x="216" y="102" width="16" height="8" rx="3" transform="rotate(22 224 106)"/>
+    <rect x="208" y="120" width="16" height="8" rx="3" transform="rotate(26 216 124)"/>
+
+    <!-- Closed interlocking teeth down the bottom half -->
+    <rect x="184" y="168" width="19" height="8" rx="3"/>
+    <rect x="197" y="178" width="19" height="8" rx="3"/>
+    <rect x="184" y="188" width="19" height="8" rx="3"/>
+    <rect x="197" y="198" width="19" height="8" rx="3"/>
+    <rect x="184" y="208" width="19" height="8" rx="3"/>
+    <rect x="197" y="218" width="19" height="8" rx="3"/>
+    <rect x="184" y="228" width="19" height="8" rx="3"/>
+    <rect x="197" y="238" width="19" height="8" rx="3"/>
+    <!-- Bottom zipper stop bar -->
+    <rect x="182" y="248" width="36" height="10" rx="3" fill="#D4921A"/>
+  </g>
+
+  <!-- Big iconic glossy metallic ZIPPER SLIDER & hanging PULL TAB! -->
+  <g transform="translate(200 150)">
+    <!-- Slider body housing -->
+    <path d="M-20 -18 L 20 -18 L 15 16 C 14 22, -14 22, -15 16 Z" fill="url(#zip-met)" stroke="#7A4804" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+    <!-- Slider central bridge -->
+    <rect x="-7" y="-12" width="14" height="20" rx="4" fill="#FFF2A6" stroke="#7A4804" stroke-width="1.4" stroke-opacity="0.28"/>
+    <!-- Hanging metallic pull tab with cut-out hole -->
+    <path d="M-13 6 L 13 6 L 17 50 C 17 60, -17 60, -17 50 Z M-6 34 C -6 42, 6 42, 6 34 C 6 26, -6 26, -6 34 Z" fill="url(#zip-met)" fill-rule="evenodd" stroke="#7A4808" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+    <line x1="-7" y1="16" x2="7" y2="16" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  </g>
+</svg>

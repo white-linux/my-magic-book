@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="kng-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2C8"/><stop offset="1" stop-color="#F2BC94"/></linearGradient>
+    <linearGradient id="kng-cape" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF6B57"/><stop offset="1" stop-color="#C92418"/></linearGradient>
+    <linearGradient id="kng-tunic" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5AA2FF"/><stop offset="1" stop-color="#255CD4"/></linearGradient>
+    <linearGradient id="kng-crown" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE670"/><stop offset="1" stop-color="#F2A418"/></linearGradient>
+    <linearGradient id="kng-beard" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8A5233"/><stop offset="1" stop-color="#572E16"/></linearGradient>
+  </defs>
+  <!-- Storybook regal KING matching queen.svg (North Star!) -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF2DC"/>
+  <ellipse cx="200" cy="268" rx="108" ry="11" fill="#23304D" opacity="0.14"/>
+
+  <!-- Royal crimson cape & white ermine trim -->
+  <path d="M140 166 L 260 166 L 288 264 L 112 264 Z" fill="url(#kng-cape)"/>
+  <!-- Royal blue tunic -->
+  <path d="M156 164 L 244 164 L 254 264 L 146 264 Z" fill="url(#kng-tunic)"/>
+  <!-- White ermine fur collar + golden clasp -->
+  <path d="M140 164 C 148 184, 178 192, 200 184 C 222 192, 252 184, 260 164 C 240 156, 160 156, 140 164 Z" fill="#FFFFFF"/>
+  <circle cx="162" cy="174" r="3" fill="#23304D" opacity="0.65"/>
+  <circle cx="238" cy="174" r="3" fill="#23304D" opacity="0.65"/>
+  <circle cx="200" cy="182" r="9" fill="#FFC93C"/>
+  <!-- Gold belt & jewel -->
+  <rect x="150" y="218" width="100" height="14" rx="5" fill="#FFC93C"/>
+  <circle cx="200" cy="225" r="7" fill="#EF4A36"/>
+
+  <!-- Golden royal scepter held on right -->
+  <rect x="272" y="138" width="8" height="114" rx="4" fill="#F2A418"/>
+  <circle cx="276" cy="134" r="14" fill="#FFC93C"/>
+  <circle cx="276" cy="134" r="7" fill="#EF4A36"/>
+  <circle cx="272" cy="206" r="11" fill="url(#kng-skin)"/>
+
+  <!-- Ears & warm king face -->
+  <circle cx="152" cy="122" r="10" fill="url(#kng-skin)"/>
+  <circle cx="248" cy="122" r="10" fill="url(#kng-skin)"/>
+  <circle cx="200" cy="120" r="46" fill="url(#kng-skin)"/>
+
+  <!-- Fluffy royal chestnut beard & mustache -->
+  <path d="M156 124 C 156 158, 174 176, 200 176 C 226 176, 244 158, 244 124 C 236 140, 224 148, 200 148 C 176 148, 164 140, 156 124 Z" fill="url(#kng-beard)"/>
+  <path d="M174 142 C 184 134, 194 136, 200 142 C 206 136, 216 134, 226 142 C 216 150, 206 150, 200 146 C 194 150, 184 150, 174 142 Z" fill="#9E623B"/>
+  <path d="M188 152 Q 200 162, 212 152" fill="#FFFFFF"/>
+
+  <!-- Hair under crown -->
+  <path d="M154 114 C 154 80, 246 80, 246 114 C 234 98, 166 98, 154 114 Z" fill="url(#kng-beard)"/>
+
+  <!-- Sparkling eyes & rosy blush -->
+  <circle cx="182" cy="118" r="6.5" fill="#23304D"/><circle cx="184" cy="115.8" r="2.2" fill="#FFFFFF"/>
+  <circle cx="218" cy="118" r="6.5" fill="#23304D"/><circle cx="220" cy="115.8" r="2.2" fill="#FFFFFF"/>
+  <ellipse cx="168" cy="130" rx="8" ry="5" fill="#FF85B8" opacity="0.45"/>
+  <ellipse cx="232" cy="130" rx="8" ry="5" fill="#FF85B8" opacity="0.45"/>
+
+  <!-- Golden jewelled crown -->
+  <path d="M156 88 L 146 42 L 178 66 L 200 34 L 222 66 L 254 42 L 244 88 Z" fill="url(#kng-crown)"/>
+  <rect x="154" y="80" width="92" height="14" rx="6" fill="#E0910C"/>
+  <circle cx="146" cy="40" r="6" fill="#FFC93C"/>
+  <circle cx="200" cy="32" r="7" fill="#FFC93C"/>
+  <circle cx="254" cy="40" r="6" fill="#FFC93C"/>
+  <circle cx="200" cy="70" r="6.5" fill="#EF4A36"/>
+  <circle cx="174" cy="74" r="5" fill="#2D6BEF"/>
+  <circle cx="226" cy="74" r="5" fill="#22B26A"/>
+
+  <path d="M84 96 Q 84 103, 91 103 Q 84 103, 84 110 Q 84 103, 77 103 Q 84 103, 84 96 Z" fill="#FFC93C"/>
+  <path d="M318 92 Q 318 98, 324 98 Q 318 98, 318 104 Q 318 98, 312 98 Q 318 98, 318 92 Z" fill="#EF4A36"/>
+</svg>

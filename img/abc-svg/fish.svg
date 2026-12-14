@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="fish-body" cx="0.6" cy="0.32" r="0.8">
+      <stop offset="0" stop-color="#FFC98A"/>
+      <stop offset="0.5" stop-color="#FF9F43"/>
+      <stop offset="1" stop-color="#EF7A1E"/>
+    </radialGradient>
+    <linearGradient id="fish-fin" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF9F43"/>
+      <stop offset="1" stop-color="#FFC98A"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 90 C 88 26, 266 10, 338 50 C 396 84, 398 208, 352 252 C 300 296, 108 296, 54 258 C 6 222, 10 144, 46 90 Z" fill="#E0EAFF"/>
+  <ellipse cx="196" cy="274" rx="110" ry="9" fill="#23304D" opacity="0.12"/>
+  <path d="M120 150 C 92 122, 70 88, 46 76 C 32 70, 22 80, 26 94 C 32 116, 42 134, 48 150 C 42 166, 32 184, 26 206 C 22 220, 32 230, 46 224 C 70 212, 92 178, 120 150 Z" fill="url(#fish-fin)"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.55">
+    <path d="M104 140 C 88 124, 70 104, 48 92"/>
+    <path d="M100 150 C 84 150, 66 150, 54 150"/>
+    <path d="M104 160 C 88 176, 70 196, 48 208"/>
+  </g>
+  <path d="M150 90 C 160 54, 214 40, 254 70 C 262 76, 262 84, 256 90 Z" fill="url(#fish-fin)"/>
+  <path d="M176 76 C 194 62, 216 58, 238 66" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <path d="M176 214 C 186 240, 214 252, 238 244 C 242 236, 236 222, 228 214 Z" fill="url(#fish-fin)"/>
+  <path d="M308 150 C 308 104, 262 78, 208 78 C 154 78, 116 116, 104 150 C 116 184, 154 222, 208 222 C 262 222, 308 196, 308 150 Z" fill="url(#fish-body)"/>
+  <g fill="none" stroke="#FFD7A8" stroke-width="3" stroke-linecap="round" opacity="0.8">
+    <path d="M168 118 C 176 126, 176 138, 168 146"/>
+    <path d="M190 104 C 198 112, 198 124, 190 132"/>
+    <path d="M190 156 C 198 164, 198 176, 190 184"/>
+    <path d="M146 140 C 154 148, 154 160, 146 168"/>
+    <path d="M168 170 C 176 178, 176 190, 168 198"/>
+    <path d="M212 130 C 220 138, 220 150, 212 158"/>
+  </g>
+  <path d="M248 98 C 262 120, 264 176, 248 204" fill="none" stroke="#E06A12" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <path d="M220 96 C 240 86, 264 88, 280 100" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+  <path d="M222 168 C 244 160, 256 172, 252 192 C 236 196, 222 186, 222 168 Z" fill="#FFD7A8"/>
+  <path d="M230 172 C 240 176, 246 182, 248 188" fill="none" stroke="#FF9F43" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="272" cy="132" r="17" fill="#FFFFFF"/>
+  <circle cx="275" cy="133" r="11" fill="#23304D"/>
+  <circle cx="279" cy="128" r="4" fill="#FFFFFF"/>
+  <circle cx="276" cy="162" r="9" fill="#FF85B8" opacity="0.55"/>
+  <path d="M290 164 C 296 168, 302 166, 304 160" fill="none" stroke="#23304D" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#FFFFFF" stroke="#6FA0FF" stroke-width="3" opacity="0.9">
+    <circle cx="334" cy="116" r="8"/>
+    <circle cx="352" cy="84" r="11"/>
+    <circle cx="338" cy="50" r="6"/>
+  </g>
+  <circle cx="349" cy="80" r="3" fill="#FFFFFF"/>
+  <path d="M62 236 Q 62 242, 68 242 Q 62 242, 62 248 Q 62 242, 56 242 Q 62 242, 62 236 Z" fill="#22B26A"/>
+  <path d="M90 54 Q 90 62, 98 62 Q 90 62, 90 70 Q 90 62, 82 62 Q 90 62, 90 54 Z" fill="#FFC93C"/>
+</svg>

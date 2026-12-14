@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="d-seal-paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFDF6"/>
+      <stop offset="1" stop-color="#F3EEDD"/>
+    </linearGradient>
+    <linearGradient id="d-seal-env" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6FA0FF"/>
+      <stop offset="1" stop-color="#2D6BEF"/>
+    </linearGradient>
+    <radialGradient id="d-seal-wax" cx="0.38" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#FF8A73"/>
+      <stop offset="0.55" stop-color="#EF4A36"/>
+      <stop offset="1" stop-color="#B02A18"/>
+    </radialGradient>
+    <radialGradient id="d-seal-inner" cx="0.6" cy="0.65" r="0.7">
+      <stop offset="0" stop-color="#FF7A62"/>
+      <stop offset="1" stop-color="#C2321F"/>
+    </radialGradient>
+  </defs>
+  <path d="M44 84 C 86 24, 262 10, 336 52 C 398 88, 398 210, 350 254 C 296 298, 112 296, 58 258 C 8 222, 8 140, 44 84 Z" fill="#E0EAFF"/>
+  <ellipse cx="200" cy="272" rx="160" ry="11" fill="#23304D" opacity="0.12"/>
+
+  <!-- envelope behind -->
+  <g transform="rotate(-8 140 170)">
+    <rect x="40" y="110" width="190" height="130" rx="8" fill="url(#d-seal-env)"/>
+    <path d="M40 118 L135 186 L230 118" fill="none" stroke="#1D4FC4" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M48 232 L118 178 M222 232 L152 178" stroke="#1D4FC4" stroke-width="2.5" opacity="0.6"/>
+  </g>
+
+  <!-- certificate -->
+  <g transform="rotate(4 240 150)">
+    <rect x="128" y="34" width="232" height="196" rx="6" fill="#DDE3EE" transform="translate(5 6)"/>
+    <rect x="128" y="34" width="232" height="196" rx="6" fill="url(#d-seal-paper)"/>
+    <rect x="140" y="46" width="208" height="172" rx="4" fill="none" stroke="#2D6BEF" stroke-width="3"/>
+    <rect x="146" y="52" width="196" height="160" rx="3" fill="none" stroke="#6FA0FF" stroke-width="1.5" stroke-dasharray="2 4" stroke-linecap="round"/>
+    <!-- corner ornaments -->
+    <g fill="#2D6BEF">
+      <circle cx="140" cy="46" r="5"/>
+      <circle cx="348" cy="46" r="5"/>
+      <circle cx="140" cy="218" r="5"/>
+      <circle cx="348" cy="218" r="5"/>
+    </g>
+    <rect x="196" y="70" width="96" height="9" rx="4.5" fill="#1D4FC4"/>
+    <g stroke="#9AA6BF" stroke-width="4" stroke-linecap="round">
+      <line x1="172" y1="98" x2="316" y2="98"/>
+      <line x1="182" y1="112" x2="306" y2="112"/>
+      <line x1="172" y1="126" x2="316" y2="126"/>
+    </g>
+    <line x1="176" y1="190" x2="226" y2="190" stroke="#5B6785" stroke-width="2" stroke-linecap="round"/>
+    <path d="M178 184 c 4 -8 8 -10 8 -3 c 0 5 6 -8 10 -4 c 3 3 4 6 10 1 c 3 -2 8 -2 12 0" fill="none" stroke="#1D4FC4" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- ribbons -->
+  <path d="M276 196 L 254 270 L 270 260 L 280 276 L 300 204 Z" fill="#1D4FC4"/>
+  <path d="M306 196 L 330 268 L 314 260 L 304 276 L 284 204 Z" fill="#2D6BEF"/>
+  <path d="M284 204 L 300 204 L 290 238 Z" fill="#23304D" opacity="0.25"/>
+
+  <!-- wax seal -->
+  <g transform="translate(292 184)">
+    <path d="M0 -44 C 10 -46, 16 -40, 24 -38 C 34 -36, 40 -30, 42 -20 C 44 -12, 50 -6, 46 4 C 44 12, 46 20, 40 28 C 34 36, 26 38, 18 42 C 10 46, 2 44, -6 46 C -16 46, -24 40, -30 34 C -38 28, -44 22, -44 12 C -46 4, -48 -6, -42 -14 C -38 -24, -34 -32, -24 -38 C -16 -44, -8 -42, 0 -44 Z" fill="url(#d-seal-wax)"/>
+    <ellipse cx="44" cy="10" rx="5" ry="4" fill="#C2321F"/>
+    <ellipse cx="-40" cy="30" rx="4" ry="3" fill="#C2321F"/>
+    <circle r="29" fill="url(#d-seal-inner)"/>
+    <circle r="29" fill="none" stroke="#9C2414" stroke-width="2.5"/>
+    <circle r="23" fill="none" stroke="#FF8A73" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <!-- crown emblem -->
+    <path d="M-14 8 L-16 -8 L-7 0 L0 -12 L7 0 L16 -8 L14 8 Z" fill="#9C2414"/>
+    <rect x="-14" y="10" width="28" height="5" rx="2" fill="#9C2414"/>
+    <path d="M-13 7 L-15 -7 L-7 1 L0 -11" fill="none" stroke="#FF9C88" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M-30 -18 C -24 -30, -12 -38, 2 -38" fill="none" stroke="#FFC2B5" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  </g>
+</svg>

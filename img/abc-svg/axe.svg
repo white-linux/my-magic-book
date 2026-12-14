@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="ax-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2B86B"/><stop offset="0.55" stop-color="#D4843A"/><stop offset="1" stop-color="#9E571B"/></linearGradient>
+    <linearGradient id="ax-metal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BAC9E0"/><stop offset="0.55" stop-color="#7B8FAE"/><stop offset="1" stop-color="#4A5C7A"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E3F5EB"/>
+  <ellipse cx="204" cy="256" rx="116" ry="11" fill="#23304D" opacity="0.14"/>
+
+  <!-- Lineless wooden handle + glossy steel axe head -->
+  <g transform="translate(198 156) rotate(-42)">
+    <!-- Handle -->
+    <path d="M-126 -10 L 82 -14 C 94 -14, 98 -8, 98 0 C 98 8, 94 14, 82 14 L -126 12 C -136 12, -136 -10, -126 -10 Z" fill="url(#ax-wood)"/>
+    <path d="M-114 -4 L 68 -6" stroke="#FFE6BA" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <!-- Dark grip bands near bottom of handle -->
+    <rect x="-112" y="-11" width="12" height="22" rx="3" fill="#7A4114" opacity="0.5"/>
+    <!-- Steel axe head -->
+    <path d="M26 -24 L 84 -24 C 96 -24, 100 -12, 98 12 C 110 38, 120 66, 118 86 C 84 96, 40 94, 10 82 C 16 58, 22 34, 24 12 Z" fill="url(#ax-metal)"/>
+    <!-- Sharp bright bevel edge -->
+    <path d="M118 72 C 84 82, 42 80, 12 68 L 10 82 C 40 94, 84 96, 118 86 Z" fill="#E6F0FC"/>
+    <!-- Glossy steel highlight -->
+    <path d="M40 16 L 52 62" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  </g>
+
+  <path d="M88 104 Q 88 111, 95 111 Q 88 111, 88 118 Q 88 111, 81 111 Q 88 111, 88 104 Z" fill="#FFC93C"/>
+  <path d="M316 184 Q 316 190, 322 190 Q 316 190, 316 196 Q 316 190, 310 190 Q 316 190, 316 184 Z" fill="#22B26A"/>
+</svg>

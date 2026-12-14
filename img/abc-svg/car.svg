@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="car-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8A73"/>
+      <stop offset="0.45" stop-color="#EF4A36"/>
+      <stop offset="1" stop-color="#C2321F"/>
+    </linearGradient>
+    <linearGradient id="car-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E0EAFF"/>
+      <stop offset="1" stop-color="#6FA0FF"/>
+    </linearGradient>
+    <radialGradient id="car-hub" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#9AA6BF"/>
+    </radialGradient>
+    <clipPath id="car-clip"><path d="M42 214 L 42 182 C 42 158, 56 148, 82 146 L 116 144 L 144 86 C 150 74, 160 68, 174 68 L 256 68 C 272 68, 282 74, 290 88 L 318 142 L 336 146 C 354 150, 362 164, 362 184 L 362 214 C 362 226, 354 232, 342 232 L 62 232 C 50 232, 42 226, 42 214 Z"/></clipPath>
+  </defs>
+  <path d="M44 92 C 86 28, 266 12, 338 50 C 396 82, 398 208, 352 252 C 300 296, 108 296, 54 258 C 6 222, 8 146, 44 92 Z" fill="#E0EAFF"/>
+  <ellipse cx="200" cy="270" rx="150" ry="10" fill="#23304D" opacity="0.14"/>
+  <path d="M42 214 L 42 182 C 42 158, 56 148, 82 146 L 116 144 L 144 86 C 150 74, 160 68, 174 68 L 256 68 C 272 68, 282 74, 290 88 L 318 142 L 336 146 C 354 150, 362 164, 362 184 L 362 214 C 362 226, 354 232, 342 232 L 62 232 C 50 232, 42 226, 42 214 Z" fill="url(#car-body)"/>
+  <path d="M60 156 C 120 148, 280 148, 350 158" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+  <path d="M136 140 L 158 92 C 162 84, 166 82, 174 82 L 204 82 L 204 140 Z" fill="url(#car-glass)"/>
+  <path d="M218 140 L 218 82 L 252 82 C 260 82, 266 86, 270 94 L 296 140 Z" fill="url(#car-glass)"/>
+  <path d="M164 128 L 186 88 L 196 88 L 174 128 Z" fill="#FFFFFF" opacity="0.6"/>
+  <path d="M232 128 L 248 96 L 254 96 L 238 128 Z" fill="#FFFFFF" opacity="0.6"/>
+  <path d="M211 84 L 211 222" stroke="#C2321F" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <path d="M136 152 L 136 214" stroke="#C2321F" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <path d="M286 152 L 286 214" stroke="#C2321F" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+  <rect x="180" y="160" width="20" height="6" rx="3" fill="#C2321F"/>
+  <rect x="246" y="160" width="20" height="6" rx="3" fill="#C2321F"/>
+  <path d="M346 162 C 356 164, 360 172, 360 182 L 346 182 C 340 182, 338 176, 338 170 C 338 164, 340 162, 346 162 Z" fill="#FFC93C"/>
+  <path d="M44 166 L 56 166 C 60 166, 62 170, 62 174 L 62 184 L 44 184 Z" fill="#FF85B8"/>
+  <rect x="34" y="208" width="44" height="16" rx="8" fill="#DDE3EE"/>
+  <rect x="326" y="208" width="44" height="16" rx="8" fill="#DDE3EE"/>
+  <g clip-path="url(#car-clip)" fill="#A82A18">
+    <circle cx="114" cy="230" r="47"/>
+    <circle cx="290" cy="230" r="47"/>
+  </g>
+  <circle cx="114" cy="230" r="38" fill="#23304D"/>
+  <circle cx="290" cy="230" r="38" fill="#23304D"/>
+  <circle cx="114" cy="230" r="19" fill="url(#car-hub)"/>
+  <circle cx="290" cy="230" r="19" fill="url(#car-hub)"/>
+  <circle cx="114" cy="230" r="6" fill="#5B6785"/>
+  <circle cx="290" cy="230" r="6" fill="#5B6785"/>
+  <path d="M88 212 C 94 202, 104 197, 114 196" fill="none" stroke="#5B6785" stroke-width="4" stroke-linecap="round"/>
+  <path d="M264 212 C 270 202, 280 197, 290 196" fill="none" stroke="#5B6785" stroke-width="4" stroke-linecap="round"/>
+  <path d="M58 64 Q 58 72, 66 72 Q 58 72, 58 80 Q 58 72, 50 72 Q 58 72, 58 64 Z" fill="#FFC93C"/>
+  <path d="M342 64 Q 342 70, 348 70 Q 342 70, 342 76 Q 342 70, 336 70 Q 342 70, 342 64 Z" fill="#22B26A"/>
+</svg>

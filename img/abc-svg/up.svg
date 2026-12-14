@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="up-arr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF85B8"/>
+      <stop offset="0.5" stop-color="#E2408A"/>
+      <stop offset="1" stop-color="#B8236A"/>
+    </linearGradient>
+    <radialGradient id="up-bal" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#FFE680"/>
+      <stop offset="0.55" stop-color="#FFC93C"/>
+      <stop offset="1" stop-color="#FF9F43"/>
+    </radialGradient>
+  </defs>
+  <path d="M52 84 C 94 24, 272 14, 342 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 14 138, 52 84 Z" fill="#FFE1EE"/>
+  <ellipse cx="182" cy="272" rx="84" ry="9" fill="#23304D" opacity="0.12"/>
+  <!-- motion lines showing upward movement -->
+  <g stroke="#B39DFF" stroke-width="5" stroke-linecap="round" opacity="0.65">
+    <path d="M98 220 L 98 176"/>
+    <path d="M114 244 L 114 210"/>
+    <path d="M254 236 L 254 198"/>
+  </g>
+  <!-- big bold friendly UP arrow -->
+  <path d="M180 34 C 185 28, 195 28, 200 34 L 268 118 C 274 126, 268 136, 258 136 L 222 136 L 222 246 C 222 256, 214 264, 204 264 L 176 264 C 166 264, 158 256, 158 246 L 158 136 L 122 136 C 112 136, 106 126, 112 118 Z" fill="url(#up-arr)"/>
+  <!-- arrow specular shine -->
+  <path d="M188 52 L 134 118" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.45"/>
+  <path d="M174 152 L 174 238" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
+  <!-- floating balloon rising up on the right -->
+  <path d="M304 174 C 308 198, 294 214, 304 240" fill="none" stroke="#5B6785" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M298 170 L 310 170 L 304 162 Z" fill="#FF9F43"/>
+  <ellipse cx="304" cy="116" rx="40" ry="48" fill="url(#up-bal)"/>
+  <ellipse cx="288" cy="96" rx="9" ry="15" transform="rotate(-18 288 96)" fill="#FFFFFF" opacity="0.6"/>
+  <!-- cute smiley face on balloon -->
+  <circle cx="292" cy="114" r="4" fill="#23304D"/>
+  <circle cx="316" cy="114" r="4" fill="#23304D"/>
+  <path d="M297 124 C 301 130, 307 130, 311 124" fill="none" stroke="#23304D" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- sparkles -->
+  <path d="M84 82 Q 84 90, 92 90 Q 84 90, 84 98 Q 84 90, 76 90 Q 84 90, 84 82 Z" fill="#FFC93C"/>
+  <path d="M256 54 Q 256 60, 262 60 Q 256 60, 256 66 Q 256 60, 250 60 Q 256 60, 256 54 Z" fill="#2D6BEF"/>
+</svg>

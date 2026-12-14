@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="h-nutrient-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2BE8C"/>
+      <stop offset="1" stop-color="#D99560"/>
+    </linearGradient>
+    <radialGradient id="h-nutrient-tom" cx="0.35" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#FF8A73"/>
+      <stop offset="1" stop-color="#D93A26"/>
+    </radialGradient>
+    <linearGradient id="h-nutrient-carrot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFB46B"/>
+      <stop offset="1" stop-color="#F07F22"/>
+    </linearGradient>
+    <linearGradient id="h-nutrient-pepy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE27A"/>
+      <stop offset="1" stop-color="#F5B820"/>
+    </linearGradient>
+    <linearGradient id="h-nutrient-egg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9A70FF"/>
+      <stop offset="1" stop-color="#5A2FD6"/>
+    </linearGradient>
+  </defs>
+  <!-- backdrop -->
+  <path d="M60 70 C98 22 196 12 272 22 C346 32 390 90 382 160 C374 230 322 280 218 284 C126 288 48 266 26 198 C12 152 28 108 60 70 Z" fill="#FFE3DE"/>
+  <ellipse cx="200" cy="264" rx="150" ry="12" fill="#23304D" opacity="0.13"/>
+  <!-- back: lettuce leaves -->
+  <path d="M96 150 C80 116 98 82 130 76 C150 72 168 88 166 112 C186 98 210 112 204 140 Z" fill="#7EDB8F"/>
+  <path d="M110 150 C108 120 120 96 140 90" stroke="#22B26A" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M126 116 L144 104 M118 132 L136 124" stroke="#22B26A" stroke-width="2" stroke-linecap="round"/>
+  <!-- carrots fanned out back right -->
+  <g>
+    <path d="M286 66 C276 50 284 36 292 30 C292 44 292 54 290 64 Z" fill="#22B26A"/>
+    <path d="M292 66 C296 48 310 42 320 42 C312 54 304 62 296 68 Z" fill="#168A50"/>
+    <path d="M280 70 C268 60 262 48 262 38 C274 46 282 56 286 68 Z" fill="#7EDB8F"/>
+    <path d="M276 72 C286 64 298 66 302 74 L268 158 C264 162 258 160 258 154 Z" fill="url(#h-nutrient-carrot)"/>
+    <path d="M280 90 L290 92 M274 108 L284 110 M268 126 L276 128" stroke="#E0701A" stroke-width="2" stroke-linecap="round"/>
+    <path d="M318 84 C312 66 320 54 330 50 C330 64 328 74 324 84 Z" fill="#22B26A"/>
+    <path d="M326 86 C334 70 348 68 356 70 C346 80 338 86 328 90 Z" fill="#168A50"/>
+    <path d="M312 88 C324 80 336 84 338 94 L286 166 C282 170 276 166 278 160 Z" fill="url(#h-nutrient-carrot)"/>
+    <path d="M314 104 L322 108 M304 120 L312 124 M296 136 L302 140" stroke="#E0701A" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <!-- eggplant -->
+  <g transform="rotate(-30 160 120)">
+    <path d="M140 92 C160 88 180 96 184 118 C190 148 176 170 158 170 C138 170 128 148 132 118 C134 104 134 96 140 92 Z" fill="url(#h-nutrient-egg)"/>
+    <path d="M136 98 C146 86 172 86 182 98 C172 96 166 102 160 108 C154 102 146 96 136 98 Z" fill="#22B26A"/>
+    <rect x="156" y="78" width="7" height="16" rx="3" fill="#168A50"/>
+    <path d="M142 120 C140 134 142 146 148 154" stroke="#B39DFF" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- broccoli -->
+  <g>
+    <path d="M206 160 L214 120 L226 120 L230 160 Z" fill="#7EDB8F"/>
+    <path d="M214 132 L198 116 M226 134 L242 118" stroke="#7EDB8F" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="196" cy="108" r="18" fill="#22B26A"/>
+    <circle cx="220" cy="92" r="22" fill="#22B26A"/>
+    <circle cx="246" cy="106" r="18" fill="#168A50"/>
+    <circle cx="232" cy="114" r="15" fill="#168A50"/>
+    <circle cx="206" cy="118" r="13" fill="#168A50"/>
+    <circle cx="214" cy="84" r="7" fill="#7EDB8F" opacity="0.6"/>
+    <circle cx="192" cy="102" r="5" fill="#7EDB8F" opacity="0.6"/>
+    <circle cx="242" cy="100" r="5" fill="#7EDB8F" opacity="0.5"/>
+  </g>
+  <!-- red pepper -->
+  <g>
+    <path d="M260 120 C276 112 300 120 302 140 C304 160 292 176 280 176 C272 180 260 180 252 172 C240 160 242 128 260 120 Z" fill="#EF4A36"/>
+    <path d="M270 124 C266 140 266 160 272 176" stroke="#C2321F" stroke-width="3" fill="none"/>
+    <path d="M254 134 C252 146 254 156 258 162" stroke="#FF8A73" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M262 120 C266 112 280 112 284 120 Z" fill="#168A50"/>
+    <path d="M273 114 C272 106 276 100 282 98" stroke="#168A50" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- yellow pepper -->
+  <g>
+    <path d="M118 134 C134 126 156 132 160 150 C162 170 152 184 138 184 C124 186 108 178 106 160 C104 148 108 138 118 134 Z" fill="url(#h-nutrient-pepy)"/>
+    <path d="M132 136 C128 152 128 168 134 184" stroke="#E0A21A" stroke-width="3" fill="none"/>
+    <path d="M114 148 C112 158 114 166 118 172" stroke="#FFF3C4" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M122 134 C126 126 140 126 144 134 Z" fill="#168A50"/>
+    <path d="M133 128 C132 120 136 114 142 112" stroke="#168A50" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- tomatoes -->
+  <g>
+    <circle cx="176" cy="164" r="24" fill="url(#h-nutrient-tom)"/>
+    <path d="M166 144 L176 150 L186 144 L182 152 L190 156 L176 156 L162 156 L170 152 Z" fill="#22B26A"/>
+    <ellipse cx="166" cy="156" rx="6" ry="3.5" fill="#FFFFFF" opacity="0.5" transform="rotate(-30 166 156)"/>
+    <circle cx="226" cy="168" r="22" fill="url(#h-nutrient-tom)"/>
+    <path d="M216 150 L226 156 L236 150 L232 158 L240 162 L226 162 L212 162 L220 158 Z" fill="#22B26A"/>
+    <ellipse cx="216" cy="162" rx="5" ry="3" fill="#FFFFFF" opacity="0.5" transform="rotate(-30 216 162)"/>
+    <circle cx="316" cy="170" r="18" fill="url(#h-nutrient-tom)"/>
+    <path d="M308 156 L316 160 L324 156 L321 162 L327 165 L316 165 L305 165 L311 162 Z" fill="#22B26A"/>
+  </g>
+  <!-- crate -->
+  <g>
+    <rect x="66" y="168" width="268" height="94" rx="8" fill="#C27A45"/>
+    <rect x="72" y="172" width="256" height="26" rx="5" fill="url(#h-nutrient-wood)"/>
+    <rect x="72" y="202" width="256" height="26" rx="5" fill="url(#h-nutrient-wood)"/>
+    <rect x="72" y="232" width="256" height="26" rx="5" fill="url(#h-nutrient-wood)"/>
+    <rect x="62" y="166" width="22" height="98" rx="6" fill="#E3A673"/>
+    <rect x="316" y="166" width="22" height="98" rx="6" fill="#E3A673"/>
+    <rect x="66" y="170" width="6" height="90" rx="3" fill="#FFFFFF" opacity="0.3"/>
+    <rect x="320" y="170" width="6" height="90" rx="3" fill="#FFFFFF" opacity="0.3"/>
+    <path d="M96 178 L304 178 M96 208 L304 208 M96 238 L304 238" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+    <path d="M150 190 C170 186 196 190 210 186 M220 220 C240 216 262 220 280 216 M110 250 C130 246 150 250 168 246" stroke="#C27A45" stroke-width="1.5" fill="none" opacity="0.6"/>
+    <g fill="#9A5A2E"><circle cx="73" cy="184" r="2.5"/><circle cx="73" cy="246" r="2.5"/><circle cx="327" cy="184" r="2.5"/><circle cx="327" cy="246" r="2.5"/></g>
+  </g>
+</svg>

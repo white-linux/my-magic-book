@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="duck-body" cx="0.4" cy="0.3" r="0.85">
+      <stop offset="0" stop-color="#FFE9A8"/>
+      <stop offset="0.55" stop-color="#FFD24F"/>
+      <stop offset="1" stop-color="#F5AE1F"/>
+    </radialGradient>
+    <linearGradient id="duck-wing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFC93C"/>
+      <stop offset="1" stop-color="#F5A623"/>
+    </linearGradient>
+    <linearGradient id="duck-beak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB877"/>
+      <stop offset="1" stop-color="#FF8A2B"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 90 C 88 26, 266 10, 338 50 C 396 84, 398 208, 352 252 C 300 296, 108 296, 54 258 C 6 222, 10 144, 46 90 Z" fill="#E0EAFF"/>
+  <ellipse cx="196" cy="272" rx="110" ry="10" fill="#23304D" opacity="0.13"/>
+  <path d="M162 246 L 160 262" stroke="#FF8A2B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M220 246 L 222 262" stroke="#FF8A2B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M138 266 C 140 256, 152 254, 160 258 L 182 262 C 188 264, 188 270, 182 270 L 144 272 C 138 272, 136 270, 138 266 Z" fill="url(#duck-beak)"/>
+  <path d="M200 266 C 202 256, 214 254, 222 258 L 244 262 C 250 264, 250 270, 244 270 L 206 272 C 200 272, 198 270, 200 266 Z" fill="url(#duck-beak)"/>
+  <path d="M152 262 L 146 270 M 166 263 L 164 271 M 214 262 L 208 270 M 228 263 L 226 271" stroke="#E9822A" stroke-width="2" stroke-linecap="round"/>
+  <path d="M64 120 C 86 146, 110 154, 134 148 C 172 136, 252 138, 284 172 C 310 202, 294 250, 232 254 L 156 254 C 106 252, 82 226, 84 194 C 86 166, 76 142, 64 120 Z" fill="url(#duck-body)"/>
+  <path d="M100 204 C 110 230, 134 244, 170 248" fill="none" stroke="#F5AE1F" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <path d="M138 180 C 160 156, 222 156, 244 184 C 236 214, 196 230, 156 220 C 136 214, 128 194, 138 180 Z" fill="url(#duck-wing)"/>
+  <path d="M156 220 C 164 210, 168 204, 170 196 M 180 224 C 188 214, 192 206, 194 198 M 206 222 C 212 214, 216 206, 218 198" fill="none" stroke="#E9922A" stroke-width="3" stroke-linecap="round"/>
+  <path d="M146 176 C 166 162, 200 160, 224 168" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="266" cy="104" r="54" fill="url(#duck-body)"/>
+  <path d="M232 70 C 244 58, 262 54, 278 56" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <path d="M260 52 C 254 36, 262 26, 274 28 C 266 34, 266 42, 270 50 C 276 38, 290 36, 296 44 C 286 44, 280 50, 278 56 Z" fill="#FFD24F"/>
+  <path d="M308 104 C 334 96, 358 100, 362 112 C 358 126, 334 130, 308 124 C 302 118, 302 110, 308 104 Z" fill="url(#duck-beak)"/>
+  <path d="M310 115 C 326 116, 342 116, 358 114" fill="none" stroke="#D9701E" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="280" cy="94" rx="9" ry="11" fill="#23304D"/>
+  <circle cx="283" cy="89.5" r="3.5" fill="#FFFFFF"/>
+  <circle cx="290" cy="124" r="9" fill="#FF85B8" opacity="0.5"/>
+  <path d="M60 66 Q 60 74, 68 74 Q 60 74, 60 82 Q 60 74, 52 74 Q 60 74, 60 66 Z" fill="#22B26A"/>
+  <path d="M352 204 Q 352 210, 358 210 Q 352 210, 352 216 Q 352 210, 346 210 Q 352 210, 352 204 Z" fill="#EF4A36"/>
+</svg>

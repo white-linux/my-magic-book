@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bus-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE066"/>
+      <stop offset="0.55" stop-color="#FFC93C"/>
+      <stop offset="1" stop-color="#FF9F43"/>
+    </linearGradient>
+    <linearGradient id="bus-roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF2A6"/>
+      <stop offset="1" stop-color="#FFC93C"/>
+    </linearGradient>
+    <linearGradient id="bus-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E4F1FF"/>
+      <stop offset="1" stop-color="#6FA0FF"/>
+    </linearGradient>
+    <radialGradient id="bus-hub" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#9AA6BF"/>
+    </radialGradient>
+  </defs>
+  <path d="M38 92 C 80 26, 280 14, 346 54 C 398 86, 396 212, 348 254 C 296 296, 102 296, 50 256 C 4 220, 4 148, 38 92 Z" fill="#E0EAFF"/>
+  <ellipse cx="200" cy="268" rx="158" ry="10" fill="#23304D" opacity="0.14"/>
+  <!-- Bus main body -->
+  <path d="M48 214 L 48 112 C 48 84, 66 72, 94 72 L 298 72 C 324 72, 340 84, 346 112 L 356 158 C 362 164, 366 174, 366 188 L 366 214 C 366 226, 358 234, 344 234 L 68 234 C 54 234, 48 226, 48 214 Z" fill="url(#bus-body)"/>
+  <!-- Roof highlight -->
+  <path d="M74 82 L 306 82" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+  <!-- Red stripe -->
+  <rect x="48" y="168" width="318" height="14" fill="#EF4A36"/>
+  <rect x="48" y="182" width="318" height="4" fill="#C2321F" opacity="0.5"/>
+  <!-- Windows -->
+  <rect x="68" y="96" width="54" height="58" rx="10" fill="url(#bus-glass)"/>
+  <rect x="132" y="96" width="54" height="58" rx="10" fill="url(#bus-glass)"/>
+  <rect x="196" y="96" width="54" height="58" rx="10" fill="url(#bus-glass)"/>
+  <path d="M260 106 C 260 100, 264 96, 270 96 L 318 96 C 325 96, 330 100, 332 108 L 341 146 C 342 151, 339 154, 333 154 L 270 154 C 264 154, 260 150, 260 144 Z" fill="url(#bus-glass)"/>
+  <!-- Window glares -->
+  <path d="M80 146 L 100 104 L 110 104 L 90 146 Z" fill="#FFFFFF" opacity="0.5"/>
+  <path d="M144 146 L 164 104 L 174 104 L 154 146 Z" fill="#FFFFFF" opacity="0.5"/>
+  <path d="M208 146 L 228 104 L 238 104 L 218 146 Z" fill="#FFFFFF" opacity="0.5"/>
+  <path d="M276 146 L 296 104 L 306 104 L 286 146 Z" fill="#FFFFFF" opacity="0.5"/>
+  <!-- Lights & bumpers -->
+  <path d="M352 190 C 362 190, 366 196, 366 204 L 352 204 C 346 204, 344 200, 344 196 C 344 192, 346 190, 352 190 Z" fill="#FFF2A6"/>
+  <rect x="48" y="190" width="14" height="14" rx="4" fill="#C2321F"/>
+  <rect x="38" y="214" width="34" height="14" rx="7" fill="#DDE3EE"/>
+  <rect x="336" y="214" width="38" height="14" rx="7" fill="#DDE3EE"/>
+  <!-- Wheel arches -->
+  <path d="M82 234 A 40 40 0 0 1 162 234 Z" fill="#B86B1A"/>
+  <path d="M250 234 A 40 40 0 0 1 330 234 Z" fill="#B86B1A"/>
+  <!-- Wheels -->
+  <circle cx="122" cy="234" r="34" fill="#23304D"/>
+  <circle cx="290" cy="234" r="34" fill="#23304D"/>
+  <circle cx="122" cy="234" r="17" fill="url(#bus-hub)"/>
+  <circle cx="290" cy="234" r="17" fill="url(#bus-hub)"/>
+  <circle cx="122" cy="234" r="6" fill="#5B6785"/>
+  <circle cx="290" cy="234" r="6" fill="#5B6785"/>
+  <!-- Sparkles -->
+  <path d="M352 56 Q 352 63, 359 63 Q 352 63, 352 70 Q 352 63, 345 63 Q 352 63, 352 56 Z" fill="#2D6BEF"/>
+  <path d="M52 56 Q 52 62, 58 62 Q 52 62, 52 68 Q 52 62, 46 62 Q 52 62, 52 56 Z" fill="#EF4A36"/>
+</svg>

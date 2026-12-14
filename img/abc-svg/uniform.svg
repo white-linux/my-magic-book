@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="uni-navy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3E568A"/>
+      <stop offset="0.55" stop-color="#273B6B"/>
+      <stop offset="1" stop-color="#19284D"/>
+    </linearGradient>
+    <linearGradient id="uni-skirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#324B80"/>
+      <stop offset="1" stop-color="#1D2E57"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#EAF2FF"/>
+  <ellipse cx="200" cy="272" rx="112" ry="10" fill="#23304D" opacity="0.13"/>
+
+  <!-- Classic complete SCHOOL UNIFORM (white collared shirt + red striped tie + navy blazer/vest + pleated skirt!) -->
+  <!-- Pleated navy school uniform skirt (bottom half) -->
+  <path d="M148 184 L 252 184 L 278 262 L 122 262 Z" fill="url(#uni-skirt)" stroke="#152140" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <!-- Crisp skirt pleats & golden hem stripes -->
+  <g stroke="#152140" stroke-width="2.5" opacity="0.55">
+    <line x1="170" y1="186" x2="156" y2="260"/>
+    <line x1="200" y1="186" x2="200" y2="260"/>
+    <line x1="230" y1="186" x2="244" y2="260"/>
+  </g>
+  <line x1="127" y1="246" x2="273" y2="246" stroke="#FFC93C" stroke-width="4"/>
+  <line x1="125" y1="254" x2="275" y2="254" stroke="#FFFFFF" stroke-width="3" opacity="0.85"/>
+
+  <!-- White long-sleeve shirt sleeves extending cleanly from navy sweater vest / blazer -->
+  <path d="M138 66 L 94 114 L 118 142 L 148 114 Z" fill="#FFFFFF" stroke="#B6C6E0" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M262 66 L 306 114 L 282 142 L 252 114 Z" fill="#FFFFFF" stroke="#B6C6E0" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M98 112 L 118 136 M302 112 L 282 136" stroke="#273B6B" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- White inner collared shirt & bright red-and-gold school tie -->
+  <path d="M158 46 L 242 46 L 246 184 L 154 184 Z" fill="#FFFFFF" stroke="#B6C6E0" stroke-width="2.5"/>
+  <!-- Crisp pointed shirt collar -->
+  <path d="M164 46 L 200 72 L 178 84 L 158 64 Z" fill="#FFFFFF" stroke="#9EB0CC" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M236 46 L 200 72 L 222 84 L 242 64 Z" fill="#FFFFFF" stroke="#9EB0CC" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- Classic red & gold school tie -->
+  <path d="M192 66 L 208 66 L 214 140 L 200 156 L 186 140 Z" fill="#EF4A36" stroke="#A62014" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <line x1="190" y1="98" x2="210" y2="88" stroke="#FFC93C" stroke-width="4"/>
+  <line x1="188" y1="122" x2="212" y2="112" stroke="#FFC93C" stroke-width="4"/>
+  <rect x="193" y="60" width="14" height="12" rx="4" fill="#EF4A36" stroke="#A62014" stroke-width="1.2" stroke-opacity="0.22"/>
+
+  <!-- Classic navy-blue school uniform V-neck sweater vest with golden school crest badge! -->
+  <path d="M142 62 L 166 56 L 200 132 L 234 56 L 258 62 L 254 186 L 146 186 Z" fill="url(#uni-navy)" stroke="#152140" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <!-- White & gold V-neck ribbed trim -->
+  <path d="M166 56 L 200 132 L 234 56" fill="none" stroke="#FFC93C" stroke-width="5.5" stroke-linejoin="round"/>
+  <path d="M166 56 L 200 132 L 234 56" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Ribbed navy waist hem -->
+  <rect x="144" y="172" width="112" height="16" rx="4" fill="#1D2E57" stroke="#152140" stroke-width="1.2" stroke-opacity="0.22"/>
+  <line x1="146" y1="176" x2="254" y2="176" stroke="#FFC93C" stroke-width="2.5"/>
+  <!-- Golden school shield crest on left chest -->
+  <path d="M220 112 L 242 112 L 242 126 C 242 136, 231 142, 231 142 C 231 142, 220 136, 220 126 Z" fill="#FFC93C" stroke="#FFF4B8" stroke-width="2"/>
+  <path d="M231 118 L 233 123 L 238 124 L 234 127 L 235 132 L 231 129 L 227 132 L 228 127 L 224 124 L 229 123 Z" fill="#EF4A36"/>
+
+  <!-- Sparkles -->
+  <path d="M84 186 Q 84 193, 91 193 Q 84 193, 84 200 Q 84 193, 77 193 Q 84 193, 84 186 Z" fill="#FFC93C"/>
+  <path d="M318 176 Q 318 183, 325 183 Q 318 183, 318 190 Q 318 183, 311 183 Q 318 183, 318 176 Z" fill="#2D6BEF"/>
+</svg>

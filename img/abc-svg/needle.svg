@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="ndl-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#D5E0F2"/>
+      <stop offset="1" stop-color="#7F8FA8"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFE9E5"/>
+  <ellipse cx="196" cy="266" rx="126" ry="9" fill="#23304D" opacity="0.12"/>
+  <!-- Back half of continuous red thread leaving the needle eye and looping gracefully -->
+  <path d="M280 64 C 318 46, 358 76, 336 128 C 316 174, 350 208, 312 242 C 266 278, 184 248, 210 208 C 228 180, 266 196, 256 224" fill="none" stroke="#EF4A36" stroke-width="7" stroke-linecap="round"/>
+  <!-- Sleek gleaming silver sewing needle -->
+  <g transform="translate(184 150) rotate(-42)">
+    <path d="M-158 0 C -110 -8, 20 -13, 128 -14 C 154 -14, 168 -8, 168 0 C 168 8, 154 14, 128 14 C 20 13, -110 8, -158 0 Z" fill="url(#ndl-metal)" stroke="#64739A" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Highlight along shaft -->
+    <path d="M-112 -2 L 96 -6" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" opacity="0.85"/>
+    <!-- Large clear eye of the needle -->
+    <ellipse cx="128" cy="0" rx="22" ry="6" fill="#FFE9E5" stroke="#64739A" stroke-width="2.5"/>
+  </g>
+  <!-- Front half of thread emerging cleanly through the eye and trailing softly down-right -->
+  <path d="M280 64 C 296 76, 302 98, 282 114 C 266 126, 248 118, 244 132" fill="none" stroke="#EF4A36" stroke-width="7" stroke-linecap="round"/>
+  <!-- Sparkles near tip & eye -->
+  <path d="M74 218 Q 74 227, 83 227 Q 74 227, 74 236 Q 74 227, 65 227 Q 74 227, 74 218 Z" fill="#FFFFFF"/>
+  <path d="M126 108 Q 126 116, 134 116 Q 126 116, 126 124 Q 126 116, 118 116 Q 126 116, 126 108 Z" fill="#FFC93C"/>
+</svg>

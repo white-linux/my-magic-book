@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="wnd-cld" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#D2E8FF"/>
+    </linearGradient>
+    <linearGradient id="wnd-tree" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5EDB75"/>
+      <stop offset="1" stop-color="#229E48"/>
+    </linearGradient>
+    <clipPath id="wnd-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+  </defs>
+  <!-- Soft airy sky-blue organic blob + grassy hill -->
+  <g clip-path="url(#wnd-clip)">
+    <rect width="400" height="300" fill="#E3F5FF"/>
+    <path d="M0 242 Q 200 226, 400 244 L 400 300 L 0 300 Z" fill="#7EDB89"/>
+  </g>
+
+  <!-- Friendly puffy Wind Cloud on the left blowing a strong breeze! -->
+  <g transform="translate(102 114)">
+    <path d="M-56 26 C -68 26, -74 12, -66 0 C -62 -10, -52 -16, -42 -14 C -36 -36, -12 -46, 10 -38 C 26 -32, 36 -18, 38 -2 C 52 -4, 62 6, 60 18 C 58 28, 48 34, 34 34 L -48 34 C -54 34, -56 30, -56 26 Z" fill="url(#wnd-cld)" stroke="#6B9FD4" stroke-width="2.8" stroke-linejoin="round"/>
+    <!-- Cute happy blowing face -->
+    <path d="M-16 2 Q -10 -4, -4 2" fill="none" stroke="#2C4A78" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M10 2 Q 16 -4, 22 2" fill="none" stroke="#2C4A78" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- puffed rosy cheek + blowing mouth -->
+    <circle cx="24" cy="14" r="6" fill="#FF9EB5" opacity="0.5"/>
+    <circle cx="42" cy="14" r="5" fill="#4E83BF"/>
+  </g>
+
+  <!-- Crisp swirling WIND gust lines sweeping across! -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top gust with spiral curl -->
+    <path d="M168 112 C 206 106, 236 108, 256 96 C 268 88, 266 72, 252 72 C 242 72, 238 82, 246 88" stroke="#4D9EF5" stroke-width="6"/>
+    <!-- Middle main strong gust -->
+    <path d="M158 134 C 204 134, 252 138, 286 126 C 304 120, 316 128, 312 142 C 308 152, 294 152, 292 142" stroke="#2C7BE5" stroke-width="6.5"/>
+    <!-- Lower gust sweeping under tree -->
+    <path d="M126 168 C 174 166, 214 176, 244 166 C 258 162, 262 176, 250 184 C 242 188, 236 182, 238 176" stroke="#6BB7FA" stroke-width="5.5"/>
+  </g>
+
+  <!-- Wind-bent green tree on the right leaning in the breeze! -->
+  <g>
+    <!-- Curved leaning trunk -->
+    <path d="M294 252 Q 298 214, 318 174" fill="none" stroke="#8C542A" stroke-width="14" stroke-linecap="round"/>
+    <path d="M306 206 Q 320 196, 330 192" fill="none" stroke="#8C542A" stroke-width="6" stroke-linecap="round"/>
+    <!-- Wind-swept asymmetric leafy canopy leaning right -->
+    <path d="M286 178 C 276 156, 292 132, 316 130 C 334 114, 366 122, 370 146 C 384 156, 378 182, 358 188 C 344 198, 304 196, 286 178 Z" fill="url(#wnd-tree)" stroke="#177534" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+    <path d="M312 146 C 328 138, 346 140, 356 148" fill="none" stroke="#8DF09E" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- Flying leaves blown sideways by the wind -->
+  <g stroke="#177534" stroke-width="1.8">
+    <path d="M196 196 C 206 184, 224 186, 226 196 C 216 206, 202 204, 196 196 Z" fill="#4BD166" transform="rotate(-14 211 196)"/>
+    <path d="M254 206 C 264 196, 280 198, 282 208 C 272 216, 258 214, 254 206 Z" fill="#FFC93C" stroke="#B8740C" transform="rotate(12 268 206)"/>
+    <path d="M332 98 C 342 88, 358 90, 360 100 C 350 108, 336 106, 332 98 Z" fill="#4BD166" transform="rotate(-20 346 98)"/>
+  </g>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="scf-red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF6F5E"/>
+      <stop offset="0.52" stop-color="#EF4A36"/>
+      <stop offset="1" stop-color="#C22A1B"/>
+    </linearGradient>
+    <linearGradient id="scf-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D93624"/>
+      <stop offset="1" stop-color="#A62014"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E8F4FF"/>
+  <ellipse cx="204" cy="272" rx="108" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- Hanging back tail of scarf (right) -->
+  <path d="M214 114 L 272 118 L 288 232 L 222 238 Z" fill="url(#scf-dark)" stroke="#9C1D12" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M219 162 L 278 164 L 281 180 L 220 178 Z" fill="#FFC93C"/>
+  <path d="M221 200 L 284 202 L 286 218 L 222 216 Z" fill="#FFFFFF" opacity="0.88"/>
+  <!-- Fringes on back tail -->
+  <g stroke="#E59819" stroke-width="5" stroke-linecap="round">
+    <line x1="230" y1="238" x2="228" y2="258"/>
+    <line x1="244" y1="237" x2="244" y2="258"/>
+    <line x1="258" y1="236" x2="260" y2="257"/>
+    <line x1="272" y1="234" x2="276" y2="255"/>
+    <line x1="284" y1="232" x2="288" y2="252"/>
+  </g>
+  <!-- Hanging front tail of scarf (left-center) -->
+  <path d="M132 116 L 198 118 L 188 242 L 116 236 Z" fill="url(#scf-red)" stroke="#9C1D12" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M126 164 L 194 168 L 192 184 L 124 180 Z" fill="#FFC93C"/>
+  <path d="M121 202 L 191 206 L 189 222 L 119 218 Z" fill="#FFFFFF" opacity="0.9"/>
+  <!-- Fringes on front tail -->
+  <g stroke="#FFC93C" stroke-width="5.5" stroke-linecap="round">
+    <line x1="124" y1="238" x2="120" y2="260"/>
+    <line x1="138" y1="239" x2="136" y2="262"/>
+    <line x1="152" y1="240" x2="152" y2="263"/>
+    <line x1="166" y1="241" x2="168" y2="263"/>
+    <line x1="180" y1="242" x2="184" y2="262"/>
+  </g>
+  <!-- Thick cozy looped neck wrap on top -->
+  <path d="M104 92 C 104 54, 296 54, 296 92 C 296 130, 260 144, 200 144 C 140 144, 104 130, 104 92 Z" fill="url(#scf-red)" stroke="#9C1D12" stroke-width="3.2"/>
+  <!-- Inner neck hole shadow -->
+  <ellipse cx="200" cy="74" rx="58" ry="15" fill="#8C1A10"/>
+  <!-- Cozy vertical knitted stripe ribs across the neck loop -->
+  <path d="M150 96 C 150 112, 152 128, 156 140" fill="none" stroke="#FFC93C" stroke-width="10" stroke-linecap="round"/>
+  <path d="M250 96 C 250 112, 248 128, 244 140" fill="none" stroke="#FFC93C" stroke-width="10" stroke-linecap="round"/>
+  <path d="M126 98 C 128 112, 132 124, 138 134" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.72"/>
+  <path d="M274 98 C 272 112, 268 124, 262 134" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.72"/>
+  <!-- Center overlapping scarf fold line -->
+  <path d="M114 96 C 142 124, 258 124, 286 96" fill="none" stroke="#A62014" stroke-width="3.5" stroke-linecap="round" opacity="0.55"/>
+  <path d="M168 106 Q 200 116, 232 106" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.35"/>
+  <!-- Sparkles -->
+  <path d="M78 132 Q 78 139, 85 139 Q 78 139, 78 146 Q 78 139, 71 139 Q 78 139, 78 132 Z" fill="#FFC93C"/>
+  <path d="M324 148 Q 324 155, 331 155 Q 324 155, 324 162 Q 324 155, 317 155 Q 324 155, 324 148 Z" fill="#2D6BEF"/>
+</svg>

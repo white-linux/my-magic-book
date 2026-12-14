@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="qn-fruit" cx="0.38" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#FFF4A0"/>
+      <stop offset="0.55" stop-color="#FFD43B"/>
+      <stop offset="1" stop-color="#E0A21A"/>
+    </radialGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF6DC"/>
+  <ellipse cx="196" cy="262" rx="120" ry="11" fill="#23304D" opacity="0.13"/>
+  <!-- whole quince: round, lumpy, golden -->
+  <path d="M172 90 C 140 86, 116 112, 118 148 C 104 168, 106 214, 140 238 C 168 258, 218 260, 246 238 C 278 214, 282 170, 266 150 C 270 112, 244 86, 212 90 C 200 82, 184 82, 172 90 Z" fill="url(#qn-fruit)" stroke="#B9800F" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- soft lumps -->
+  <path d="M150 140 C 160 170, 156 200, 168 226" fill="none" stroke="#D99A16" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <path d="M236 140 C 228 170, 234 200, 222 226" fill="none" stroke="#D99A16" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <!-- fuzzy speckles -->
+  <g fill="#C4891A" opacity="0.45">
+    <circle cx="170" cy="200" r="2"/><circle cx="210" cy="214" r="2"/><circle cx="236" cy="190" r="2"/>
+    <circle cx="150" cy="178" r="2"/><circle cx="196" cy="236" r="2"/><circle cx="250" cy="214" r="2"/>
+  </g>
+  <!-- shine -->
+  <ellipse cx="160" cy="132" rx="12" ry="22" transform="rotate(20 160 132)" fill="#FFFFFF" opacity="0.55"/>
+  <!-- stem and two leaves -->
+  <path d="M192 88 C 190 72, 194 60, 202 50" fill="none" stroke="#7A4A1E" stroke-width="7" stroke-linecap="round"/>
+  <path d="M200 58 C 222 30, 268 32, 282 50 C 258 72, 222 76, 200 58 Z" fill="#3DBE66" stroke="#1F8A47" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <path d="M206 58 C 230 52, 254 48, 276 50" fill="none" stroke="#B9F0C8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M194 62 C 174 38, 140 40, 128 56 C 148 74, 176 76, 194 62 Z" fill="#2FA757" stroke="#1F8A47" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <!-- cut slice beside -->
+  <g transform="translate(306 228)">
+    <path d="M-36 0 A36 30 0 0 1 36 0 Z" fill="#FFF3C4" stroke="#E0A21A" stroke-width="5" stroke-linejoin="round"/>
+    <ellipse cx="-8" cy="-10" rx="4" ry="6" fill="#7A4A1E"/>
+    <ellipse cx="8" cy="-10" rx="4" ry="6" fill="#7A4A1E"/>
+  </g>
+  <path d="M84 104 Q 84 112, 92 112 Q 84 112, 84 120 Q 84 112, 76 112 Q 84 112, 84 104 Z" fill="#FFC93C"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="str-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF28C"/>
+      <stop offset="0.48" stop-color="#FFC93C"/>
+      <stop offset="1" stop-color="#F09416"/>
+    </linearGradient>
+    <radialGradient id="str-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE666" stop-opacity="0.72"/>
+      <stop offset="0.6" stop-color="#FFC93C" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FFC93C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E8EEFF"/>
+  <!-- Soft radiant glow behind golden star -->
+  <circle cx="200" cy="152" r="124" fill="url(#str-glow)"/>
+  <ellipse cx="200" cy="268" rx="84" ry="9" fill="#23304D" opacity="0.12"/>
+  <!-- Big chunky glossy 5-pointed star with softly rounded points -->
+  <path d="M200 34 L 234 106 L 314 117 L 255 172 L 270 250 L 200 212 L 130 250 L 145 172 L 86 117 L 166 106 Z" fill="url(#str-gold)" stroke="#D98310" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Inner 3D star facet highlights -->
+  <path d="M200 44 L 200 156 L 170 112 Z" fill="#FFF7B8" opacity="0.68"/>
+  <path d="M200 156 L 302 122 L 228 112 Z" fill="#FFE680" opacity="0.45"/>
+  <path d="M200 156 L 138 240 L 152 170 Z" fill="#E38A12" opacity="0.22"/>
+  <path d="M200 156 L 262 240 L 200 205 Z" fill="#D97A0C" opacity="0.26"/>
+  <!-- Cute friendly smiling face on star (optional charm? Actually crisp glossy star without eyes OR gentle happy smile? Let's keep clean shiny glossy star with crisp highlights so it matches moon.svg / sun.svg!) -->
+  <path d="M180 78 L 194 52" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.72"/>
+  <circle cx="174" cy="92" r="4" fill="#FFFFFF" opacity="0.78"/>
+  <!-- Surrounding little twinkling stars -->
+  <path d="M84 74 Q 84 85, 95 85 Q 84 85, 84 96 Q 84 85, 73 85 Q 84 85, 84 74 Z" fill="#FFC93C"/>
+  <path d="M320 78 Q 320 88, 330 88 Q 320 88, 320 98 Q 320 88, 310 88 Q 320 88, 320 78 Z" fill="#7C4DFF"/>
+  <path d="M312 214 Q 312 223, 321 223 Q 312 223, 312 232 Q 312 223, 303 223 Q 312 223, 312 214 Z" fill="#FFC93C"/>
+  <path d="M90 210 Q 90 218, 98 218 Q 90 218, 90 226 Q 90 218, 82 218 Q 90 218, 90 210 Z" fill="#2D6BEF"/>
+</svg>

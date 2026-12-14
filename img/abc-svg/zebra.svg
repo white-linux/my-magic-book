@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="zeb-body-clip">
+      <ellipse cx="222" cy="176" rx="76" ry="46"/>
+    </clipPath>
+    <clipPath id="zeb-neck-clip">
+      <path d="M132 104 L 174 108 L 194 180 L 146 184 Z"/>
+    </clipPath>
+    <radialGradient id="zeb-coat" cx="0.38" cy="0.3" r="0.82">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.65" stop-color="#F2F5FA"/>
+      <stop offset="1" stop-color="#CFD9E8"/>
+    </radialGradient>
+  </defs>
+  <!-- Warm sunny savannah-mint pastel blob for strong white-coat contrast -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#CCF0DC"/>
+  <ellipse cx="204" cy="266" rx="116" ry="11" fill="#23304D" opacity="0.14"/>
+
+  <!-- Swishing tail with black tuft -->
+  <path d="M292 162 C 320 174, 330 202, 320 226" fill="none" stroke="#E2E9F2" stroke-width="10" stroke-linecap="round"/>
+  <path d="M320 218 C 332 224, 332 242, 316 246 C 304 240, 306 224, 320 218 Z" fill="#23304D"/>
+
+  <!-- Back legs -->
+  <rect x="174" y="200" width="22" height="58" rx="10" fill="#D4DFEE"/>
+  <rect x="260" y="200" width="22" height="58" rx="10" fill="#D4DFEE"/>
+  <rect x="172" y="246" width="26" height="14" rx="5" fill="#23304D"/>
+  <rect x="258" y="246" width="26" height="14" rx="5" fill="#23304D"/>
+
+  <!-- Spiky striped zebra mane along neck -->
+  <path d="M164 62 L 184 56 L 178 76 L 198 74 L 188 94 L 206 96 L 194 116 L 210 122 L 192 142 L 166 132 Z" fill="#23304D"/>
+  <path d="M174 68 L 188 66 L 182 82 L 196 86 L 186 102" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Rounded storybook body with cleanly clipped tapering zebra stripes -->
+  <ellipse cx="222" cy="176" rx="76" ry="46" fill="url(#zeb-coat)"/>
+  <g clip-path="url(#zeb-body-clip)" fill="#23304D">
+    <path d="M178 124 C 186 146, 184 166, 178 186 C 192 168, 198 148, 194 124 Z"/>
+    <path d="M206 122 C 216 150, 214 176, 206 196 C 222 176, 228 150, 222 122 Z"/>
+    <path d="M236 124 C 246 152, 244 178, 236 198 C 252 178, 258 152, 252 124 Z"/>
+    <path d="M266 130 C 276 154, 276 178, 268 196 C 282 178, 286 154, 280 132 Z"/>
+  </g>
+
+  <!-- Front legs -->
+  <rect x="154" y="202" width="24" height="58" rx="11" fill="url(#zeb-coat)"/>
+  <rect x="240" y="202" width="24" height="58" rx="11" fill="url(#zeb-coat)"/>
+  <rect x="154" y="218" width="24" height="7" rx="3" fill="#23304D"/>
+  <rect x="240" y="218" width="24" height="7" rx="3" fill="#23304D"/>
+  <rect x="152" y="248" width="28" height="15" rx="6" fill="#23304D"/>
+  <rect x="238" y="248" width="28" height="15" rx="6" fill="#23304D"/>
+
+  <!-- Neck with cleanly clipped stripes -->
+  <path d="M132 104 L 174 108 L 194 180 L 146 184 Z" fill="url(#zeb-coat)"/>
+  <g clip-path="url(#zeb-neck-clip)" fill="#23304D">
+    <path d="M150 116 L 186 112 L 188 124 L 154 126 Z"/>
+    <path d="M154 140 L 192 136 L 194 148 L 158 150 Z"/>
+    <path d="M158 164 L 196 160 L 198 172 L 162 174 Z"/>
+  </g>
+
+  <!-- Cute rounded ears -->
+  <ellipse cx="118" cy="60" rx="12" ry="18" transform="rotate(-18 118 60)" fill="url(#zeb-coat)"/>
+  <ellipse cx="118" cy="62" rx="6.5" ry="11" transform="rotate(-18 118 62)" fill="#FFA8C4"/>
+  <ellipse cx="160" cy="58" rx="12" ry="18" transform="rotate(14 160 58)" fill="url(#zeb-coat)"/>
+  <ellipse cx="160" cy="60" rx="6.5" ry="11" transform="rotate(14 160 60)" fill="#FFA8C4"/>
+
+  <!-- Charming rounded head + dark muzzle -->
+  <ellipse cx="136" cy="96" rx="44" ry="36" fill="url(#zeb-coat)"/>
+  <!-- Forehead stripes -->
+  <path d="M134 60 L 144 60 L 141 80 L 137 80 Z" fill="#23304D"/>
+  <path d="M118 66 L 126 64 L 128 80 L 122 80 Z" fill="#23304D"/>
+  <path d="M152 64 L 160 66 L 156 80 L 150 80 Z" fill="#23304D"/>
+  <!-- Cute dark grey-navy muzzle -->
+  <ellipse cx="102" cy="112" rx="28" ry="22" fill="#3C4B6E"/>
+  <circle cx="92" cy="108" r="3.4" fill="#1C253B"/>
+  <circle cx="108" cy="108" r="3.4" fill="#1C253B"/>
+  <path d="M92 120 Q 102 127, 112 120" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.85"/>
+  <!-- Friendly eye & blush -->
+  <circle cx="134" cy="94" r="7.5" fill="#23304D"/>
+  <circle cx="136.5" cy="91.5" r="2.6" fill="#FFFFFF"/>
+  <ellipse cx="144" cy="110" rx="9" ry="5.5" fill="#FF85B8" opacity="0.48"/>
+
+  <!-- Sparkles -->
+  <path d="M72 78 Q 72 84, 78 84 Q 72 84, 72 90 Q 72 84, 66 84 Q 72 84, 72 78 Z" fill="#FFC93C"/>
+  <path d="M332 96 Q 332 102, 338 102 Q 332 102, 332 108 Q 332 102, 326 102 Q 332 102, 332 96 Z" fill="#7C4DFF"/>
+</svg>

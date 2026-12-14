@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="eye-iris" cx="45%" cy="42%" r="55%">
+      <stop offset="0" stop-color="#7FD3FF"/>
+      <stop offset="0.55" stop-color="#2D6BEF"/>
+      <stop offset="1" stop-color="#1A3FA3"/>
+    </radialGradient>
+    <clipPath id="eye-clip">
+      <path d="M58 158 C 102 90, 298 90, 342 158 C 298 226, 102 226, 58 158 Z"/>
+    </clipPath>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E0EAFF"/>
+  <ellipse cx="200" cy="256" rx="126" ry="10" fill="#23304D" opacity="0.11"/>
+  <!-- Soft curved eyebrow -->
+  <path d="M84 86 C 142 50, 258 50, 316 86" fill="none" stroke="#6B3E26" stroke-width="14" stroke-linecap="round"/>
+  <!-- White almond sclera -->
+  <path d="M58 158 C 102 90, 298 90, 342 158 C 298 226, 102 226, 58 158 Z" fill="#FFFFFF"/>
+  <!-- Iris & pupil clipped cleanly inside eye shape -->
+  <g clip-path="url(#eye-clip)">
+    <!-- Soft upper eyelid shadow -->
+    <path d="M50 144 C 102 82, 298 82, 350 144 L 350 90 L 50 90 Z" fill="#DCE6F7" opacity="0.6"/>
+    <!-- Bright blue iris -->
+    <circle cx="200" cy="158" r="56" fill="url(#eye-iris)"/>
+    <circle cx="200" cy="158" r="46" fill="none" stroke="#7FD3FF" stroke-width="2.5" opacity="0.45"/>
+    <!-- Pupil -->
+    <circle cx="200" cy="158" r="26" fill="#23304D"/>
+    <!-- Sparkling catchlights -->
+    <circle cx="182" cy="140" r="11" fill="#FFFFFF"/>
+    <circle cx="222" cy="176" r="5.5" fill="#FFFFFF" opacity="0.85"/>
+  </g>
+  <!-- Crisp lower & upper eye outlines + playful eyelashes -->
+  <path d="M58 158 C 102 226, 298 226, 342 158" fill="none" stroke="#64739A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M58 158 C 102 90, 298 90, 342 158" fill="none" stroke="#23304D" stroke-width="7.5" stroke-linecap="round"/>
+  <!-- Upper eyelashes -->
+  <path d="M126 112 L 112 94 M162 100 L 154 80 M200 96 L 200 76 M238 100 L 246 80 M274 112 L 288 94" stroke="#23304D" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="gls-outer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E4F2FF"/>
+      <stop offset="0.35" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C8E3FF"/>
+    </linearGradient>
+    <linearGradient id="gls-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8FD3FF"/>
+      <stop offset="0.55" stop-color="#48A6F8"/>
+      <stop offset="1" stop-color="#2D6BEF"/>
+    </linearGradient>
+  </defs>
+  <path d="M52 76 C 102 22, 294 18, 348 70 C 396 118, 386 226, 334 262 C 278 298, 108 294, 56 252 C 8 210, 12 124, 52 76 Z" fill="#FFE1EE"/>
+  <ellipse cx="200" cy="264" rx="88" ry="11" fill="#23304D" opacity="0.14"/>
+  <!-- Outer tapered glass body -->
+  <path d="M116 56 L 284 56 L 262 246 C 260 258, 236 264, 200 264 C 164 264, 140 258, 138 246 Z" fill="url(#gls-outer)" stroke="#8BB9EB" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Water inside glass -->
+  <path d="M126 112 L 274 112 L 256 240 C 254 248, 232 254, 200 254 C 168 254, 146 248, 144 240 Z" fill="url(#gls-water)"/>
+  <!-- Water surface ellipse -->
+  <ellipse cx="200" cy="112" rx="74" ry="14" fill="#BCE6FF"/>
+  <ellipse cx="200" cy="112" rx="60" ry="9" fill="#E4F6FF" opacity="0.7"/>
+  <!-- Little water bubbles -->
+  <circle cx="176" cy="186" r="7" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="222" cy="162" r="5" fill="#FFFFFF" opacity="0.55"/>
+  <circle cx="206" cy="216" r="6" fill="#FFFFFF" opacity="0.45"/>
+  <circle cx="188" cy="148" r="4" fill="#FFFFFF" opacity="0.6"/>
+  <!-- Glossy vertical glass reflection -->
+  <path d="M138 78 L 154 78 L 166 238 L 152 238 Z" fill="#FFFFFF" opacity="0.55"/>
+  <path d="M244 82 L 254 82 L 244 232 L 236 232 Z" fill="#FFFFFF" opacity="0.32"/>
+  <!-- Glass top rim ellipse -->
+  <ellipse cx="200" cy="56" rx="84" ry="16" fill="#F2F8FF" fill-opacity="0.55" stroke="#8BB9EB" stroke-width="4"/>
+  <!-- Sparkles -->
+  <path d="M90 88 Q 90 96, 98 96 Q 90 96, 90 104 Q 90 96, 82 96 Q 90 96, 90 88 Z" fill="#2D6BEF"/>
+  <path d="M312 108 Q 312 115, 319 115 Q 312 115, 312 122 Q 312 115, 305 115 Q 312 115, 312 108 Z" fill="#FFC93C"/>
+</svg>

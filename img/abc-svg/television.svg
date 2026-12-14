@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="tv-case" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4A5D8A"/>
+      <stop offset="1" stop-color="#283559"/>
+    </linearGradient>
+    <linearGradient id="tv-scr" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#85D2FF"/>
+      <stop offset="0.65" stop-color="#D6F2FF"/>
+      <stop offset="1" stop-color="#7EE08B"/>
+    </linearGradient>
+    <clipPath id="tv-scr-clip">
+      <rect x="86" y="88" width="186" height="132" rx="14"/>
+    </clipPath>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#EAF2FF"/>
+  <ellipse cx="196" cy="266" rx="134" ry="11" fill="#23304D" opacity="0.13"/>
+  <!-- Classic V-antennas on top of TV (instantly distinguishes TV from a computer monitor!) -->
+  <line x1="176" y1="74" x2="138" y2="28" stroke="#586A94" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="210" y1="74" x2="248" y2="28" stroke="#586A94" stroke-width="5.5" stroke-linecap="round"/>
+  <circle cx="138" cy="26" r="7" fill="#EF4A36"/>
+  <circle cx="248" cy="26" r="7" fill="#FFC93C"/>
+  <path d="M162 74 C 168 60, 218 60, 224 74 Z" fill="#364670"/>
+  <!-- TV stand feet -->
+  <path d="M120 236 L 106 260 L 126 260 L 138 236 Z" fill="#283559"/>
+  <path d="M266 236 L 280 260 L 260 260 L 248 236 Z" fill="#283559"/>
+  <!-- Rounded outer television body -->
+  <rect x="68" y="72" width="250" height="168" rx="26" fill="url(#tv-case)" stroke="#1E2947" stroke-width="3.5"/>
+  <!-- Glowing bright cartoon TV screen with cheerful sunny rainbow scene -->
+  <rect x="86" y="88" width="186" height="132" rx="14" fill="url(#tv-scr)" stroke="#1E2947" stroke-width="3"/>
+  <g clip-path="url(#tv-scr-clip)">
+    <!-- Cartoon rainbow & sunny hills playing on TV -->
+    <circle cx="116" cy="114" r="15" fill="#FFC93C"/>
+    <path d="M126 196 A 56 56 0 0 1 238 196" fill="none" stroke="#EF4A36" stroke-width="9"/>
+    <path d="M135 196 A 47 47 0 0 1 229 196" fill="none" stroke="#FFC93C" stroke-width="9"/>
+    <path d="M144 196 A 38 38 0 0 1 220 196" fill="none" stroke="#22B26A" stroke-width="9"/>
+    <path d="M80 186 Q 134 166, 186 184 T 280 176 L 280 226 L 80 226 Z" fill="#4DD47B"/>
+    <!-- Diagonal glass screen reflection -->
+    <path d="M104 92 L 138 92 L 104 172 L 88 172 Z" fill="#FFFFFF" opacity="0.28"/>
+  </g>
+  <!-- Right-side classic TV knobs, power indicator & speaker vents -->
+  <circle cx="295" cy="110" r="11" fill="#FFC93C" stroke="#1E2947" stroke-width="2.5"/>
+  <line x1="295" y1="102" x2="295" y2="110" stroke="#1E2947" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="295" cy="142" r="11" fill="#4FC3FF" stroke="#1E2947" stroke-width="2.5"/>
+  <line x1="295" y1="142" x2="302" y2="142" stroke="#1E2947" stroke-width="2.5" stroke-linecap="round"/>
+  <g stroke="#7A8EB8" stroke-width="3.5" stroke-linecap="round">
+    <line x1="284" y1="170" x2="306" y2="170"/>
+    <line x1="284" y1="182" x2="306" y2="182"/>
+    <line x1="284" y1="194" x2="306" y2="194"/>
+  </g>
+  <circle cx="295" cy="212" r="5" fill="#22E07A"/>
+  <!-- Cute little TV remote control resting at bottom-right -->
+  <g transform="translate(338 228) rotate(14)">
+    <rect x="-15" y="-34" width="30" height="68" rx="10" fill="#3D4E78" stroke="#1E2947" stroke-width="2.5"/>
+    <circle cx="-6" cy="-22" r="4" fill="#EF4A36"/>
+    <circle cx="6" cy="-22" r="4" fill="#22B26A"/>
+    <rect x="-9" y="-10" width="18" height="10" rx="4" fill="#FFC93C"/>
+    <g fill="#B8C8E0">
+      <circle cx="-6" cy="10" r="2.8"/><circle cx="0" cy="10" r="2.8"/><circle cx="6" cy="10" r="2.8"/>
+      <circle cx="-6" cy="20" r="2.8"/><circle cx="0" cy="20" r="2.8"/><circle cx="6" cy="20" r="2.8"/>
+    </g>
+  </g>
+</svg>

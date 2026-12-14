@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="kit-fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD494"/>
+      <stop offset="0.55" stop-color="#FFA94D"/>
+      <stop offset="1" stop-color="#E8802A"/>
+    </linearGradient>
+    <linearGradient id="kit-yarn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF85B8"/>
+      <stop offset="1" stop-color="#E2408A"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFEAF3"/>
+  <ellipse cx="192" cy="264" rx="108" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- Curled fluffy kitten tail -->
+  <path d="M230 232 C 266 232, 286 206, 280 174 C 276 154, 258 156, 260 172 C 262 192, 246 212, 224 214 Z" fill="url(#kit-fur)"/>
+  <!-- Tiny sitting kitten body -->
+  <ellipse cx="182" cy="212" rx="48" ry="44" fill="url(#kit-fur)"/>
+  <ellipse cx="182" cy="220" rx="28" ry="30" fill="#FFF5E6"/>
+  <!-- Cute little front paws -->
+  <ellipse cx="160" cy="252" rx="16" ry="11" fill="#FFF5E6" stroke="#E8802A" stroke-width="2"/>
+  <ellipse cx="204" cy="252" rx="16" ry="11" fill="#FFF5E6" stroke="#E8802A" stroke-width="2"/>
+  <!-- Cute ribbon bow around kitten's neck -->
+  <path d="M148 172 Q 182 184, 216 172 L 214 182 Q 182 194, 150 182 Z" fill="#52C488"/>
+  <circle cx="182" cy="184" r="6" fill="#22B26A"/>
+  <!-- Pointy baby kitten ears -->
+  <path d="M132 104 L 126 52 L 168 78 Z" fill="url(#kit-fur)"/>
+  <path d="M136 96 L 134 65 L 159 80 Z" fill="#FFB3C6"/>
+  <path d="M232 104 L 238 52 L 196 78 Z" fill="url(#kit-fur)"/>
+  <path d="M228 96 L 230 65 L 205 80 Z" fill="#FFB3C6"/>
+  <!-- Big adorable round baby kitten head -->
+  <ellipse cx="182" cy="122" rx="58" ry="50" fill="url(#kit-fur)"/>
+  <!-- Soft forehead tabby stripes -->
+  <path d="M182 76 L 182 94 M168 79 L 172 94 M196 79 L 192 94" stroke="#D96A18" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Cute cream cheeks/muzzle -->
+  <ellipse cx="182" cy="142" rx="26" ry="16" fill="#FFF5E6"/>
+  <!-- Huge sparkling baby kitten eyes -->
+  <circle cx="158" cy="120" r="10.5" fill="#23304D"/>
+  <circle cx="161.5" cy="116" r="3.8" fill="#FFFFFF"/>
+  <circle cx="155" cy="124" r="1.8" fill="#FFFFFF"/>
+  <circle cx="206" cy="120" r="10.5" fill="#23304D"/>
+  <circle cx="209.5" cy="116" r="3.8" fill="#FFFFFF"/>
+  <circle cx="203" cy="124" r="1.8" fill="#FFFFFF"/>
+  <!-- Rosy cheeks, tiny pink nose & sweet w-smile -->
+  <ellipse cx="142" cy="134" rx="7.5" ry="4.5" fill="#FF7B93" opacity="0.5"/>
+  <ellipse cx="222" cy="134" rx="7.5" ry="4.5" fill="#FF7B93" opacity="0.5"/>
+  <path d="M176 133 L 188 133 L 182 140 Z" fill="#FF6B8B"/>
+  <path d="M170 144 Q 176 151, 182 144 Q 188 151, 194 144" fill="none" stroke="#23304D" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Whiskers -->
+  <g stroke="#8C4E1C" stroke-width="2" stroke-linecap="round" opacity="0.65">
+    <line x1="136" y1="132" x2="110" y2="128"/>
+    <line x1="136" y1="139" x2="110" y2="142"/>
+    <line x1="228" y1="132" x2="254" y2="128"/>
+    <line x1="228" y1="139" x2="254" y2="142"/>
+  </g>
+  <!-- Cute pink yarn ball beside the kitten -->
+  <circle cx="288" cy="236" r="26" fill="url(#kit-yarn)"/>
+  <path d="M268 226 Q 288 214, 308 228 M264 242 Q 288 232, 312 244 M276 214 Q 290 236, 282 260" fill="none" stroke="#FFB8D4" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+  <path d="M266 254 C 254 264, 240 264, 228 258" fill="none" stroke="#E2408A" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Sparkles -->
+  <path d="M84 94 Q 84 101, 91 101 Q 84 101, 84 108 Q 84 101, 77 101 Q 84 101, 84 94 Z" fill="#FFC93C"/>
+  <path d="M312 114 Q 312 120, 318 120 Q 312 120, 312 126 Q 312 120, 306 120 Q 312 120, 312 114 Z" fill="#E2408A"/>
+</svg>

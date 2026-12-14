@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="nat-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#78CAFF"/>
+      <stop offset="0.65" stop-color="#C9ECFF"/>
+      <stop offset="1" stop-color="#EFFAFF"/>
+    </linearGradient>
+    <linearGradient id="nat-mtn1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7C96C9"/>
+      <stop offset="1" stop-color="#556FA8"/>
+    </linearGradient>
+    <linearGradient id="nat-mtn2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#96AEDB"/>
+      <stop offset="1" stop-color="#6A85BD"/>
+    </linearGradient>
+    <linearGradient id="nat-hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8CE67E"/>
+      <stop offset="1" stop-color="#2BB562"/>
+    </linearGradient>
+    <clipPath id="nat-clip">
+      <path d="M44 82 C 90 22, 282 14, 348 58 C 398 92, 394 214, 344 254 C 292 294, 106 294, 54 254 C 6 218, 6 138, 44 82 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#nat-clip)">
+    <rect width="400" height="300" fill="url(#nat-sky)"/>
+    <!-- Warm golden sun & soft fluffy clouds -->
+    <circle cx="308" cy="76" r="34" fill="#FFE875" opacity="0.42"/>
+    <circle cx="308" cy="76" r="24" fill="#FFC93C"/>
+    <g fill="#FFFFFF" opacity="0.92">
+      <circle cx="104" cy="76" r="16"/><circle cx="124" cy="68" r="20"/><circle cx="144" cy="76" r="15"/>
+      <rect x="100" y="74" width="48" height="16" rx="8"/>
+    </g>
+    <!-- Snow-capped mountains -->
+    <path d="M20 198 L 128 84 L 228 198 Z" fill="url(#nat-mtn1)"/>
+    <path d="M128 84 L 156 114 L 140 120 L 128 110 L 116 122 L 100 114 Z" fill="#FFFFFF"/>
+    <path d="M158 198 L 256 96 L 362 198 Z" fill="url(#nat-mtn2)"/>
+    <path d="M256 96 L 282 122 L 268 128 L 256 118 L 244 128 L 230 122 Z" fill="#FFFFFF"/>
+    <!-- Rolling sunlit green meadows -->
+    <path d="M0 188 Q 112 154, 224 182 T 400 172 L 400 300 L 0 300 Z" fill="#63D471"/>
+    <path d="M0 212 Q 140 186, 270 210 T 400 198 L 400 300 L 0 300 Z" fill="url(#nat-hill)"/>
+    <!-- Sparkling winding blue river -->
+    <path d="M206 184 C 186 204, 232 224, 198 250 C 174 268, 196 284, 218 296 L 274 296 C 244 276, 228 262, 246 244 C 266 222, 220 202, 224 184 Z" fill="#4DB8FF"/>
+    <path d="M214 202 C 224 214, 234 226, 222 242" fill="none" stroke="#CBEFFF" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Green tree & cheerful wildflowers in meadow -->
+    <rect x="86" y="192" width="10" height="36" rx="3" fill="#8C5328"/>
+    <circle cx="91" cy="176" r="24" fill="#22B26A"/>
+    <circle cx="77" cy="184" r="16" fill="#4AD17E"/>
+    <circle cx="104" cy="184" r="16" fill="#188C4E"/>
+    <!-- Colorful little flowers -->
+    <circle cx="128" cy="242" r="6" fill="#FF7396"/><circle cx="128" cy="242" r="2.5" fill="#FFE066"/>
+    <circle cx="154" cy="256" r="5.5" fill="#FFFFFF"/><circle cx="154" cy="256" r="2.3" fill="#FFC93C"/>
+    <circle cx="308" cy="238" r="6" fill="#FFC93C"/><circle cx="308" cy="238" r="2.5" fill="#EF4A36"/>
+    <circle cx="332" cy="254" r="5.5" fill="#FF7396"/><circle cx="332" cy="254" r="2.3" fill="#FFE066"/>
+    <!-- Cute flying birds in sky -->
+    <path d="M202 72 Q 208 65, 214 72 Q 220 65, 226 72" fill="none" stroke="#3D5A80" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M234 86 Q 239 80, 244 86 Q 249 80, 254 86" fill="none" stroke="#3D5A80" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+</svg>

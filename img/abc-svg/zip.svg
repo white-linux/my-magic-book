@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="zip-fab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FA0FF"/><stop offset="1" stop-color="#2D6BEF"/></linearGradient>
+    <linearGradient id="zip-fab2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4F86FF"/><stop offset="1" stop-color="#1D4FC4"/></linearGradient>
+    <linearGradient id="zip-gap" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#16285E"/><stop offset="1" stop-color="#2B3F80"/></linearGradient>
+    <linearGradient id="zip-tooth" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#AEB8CC"/></linearGradient>
+    <linearGradient id="zip-metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F4F6FB"/><stop offset="0.5" stop-color="#C9D2E3"/><stop offset="1" stop-color="#8B97B0"/></linearGradient>
+    <linearGradient id="zip-tab" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F4F6FB"/><stop offset="1" stop-color="#9AA6BF"/></linearGradient>
+  </defs>
+  <path d="M40 96 C 78 30, 252 14, 334 46 C 398 74, 400 200, 354 250 C 304 296, 116 296, 60 260 C 10 226, 10 148, 40 96 Z" fill="#FFE1EE"/>
+  <ellipse cx="200" cy="274" rx="160" ry="8" fill="#23304D" opacity="0.1"/>
+  <g transform="translate(200 150) scale(0.93) translate(-200 -150)">
+  <!-- inside of the opening -->
+  <path d="M200 150 Q 290 130, 374 76 L 374 224 Q 290 170, 200 150 Z" fill="url(#zip-gap)"/>
+  <!-- fabric top -->
+  <path d="M26 64 C 26 50, 36 42, 50 42 L 350 42 C 364 42, 374 50, 374 64 L 374 70 Q 290 128, 206 144 L 26 144 Z" fill="url(#zip-fab)"/>
+  <!-- fabric bottom -->
+  <path d="M26 156 L 206 156 Q 290 172, 374 230 L 374 236 C 374 250, 364 258, 350 258 L 50 258 C 36 258, 26 250, 26 236 Z" fill="url(#zip-fab2)"/>
+  <!-- tapes -->
+  <path d="M26 141 L 206 141 Q 290 126, 372 72" fill="none" stroke="#1D4FC4" stroke-width="12" opacity="0.55"/>
+  <path d="M26 159 L 206 159 Q 290 174, 372 228" fill="none" stroke="#16285E" stroke-width="12" opacity="0.45"/>
+  <!-- stitching -->
+  <path d="M40 56 L 360 56 M40 244 L 360 244" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="8 7" stroke-linecap="round" opacity="0.7"/>
+  <path d="M40 128 L 206 128 Q 282 116, 352 72" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="8 7" stroke-linecap="round" opacity="0.6"/>
+  <path d="M40 172 L 206 172 Q 282 184, 352 228" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="8 7" stroke-linecap="round" opacity="0.5"/>
+  <!-- highlight -->
+  <path d="M50 76 C 120 70, 200 70, 260 78" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.25"/>
+  <rect x="26" y="141" width="184" height="18" fill="#1A3F9E"/>
+  <!-- teeth -->
+  <g>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(34.0 144.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(42.5 155.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(51.0 144.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(59.5 155.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(68.0 144.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(76.5 155.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(85.0 144.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(93.5 155.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(102.0 144.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(110.5 155.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(119.0 144.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(127.5 155.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(136.0 144.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(144.5 155.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(153.0 144.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(161.5 155.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(170.0 144.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(178.5 155.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(187.0 144.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(195.5 155.5) rotate(0.0)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(217.2 141.5) rotate(-8.7)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(228.4 139.6) rotate(-10.5)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(239.5 137.3) rotate(-12.4)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(250.5 134.7) rotate(-14.3)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(261.5 131.7) rotate(-16.1)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(272.0 128.5) rotate(-17.9)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(282.5 125.0) rotate(-19.7)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(292.8 121.1) rotate(-21.4)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(303.1 116.9) rotate(-23.2)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(313.4 112.3) rotate(-24.9)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(323.5 107.4) rotate(-26.6)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(333.6 102.1) rotate(-28.2)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(343.3 96.8) rotate(-29.8)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(352.9 91.1) rotate(-31.3)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(362.4 85.1) rotate(-32.9)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(217.2 158.5) rotate(8.7)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(228.4 160.4) rotate(10.5)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(239.5 162.7) rotate(12.4)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(250.5 165.3) rotate(14.3)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(261.5 168.3) rotate(16.1)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(272.0 171.5) rotate(17.9)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(282.5 175.0) rotate(19.7)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(292.8 178.9) rotate(21.4)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(303.1 183.1) rotate(23.2)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(313.4 187.7) rotate(24.9)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(323.5 192.6) rotate(26.6)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(333.6 197.9) rotate(28.2)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(343.3 203.2) rotate(29.8)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(352.9 208.9) rotate(31.3)"/>
+    <rect x="-4" y="-6.5" width="8" height="13" rx="2.5" fill="url(#zip-tooth)" transform="translate(362.4 214.9) rotate(32.9)"/>
+  </g>
+  <!-- slider -->
+  <path d="M190 140 L 226 128 C 234 126, 240 130, 240 136 L 240 164 C 240 170, 234 174, 226 172 L 190 160 C 186 159, 184 156, 184 150 C 184 144, 186 141, 190 140 Z" fill="url(#zip-metal)"/>
+  <path d="M196 144 L 226 135 L 226 165 L 196 156 Z" fill="#FFFFFF" opacity="0.35"/>
+  <!-- pull tab -->
+  <circle cx="214" cy="152" r="8" fill="#8B97B0"/>
+  <circle cx="214" cy="152" r="4" fill="#DDE3EE"/>
+  <path d="M204 160 L 224 160 C 230 160, 232 166, 232 172 L 230 226 C 230 236, 222 242, 214 242 C 206 242, 198 236, 198 226 L 196 172 C 196 166, 198 160, 204 160 Z" fill="url(#zip-tab)"/>
+  <rect x="207" y="176" width="14" height="38" rx="7" fill="#5B6785"/>
+  <path d="M202 172 L 203 224" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  </g>
+</svg>

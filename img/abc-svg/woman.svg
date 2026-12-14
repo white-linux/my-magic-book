@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="wm-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+    <linearGradient id="wm-hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#874F2B"/><stop offset="0.55" stop-color="#613519"/><stop offset="1" stop-color="#40210E"/></linearGradient>
+    <linearGradient id="wm-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2C8"/><stop offset="1" stop-color="#F2BC94"/></linearGradient>
+    <linearGradient id="wm-top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7898"/><stop offset="1" stop-color="#D93B66"/></linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FDE8F2"/>
+
+  <g clip-path="url(#wm-clip)">
+    <!-- Flowing wavy chestnut hair (lineless!) -->
+    <path d="M124 114 C 108 158, 106 212, 122 252 C 142 258, 258 258, 278 252 C 294 212, 292 158, 276 114 C 266 62, 236 42, 200 42 C 164 42, 134 62, 124 114 Z" fill="url(#wm-hair)"/>
+
+    <!-- Shoulders & coral blouse -->
+    <path d="M114 286 C 118 226, 148 198, 200 198 C 252 198, 282 226, 286 286 Z" fill="url(#wm-top)"/>
+    <path d="M174 198 L 200 226 L 226 198 C 216 202, 184 202, 174 198 Z" fill="#FFFFFF"/>
+    <path d="M172 200 L 184 226 L 200 218 L 216 226 L 228 200" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Gold pendant necklace -->
+    <path d="M180 202 Q 200 224, 220 202" fill="none" stroke="#FFC93C" stroke-width="2.8"/>
+    <circle cx="200" cy="216" r="4.5" fill="#FFC93C"/>
+
+    <!-- Neck -->
+    <rect x="184" y="168" width="32" height="36" rx="14" fill="url(#wm-skin)"/>
+    <path d="M185 182 Q 200 192, 215 182" fill="none" stroke="#DF9F76" stroke-width="5" opacity="0.5"/>
+
+    <!-- Ears & pearl earrings -->
+    <circle cx="144" cy="134" r="12" fill="url(#wm-skin)"/>
+    <circle cx="256" cy="134" r="12" fill="url(#wm-skin)"/>
+    <circle cx="144" cy="147" r="5.5" fill="#FFFDF7"/>
+    <circle cx="256" cy="147" r="5.5" fill="#FFFDF7"/>
+
+    <!-- Warm oval face (lineless!) -->
+    <path d="M148 118 C 148 78, 170 64, 200 64 C 230 64, 252 78, 252 118 C 252 158, 228 184, 200 184 C 172 184, 148 158, 148 118 Z" fill="url(#wm-skin)"/>
+    <ellipse cx="168" cy="142" rx="11" ry="6.5" fill="#FF8AA8" opacity="0.45"/>
+    <ellipse cx="232" cy="142" rx="11" ry="6.5" fill="#FF8AA8" opacity="0.45"/>
+
+    <!-- Eyebrows, sparkling eyes & gentle lashes -->
+    <path d="M166 112 Q 178 106, 189 112 M211 112 Q 222 106, 234 112" fill="none" stroke="#593016" stroke-width="2.8" stroke-linecap="round"/>
+    <circle cx="178" cy="126" r="7" fill="#23304D"/>
+    <circle cx="222" cy="126" r="7" fill="#23304D"/>
+    <circle cx="175.5" cy="123.5" r="2.4" fill="#FFFFFF"/>
+    <circle cx="219.5" cy="123.5" r="2.4" fill="#FFFFFF"/>
+    <path d="M171 122 L 166 119 M229 122 L 234 119" stroke="#23304D" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M198 134 C 196 140, 200 144, 204 142" fill="none" stroke="#D99870" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M184 156 Q 200 172, 216 156 Q 200 160, 184 156 Z" fill="#E64B6B"/>
+    <path d="M190 158 Q 200 163, 210 158" fill="#FFFFFF"/>
+
+    <!-- Swept front hair bangs (lineless!) -->
+    <path d="M140 120 C 140 72, 166 44, 200 44 C 234 44, 260 72, 260 120 C 250 96, 234 84, 212 80 C 198 92, 166 102, 140 120 Z" fill="url(#wm-hair)"/>
+    <path d="M168 62 C 184 54, 206 54, 224 62" fill="none" stroke="#BA7D52" stroke-width="4.2" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- Sparkles -->
+    <path d="M84 102 Q 84 109, 91 109 Q 84 109, 84 116 Q 84 109, 77 109 Q 84 109, 84 102 Z" fill="#FFC93C"/>
+    <path d="M318 106 Q 318 112, 324 112 Q 318 112, 318 118 Q 318 112, 312 112 Q 318 112, 318 106 Z" fill="#E2408A"/>
+  </g>
+</svg>

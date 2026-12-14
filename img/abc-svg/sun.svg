@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="sun-face" cx="0.4" cy="0.36" r="0.72">
+      <stop offset="0" stop-color="#FFEA9E"/>
+      <stop offset="0.6" stop-color="#FFCC3C"/>
+      <stop offset="1" stop-color="#FFAE2A"/>
+    </radialGradient>
+    <linearGradient id="sun-ray1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB45C"/>
+      <stop offset="1" stop-color="#FF9F43"/>
+    </linearGradient>
+    <linearGradient id="sun-ray2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFD54F"/>
+      <stop offset="1" stop-color="#FFBE2E"/>
+    </linearGradient>
+  </defs>
+  <!-- backdrop -->
+  <path d="M48 110 C60 50 140 18 220 20 C310 22 378 70 384 140 C390 215 335 280 240 284 C150 290 70 268 40 210 C24 178 40 140 48 110 Z" fill="#E0EAFF"/>
+  <!-- rays -->
+  <path d="M186 60 L195 22 C197 15 203 15 205 22 L214 60 Z" fill="url(#sun-ray1)" transform="rotate(0 200 150)"/>
+  <path d="M189 62 L196 36 C198 30 202 30 204 36 L211 62 Z" fill="url(#sun-ray2)" transform="rotate(30 200 150)"/>
+  <path d="M186 60 L195 22 C197 15 203 15 205 22 L214 60 Z" fill="url(#sun-ray1)" transform="rotate(60 200 150)"/>
+  <path d="M189 62 L196 36 C198 30 202 30 204 36 L211 62 Z" fill="url(#sun-ray2)" transform="rotate(90 200 150)"/>
+  <path d="M186 60 L195 22 C197 15 203 15 205 22 L214 60 Z" fill="url(#sun-ray1)" transform="rotate(120 200 150)"/>
+  <path d="M189 62 L196 36 C198 30 202 30 204 36 L211 62 Z" fill="url(#sun-ray2)" transform="rotate(150 200 150)"/>
+  <path d="M186 60 L195 22 C197 15 203 15 205 22 L214 60 Z" fill="url(#sun-ray1)" transform="rotate(180 200 150)"/>
+  <path d="M189 62 L196 36 C198 30 202 30 204 36 L211 62 Z" fill="url(#sun-ray2)" transform="rotate(210 200 150)"/>
+  <path d="M186 60 L195 22 C197 15 203 15 205 22 L214 60 Z" fill="url(#sun-ray1)" transform="rotate(240 200 150)"/>
+  <path d="M189 62 L196 36 C198 30 202 30 204 36 L211 62 Z" fill="url(#sun-ray2)" transform="rotate(270 200 150)"/>
+  <path d="M186 60 L195 22 C197 15 203 15 205 22 L214 60 Z" fill="url(#sun-ray1)" transform="rotate(300 200 150)"/>
+  <path d="M189 62 L196 36 C198 30 202 30 204 36 L211 62 Z" fill="url(#sun-ray2)" transform="rotate(330 200 150)"/>
+  <!-- glow ring -->
+  <circle cx="200" cy="150" r="96" fill="#FFE08A" opacity="0.6"/>
+  <!-- face -->
+  <circle cx="200" cy="150" r="86" fill="url(#sun-face)"/>
+  <path d="M138 112 C150 88 172 74 196 72" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="132" cy="134" r="4.5" fill="#FFFFFF" opacity="0.55"/>
+  <!-- eyes -->
+  <ellipse cx="170" cy="136" rx="9" ry="12" fill="#23304D"/>
+  <ellipse cx="230" cy="136" rx="9" ry="12" fill="#23304D"/>
+  <circle cx="167" cy="131" r="3.5" fill="#FFFFFF"/>
+  <circle cx="227" cy="131" r="3.5" fill="#FFFFFF"/>
+  <!-- cheeks -->
+  <ellipse cx="148" cy="166" rx="14" ry="9" fill="#FF8A73" opacity="0.55"/>
+  <ellipse cx="252" cy="166" rx="14" ry="9" fill="#FF8A73" opacity="0.55"/>
+  <!-- smile -->
+  <path d="M172 166 C180 168 220 168 228 166 C226 186 214 196 200 196 C186 196 174 186 172 166 Z" fill="#C2321F"/>
+  <path d="M184 186 C192 180 208 180 216 186 C212 192 206 196 200 196 C194 196 188 192 184 186 Z" fill="#FF8A73"/>
+  <path d="M174 167 C182 169 218 169 226 167" fill="none" stroke="#23304D" stroke-width="3" stroke-linecap="round"/>
+</svg>

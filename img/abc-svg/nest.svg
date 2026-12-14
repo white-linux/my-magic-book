@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="nest-body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C99256"/>
+      <stop offset="1" stop-color="#8A5A30"/>
+    </linearGradient>
+    <radialGradient id="nest-hollow" cx="0.5" cy="0.25" r="0.8">
+      <stop offset="0" stop-color="#5A361B"/>
+      <stop offset="1" stop-color="#7A4E2A"/>
+    </radialGradient>
+    <radialGradient id="nest-egg" cx="0.36" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#F4FBFF"/>
+      <stop offset="0.5" stop-color="#C6E7FF"/>
+      <stop offset="1" stop-color="#8CC4EC"/>
+    </radialGradient>
+  </defs>
+  <!-- backdrop -->
+  <path d="M60 70 C95 20 190 12 260 22 C330 32 385 80 380 150 C376 220 330 282 240 286 C150 292 60 275 32 205 C10 150 30 110 60 70 Z" fill="#DDF6E6"/>
+  <!-- shadow -->
+  <ellipse cx="200" cy="262" rx="150" ry="13" fill="#23304D" opacity="0.13"/>
+  <!-- back rim -->
+  <ellipse cx="200" cy="160" rx="152" ry="38" fill="#A87444"/>
+  <path d="M52 156 C80 120 320 120 348 156" fill="none" stroke="#C99256" stroke-width="7" stroke-linecap="round"/>
+  <path d="M74 140 C130 112 270 112 326 140" fill="none" stroke="#8A5A30" stroke-width="5" stroke-linecap="round"/>
+  <path d="M110 128 C170 116 230 116 290 128" fill="none" stroke="#D9A86A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M120 130 L100 104 M108 120 L96 120" fill="none" stroke="#8A5A30" stroke-width="4" stroke-linecap="round"/>
+  <path d="M286 128 L310 106" fill="none" stroke="#A87444" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="200" cy="162" rx="126" ry="25" fill="url(#nest-hollow)"/>
+  <!-- eggs -->
+  <g>
+    <ellipse cx="146" cy="150" rx="31" ry="39" fill="url(#nest-egg)" transform="rotate(-16 146 150)"/>
+    <ellipse cx="254" cy="150" rx="31" ry="39" fill="url(#nest-egg)" transform="rotate(16 254 150)"/>
+    <ellipse cx="200" cy="140" rx="33" ry="43" fill="url(#nest-egg)"/>
+    <ellipse cx="133" cy="128" rx="8" ry="12" fill="#FFFFFF" opacity="0.75" transform="rotate(-30 133 128)"/>
+    <ellipse cx="186" cy="116" rx="8" ry="13" fill="#FFFFFF" opacity="0.75" transform="rotate(-20 186 116)"/>
+    <ellipse cx="243" cy="126" rx="7" ry="11" fill="#FFFFFF" opacity="0.75" transform="rotate(-5 243 126)"/>
+    <g fill="#6FA0FF" opacity="0.35">
+      <circle cx="158" cy="140" r="2.5"/><circle cx="150" cy="160" r="2"/><circle cx="164" cy="156" r="1.8"/>
+      <circle cx="212" cy="128" r="2.5"/><circle cx="206" cy="150" r="2"/><circle cx="220" cy="146" r="1.8"/><circle cx="196" cy="160" r="1.6"/>
+      <circle cx="262" cy="140" r="2.5"/><circle cx="270" cy="158" r="2"/><circle cx="252" cy="160" r="1.8"/>
+    </g>
+  </g>
+  <!-- front of nest -->
+  <path d="M48 160 C50 224 120 262 200 262 C280 262 350 224 352 160 C330 180 270 182 200 182 C130 182 70 180 48 160 Z" fill="url(#nest-body)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M50 162 C80 184 140 186 200 186 C260 186 320 184 350 162" stroke="#D9A86A" stroke-width="8"/>
+    <path d="M58 188 C100 214 300 214 342 188" stroke="#7A4E2A" stroke-width="5"/>
+    <path d="M66 204 C120 236 280 236 334 204" stroke="#C99256" stroke-width="5"/>
+    <path d="M84 224 C140 252 260 252 316 224" stroke="#6B3E26" stroke-width="4"/>
+    <path d="M110 244 C160 260 240 260 290 244" stroke="#B98048" stroke-width="4"/>
+    <path d="M60 176 C90 186 120 200 150 222" stroke="#6B3E26" stroke-width="4"/>
+    <path d="M118 192 C150 200 180 220 200 248" stroke="#D9A86A" stroke-width="4"/>
+    <path d="M340 176 C310 188 280 204 254 228" stroke="#6B3E26" stroke-width="4"/>
+    <path d="M288 192 C254 202 228 222 212 250" stroke="#D9A86A" stroke-width="4"/>
+    <path d="M170 194 C200 200 236 196 268 194" stroke="#8A5A30" stroke-width="4"/>
+    <path d="M90 214 C120 222 150 238 168 254" stroke="#A87444" stroke-width="3.5"/>
+    <path d="M310 214 C280 224 254 240 236 254" stroke="#A87444" stroke-width="3.5"/>
+    <!-- twigs sticking out -->
+    <path d="M52 158 L22 140 M36 150 L28 132" stroke="#8A5A30" stroke-width="5"/>
+    <path d="M58 192 L30 200" stroke="#A87444" stroke-width="5"/>
+    <path d="M348 158 L380 146 M364 152 L374 136" stroke="#8A5A30" stroke-width="5"/>
+    <path d="M342 194 L370 206" stroke="#A87444" stroke-width="5"/>
+  </g>
+</svg>

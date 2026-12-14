@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="e-pollution-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B7C1D6"/>
+      <stop offset="1" stop-color="#8A97B3"/>
+    </linearGradient>
+    <linearGradient id="e-pollution-roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7A86A3"/>
+      <stop offset="1" stop-color="#5B6785"/>
+    </linearGradient>
+    <linearGradient id="e-pollution-chim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9AA6BF"/>
+      <stop offset="0.5" stop-color="#C3CBDC"/>
+      <stop offset="1" stop-color="#7A86A3"/>
+    </linearGradient>
+    <linearGradient id="e-pollution-water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8C7A4E"/>
+      <stop offset="1" stop-color="#5C4F33"/>
+    </linearGradient>
+    <linearGradient id="e-pollution-pipe" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9AA6BF"/>
+      <stop offset="1" stop-color="#5B6785"/>
+    </linearGradient>
+    <linearGradient id="e-pollution-sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C4DFF"/>
+      <stop offset="0.35" stop-color="#2D6BEF"/>
+      <stop offset="0.65" stop-color="#22B26A"/>
+      <stop offset="1" stop-color="#FFC93C"/>
+    </linearGradient>
+  </defs>
+  <!-- backdrop -->
+  <path d="M58 72 C96 22 196 12 272 22 C346 32 390 90 382 160 C374 230 322 280 218 284 C126 288 48 266 26 198 C12 152 26 110 58 72 Z" fill="#DDF6E6"/>
+  <!-- smoke (behind chimney tops) -->
+  <g>
+    <path d="M110 70 C92 66 86 44 102 34 C100 16 124 6 138 18 C148 4 176 8 178 26 C196 22 210 38 200 52 C214 60 206 82 188 80 C176 92 152 90 146 78 C134 88 112 84 110 70 Z" fill="#5B6785"/>
+    <path d="M176 52 C168 36 186 22 200 30 C206 12 236 10 244 28 C262 20 284 34 276 52 C294 56 296 80 276 84 C268 98 244 96 238 86 C222 96 196 90 196 76 C180 76 172 62 176 52 Z" fill="#3F4A66"/>
+    <path d="M250 40 C250 26 268 18 280 26 C288 12 314 14 318 30 C336 28 348 44 338 58 C346 70 334 84 318 80 C308 90 288 88 284 78 C268 82 254 72 258 60 C244 58 242 46 250 40 Z" fill="#4C5775" opacity="0.9"/>
+    <path d="M300 24 C304 12 322 10 330 18 C340 8 360 14 360 28 C372 32 372 48 358 50 C352 60 334 58 330 50 C318 54 302 46 306 36 C296 34 296 26 300 24 Z" fill="#5B6785" opacity="0.7"/>
+    <path d="M118 36 C126 26 140 24 148 30" stroke="#9AA6BF" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <path d="M206 30 C214 22 228 22 236 28" stroke="#7A86A3" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.6"/>
+  </g>
+  <!-- ground -->
+  <ellipse cx="200" cy="262" rx="180" ry="12" fill="#23304D" opacity="0.12"/>
+  <path d="M24 236 L300 236 L300 262 L24 262 Z" fill="#9A8A6A"/>
+  <!-- chimneys -->
+  <g>
+    <rect x="112" y="70" width="28" height="110" fill="url(#e-pollution-chim)"/>
+    <rect x="108" y="64" width="36" height="12" rx="3" fill="#5B6785"/>
+    <rect x="112" y="92" width="28" height="10" fill="#EF4A36"/>
+    <rect x="112" y="116" width="28" height="10" fill="#EF4A36"/>
+    <rect x="178" y="80" width="30" height="100" fill="url(#e-pollution-chim)"/>
+    <rect x="174" y="74" width="38" height="12" rx="3" fill="#5B6785"/>
+    <rect x="178" y="100" width="30" height="10" fill="#EF4A36"/>
+    <rect x="178" y="124" width="30" height="10" fill="#EF4A36"/>
+    <rect x="60" y="104" width="22" height="80" fill="url(#e-pollution-chim)"/>
+    <rect x="57" y="98" width="28" height="10" rx="3" fill="#5B6785"/>
+    <path d="M60 90 C50 86 50 74 60 72 C62 62 76 60 80 70 C90 68 94 80 86 86 C86 94 70 96 60 90 Z" fill="#5B6785" opacity="0.85"/>
+  </g>
+  <g fill="#4C5775">
+    <circle cx="126" cy="56" r="13"/><circle cx="116" cy="62" r="8"/><circle cx="138" cy="60" r="9"/>
+    <circle cx="193" cy="64" r="14"/><circle cx="182" cy="70" r="8"/><circle cx="206" cy="68" r="9"/>
+  </g>
+  <circle cx="122" cy="52" r="4" fill="#7A86A3"/><circle cx="188" cy="60" r="4" fill="#7A86A3"/>
+  <!-- factory building -->
+  <path d="M40 236 L40 160 L80 136 L80 160 L120 136 L120 160 L160 136 L160 160 L200 136 L200 160 L240 136 L240 236 Z" fill="url(#e-pollution-wall)"/>
+  <path d="M40 160 L80 136 L80 160 L120 136 L120 160 L160 136 L160 160 L200 136 L200 160 L240 136 L240 146 L204 168 L200 168 L160 168 L120 168 L80 168 L40 168 Z" fill="url(#e-pollution-roof)"/>
+  <g fill="#E0EAFF" opacity="0.9">
+    <path d="M80 140 L80 160 L48 160 Z"/>
+    <path d="M120 140 L120 160 L88 160 Z"/>
+    <path d="M160 140 L160 160 L128 160 Z"/>
+    <path d="M200 140 L200 160 L168 160 Z"/>
+    <path d="M240 140 L240 160 L208 160 Z"/>
+  </g>
+  <g fill="#5B6785">
+    <rect x="56" y="182" width="26" height="18" rx="2"/>
+    <rect x="96" y="182" width="26" height="18" rx="2"/>
+    <rect x="136" y="182" width="26" height="18" rx="2"/>
+    <rect x="186" y="186" width="36" height="50" rx="2"/>
+  </g>
+  <g fill="#FFC93C" opacity="0.8">
+    <rect x="59" y="185" width="9" height="12"/><rect x="99" y="185" width="9" height="12"/><rect x="139" y="185" width="9" height="12"/>
+  </g>
+  <path d="M186 196 L222 196 M186 206 L222 206 M186 216 L222 216 M186 226 L222 226" stroke="#7A86A3" stroke-width="2"/>
+  <rect x="40" y="168" width="200" height="4" fill="#23304D" opacity="0.15"/>
+  <!-- polluted water -->
+  <path d="M220 262 C220 244 260 236 310 238 C360 240 386 250 384 264 C382 280 340 286 300 286 C250 286 220 278 220 262 Z" fill="url(#e-pollution-water)"/>
+  <path d="M246 258 C266 252 290 254 306 258 C292 264 262 264 246 258 Z" fill="url(#e-pollution-sheen)" opacity="0.55"/>
+  <path d="M316 270 C330 266 350 266 362 270 C350 276 330 276 316 270 Z" fill="url(#e-pollution-sheen)" opacity="0.45"/>
+  <!-- pipe -->
+  <path d="M240 200 L318 200 C330 200 336 206 336 218 L336 228" fill="none" stroke="url(#e-pollution-pipe)" stroke-width="18"/>
+  <rect x="326" y="226" width="20" height="10" rx="2" fill="#5B6785"/>
+  <rect x="270" y="190" width="10" height="20" rx="2" fill="#5B6785"/>
+  <path d="M244 196 L316 196" stroke="#DDE3EE" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <!-- sludge pouring -->
+  <path d="M328 236 C326 248 330 256 324 264 C334 268 346 268 352 264 C344 256 348 248 344 236 Z" fill="#6B5A2E"/>
+  <path d="M333 238 C332 248 334 254 332 260" stroke="#A8945A" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <ellipse cx="338" cy="266" rx="22" ry="5" fill="#4A3F28"/>
+  <g fill="#8C7A4E"><circle cx="312" cy="262" r="4"/><circle cx="364" cy="260" r="3"/><circle cx="358" cy="252" r="2.5"/><circle cx="318" cy="252" r="2"/></g>
+  <!-- dead fish -->
+  <g transform="translate(268 272) rotate(180)">
+    <path d="M-14 0 C-8 -7 6 -7 12 0 C6 7 -8 7 -14 0 Z" fill="#9AA6BF"/>
+    <path d="M12 0 L20 -6 L20 6 Z" fill="#9AA6BF"/>
+  </g>
+  <path d="M260 268 l3 3 M263 268 l-3 3" stroke="#23304D" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- bare dead plant -->
+  <path d="M30 236 L30 214 M30 222 L22 212 M30 218 L38 208" stroke="#8A5A3C" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>

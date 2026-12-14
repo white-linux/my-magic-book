@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="drv-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+    <linearGradient id="drv-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D99B72"/><stop offset="1" stop-color="#B8764C"/></linearGradient>
+    <linearGradient id="drv-shirt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#56D482"/><stop offset="1" stop-color="#1E9E58"/></linearGradient>
+    <linearGradient id="drv-cap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5AA2FF"/><stop offset="1" stop-color="#255CD4"/></linearGradient>
+    <linearGradient id="drv-wheel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A5A7D"/><stop offset="1" stop-color="#23304D"/></linearGradient>
+  </defs>
+  <!-- Soft pastel mint-sky blob -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#DDF5EC"/>
+
+  <g clip-path="url(#drv-clip)">
+    <!-- Friendly driver shoulders & uniform jacket -->
+    <path d="M110 294 C 114 214, 146 184, 200 184 C 254 184, 286 214, 290 294 Z" fill="url(#drv-shirt)"/>
+    <!-- Crisp white collared shirt & navy tie -->
+    <path d="M174 184 L 200 226 L 226 184 Z" fill="#FFFFFF"/>
+    <path d="M194 192 L 206 192 L 210 226 L 200 238 L 190 226 Z" fill="#23304D"/>
+    <!-- Neck -->
+    <rect x="184" y="160" width="32" height="30" rx="14" fill="url(#drv-skin)"/>
+    <!-- Ears & warm friendly face -->
+    <circle cx="148" cy="128" r="12" fill="url(#drv-skin)"/>
+    <circle cx="252" cy="128" r="12" fill="url(#drv-skin)"/>
+    <ellipse cx="200" cy="126" rx="52" ry="50" fill="url(#drv-skin)"/>
+    <!-- Driver cap with shiny badge & visor -->
+    <path d="M144 102 C 144 64, 256 64, 256 102 Z" fill="url(#drv-cap)"/>
+    <ellipse cx="200" cy="102" rx="64" ry="12" fill="#1A44A3"/>
+    <circle cx="200" cy="84" r="9" fill="#FFC93C"/>
+    <!-- Sparkling eyes, blush & happy smile -->
+    <circle cx="180" cy="128" r="6.8" fill="#23304D"/>
+    <circle cx="182" cy="125.5" r="2.3" fill="#FFFFFF"/>
+    <circle cx="220" cy="128" r="6.8" fill="#23304D"/>
+    <circle cx="222" cy="125.5" r="2.3" fill="#FFFFFF"/>
+    <ellipse cx="164" cy="142" rx="9" ry="5.5" fill="#FF85B8" opacity="0.35"/>
+    <ellipse cx="236" cy="142" rx="9" ry="5.5" fill="#FF85B8" opacity="0.35"/>
+    <path d="M185 148 C 192 160, 208 160, 215 148" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Lineless chunky steering wheel in foreground -->
+    <g id="steering-wheel">
+      <circle cx="200" cy="242" r="54" fill="none" stroke="url(#drv-wheel)" stroke-width="15"/>
+      <path d="M150 242 L 250 242 M 200 242 L 200 294" stroke="#2D3E63" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="200" cy="242" r="18" fill="#3B4F7A"/>
+      <circle cx="200" cy="242" r="9" fill="#FFC93C"/>
+      <!-- Hands gripping the steering wheel -->
+      <ellipse cx="148" cy="236" rx="16" ry="13" transform="rotate(-18 148 236)" fill="url(#drv-skin)"/>
+      <ellipse cx="252" cy="236" rx="16" ry="13" transform="rotate(18 252 236)" fill="url(#drv-skin)"/>
+    </g>
+
+    <!-- Sparkles -->
+    <path d="M84 96 Q 84 103, 91 103 Q 84 103, 84 110 Q 84 103, 77 103 Q 84 103, 84 96 Z" fill="#FFC93C"/>
+    <path d="M316 108 Q 316 114, 322 114 Q 316 114, 316 120 Q 316 114, 310 114 Q 316 114, 316 108 Z" fill="#22B26A"/>
+  </g>
+</svg>

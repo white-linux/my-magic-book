@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="on-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2B872"/>
+      <stop offset="1" stop-color="#C4772C"/>
+    </linearGradient>
+    <linearGradient id="on-leg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C4772C"/>
+      <stop offset="1" stop-color="#8C4B18"/>
+    </linearGradient>
+    <radialGradient id="on-ball" cx="0.35" cy="0.32" r="0.72">
+      <stop offset="0" stop-color="#FF7862"/>
+      <stop offset="0.6" stop-color="#EF4A36"/>
+      <stop offset="1" stop-color="#BA2318"/>
+    </radialGradient>
+    <clipPath id="on-ball-clip">
+      <circle cx="200" cy="84" r="42"/>
+    </clipPath>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF3E0"/>
+  <ellipse cx="200" cy="264" rx="142" ry="14" fill="#23304D" opacity="0.13"/>
+
+  <!-- Exact same wooden table (paired opposite of under.svg!) -->
+  <rect x="108" y="156" width="16" height="94" rx="5" fill="#8C4B18" stroke="#6E3910" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="276" y="156" width="16" height="94" rx="5" fill="#8C4B18" stroke="#6E3910" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="78" y="156" width="244" height="20" rx="4" fill="#A65E20" stroke="#7A4114" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="76" y="164" width="20" height="98" rx="6" fill="url(#on-leg)" stroke="#7A4114" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="304" y="164" width="20" height="98" rx="6" fill="url(#on-leg)" stroke="#7A4114" stroke-width="1.2" stroke-opacity="0.22"/>
+  <path d="M58 148 L 342 148 L 342 162 C 342 166, 338 168, 332 168 L 68 168 C 62 168, 58 166, 58 162 Z" fill="#A85E1E" stroke="#7A4114" stroke-width="1.2" stroke-opacity="0.22"/>
+  <path d="M96 112 L 304 112 C 310 112, 316 115, 320 120 L 342 146 C 344 150, 340 154, 334 154 L 66 154 C 60 154, 56 150, 58 146 L 80 120 C 84 115, 90 112, 96 112 Z" fill="url(#on-top)" stroke="#8A4B16" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <path d="M104 123 L 278 123" stroke="#FFE2B8" stroke-width="4.5" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- EXACT SAME colorful beach ball resting proudly ON TOP OF the table! -->
+  <ellipse cx="200" cy="128" rx="34" ry="8" fill="#7A4114" opacity="0.28"/>
+  <circle cx="200" cy="84" r="42" fill="url(#on-ball)" stroke="#9C1D14" stroke-width="1.2" stroke-opacity="0.22"/>
+  <g clip-path="url(#on-ball-clip)">
+    <path d="M182 40 C 166 68, 166 100, 182 128 L 218 128 C 234 100, 234 68, 218 40 Z" fill="#FFC93C"/>
+    <path d="M198 40 C 216 68, 216 100, 198 128 L 234 128 C 248 100, 248 68, 234 40 Z" fill="#2D6BEF"/>
+    <circle cx="200" cy="84" r="9" fill="#FFFFFF" stroke="#23304D" stroke-width="1.4" stroke-opacity="0.28"/>
+    <ellipse cx="182" cy="62" rx="10" ry="6" transform="rotate(-28 182 62)" fill="#FFFFFF" opacity="0.55"/>
+  </g>
+  <circle cx="200" cy="84" r="42" fill="none" stroke="#9C1D14" stroke-width="3"/>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="e-solar-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFF3C4" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="e-solar-panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4F86F5"/>
+      <stop offset="1" stop-color="#1D3E9A"/>
+    </linearGradient>
+    <linearGradient id="e-solar-roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8A73"/>
+      <stop offset="1" stop-color="#C2321F"/>
+    </linearGradient>
+    <linearGradient id="e-solar-wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E6EBF4"/>
+    </linearGradient>
+    <linearGradient id="e-solar-grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7EDB8F"/>
+      <stop offset="1" stop-color="#22B26A"/>
+    </linearGradient>
+    <radialGradient id="e-solar-sun" cx="0.4" cy="0.4" r="0.6">
+      <stop offset="0" stop-color="#FFE9A0"/>
+      <stop offset="1" stop-color="#FFC93C"/>
+    </radialGradient>
+  </defs>
+  <!-- backdrop -->
+  <path d="M56 70 C96 22 196 12 272 22 C346 32 390 90 382 160 C374 230 322 280 218 284 C126 288 48 266 26 198 C12 152 26 108 56 70 Z" fill="#DDF6E6"/>
+  <!-- sun -->
+  <circle cx="330" cy="62" r="62" fill="url(#e-solar-glow)"/>
+  <g stroke="#FFC93C" stroke-width="5" stroke-linecap="round">
+    <line x1="330" y1="18" x2="330" y2="9"/>
+    <line x1="364" y1="28" x2="371" y2="21"/>
+    <line x1="378" y1="62" x2="388" y2="62"/>
+    <line x1="364" y1="96" x2="371" y2="103"/>
+    <line x1="296" y1="28" x2="289" y2="21"/>
+    <line x1="282" y1="62" x2="272" y2="62"/>
+    <line x1="296" y1="96" x2="289" y2="103"/>
+  </g>
+  <g stroke="#FFC93C" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 9" opacity="0.9">
+    <line x1="300" y1="92" x2="250" y2="118"/>
+    <line x1="312" y1="104" x2="276" y2="140"/>
+    <line x1="290" y1="78" x2="226" y2="98"/>
+  </g>
+  <circle cx="330" cy="62" r="30" fill="url(#e-solar-sun)"/>
+  <circle cx="320" cy="52" r="8" fill="#FFFFFF" opacity="0.5"/>
+  <!-- ground -->
+  <path d="M20 250 C80 236 320 236 380 250 C380 270 300 280 200 280 C100 280 20 270 20 250 Z" fill="url(#e-solar-grass)"/>
+  <!-- tree -->
+  <g>
+    <rect x="44" y="190" width="10" height="56" rx="4" fill="#8A5A3C"/>
+    <circle cx="49" cy="176" r="26" fill="#22B26A"/>
+    <circle cx="36" cy="194" r="18" fill="#22B26A"/>
+    <circle cx="62" cy="194" r="18" fill="#168A50"/>
+    <circle cx="42" cy="168" r="9" fill="#7EDB8F" opacity="0.6"/>
+  </g>
+  <!-- house walls -->
+  <rect x="84" y="166" width="222" height="84" fill="url(#e-solar-wall)"/>
+  <rect x="84" y="166" width="222" height="10" fill="#23304D" opacity="0.1"/>
+  <!-- chimney -->
+  <rect x="244" y="74" width="20" height="40" fill="#9AA6BF"/>
+  <rect x="240" y="68" width="28" height="10" rx="2" fill="#5B6785"/>
+  <!-- roof -->
+  <path d="M110 96 L280 96 L326 170 L64 170 Z" fill="url(#e-solar-roof)"/>
+  <path d="M58 166 L332 166 L332 176 L58 176 Z" fill="#C2321F"/>
+  <path d="M106 92 L284 92 L284 100 L106 100 Z" fill="#C2321F"/>
+  <!-- panels -->
+  <path d="M120 103 L270 103 L300 162 L90 162 Z" fill="#5B6785"/>
+  <g fill="url(#e-solar-panel)">
+    <path d="M125.3 105.7 L156.9 105.7 L149.9 130.3 L112.5 130.3 Z"/>
+    <path d="M161.2 105.7 L192.8 105.7 L192.4 130.3 L155.0 130.3 Z"/>
+    <path d="M197.2 105.7 L228.8 105.7 L235.0 130.3 L197.6 130.3 Z"/>
+    <path d="M233.1 105.7 L264.7 105.7 L277.5 130.3 L240.1 130.3 Z"/>
+    <path d="M110.7 133.7 L148.9 133.7 L141.9 158.3 L97.9 158.3 Z"/>
+    <path d="M154.2 133.7 L192.4 133.7 L192.0 158.3 L148.0 158.3 Z"/>
+    <path d="M197.6 133.7 L235.8 133.7 L242.0 158.3 L198.0 158.3 Z"/>
+    <path d="M241.1 133.7 L279.3 133.7 L292.1 158.3 L248.1 158.3 Z"/>
+  </g>
+  <path d="M135.1 105.7 L111.6 158.3 M147.1 105.7 L128.3 158.3 M171.0 105.7 L161.6 158.3 M183.0 105.7 L178.3 158.3 M207.0 105.7 L211.7 158.3 M219.0 105.7 L228.4 158.3 M242.9 105.7 L261.7 158.3 M254.9 105.7 L278.4 158.3 M118.1 118.0 L271.9 118.0 M103.4 146.0 L286.6 146.0" stroke="#6FA0FF" stroke-width="1.2" opacity="0.7"/>
+  <!-- glare -->
+  <path d="M232 105.7 L250 105.7 L214 158.3 L196 158.3 Z" fill="#FFFFFF" opacity="0.28"/>
+  <path d="M256 105.7 L262 105.7 L226 158.3 L220 158.3 Z" fill="#FFFFFF" opacity="0.22"/>
+  <!-- windows + door -->
+  <g>
+    <rect x="104" y="190" width="40" height="34" rx="3" fill="#BFE3FF"/>
+    <path d="M124 190 L124 224 M104 207 L144 207" stroke="#FFFFFF" stroke-width="3"/>
+    <path d="M108 194 L118 194" stroke="#FFFFFF" stroke-width="2" opacity="0.8"/>
+    <rect x="100" y="224" width="48" height="5" rx="2" fill="#DDE3EE"/>
+    <rect x="246" y="190" width="40" height="34" rx="3" fill="#BFE3FF"/>
+    <path d="M266 190 L266 224 M246 207 L286 207" stroke="#FFFFFF" stroke-width="3"/>
+    <rect x="242" y="224" width="48" height="5" rx="2" fill="#DDE3EE"/>
+    <rect x="176" y="190" width="38" height="60" rx="4" fill="#22B26A"/>
+    <rect x="182" y="196" width="26" height="20" rx="2" fill="#168A50"/>
+    <circle cx="206" cy="224" r="2.5" fill="#FFC93C"/>
+  </g>
+  <!-- bushes -->
+  <path d="M84 250 C80 236 96 230 104 238 C110 228 128 230 128 244 C130 248 128 250 124 250 Z" fill="#168A50"/>
+  <path d="M262 250 C258 238 272 230 282 238 C290 228 308 232 306 246 L306 250 Z" fill="#168A50"/>
+  <path d="M20 250 C80 236 320 236 380 250" stroke="#FFFFFF" stroke-width="2" fill="none" opacity="0.4"/>
+</svg>

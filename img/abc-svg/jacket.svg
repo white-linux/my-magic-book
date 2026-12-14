@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="jkt2-main" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E59852"/>
+      <stop offset="0.52" stop-color="#CC7732"/>
+      <stop offset="1" stop-color="#A6581D"/>
+    </linearGradient>
+    <linearGradient id="jkt2-lapel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2B172"/>
+      <stop offset="1" stop-color="#D4813A"/>
+    </linearGradient>
+    <linearGradient id="jkt2-sleeve" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D9863F"/>
+      <stop offset="1" stop-color="#A85A1F"/>
+    </linearGradient>
+    <linearGradient id="jkt2-shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4EEFA"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF2E0"/>
+  <ellipse cx="200" cy="272" rx="114" ry="10" fill="#23304D" opacity="0.13"/>
+  <!-- Inner dark lining at back of neck -->
+  <path d="M164 46 C 180 38, 220 38, 236 46 L 234 74 L 166 74 Z" fill="#6E3611"/>
+  <!-- Crisp white shirt visible inside the open V-front (instantly signals a tailored jacket!) -->
+  <path d="M168 48 L 232 48 L 214 148 L 186 148 Z" fill="url(#jkt2-shirt)"/>
+  <!-- White shirt collar points & cute sky-blue neck accent -->
+  <path d="M170 48 L 200 72 L 182 82 L 166 64 Z" fill="#FFFFFF" stroke="#C5D5EA" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M230 48 L 200 72 L 218 82 L 234 64 Z" fill="#FFFFFF" stroke="#C5D5EA" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="200" cy="96" r="3" fill="#B6C8E0"/>
+  <circle cx="200" cy="120" r="3" fill="#B6C8E0"/>
+  <!-- Tailored long sleeves tapering neatly downward -->
+  <path d="M126 68 C 102 78, 84 126, 72 216 L 106 222 C 118 164, 128 134, 136 118 Z" fill="url(#jkt2-sleeve)" stroke="#8C4716" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <path d="M274 68 C 298 78, 316 126, 328 216 L 294 222 C 282 164, 272 134, 264 118 Z" fill="url(#jkt2-sleeve)" stroke="#8C4716" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <!-- Sleeve cuff buttons -->
+  <circle cx="96" cy="204" r="3.5" fill="#6E3611"/>
+  <circle cx="98" cy="192" r="3.5" fill="#6E3611"/>
+  <circle cx="304" cy="204" r="3.5" fill="#6E3611"/>
+  <circle cx="302" cy="192" r="3.5" fill="#6E3611"/>
+  <!-- Left & right tailored jacket front panels with classic bottom V-cut notch -->
+  <path d="M126 68 L 166 48 L 200 144 L 200 242 C 194 256, 178 260, 148 258 L 122 254 C 118 220, 122 152, 126 68 Z" fill="url(#jkt2-main)" stroke="#8C4716" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <path d="M274 68 L 234 48 L 200 144 L 200 242 C 206 256, 222 260, 252 258 L 278 254 C 282 220, 278 152, 274 68 Z" fill="url(#jkt2-main)" stroke="#8C4716" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <!-- Subtle tailored waist dart lines -->
+  <path d="M148 128 L 144 192" stroke="#994E18" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+  <path d="M252 128 L 256 192" stroke="#994E18" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+  <!-- Crisp wide notched jacket lapels (signature visual cue for JACKET / ЖАКЕТ!) -->
+  <path d="M166 46 L 144 82 L 160 94 L 146 106 L 198 148 L 168 50 Z" fill="url(#jkt2-lapel)" stroke="#8C4716" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <path d="M234 46 L 256 82 L 240 94 L 254 106 L 202 148 L 232 50 Z" fill="url(#jkt2-lapel)" stroke="#8C4716" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <!-- Front overlapping placket & two classic dark-wood buttons -->
+  <line x1="200" y1="144" x2="200" y2="244" stroke="#7A3C12" stroke-width="2.5"/>
+  <circle cx="200" cy="166" r="7.5" fill="#6E3611" stroke="#F5C085" stroke-width="2"/>
+  <circle cx="200" cy="204" r="7.5" fill="#6E3611" stroke="#F5C085" stroke-width="2"/>
+  <!-- Neat chest pocket with crisp white pocket square accent -->
+  <path d="M228 130 L 244 118 L 254 130 Z" fill="#FFFFFF"/>
+  <rect x="224" y="130" width="36" height="7" rx="3" fill="#994E18"/>
+  <!-- Classic hip flap pockets -->
+  <rect x="134" y="186" width="44" height="34" rx="5" fill="#B56022" opacity="0.45"/>
+  <path d="M132 184 L 180 184 L 178 198 C 178 202, 174 204, 170 204 L 142 204 C 138 204, 134 202, 134 198 Z" fill="url(#jkt2-lapel)" stroke="#8C4716" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="222" y="186" width="44" height="34" rx="5" fill="#B56022" opacity="0.45"/>
+  <path d="M220 184 L 268 184 L 266 198 C 266 202, 262 204, 258 204 L 230 204 C 226 204, 222 202, 222 198 Z" fill="url(#jkt2-lapel)" stroke="#8C4716" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- Soft glossy shoulder highlight -->
+  <path d="M134 84 L 132 138" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.22"/>
+  <!-- Sparkles -->
+  <path d="M84 82 Q 84 89, 91 89 Q 84 89, 84 96 Q 84 89, 77 89 Q 84 89, 84 82 Z" fill="#FFC93C"/>
+  <path d="M322 104 Q 322 110, 328 110 Q 322 110, 322 116 Q 322 110, 316 110 Q 322 110, 322 104 Z" fill="#2D6BEF"/>
+</svg>

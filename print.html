@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Alphabet — print layout</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/book.css">
+<style>
+  html,body{margin:0;background:#cfd5e2}
+  body.pages{--sheetW:640px;--sheetH:904px}
+  body.spreads{--sheetW:1280px;--sheetH:904px}
+  .sheet{width:var(--sheetW);height:var(--sheetH);display:flex;position:relative;overflow:hidden;break-after:page;page-break-after:always;background:#fff}
+  .sheet:last-child{break-after:auto}
+  .spreads .sheet.single{justify-content:center;background:#2A3352}
+  .spreads .sheet.single.fmt-r{justify-content:flex-end}
+  .spreads .sheet.single.fmt-l{justify-content:flex-start}
+  .spreads .sheet .spine-shadow{position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:rgba(0,0,0,.18)}
+  .spec{width:var(--sheetW);height:var(--sheetH);box-sizing:border-box;padding:48px 52px;font:400 13px/1.5 'Noto Sans';color:#1E2A47;background:#fff}
+  @media screen{.sheet,.spec{margin:16px auto;box-shadow:0 6px 24px rgba(0,0,0,.18)}}
+  @page{margin:0}
+</style>
+<style id="pagesize"></style>
+<link rel="stylesheet" href="css/abc.css">
+</head>
+<body>
+<div id="root"></div>
+<script src="js/data.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/abc-data.js"></script>
+<script src="js/abc-strokes.js"></script>
+<script src="js/abc.js"></script>
+<script src="js/spec.js"></script>
+<script>
+(function(){
+  const q = new URLSearchParams(location.search);
+  const mode = q.get('mode') || 'pages';
+  if (q.get('answers')) document.body.classList.add('show-answers');
+  if (q.get('guides')) document.body.classList.add('show-guides');
+  document.body.classList.add(mode);
+  document.getElementById('pagesize').textContent = mode === 'spreads' ? '@page{size:1280px 904px}' : '@page{size:640px 904px}';
+  const bk = buildBook();
+  const root = document.getElementById('root');
+  const wrap = (h, cls='') => `<div class="sheet ${cls}">${h}</div>`;
+  let html = '';
+  const sp = q.get('spec') ? SPEC_PAGES(bk) : null;
+  const specs = !sp ? '' : mode === 'spreads' ? wrap(sp[1] + sp[0], 'specsheet') : wrap(sp[0]) + wrap(sp[1]);
+  if (mode === 'pages') {
+    html += wrap(bk.cover.front) + wrap(bk.cover.ifc);
+    bk.pages.forEach(p => html += wrap(p.html));
+    html += wrap(bk.cover.ibc) + wrap(bk.cover.back);
+  } else {
+    html += wrap(bk.cover.front, 'single');
+    // IFC + p1, p2+p3, ...
+    const seq = [bk.cover.ifc, ...bk.pages.map(p => p.html), bk.cover.ibc];
+    for (let i = 0; i < seq.length; i += 2) html += wrap(seq[i] + (seq[i+1] || '') + '<div class="spine-shadow"></div>');
+    html += wrap(bk.cover.back, 'single');
+  }
+  root.innerHTML = specs + html;
+  window.__ready = document.fonts.ready.then(() => Promise.all([...document.images].map(i => i.complete ? 1 : new Promise(r => { i.onload = i.onerror = r; }))));
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="rabbit-fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E4C29C"/>
+      <stop offset="1" stop-color="#C4925E"/>
+    </linearGradient>
+    <radialGradient id="rabbit-head" cx="0.42" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#F0D3B0"/>
+      <stop offset="1" stop-color="#D2A472"/>
+    </radialGradient>
+    <linearGradient id="rabbit-ear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFC9D8"/>
+      <stop offset="1" stop-color="#FF9EBC"/>
+    </linearGradient>
+  </defs>
+  <!-- backdrop -->
+  <path d="M60 70 C95 20 190 12 260 22 C330 32 385 80 380 150 C376 220 330 282 240 286 C150 292 60 275 32 205 C10 150 30 110 60 70 Z" fill="#DDF6E6"/>
+  <!-- shadow -->
+  <ellipse cx="206" cy="274" rx="112" ry="11" fill="#23304D" opacity="0.13"/>
+  <!-- tail -->
+  <circle cx="276" cy="238" r="22" fill="#FFF6EC"/>
+  <circle cx="270" cy="232" r="8" fill="#FFFFFF" opacity="0.8"/>
+  <!-- ears -->
+  <ellipse cx="170" cy="64" rx="21" ry="56" fill="url(#rabbit-fur)" transform="rotate(-10 170 64)"/>
+  <ellipse cx="232" cy="64" rx="21" ry="56" fill="url(#rabbit-fur)" transform="rotate(12 232 64)"/>
+  <ellipse cx="171" cy="68" rx="11" ry="42" fill="url(#rabbit-ear)" transform="rotate(-10 171 68)"/>
+  <ellipse cx="231" cy="68" rx="11" ry="42" fill="url(#rabbit-ear)" transform="rotate(12 231 68)"/>
+  <!-- body -->
+  <path d="M200 150 C254 150 278 196 276 230 C274 262 244 272 200 272 C156 272 126 262 124 230 C122 196 146 150 200 150 Z" fill="url(#rabbit-fur)"/>
+  <ellipse cx="200" cy="226" rx="44" ry="42" fill="#FFF6EC"/>
+  <!-- feet -->
+  <ellipse cx="158" cy="266" rx="32" ry="13" fill="#E4C29C"/>
+  <ellipse cx="242" cy="266" rx="32" ry="13" fill="#E4C29C"/>
+  <ellipse cx="150" cy="266" rx="10" ry="6" fill="#FFB3C8" opacity="0.8"/>
+  <ellipse cx="250" cy="266" rx="10" ry="6" fill="#FFB3C8" opacity="0.8"/>
+  <!-- paws -->
+  <ellipse cx="180" cy="230" rx="14" ry="18" fill="#F0D3B0"/>
+  <ellipse cx="220" cy="230" rx="14" ry="18" fill="#F0D3B0"/>
+  <path d="M176 244 L176 248 M184 244 L184 248 M216 244 L216 248 M224 244 L224 248" stroke="#B98048" stroke-width="2" stroke-linecap="round"/>
+  <!-- head -->
+  <ellipse cx="200" cy="128" rx="62" ry="54" fill="url(#rabbit-head)"/>
+  <ellipse cx="176" cy="96" rx="18" ry="9" fill="#FFFFFF" opacity="0.35" transform="rotate(-20 176 96)"/>
+  <!-- muzzle -->
+  <ellipse cx="190" cy="148" rx="16" ry="13" fill="#FFF6EC"/>
+  <ellipse cx="210" cy="148" rx="16" ry="13" fill="#FFF6EC"/>
+  <!-- eyes -->
+  <circle cx="176" cy="122" r="9" fill="#23304D"/>
+  <circle cx="224" cy="122" r="9" fill="#23304D"/>
+  <circle cx="173" cy="119" r="3.2" fill="#FFFFFF"/>
+  <circle cx="221" cy="119" r="3.2" fill="#FFFFFF"/>
+  <!-- cheeks -->
+  <ellipse cx="160" cy="144" rx="10" ry="6" fill="#FF85B8" opacity="0.5"/>
+  <ellipse cx="240" cy="144" rx="10" ry="6" fill="#FF85B8" opacity="0.5"/>
+  <!-- nose + mouth -->
+  <path d="M192 136 C192 132 208 132 208 136 C208 140 203 144 200 144 C197 144 192 140 192 136 Z" fill="#F2789F"/>
+  <path d="M200 144 L200 150 M200 150 C197 156 190 156 188 152 M200 150 C203 156 210 156 212 152" fill="none" stroke="#23304D" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="195" y="153" width="10" height="9" rx="2" fill="#FFFFFF" stroke="#DDE3EE" stroke-width="1"/>
+  <!-- whiskers -->
+  <g stroke="#23304D" stroke-width="2" stroke-linecap="round" opacity="0.55">
+    <path d="M172 146 L142 140"/><path d="M172 151 L140 154"/>
+    <path d="M228 146 L258 140"/><path d="M228 151 L260 154"/>
+  </g>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="jns-denim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5B95F9"/>
+      <stop offset="0.52" stop-color="#386FD9"/>
+      <stop offset="1" stop-color="#244FA8"/>
+    </linearGradient>
+    <linearGradient id="jns-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2F62C4"/>
+      <stop offset="1" stop-color="#1E438F"/>
+    </linearGradient>
+    <linearGradient id="jns-cuff" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B9D6FF"/>
+      <stop offset="1" stop-color="#8CB8FA"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#E3F1FF"/>
+  <ellipse cx="200" cy="272" rx="92" ry="9" fill="#23304D" opacity="0.13"/>
+  <!-- Main denim legs & hip -->
+  <path d="M132 42 L 268 42 L 280 256 L 222 256 L 204 134 C 202 126, 198 126, 196 134 L 178 256 L 120 256 Z" fill="url(#jns-denim)"/>
+  <!-- Inner leg shadow for depth -->
+  <path d="M200 128 L 222 256 L 234 256 L 210 124 Z" fill="url(#jns-dark)" opacity="0.35"/>
+  <path d="M200 128 L 178 256 L 166 256 L 190 124 Z" fill="url(#jns-dark)" opacity="0.25"/>
+  <!-- Soft worn-denim thigh highlights -->
+  <ellipse cx="162" cy="148" rx="14" ry="44" transform="rotate(6 162 148)" fill="#8BC0FF" opacity="0.26"/>
+  <ellipse cx="238" cy="148" rx="14" ry="44" transform="rotate(-6 238 148)" fill="#8BC0FF" opacity="0.26"/>
+  <!-- Waistband -->
+  <rect x="130" y="38" width="140" height="22" rx="6" fill="url(#jns-dark)"/>
+  <line x1="133" y1="43" x2="267" y2="43" stroke="#FFBE4D" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+  <line x1="133" y1="56" x2="267" y2="56" stroke="#FFBE4D" stroke-width="2" stroke-dasharray="5 4" opacity="0.85"/>
+  <!-- Belt loops -->
+  <rect x="148" y="36" width="8" height="26" rx="3" fill="#3B73DE" stroke="#1E438F" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="178" y="36" width="8" height="26" rx="3" fill="#3B73DE" stroke="#1E438F" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="214" y="36" width="8" height="26" rx="3" fill="#3B73DE" stroke="#1E438F" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="244" y="36" width="8" height="26" rx="3" fill="#3B73DE" stroke="#1E438F" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- Brass button -->
+  <circle cx="200" cy="49" r="6.5" fill="#FFC93C" stroke="#C98718" stroke-width="2"/>
+  <circle cx="198" cy="47" r="2" fill="#FFF4B8"/>
+  <!-- Front fly & contrast gold stitching -->
+  <path d="M200 60 L 200 120" stroke="#1E438F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M200 62 L 210 62 L 210 100 C 210 112, 200 116, 200 116" fill="none" stroke="#FFBE4D" stroke-width="2.2" stroke-dasharray="5 4" stroke-linecap="round"/>
+  <!-- Curved front pockets + mini coin pocket + rivets -->
+  <path d="M132 94 C 154 94, 170 80, 172 60" fill="none" stroke="#1E438F" stroke-width="3" stroke-linecap="round"/>
+  <path d="M133 99 C 157 98, 175 83, 177 62" fill="none" stroke="#FFBE4D" stroke-width="2.2" stroke-dasharray="5 4" stroke-linecap="round"/>
+  <path d="M268 94 C 246 94, 230 80, 228 60" fill="none" stroke="#1E438F" stroke-width="3" stroke-linecap="round"/>
+  <path d="M267 99 C 243 98, 225 83, 223 62" fill="none" stroke="#FFBE4D" stroke-width="2.2" stroke-dasharray="5 4" stroke-linecap="round"/>
+  <circle cx="137" cy="91" r="2.8" fill="#FFC93C"/>
+  <circle cx="169" cy="65" r="2.8" fill="#FFC93C"/>
+  <circle cx="263" cy="91" r="2.8" fill="#FFC93C"/>
+  <circle cx="231" cy="65" r="2.8" fill="#FFC93C"/>
+  <!-- Outer seam stitching -->
+  <path d="M136 108 L 126 242" stroke="#FFBE4D" stroke-width="2" stroke-dasharray="6 5" opacity="0.72"/>
+  <path d="M264 108 L 274 242" stroke="#FFBE4D" stroke-width="2" stroke-dasharray="6 5" opacity="0.72"/>
+  <!-- Cute turned-up denim cuffs -->
+  <rect x="117" y="242" width="63" height="22" rx="6" fill="url(#jns-cuff)" stroke="#386FD9" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="220" y="242" width="63" height="22" rx="6" fill="url(#jns-cuff)" stroke="#386FD9" stroke-width="1.2" stroke-opacity="0.22"/>
+  <line x1="122" y1="248" x2="175" y2="248" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <line x1="225" y1="248" x2="278" y2="248" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <!-- Sparkles -->
+  <path d="M84 96 Q 84 103, 91 103 Q 84 103, 84 110 Q 84 103, 77 103 Q 84 103, 84 96 Z" fill="#FFC93C"/>
+  <path d="M316 176 Q 316 183, 323 183 Q 316 183, 316 190 Q 316 183, 309 183 Q 316 183, 316 176 Z" fill="#2D6BEF"/>
+</svg>

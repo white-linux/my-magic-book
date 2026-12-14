@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="monkey-fur" cx="0.4" cy="0.3" r="0.8"><stop offset="0" stop-color="#B9805A"/><stop offset="1" stop-color="#8A5432"/></radialGradient>
+    <linearGradient id="monkey-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A86F48"/><stop offset="1" stop-color="#8A5432"/></linearGradient>
+    <linearGradient id="monkey-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FCE3CB"/><stop offset="1" stop-color="#F2C9A5"/></linearGradient>
+  </defs>
+  <path d="M50 94 C 90 30, 256 14, 334 48 C 398 76, 400 202, 352 250 C 306 296, 116 298, 60 260 C 10 226, 14 148, 50 94 Z" fill="#E0EAFF"/>
+  <ellipse cx="200" cy="268" rx="100" ry="9" fill="#23304D" opacity="0.13"/>
+  <!-- tail -->
+  <path d="M236 250 C 286 262, 316 236, 312 200 C 310 176, 286 168, 276 182 C 268 194, 282 206, 292 198" fill="none" stroke="#8A5432" stroke-width="10" stroke-linecap="round"/>
+  <!-- body -->
+  <path d="M154 262 C 146 214, 164 162, 200 162 C 236 162, 254 214, 246 262 Z" fill="url(#monkey-body)"/>
+  <ellipse cx="200" cy="222" rx="30" ry="34" fill="url(#monkey-skin)"/>
+  <!-- legs -->
+  <path d="M170 246 C 150 246, 146 266, 166 268 L 186 268" fill="none" stroke="#8A5432" stroke-width="22" stroke-linecap="round"/>
+  <path d="M230 246 C 250 246, 254 266, 234 268 L 214 268" fill="none" stroke="#8A5432" stroke-width="22" stroke-linecap="round"/>
+  <ellipse cx="186" cy="266" rx="14" ry="9" fill="#F2C9A5"/>
+  <ellipse cx="214" cy="266" rx="14" ry="9" fill="#F2C9A5"/>
+  <!-- arms -->
+  <path d="M164 186 C 146 204, 150 228, 172 236" fill="none" stroke="#9A6240" stroke-width="18" stroke-linecap="round"/>
+  <path d="M236 186 C 254 204, 250 228, 228 236" fill="none" stroke="#9A6240" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="176" cy="237" r="11" fill="#F2C9A5"/>
+  <circle cx="224" cy="237" r="11" fill="#F2C9A5"/>
+  <!-- ears -->
+  <circle cx="132" cy="102" r="27" fill="#8A5432"/>
+  <circle cx="134" cy="103" r="16" fill="#F2C9A5"/>
+  <circle cx="268" cy="102" r="27" fill="#8A5432"/>
+  <circle cx="266" cy="103" r="16" fill="#F2C9A5"/>
+  <!-- head -->
+  <circle cx="200" cy="100" r="66" fill="url(#monkey-fur)"/>
+  <path d="M190 36 C 186 24, 196 16, 206 20 C 198 22, 196 30, 204 36 Z" fill="#8A5432"/>
+  <path d="M158 62 C 168 50, 180 44, 192 42" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.3"/>
+  <!-- face mask -->
+  <path d="M200 76 C 210 62, 244 62, 246 90 C 248 104, 240 112, 236 118 C 244 132, 230 156, 200 156 C 170 156, 156 132, 164 118 C 160 112, 152 104, 154 90 C 156 62, 190 62, 200 76 Z" fill="url(#monkey-skin)"/>
+  <circle cx="182" cy="94" r="8" fill="#23304D"/>
+  <circle cx="184.5" cy="91" r="2.8" fill="#FFFFFF"/>
+  <circle cx="218" cy="94" r="8" fill="#23304D"/>
+  <circle cx="220.5" cy="91" r="2.8" fill="#FFFFFF"/>
+  <ellipse cx="166" cy="116" rx="8" ry="5" fill="#FF85B8" opacity="0.5"/>
+  <ellipse cx="234" cy="116" rx="8" ry="5" fill="#FF85B8" opacity="0.5"/>
+  <ellipse cx="195" cy="116" rx="2.6" ry="2" fill="#8A5432"/>
+  <ellipse cx="205" cy="116" rx="2.6" ry="2" fill="#8A5432"/>
+  <path d="M182 128 C 190 142, 210 142, 218 128" fill="none" stroke="#23304D" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="twl-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6DD0FF"/>
+      <stop offset="0.55" stop-color="#35A5F2"/>
+      <stop offset="1" stop-color="#1E7FD1"/>
+    </linearGradient>
+    <linearGradient id="twl-back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2286D6"/>
+      <stop offset="1" stop-color="#155CA3"/>
+    </linearGradient>
+    <linearGradient id="twl-bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.5" stop-color="#C8D6EB"/>
+      <stop offset="1" stop-color="#8FA3C2"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF3E0"/>
+  <ellipse cx="200" cy="272" rx="96" ry="9" fill="#23304D" opacity="0.12"/>
+  <!-- Shiny chrome bathroom towel rail & wall brackets -->
+  <rect x="64" y="64" width="272" height="14" rx="7" fill="url(#twl-bar)" stroke="#6D82A3" stroke-width="2.5"/>
+  <circle cx="72" cy="71" r="14" fill="#DCE6F5" stroke="#6D82A3" stroke-width="2.5"/>
+  <circle cx="72" cy="71" r="6" fill="#9EB0CC"/>
+  <circle cx="328" cy="71" r="14" fill="#DCE6F5" stroke="#6D82A3" stroke-width="2.5"/>
+  <circle cx="328" cy="71" r="6" fill="#9EB0CC"/>
+  <!-- Back layer of hanging towel peeking neatly below front fold -->
+  <path d="M126 78 L 280 78 L 286 244 C 286 250, 280 254, 274 254 L 132 254 C 126 254, 120 250, 120 244 Z" fill="url(#twl-back)" stroke="#14508F" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <!-- Fluffy front layer of towel draped over the rail -->
+  <path d="M118 76 C 118 60, 132 54, 148 54 L 252 54 C 268 54, 282 60, 282 76 L 274 226 C 274 234, 268 238, 260 238 L 140 238 C 132 238, 126 234, 126 226 Z" fill="url(#twl-front)" stroke="#1662AD" stroke-width="1.2" stroke-linejoin="round" stroke-opacity="0.22"/>
+  <!-- Soft vertical fabric drape folds -->
+  <path d="M156 84 C 154 134, 152 184, 150 226" fill="none" stroke="#1A6CC2" stroke-width="3" stroke-linecap="round" opacity="0.32"/>
+  <path d="M244 84 C 246 134, 248 184, 250 226" fill="none" stroke="#1A6CC2" stroke-width="3" stroke-linecap="round" opacity="0.32"/>
+  <path d="M140 66 L 260 66" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  <!-- Classic woven white & sunny-yellow decorative towel border stripes -->
+  <rect x="128" y="182" width="144" height="12" fill="#FFFFFF" opacity="0.92"/>
+  <rect x="127" y="200" width="146" height="9" fill="#FFC93C"/>
+  <!-- Cute terrycloth fringe loops along bottom edge -->
+  <g stroke="#B5E5FF" stroke-width="4" stroke-linecap="round">
+    <line x1="142" y1="238" x2="142" y2="246"/>
+    <line x1="158" y1="238" x2="158" y2="246"/>
+    <line x1="174" y1="238" x2="174" y2="246"/>
+    <line x1="190" y1="238" x2="190" y2="246"/>
+    <line x1="206" y1="238" x2="206" y2="246"/>
+    <line x1="222" y1="238" x2="222" y2="246"/>
+    <line x1="238" y1="238" x2="238" y2="246"/>
+    <line x1="254" y1="238" x2="254" y2="246"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M84 128 Q 84 135, 91 135 Q 84 135, 84 142 Q 84 135, 77 135 Q 84 135, 84 128 Z" fill="#FFC93C"/>
+  <path d="M318 158 Q 318 165, 325 165 Q 318 165, 318 172 Q 318 165, 311 165 Q 318 165, 318 158 Z" fill="#35A5F2"/>
+</svg>

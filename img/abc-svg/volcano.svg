@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><clipPath id="volcano-clip"><path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z"/></clipPath><linearGradient id="volcano-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD9A8"/><stop offset="1" stop-color="#FFF1DC"/></linearGradient><linearGradient id="volcano-m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9A6A55"/><stop offset="1" stop-color="#5E3B34"/></linearGradient><linearGradient id="volcano-l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD24A"/><stop offset="1" stop-color="#EF4A36"/></linearGradient><linearGradient id="volcano-k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8B97B3"/><stop offset="1" stop-color="#C5CFE2"/></linearGradient><linearGradient id="volcano-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7EDB8F"/><stop offset="1" stop-color="#2FAE66"/></linearGradient></defs>
+  <path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#FFE9CC"/>
+  <path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="url(#volcano-sky)"/>
+  <!-- smoke -->
+  <g fill="url(#volcano-k)" stroke="#6F7C9C" stroke-width="2.4"><path d="M150 74 C 126 76, 118 50, 138 42 C 136 22, 166 14, 178 28 C 190 8, 224 10, 230 28 C 250 18, 274 32, 266 50 C 284 60, 272 82, 252 78 C 240 92, 168 92, 150 74 Z"/></g><path d="M148 52 C 148 44, 156 38, 164 40 M192 30 C 198 24, 208 22, 214 26" fill="none" stroke="#fff" stroke-width="4.500" stroke-linecap="round" opacity=".7"/>
+  <!-- lava fountain -->
+  <path d="M176 124 C 178 100, 160 92, 152 98 C 160 74, 184 78, 188 92 C 190 72, 200 62, 204 54 C 208 70, 216 78, 216 92 C 224 76, 246 78, 252 98 C 242 92, 226 102, 228 124 Z" fill="url(#volcano-l)" stroke="#C2321F" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M190 124 C 192 106, 198 98, 203 86 C 208 98, 214 108, 214 124 Z" fill="#FFF0A8"/>
+  <!-- mountain -->
+  <path d="M166 120 C 150 168, 114 222, 64 258 C 120 276, 286 276, 340 258 C 290 222, 254 168, 238 120 Z" fill="url(#volcano-m)" stroke="#43271F" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M256 170 C 276 206, 304 236, 334 257 C 306 264, 280 267, 256 269 C 276 240, 272 206, 256 170 Z" fill="#43271F" opacity=".3"/><path d="M152 160 C 140 186, 122 212, 102 232" fill="none" stroke="#C79A82" stroke-width="6" stroke-linecap="round" opacity=".6"/>
+  <!-- lava rivers -->
+  <path d="M166 120 C 180 130, 224 130, 238 120 C 242 136, 248 150, 254 164 C 258 180, 244 184, 240 170 C 238 160, 230 158, 230 170 C 232 196, 244 206, 240 228 C 238 244, 220 244, 218 228 C 218 206, 208 196, 206 178 C 204 168, 196 168, 194 180 C 192 196, 182 204, 178 216 C 172 230, 156 224, 162 210 C 170 194, 176 180, 174 162 C 172 152, 164 154, 162 162 C 158 172, 146 168, 150 158 C 158 146, 162 134, 166 120 Z" fill="url(#volcano-l)" stroke="#C2321F" stroke-width="2.4" stroke-linejoin="round"/>
+  <ellipse cx="202" cy="121" rx="36" ry="8" fill="#FFE27A" stroke="#C2321F" stroke-width="2.4"/><path d="M228 182 C 230 198, 236 208, 234 224 M172 206 C 176 196, 182 188, 184 176" fill="none" stroke="#FFF0A8" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <!-- flying rocks and sparks -->
+  <g fill="#6B4238" stroke="#43271F" stroke-width="2.2" stroke-linejoin="round"><path d="M112 108 l 12 -7 l 11 7 l -3 13 l -14 2 Z"/><path d="M276 100 l 12 -5 l 9 8 l -4 11 l -14 0 Z"/><path d="M92 152 l 8 -5 l 8 5 l -3 9 l -9 1 Z"/><path d="M300 144 l 9 -4 l 7 7 l -4 8 l -10 0 Z"/></g>
+  <g fill="#FFB52E" stroke="#E0472F" stroke-width="1.6"><circle cx="138" cy="130" r="5"/><circle cx="266" cy="128" r="5"/><circle cx="120" cy="82" r="4"/><circle cx="286" cy="80" r="4"/></g>
+  <!-- green foot of the mountain -->
+  <path d="M58 258 C 76 244, 96 250, 106 256 C 122 248, 142 252, 150 262 C 190 270, 220 270, 262 262 C 270 250, 290 248, 302 256 C 314 248, 334 246, 346 256 C 330 280, 92 284, 58 258 Z" fill="url(#volcano-g)" stroke="#168A50" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="toy-base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2C28B"/>
+      <stop offset="1" stop-color="#C98A4B"/>
+    </linearGradient>
+    <linearGradient id="toy-r1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8A73"/>
+      <stop offset="1" stop-color="#EF4A36"/>
+    </linearGradient>
+    <linearGradient id="toy-r2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFBF69"/>
+      <stop offset="1" stop-color="#FF9F43"/>
+    </linearGradient>
+    <linearGradient id="toy-r3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7EDB8F"/>
+      <stop offset="1" stop-color="#22B26A"/>
+    </linearGradient>
+    <linearGradient id="toy-r4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6FA0FF"/>
+      <stop offset="1" stop-color="#2D6BEF"/>
+    </linearGradient>
+    <linearGradient id="toy-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE680"/>
+      <stop offset="1" stop-color="#FFC93C"/>
+    </linearGradient>
+  </defs>
+  <path d="M44 86 C 90 22, 282 14, 348 60 C 398 96, 392 216, 342 256 C 288 296, 106 296, 52 254 C 6 218, 6 140, 44 86 Z" fill="#FFF3D6"/>
+  <ellipse cx="204" cy="264" rx="146" ry="12" fill="#23304D" opacity="0.13"/>
+  <!-- Rainbow Ring Stacker (left-center hero) -->
+  <!-- Wooden base & center dowel -->
+  <rect x="148" y="64" width="20" height="170" rx="10" fill="url(#toy-base)"/>
+  <path d="M78 232 L 238 232 C 242 252, 224 260, 158 260 C 92 260, 74 252, 78 232 Z" fill="url(#toy-base)"/>
+  <!-- Ring 1 (red, widest) -->
+  <rect x="86" y="198" width="144" height="36" rx="18" fill="url(#toy-r1)"/>
+  <path d="M106 208 L 142 208" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  <!-- Ring 2 (orange) -->
+  <rect x="98" y="164" width="120" height="36" rx="18" fill="url(#toy-r2)"/>
+  <path d="M116 174 L 146 174" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  <!-- Ring 3 (green) -->
+  <rect x="110" y="130" width="96" height="36" rx="18" fill="url(#toy-r3)"/>
+  <path d="M126 140 L 152 140" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  <!-- Ring 4 (blue) -->
+  <rect x="122" y="96" width="72" height="36" rx="18" fill="url(#toy-r4)"/>
+  <path d="M136 106 L 156 106" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" opacity="0.45"/>
+  <!-- Top yellow ball -->
+  <circle cx="158" cy="70" r="28" fill="url(#toy-top)"/>
+  <circle cx="148" cy="60" r="8" fill="#FFFFFF" opacity="0.55"/>
+  <!-- Colourful Toy Cubes & Roof Pyramid (right) -->
+  <rect x="250" y="196" width="58" height="58" rx="12" fill="#7C4DFF"/>
+  <rect x="256" y="202" width="46" height="46" rx="8" fill="#B39DFF" opacity="0.35"/>
+  <!-- Star icon on purple cube -->
+  <path d="M279 211 L 283 221 L 293 222 L 285 229 L 287 239 L 279 233 L 271 239 L 273 229 L 265 222 L 275 221 Z" fill="#FFE066"/>
+  <rect x="292" y="148" width="52" height="52" rx="11" transform="rotate(8 318 174)" fill="#E2408A"/>
+  <circle cx="318" cy="174" r="13" fill="#FFE6F1" opacity="0.85"/>
+  <!-- Green triangular roof block on top -->
+  <path d="M262 194 L 290 150 L 318 194 Z" fill="#22B26A" stroke="#168A50" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="290" cy="178" r="6" fill="#FFE066"/>
+  <!-- Sparkles -->
+  <path d="M74 96 Q 74 104, 82 104 Q 74 104, 74 112 Q 74 104, 66 104 Q 74 104, 74 96 Z" fill="#EF4A36"/>
+  <path d="M336 92 Q 336 100, 344 100 Q 336 100, 336 108 Q 336 100, 328 100 Q 336 100, 336 92 Z" fill="#2D6BEF"/>
+</svg>

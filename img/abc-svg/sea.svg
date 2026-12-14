@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="sea-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8FD4FF"/>
+      <stop offset="1" stop-color="#FFF2D6"/>
+    </linearGradient>
+    <linearGradient id="sea-w1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4CC4F7"/>
+      <stop offset="1" stop-color="#1E82E0"/>
+    </linearGradient>
+    <linearGradient id="sea-w2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2D8CF0"/>
+      <stop offset="1" stop-color="#1A54B8"/>
+    </linearGradient>
+    <clipPath id="sea-clip">
+      <path d="M44 82 C 90 22, 282 14, 348 58 C 398 92, 394 214, 344 254 C 292 294, 106 294, 54 254 C 6 218, 6 138, 44 82 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#sea-clip)">
+    <rect width="400" height="300" fill="url(#sea-sky)"/>
+    <!-- Warm rising sun over the sea horizon -->
+    <circle cx="200" cy="134" r="46" fill="#FFC93C"/>
+    <circle cx="200" cy="134" r="62" fill="#FFE680" opacity="0.32"/>
+    <!-- Little white seagulls -->
+    <path d="M104 86 Q 114 74, 124 86 Q 134 74, 144 86" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M266 74 Q 274 64, 282 74 Q 290 64, 298 74" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Deep horizon sea layer -->
+    <rect x="0" y="138" width="400" height="162" fill="#329AF0"/>
+    <!-- Golden sun shimmer on horizon -->
+    <rect x="164" y="146" width="72" height="6" rx="3" fill="#FFE680" opacity="0.75"/>
+    <rect x="176" y="158" width="48" height="5" rx="2.5" fill="#FFE680" opacity="0.6"/>
+    <!-- Middle rolling turquoise ocean wave -->
+    <path d="M-20 182 Q 34 156, 88 182 T 196 182 T 304 182 T 420 182 L 420 300 L -20 300 Z" fill="url(#sea-w1)"/>
+    <path d="M-10 182 Q 44 160, 98 182 T 206 182 T 314 182 T 420 182" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.72"/>
+    <!-- Front deep-blue ocean wave with foamy crest -->
+    <path d="M-20 226 Q 42 198, 104 226 T 228 226 T 352 226 T 440 226 L 440 300 L -20 300 Z" fill="url(#sea-w2)"/>
+    <path d="M-10 226 Q 52 200, 114 226 T 238 226 T 362 226" fill="none" stroke="#E0F4FF" stroke-width="6.5" stroke-linecap="round" opacity="0.82"/>
+    <!-- Cute playful water splash curls -->
+    <circle cx="96" cy="202" r="5" fill="#FFFFFF" opacity="0.85"/>
+    <circle cx="292" cy="204" r="5" fill="#FFFFFF" opacity="0.85"/>
+  </g>
+</svg>

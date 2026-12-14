@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="sfa-back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#48C9B0"/>
+      <stop offset="0.55" stop-color="#22A690"/>
+      <stop offset="1" stop-color="#15806E"/>
+    </linearGradient>
+    <linearGradient id="sfa-seat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#60DEC6"/>
+      <stop offset="1" stop-color="#26B099"/>
+    </linearGradient>
+    <linearGradient id="sfa-arm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3EC2AA"/>
+      <stop offset="1" stop-color="#168270"/>
+    </linearGradient>
+  </defs>
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="#FFF3E0"/>
+  <ellipse cx="200" cy="264" rx="146" ry="12" fill="#23304D" opacity="0.13"/>
+  <!-- Sturdy angled wooden sofa legs -->
+  <path d="M98 232 L 88 262 L 106 262 L 114 232 Z" fill="#8C5328"/>
+  <path d="M302 232 L 312 262 L 294 262 L 286 232 Z" fill="#8C5328"/>
+  <!-- Plush curved backrest (2 wide tufted cushions) -->
+  <rect x="86" y="76" width="114" height="106" rx="28" fill="url(#sfa-back)" stroke="#126E5E" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="200" y="76" width="114" height="106" rx="28" fill="url(#sfa-back)" stroke="#126E5E" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- Cute backrest tufting buttons -->
+  <circle cx="143" cy="122" r="5" fill="#126E5E" opacity="0.55"/>
+  <circle cx="257" cy="122" r="5" fill="#126E5E" opacity="0.55"/>
+  <path d="M106 90 L 176 90 M220 90 L 290 90" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.3"/>
+  <!-- Colorful decorative throw pillows resting on sofa! -->
+  <g transform="translate(124 148) rotate(-14)">
+    <rect x="-26" y="-26" width="52" height="52" rx="14" fill="#FFC93C" stroke="#D48814" stroke-width="2.8"/>
+    <path d="M-12 -10 L 12 10 M12 -10 L -12 10" stroke="#FFF4B8" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <g transform="translate(278 148) rotate(14)">
+    <rect x="-26" y="-26" width="52" height="52" rx="14" fill="#FF738E" stroke="#C9385A" stroke-width="1.2" stroke-opacity="0.22"/>
+    <circle cx="0" cy="0" r="9" fill="#FFD1DC" opacity="0.7"/>
+  </g>
+  <!-- Thick comfy seat cushions -->
+  <rect x="88" y="166" width="112" height="44" rx="16" fill="url(#sfa-seat)" stroke="#126E5E" stroke-width="1.2" stroke-opacity="0.22"/>
+  <rect x="200" y="166" width="112" height="44" rx="16" fill="url(#sfa-seat)" stroke="#126E5E" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- Lower sofa base frame -->
+  <rect x="82" y="204" width="236" height="32" rx="12" fill="#188774" stroke="#126E5E" stroke-width="1.2" stroke-opacity="0.22"/>
+  <!-- Rounded rolled left & right armrests -->
+  <path d="M56 142 C 56 122, 98 122, 98 142 L 98 228 C 98 234, 92 238, 84 238 L 70 238 C 62 238, 56 234, 56 228 Z" fill="url(#sfa-arm)" stroke="#126E5E" stroke-width="1.2" stroke-opacity="0.22"/>
+  <path d="M302 142 C 302 122, 344 122, 344 142 L 344 228 C 344 234, 338 238, 330 238 L 316 238 C 308 238, 302 234, 302 228 Z" fill="url(#sfa-arm)" stroke="#126E5E" stroke-width="1.2" stroke-opacity="0.22"/>
+  <circle cx="77" cy="144" r="10" fill="#76E8D2" opacity="0.45"/>
+  <circle cx="323" cy="144" r="10" fill="#76E8D2" opacity="0.45"/>
+  <!-- Sparkles -->
+  <path d="M74 86 Q 74 93, 81 93 Q 74 93, 74 100 Q 74 93, 67 93 Q 74 93, 74 86 Z" fill="#FFC93C"/>
+  <path d="M332 96 Q 332 103, 339 103 Q 332 103, 332 110 Q 332 103, 325 103 Q 332 103, 332 96 Z" fill="#22A690"/>
+</svg>

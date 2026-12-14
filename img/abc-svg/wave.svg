@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="wav-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BEE6FF"/>
+      <stop offset="1" stop-color="#F0FAFF"/>
+    </linearGradient>
+    <linearGradient id="wav-deep" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#28A5F5"/>
+      <stop offset="0.55" stop-color="#1473CC"/>
+      <stop offset="1" stop-color="#0B4A8C"/>
+    </linearGradient>
+    <linearGradient id="wav-mid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5CD6FF"/>
+      <stop offset="0.5" stop-color="#1E96E8"/>
+      <stop offset="1" stop-color="#0E5EA8"/>
+    </linearGradient>
+    <clipPath id="wav-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Sunny sky & dramatic curling OCEAN WAVE clipped cleanly to house-style blob -->
+  <g clip-path="url(#wav-clip)">
+    <rect width="400" height="300" fill="url(#wav-sky)"/>
+    <!-- Warm sun in top-left sky -->
+    <circle cx="96" cy="78" r="24" fill="#FFD43B"/>
+    <!-- Distant rolling blue sea horizon -->
+    <path d="M0 194 Q 100 176, 200 192 Q 300 208, 400 190 L 400 300 L 0 300 Z" fill="#6EC7FF" opacity="0.6"/>
+
+    <!-- Hero curling ocean WAVE sweeping up from left & curling dramatically to the right! -->
+    <path d="M-10 242 C 44 232, 92 184, 134 128 C 166 86, 218 68, 266 84 C 304 96, 314 134, 286 154 C 266 168, 238 156, 242 138 C 246 122, 266 126, 262 138 C 276 130, 276 112, 256 106 C 228 98, 202 122, 200 156 C 198 194, 234 222, 288 220 C 334 218, 368 206, 410 202 L 410 300 L -10 300 Z" fill="url(#wav-mid)" stroke="#0D5599" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Inner turquoise swoosh highlights following the curl of the wave -->
+    <path d="M60 236 C 110 210, 140 154, 174 116 C 196 92, 230 82, 258 90" fill="none" stroke="#99E8FF" stroke-width="7" stroke-linecap="round" opacity="0.7"/>
+    <path d="M108 242 C 146 218, 166 170, 184 142" fill="none" stroke="#7AE0FF" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Foreground darker rolling secondary wave at the bottom -->
+    <path d="M-10 246 C 58 228, 118 256, 188 240 C 248 226, 306 254, 410 234 L 410 300 L -10 300 Z" fill="url(#wav-deep)" stroke="#093B70" stroke-width="2.6"/>
+    <path d="M16 256 C 72 244, 128 266, 194 252 C 254 240, 314 264, 384 250" fill="none" stroke="#62CAFF" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- Frothy crisp WHITE SEA FOAM crest along the curling top of the wave! -->
+    <g fill="#FFFFFF" stroke="#5EB8EB" stroke-width="2">
+      <circle cx="242" cy="84" r="14"/>
+      <circle cx="264" cy="86" r="16"/>
+      <circle cx="284" cy="98" r="15"/>
+      <circle cx="298" cy="116" r="14"/>
+      <circle cx="300" cy="138" r="13"/>
+      <circle cx="284" cy="152" r="12"/>
+      <circle cx="264" cy="154" r="11"/>
+      <circle cx="250" cy="144" r="10"/>
+    </g>
+    <!-- Smooth inner white fill to unify foam puffs -->
+    <path d="M236 86 C 260 76, 294 94, 302 124 C 306 144, 286 160, 262 154 C 246 150, 246 136, 260 136 C 276 136, 282 118, 266 106 C 252 96, 236 96, 236 86 Z" fill="#FFFFFF"/>
+
+    <!-- Sparkling white & aqua spray droplets bursting from the curling wave crest -->
+    <g fill="#FFFFFF" stroke="#47A8E5" stroke-width="1.6">
+      <circle cx="322" cy="96" r="6"/>
+      <circle cx="336" cy="118" r="5"/>
+      <circle cx="324" cy="142" r="4.5"/>
+      <circle cx="294" cy="70" r="5"/>
+      <circle cx="314" cy="76" r="4"/>
+    </g>
+  </g>
+</svg>

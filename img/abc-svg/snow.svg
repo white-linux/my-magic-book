@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <clipPath id="snw-clip">
+      <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z"/>
+    </clipPath>
+    <linearGradient id="snw-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6EA8F0"/>
+      <stop offset="0.6" stop-color="#9AC8FA"/>
+      <stop offset="1" stop-color="#C8E4FF"/>
+    </linearGradient>
+    <linearGradient id="snw-cloud" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.72" stop-color="#EEF6FF"/>
+      <stop offset="1" stop-color="#C9DFF7"/>
+    </linearGradient>
+  </defs>
+  <!-- Deep winter-blue sky blob so white cloud & crisp snowflakes pop unmistakably in print -->
+  <path d="M46 84 C 94 24, 276 14, 344 56 C 398 90, 396 212, 348 254 C 296 296, 104 296, 52 256 C 6 220, 8 140, 46 84 Z" fill="url(#snw-sky)"/>
+
+  <g clip-path="url(#snw-clip)">
+    <!-- Soft snowy ground drifts at bottom -->
+    <path d="M12 240 C 86 216, 180 228, 260 224 C 316 220, 360 230, 394 244 L 394 298 L 12 298 Z" fill="#F4FAFF"/>
+    <path d="M12 256 C 98 240, 210 250, 394 248 L 394 298 L 12 298 Z" fill="#FFFFFF"/>
+
+    <!-- Plump fluffy snow cloud -->
+    <g id="snow-cloud">
+      <ellipse cx="200" cy="130" rx="92" ry="12" fill="#3A6FB5" opacity="0.18"/>
+      <path d="M114 134 C 90 134, 78 112, 86 92 C 92 78, 106 72, 120 74 C 128 50, 152 38, 178 44 C 194 28, 224 28, 240 46 C 266 42, 290 58, 294 82 C 314 84, 326 104, 316 122 C 310 132, 298 134, 286 134 Z" fill="url(#snw-cloud)"/>
+    </g>
+
+    <!-- Crisp 6-pointed snowflakes (large + medium, clearly readable at small card sizes) -->
+    <g stroke="#FFFFFF" stroke-linecap="round">
+      <!-- Left snowflake -->
+      <g transform="translate(118 186)" stroke-width="5.5">
+        <line x1="-20" y1="0" x2="20" y2="0"/>
+        <line x1="-10" y1="-17.3" x2="10" y2="17.3"/>
+        <line x1="10" y1="-17.3" x2="-10" y2="17.3"/>
+        <circle cx="0" cy="0" r="4.5" fill="#FFFFFF" stroke="none"/>
+      </g>
+      <!-- Center big hero snowflake -->
+      <g transform="translate(200 198)" stroke-width="6.2">
+        <line x1="-26" y1="0" x2="26" y2="0"/>
+        <line x1="-13" y1="-22.5" x2="13" y2="22.5"/>
+        <line x1="13" y1="-22.5" x2="-13" y2="22.5"/>
+        <circle cx="0" cy="0" r="5.5" fill="#FFFFFF" stroke="none"/>
+      </g>
+      <!-- Right snowflake -->
+      <g transform="translate(282 184)" stroke-width="5.5">
+        <line x1="-20" y1="0" x2="20" y2="0"/>
+        <line x1="-10" y1="-17.3" x2="10" y2="17.3"/>
+        <line x1="10" y1="-17.3" x2="-10" y2="17.3"/>
+        <circle cx="0" cy="0" r="4.5" fill="#FFFFFF" stroke="none"/>
+      </g>
+    </g>
+
+    <!-- Soft falling snow dots -->
+    <circle cx="80" cy="166" r="5.5" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="158" cy="162" r="5" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="242" cy="160" r="5" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="322" cy="164" r="5.5" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="154" cy="218" r="4.5" fill="#FFFFFF" opacity="0.85"/>
+    <circle cx="248" cy="218" r="4.5" fill="#FFFFFF" opacity="0.85"/>
+  </g>
+</svg>

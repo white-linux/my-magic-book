@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="spn-metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#D5E0F2"/>
+      <stop offset="1" stop-color="#8F9EB8"/>
+    </linearGradient>
+    <linearGradient id="spn-bowl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A8B7D1"/>
+      <stop offset="0.5" stop-color="#E6EEF9"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <path d="M48 84 C 96 24, 282 16, 346 64 C 396 104, 390 218, 338 256 C 282 296, 108 294, 56 250 C 8 208, 8 134, 48 84 Z" fill="#DDF6E6"/>
+  <ellipse cx="202" cy="264" rx="134" ry="10" fill="#23304D" opacity="0.13"/>
+  <g transform="translate(202 150) rotate(-32)">
+    <!-- Spoon handle -->
+    <path d="M-24 -8 L 122 -14 C 142 -15, 152 -8, 152 0 C 152 8, 142 15, 122 14 L -24 8 Z" fill="url(#spn-metal)" stroke="#7F8FA8" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Highlight on handle -->
+    <path d="M-10 -4 L 126 -6" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+    <!-- Spoon oval bowl -->
+    <ellipse cx="-84" cy="0" rx="64" ry="38" fill="url(#spn-metal)" stroke="#7F8FA8" stroke-width="3.5"/>
+    <!-- Inner concave scoop shading -->
+    <ellipse cx="-86" cy="0" rx="50" ry="27" fill="url(#spn-bowl)"/>
+    <!-- Crisp glossy crescent highlight inside scoop -->
+    <path d="M-120 -8 C -106 -22, -74 -22, -56 -10" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+  </g>
+  <!-- Sparkles -->
+  <path d="M98 118 Q 98 128, 108 128 Q 98 128, 98 138 Q 98 128, 88 128 Q 98 128, 98 118 Z" fill="#FFFFFF"/>
+  <path d="M312 184 Q 312 192, 320 192 Q 312 192, 312 200 Q 312 192, 304 192 Q 312 192, 312 184 Z" fill="#FFC93C"/>
+  <path d="M230 66 Q 230 73, 237 73 Q 230 73, 230 80 Q 230 73, 223 73 Q 230 73, 230 66 Z" fill="#2D6BEF"/>
+</svg>
