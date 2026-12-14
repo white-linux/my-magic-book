@@ -256,11 +256,16 @@
 .la-pic .lb-w{font-size:23px;margin-top:2px}
 
 .la-grid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,minmax(0,1fr));gap:12px}
-.la-cell{position:relative;background:#fff;border-radius:18px;box-shadow:0 0 0 2px #EEF1F7,0 4px 10px rgba(30,42,71,.05);padding:16px 10px 8px;display:flex;align-items:center;justify-content:center;overflow:hidden;min-height:0}
-.la-cell img{width:100%;height:100%;object-fit:contain;margin-top:8px}
+.la-cell{position:relative;background:#fff;border-radius:18px;box-shadow:0 0 0 2px #EEF1F7,0 4px 10px rgba(30,42,71,.05);padding:10px 8px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;overflow:hidden;min-height:0}
+.la-cell img{flex:1;min-height:0;width:100%;height:0;object-fit:contain}
+.la-w{flex:none;font:600 20px/1.15 'Fredoka',var(--f-head);color:var(--navy);letter-spacing:.01em;white-space:nowrap;text-align:center;margin-top:1px}
+.la-w.la-w-sm{font-size:18px}
+.la-w.la-w-xs{font-size:17px}
+.la-gap{position:relative;display:inline-flex;align-items:baseline;justify-content:center;min-width:1.05em;margin:0 1.5px;line-height:1.15}
+.la-gap::after{content:"";position:absolute;left:0;right:0;bottom:.13em;height:2.2px;border-radius:2px;background:var(--c)}
+.la-gap b{color:var(--c);font-weight:700;opacity:0}
+.show-answers .la-gap b{opacity:1}
 .la-cir{position:absolute;top:8px;left:8px;width:28px;height:28px;border-radius:50%;border:2.2px solid var(--c);background:#fff;color:var(--c);font:700 13.5px/1 'Fredoka',var(--f-head);display:grid;place-items:center;z-index:2}
-.show-answers .la-cell.ok .la-cir{background:var(--c);color:#fff}
-.show-answers .la-cell.ok{box-shadow:0 0 0 2.5px var(--c),0 4px 12px rgba(30,42,71,.08)}
 .la-cell.la-mid{background:linear-gradient(155deg,#fff 0%,var(--cp) 100%);box-shadow:0 0 0 2.5px var(--cl),0 6px 14px rgba(30,42,71,.07);padding:0}
 .la-cell.la-mid span{font:700 86px/1 'Fredoka',var(--f-head);color:var(--c);text-shadow:0 4px 0 rgba(30,42,71,.08)}
 .la-cell.la-mid.wide span{font-size:66px}

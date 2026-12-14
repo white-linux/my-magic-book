@@ -612,7 +612,14 @@
       <g transform="translate(${(cb[2] - cb[0] + gapC - lb[0]).toFixed(1)} 0)">${curPath(L, 'low', 'fill="currentColor"')}</g>
     </svg>`;
 
-    // ---- Page 1 (left): Header (Print + Cursive + Main picture) + Task 1 (3×3 picture circles; template-only if not in T1_DATA)
+    // ---- Page 1 (left): Header (Print + Cursive + Main picture) + Task 1 (3×3 picture cards with gap word; template-only if not in T1_DATA)
+    const gapWordHTML = (w) => {
+      const label = w === 'orange-colour' ? 'orange' : w;
+      const idx = label.toLowerCase().indexOf(l);
+      const pos = idx >= 0 ? idx : 0;
+      const cls = label.length >= 10 ? ' la-w-xs' : label.length >= 8 ? ' la-w-sm' : '';
+      return `<div class="la-w${cls}">${label.slice(0, pos)}<span class="la-gap"><b>${label[pos]}</b></span>${label.slice(pos + 1)}</div>`;
+    };
     const gridItems = T1_DATA[L] || [
       { n: 1 }, { n: 2 }, { n: 3 },
       { n: 4 }, { center: 1 }, { n: 5 },
@@ -620,7 +627,7 @@
     ];
     const gridHTML = gridItems.map((it) => {
       if (it.center) return `<div class="la-cell la-mid${wide ? ' wide' : ''}"><span>${L}${l}</span></div>`;
-      if (it.w) return `<div class="la-cell${it.ok ? ' ok' : ''}"><span class="la-cir">${it.n}</span><img src="${pic(it.w)}${it.q ? '&q=' + it.q : ''}" alt=""></div>`;
+      if (it.w) return `<div class="la-cell${it.ok ? ' ok' : ''}"><span class="la-cir">${it.n}</span><img src="${pic(it.w)}${it.q ? '&q=' + it.q : ''}" alt="">${gapWordHTML(it.w)}</div>`;
       return `<div class="la-cell la-empty"><span class="la-cir">${it.n}</span></div>`;
     }).join('');
 
@@ -630,7 +637,7 @@
         <div class="la-cur">${curPairSVG}<small>Cursive</small></div>
         <div class="la-pic"><img src="${pic(main)}" alt=""><div class="lb-w">${wordHTML(main, L)}</div></div>
       </div>
-      ${exH(1, `Colour the circles with "${hl(l)}".`)}
+      ${exH(1, `Fill in the gap with "${hl(l)}".`)}
       <div class="la-grid">${gridHTML}</div>
     </div>`;
 
