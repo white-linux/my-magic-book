@@ -165,6 +165,18 @@
     return `<section class="rv-sec">${exH(num, note)}<div class="rv-circ">${cards}</div></section>`;
   }
 
+  // Type G: 2×2 picture grid with missing first letters & central overlapping 2×2 letter box (a, b, c, d)
+  function rvGapBox(num, letters, items) {
+    const posCls = ['tl', 'tr', 'bl', 'br'];
+    const cards = items.map((w, i) => {
+      const ch = w[0], rest = [...w.slice(1)].map((c) => `<span>${c}</span>`).join('');
+      return `<div class="rvg-cell ${posCls[i]}"><img src="${pic(w)}" alt=""><div class="rvg-w"><span class="rvg-gap"><b>${ch}</b></span>${rest}</div></div>`;
+    }).join('');
+    const mid = `<div class="rvg-mid">${letters.map((L) => `<span>${L.toLowerCase()}</span>`).join('')}</div>`;
+    const lList = letters.map((L) => hl(L.toLowerCase())).join(', ');
+    return `<section class="rv-sec">${exH(num, `Fill in the gaps with ${lList}.`)}<div class="rv-gaps">${cards}${mid}</div></section>`;
+  }
+
   // Type D: Look at the picture & write the big and small letter on wide 4-line ruling (4 full-width rows)
   function rvWrite(num, letters, col, wordIdx = 1) {
     const cards = letters.map((L) => {
@@ -382,7 +394,7 @@
   // Review schedule: after every 4 letters (D, H, L, P, T, X) + Final Review after Z
   const REVIEWS = {
     D: { num: 1, letters: ['A', 'B', 'C', 'D'], unit: 1, build: (r, col) => [
-      `<div class="pg-body">${rvBanner(1, ['A', 'B', 'C', 'D'], 'Picture review')}${rvCircle(1, ['A', 'B', 'C', 'D'], r, 0)}${rvWrite(2, ['A', 'B', 'C', 'D'], col, 1)}</div>`,
+      `<div class="pg-body">${rvBanner(1, ['A', 'B', 'C', 'D'], 'Picture review')}${rvGapBox(1, ['A', 'B', 'C', 'D'], ['dog', 'cat', 'ant', 'ball'])}${rvWrite(2, ['A', 'B', 'C', 'D'], col, 1)}</div>`,
       `<div class="pg-body">${rvMatch(3, ['A', 'B', 'C', 'D'], r, 0)}${rvSame(4, ['A', 'B', 'C', 'D'], r, [0, 2])}</div>`
     ] },
     H: { num: 2, letters: ['E', 'F', 'G', 'H'], unit: 2, build: (r, col) => [
