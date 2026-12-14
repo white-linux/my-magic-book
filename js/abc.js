@@ -305,8 +305,8 @@
     <p class="lead">Every letter has two pages: meet the letter on the left, play with it on the right. Every four letters end with a fun picture review!</p>
     <div class="how">${[
       ['Aa', 'Look and say', 'Meet the letter: print and cursive, big and small.'],
-      ['🖍', 'Find and colour', 'Find the letter among other letters and colour it.'],
       ['✎', 'Trace and write', 'Trace the dotted letters, then write them yourself.'],
+      ['🖍', 'Find and colour', 'Find the letter among other letters and colour it.'],
       ['◯', 'Find and circle', 'Find the letter in simple words and circle it.'],
       ['★', 'Play and review', 'Tick the right pictures and enjoy fun picture reviews!']
     ].map(([i, t, d], k) => `<div class="hw" style="--k:${RAIN[[0, 3, 5, 6, 7][k]]}"><span class="hi">${i}</span><div><b>${t}</b><p>${d}</p></div></div>`).join('')}</div>
@@ -641,7 +641,7 @@
       <div class="la-grid">${gridHTML}</div>
     </div>`;
 
-    // ---- Page 2 (right): Task 2 (3×8 tumbled toy blocks: find & colour, 9 non-adjacent targets) + Task 3 (writing block + cursive word) + Task 4 (circle words; template-only if not in T4_DATA)
+    // ---- Page 2 (right): Task 2 (writing block + cursive word) + Task 3 (3×8 tumbled toy blocks: find & colour, 9 non-adjacent targets) + Task 4 (circle words; template-only if not in T4_DATA)
     const pool = LET.filter((x) => x !== L);
     const colsA = 8, rowsA = 3, totalA = colsA * rowsA, nTgtA = 9;
     const targetPos = new Set();
@@ -696,9 +696,7 @@
     const rowOpts = t2Word ? { psize: 44 } : {};
     const wordRowHTML = t2Word ? writeCurWordRow(t2Word, c) : '';
     const right = `<div class="pg-body la-p2${t2Word ? ' has-w5' : ''}">
-      ${exH(2, `Find and colour the letters ${hl(L)} and ${hl(l)}.`)}
-      <svg class="scatter scatter-a" viewBox="0 0 520 ${scatHA}">${scatA}</svg>
-      ${exH(3, `Trace and write ${hl(L)} and ${hl(l)}.`)}
+      ${exH(2, `Trace and write ${hl(L)} and ${hl(l)}.`)}
       <div class="wr-card wr-single">
         ${writeRow(fillHalf({ t: 'print', ch: L }), c, rowOpts)}
         ${writeRow(fillHalf({ t: 'print', ch: l }), c, rowOpts)}
@@ -706,6 +704,8 @@
         ${writeRow(fillHalf({ t: 'cur', ch: l, kind: 'low' }), c)}
         ${wordRowHTML}
       </div>
+      ${exH(3, `Find and colour the letters ${hl(L)} and ${hl(l)}.`)}
+      <svg class="scatter scatter-a" viewBox="0 0 520 ${scatHA}">${scatA}</svg>
       ${exH(4, `Find and colour the circles with ${hl(L)} and ${hl(l)}.`)}
       <div class="cwords${cwGridCls}">${cwordsHTML}</div>
     </div>`;
