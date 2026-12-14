@@ -159,7 +159,15 @@
 .rvg-mid span:nth-child(3){border-right:1.6px solid color-mix(in srgb,var(--c) 35%,#fff)}
 .rvg-mid.rvg-mid-blank{display:grid;grid-template-columns:1fr;grid-template-rows:1fr;place-items:center;background:var(--cp);color:var(--c)}
 .rvg-mid.rvg-mid-blank svg{width:34px;height:34px;opacity:.75}
-/* Review Task 3: 2x2 Write the words (picture + 4-line handwriting ruling) */
+/* Review Task 3 & 4: Unscramble + Write the words (picture + 4-line handwriting ruling) */
+.rv-sec.rv-sec-u{flex:1.08}
+.rv-sec.rv-sec-w{flex:.92}
+.rv-unscr{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px}
+.rvu-card{background:#fff;border-radius:18px;box-shadow:0 0 0 2px #EEF1F7,0 4px 10px rgba(30,42,71,.05);padding:7px 14px 9px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:4px;min-height:0}
+.rvu-card img{flex:1;min-height:0;width:100%;max-width:136px;height:0;object-fit:contain}
+.rvu-tiles{flex:none;display:flex;align-items:center;justify-content:center;gap:6px}
+.rvu-tiles span{min-width:27px;height:27px;padding:0 4px;border-radius:9px;background:var(--cp);border:1.8px solid color-mix(in srgb,var(--c) 44%,#fff);box-shadow:inset 0 -2px 0 color-mix(in srgb,var(--c) 18%,transparent);color:var(--cd);font:700 17px/1 'Fredoka',var(--f-head);display:grid;place-items:center}
+.rvu-card .rvww-svg{height:38px}
 .rv-ww{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px}
 .rvww-card{background:#fff;border-radius:18px;box-shadow:0 0 0 2px #EEF1F7,0 4px 10px rgba(30,42,71,.05);padding:8px 14px 10px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:5px;min-height:0}
 .rvww-card img{flex:1;min-height:0;width:100%;max-width:155px;height:0;object-fit:contain}
