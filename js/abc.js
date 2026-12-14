@@ -15,7 +15,7 @@
   const RAIN = ['#EF4A36', '#FF9F43', '#F5B700', '#22B26A', '#1FA7E0', '#2D6BEF', '#7C4DFF', '#E2408A'];
   const seedRnd = (a) => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   const slug = (w) => w.replace(/ /g, '-');
-  const pic = (w) => `img/abc-svg/${slug(w)}.svg?v=20261249`;
+  const pic = (w) => `img/abc-svg/${slug(w)}.svg?v=20261252`;
   const ALLW = LET.flatMap((L) => WORDS[L].map((w) => ({ w, L })));
 
   // Short, concrete, kindergarten & 1st-grade words (ages 5–7) for Task 3 ("Find and circle")
@@ -552,7 +552,7 @@
     X: [
       { n: 1, w: 'mix', ok: 1 }, { n: 2, w: 'x-ray', ok: 1 }, { n: 3, w: 'fox', ok: 1 },
       { n: 4, w: 'box', ok: 1 }, { center: 1 }, { n: 5, w: 'axe', ok: 1 },
-      { n: 6, w: 'six', ok: 1 }, { n: 7, w: 'xylophone', ok: 1 }, { n: 8 }
+      { n: 6, w: 'six', ok: 1 }, { n: 7, w: 'xylophone', ok: 1 }, { n: 8, w: 'fix', ok: 1 }
     ],
     Y: [
       { n: 1, w: 'yacht', ok: 1 }, { n: 2, w: 'yard', ok: 1 }, { n: 3, w: 'yellow', ok: 1 },
