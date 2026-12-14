@@ -159,6 +159,13 @@
 .rvg-mid span:nth-child(3){border-right:1.6px solid color-mix(in srgb,var(--c) 35%,#fff)}
 .rvg-mid.rvg-mid-blank{display:grid;grid-template-columns:1fr;grid-template-rows:1fr;place-items:center;background:var(--cp);color:var(--c)}
 .rvg-mid.rvg-mid-blank svg{width:34px;height:34px;opacity:.75}
+/* Review Task 3: 2x2 Write the words (picture + 4-line handwriting ruling) */
+.rv-ww{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px}
+.rvww-card{background:#fff;border-radius:18px;box-shadow:0 0 0 2px #EEF1F7,0 4px 10px rgba(30,42,71,.05);padding:8px 14px 10px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:5px;min-height:0}
+.rvww-card img{flex:1;min-height:0;width:100%;max-width:155px;height:0;object-fit:contain}
+.rvww-svg{flex:none;width:100%;height:42px;display:block}
+.rvww-svg .rv-ans{opacity:0}
+.show-answers .rvww-svg .rv-ans{opacity:1}
 .rvc{background:#fff;border-radius:18px;box-shadow:0 0 0 2px #EEF1F7,0 4px 12px rgba(30,42,71,.05);padding:10px 12px;display:flex;align-items:center;gap:10px;min-height:0;overflow:hidden}
 .rvc img{width:112px;height:100%;max-height:112px;object-fit:contain;flex:none}
 .rvc-rows{flex:1;display:flex;flex-direction:column;justify-content:center;gap:10px}
