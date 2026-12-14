@@ -165,12 +165,17 @@
     return `<section class="rv-sec">${exH(num, note)}<div class="rv-circ">${cards}</div></section>`;
   }
 
-  // Type G: 2×2 picture grid with missing first letters & central overlapping 2×2 letter box (a, b, c, d)
+  // Type G: 2×2 picture grid with missing target letters & central overlapping 2×2 letter box
   function rvGapBox(num, letters, items) {
     const posCls = ['tl', 'tr', 'bl', 'br'];
-    const cards = items.map((w, i) => {
-      const ch = w[0], rest = [...w.slice(1)].map((c) => `<span>${c}</span>`).join('');
-      return `<div class="rvg-cell ${posCls[i]}"><img src="${pic(w)}" alt=""><div class="rvg-w"><span class="rvg-gap"><b>${ch}</b></span>${rest}</div></div>`;
+    const cards = items.map((it, i) => {
+      const [w, tgt] = Array.isArray(it) ? it : [it, it[0]];
+      const pos = w.toLowerCase().indexOf(tgt.toLowerCase());
+      const p = pos >= 0 ? pos : 0;
+      const before = [...w.slice(0, p)].map((c) => `<span>${c}</span>`).join('');
+      const after = [...w.slice(p + 1)].map((c) => `<span>${c}</span>`).join('');
+      const sz = w.length >= 7 ? ' rvg-w-sm' : '';
+      return `<div class="rvg-cell ${posCls[i]}"><img src="${pic(w)}" alt=""><div class="rvg-w${sz}">${before}<span class="rvg-gap"><b>${w[p]}</b></span>${after}</div></div>`;
     }).join('');
     const mid = `<div class="rvg-mid">${letters.map((L) => `<span>${L.toLowerCase()}</span>`).join('')}</div>`;
     const lList = letters.map((L) => hl(L.toLowerCase())).join(', ');
@@ -398,27 +403,27 @@
       `<div class="pg-body">${rvMatch(3, ['A', 'B', 'C', 'D'], r, 0)}${rvSame(4, ['A', 'B', 'C', 'D'], r, [0, 2])}</div>`
     ] },
     H: { num: 2, letters: ['E', 'F', 'G', 'H'], unit: 2, build: (r, col) => [
-      `<div class="pg-body">${rvBanner(2, ['E', 'F', 'G', 'H'], 'Picture review')}${rvOdd(1, ['E', 'F', 'G', 'H'], r)}${rvFace(2, ['E', 'F', 'G', 'H'], r)}</div>`,
+      `<div class="pg-body">${rvBanner(2, ['E', 'F', 'G', 'H'], 'Picture review')}${rvGapBox(1, ['E', 'F', 'G', 'H'], ['hat', 'goat', 'egg', 'fish'])}${rvFace(2, ['E', 'F', 'G', 'H'], r)}</div>`,
       `<div class="pg-body">${rvCircle(3, ['E', 'F', 'G', 'H'], r, 1)}${rvWrite(4, ['E', 'F', 'G', 'H'], col, 0)}</div>`
     ] },
     L: { num: 3, letters: ['I', 'J', 'K', 'L'], unit: 3, build: (r, col) => [
-      `<div class="pg-body">${rvBanner(3, ['I', 'J', 'K', 'L'], 'Picture review')}${rvMatch(1, ['I', 'J', 'K', 'L'], r, 0)}${rvSame(2, ['I', 'J', 'K', 'L'], r, [1, 3])}</div>`,
+      `<div class="pg-body">${rvBanner(3, ['I', 'J', 'K', 'L'], 'Picture review')}${rvGapBox(1, ['I', 'J', 'K', 'L'], ['lion', 'kite', 'igloo', 'jam'])}${rvSame(2, ['I', 'J', 'K', 'L'], r, [1, 3])}</div>`,
       `<div class="pg-body">${rvFace(3, ['I', 'J', 'K', 'L'], r)}${rvWrite(4, ['I', 'J', 'K', 'L'], col, 0)}</div>`
     ] },
     P: { num: 4, letters: ['M', 'N', 'O', 'P'], unit: 4, build: (r, col) => [
-      `<div class="pg-body">${rvBanner(4, ['M', 'N', 'O', 'P'], 'Picture review')}${rvSame(1, ['M', 'N', 'O', 'P'], r, [0, 3])}${rvCircle(2, ['M', 'N', 'O', 'P'], r, 0)}</div>`,
+      `<div class="pg-body">${rvBanner(4, ['M', 'N', 'O', 'P'], 'Picture review')}${rvGapBox(1, ['M', 'N', 'O', 'P'], ['pig', 'owl', 'moon', 'nest'])}${rvCircle(2, ['M', 'N', 'O', 'P'], r, 1)}</div>`,
       `<div class="pg-body">${rvOdd(3, ['M', 'N', 'O', 'P'], r)}${rvWrite(4, ['M', 'N', 'O', 'P'], col, 1)}</div>`
     ] },
     T: { num: 5, letters: ['Q', 'R', 'S', 'T'], unit: 4, build: (r, col) => [
-      `<div class="pg-body">${rvBanner(5, ['Q', 'R', 'S', 'T'], 'Picture review')}${rvFace(1, ['Q', 'R', 'S', 'T'], r)}${rvMatch(2, ['Q', 'R', 'S', 'T'], r, 0)}</div>`,
+      `<div class="pg-body">${rvBanner(5, ['Q', 'R', 'S', 'T'], 'Picture review')}${rvGapBox(1, ['Q', 'R', 'S', 'T'], ['tree', 'sun', 'queen', 'ring'])}${rvMatch(2, ['Q', 'R', 'S', 'T'], r, 1)}</div>`,
       `<div class="pg-body">${rvCircle(3, ['Q', 'R', 'S', 'T'], r, 1)}${rvOdd(4, ['Q', 'R', 'S', 'T'], r)}</div>`
     ] },
     X: { num: 6, letters: ['U', 'V', 'W', 'X'], unit: 5, build: (r, col) => [
-      `<div class="pg-body">${rvBanner(6, ['U', 'V', 'W', 'X'], 'Picture review')}${rvOdd(1, ['U', 'V', 'W', 'X'], r)}${rvWrite(2, ['U', 'V', 'W', 'X'], col, 0)}</div>`,
+      `<div class="pg-body">${rvBanner(6, ['U', 'V', 'W', 'X'], 'Picture review')}${rvGapBox(1, ['U', 'V', 'W', 'X'], [['fox', 'x'], 'web', 'umbrella', 'van'])}${rvWrite(2, ['U', 'V', 'W', 'X'], col, 1)}</div>`,
       `<div class="pg-body">${rvMatch(3, ['U', 'V', 'W', 'X'], r, 1)}${rvCircle(4, ['U', 'V', 'W', 'X'], r, 0)}</div>`
     ] },
     Z: { num: 7, letters: ['Y', 'Z'], unit: 5, title: 'Final review · Y–Z & A–Z', build: (r) => [
-      `<div class="pg-body">${rvBanner(7, ['Y', 'Z'], 'A–Z review')}${rvCircle(1, ['Y', 'Z', 'A', 'S'], r, 0)}${rvMissingAZ(2)}</div>`,
+      `<div class="pg-body">${rvBanner(7, ['Y', 'Z'], 'A–Z review')}${rvGapBox(1, ['Y', 'Z', 'A', 'S'], ['sun', 'apple', 'zebra', 'yak'])}${rvMissingAZ(2)}</div>`,
       `<div class="pg-body">${rvBoardGame(3)}</div>`
     ] }
   };

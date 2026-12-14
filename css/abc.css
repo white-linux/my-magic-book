@@ -147,6 +147,7 @@
 .rvg-cell.br{padding-left:52px}
 .rvg-cell img{flex:1;min-height:0;width:100%;max-width:146px;height:0;object-fit:contain}
 .rvg-w{flex:none;display:inline-flex;align-items:baseline;gap:4px;font:600 24px/1.1 'Fredoka',var(--f-head);color:var(--navy)}
+.rvg-w.rvg-w-sm{font-size:20px;gap:2.5px}
 .rvg-gap{position:relative;display:inline-flex;align-items:baseline;justify-content:center;min-width:1.05em;margin-right:2px;line-height:1.1}
 .rvg-gap::after{content:"";position:absolute;left:0;right:0;bottom:.1em;height:2.4px;border-radius:2px;background:var(--c)}
 .rvg-gap b{color:var(--c);font-weight:700;opacity:0}
