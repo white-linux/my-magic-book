@@ -111,25 +111,42 @@
       <line x1="0" x2="${W}" y1="${f(base)}" y2="${f(base)}" class="l3"/><line x1="0" x2="${W}" y1="${f(desc)}" y2="${f(desc)}" class="l1"/>${g}</svg>`;
   }
 
-  // 4-line handwriting row for a whole cursive word: the first letter is one dotted line to trace,
-  // the other letters are already written. Letters sit on the font's own advances, so they join naturally.
-  function writeCurWordRow(word, color, opts = {}) {
-    const W = opts.w || 520, pad = 3, gap = opts.gap ?? 34, room = opts.room ?? 350;
+  // 4-line handwriting row for 1 or 2 cursive words, fully dotted (single-line strokes) for tracing,
+  // with free space after each word so the child can write it on their own.
+  function writeCurWordRow(words, color, opts = {}) {
+    const list = Array.isArray(words) ? words : [words];
+    const W = opts.w || 520, pad = 3, gap = opts.gap ?? 30, leftPad = 14, rightPad = 10;
     const low = (ch) => CUR[ch.toUpperCase()].low;
-    let asc = CXH * 1.8, dsc = CXH * .62, pen = 0, x0 = 0, x1 = 0;
-    const pos = [...word].map((ch, i) => {
-      const bb = low(ch).bb, x = pen + CADV[ch][0];
-      asc = Math.max(asc, -bb[1] * CS + 1); dsc = Math.max(dsc, bb[3] * CS + 1);
-      pen += CADV[ch][1] + (i ? 0 : 1.8);               // a little air after the letter to trace
-      x0 = i ? Math.min(x0, x) : x; x1 = Math.max(x1, x + bb[2]);
-      return x;
+    let asc = CXH * 1.8, dsc = CXH * .62;
+    const built = list.map((word) => {
+      let pen = 0, x0 = 0, x1 = 0;
+      const pos = [...word].map((ch, i) => {
+        const bb = low(ch).bb, x = pen + CADV[ch][0];
+        asc = Math.max(asc, -bb[1] * CS + 1); dsc = Math.max(dsc, bb[3] * CS + 1);
+        pen += CADV[ch][1] + 0.6;
+        x0 = i ? Math.min(x0, x) : x; x1 = Math.max(x1, x + bb[2]);
+        return x;
+      });
+      const svg = [...word].map((ch, i) => `<g transform="translate(${(pos[i] - x0).toFixed(2)} 0)"><path d="${low(ch).s}" fill="none" stroke="${color}" stroke-width="${(1.9 / CS).toFixed(2)}" stroke-dasharray="${(1.5 / CS).toFixed(2)} ${(3.3 / CS).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round"/></g>`).join('');
+      return { wpx: (x1 - x0) * CS, svg };
     });
-    const wpx = (x1 - x0) * CS, n = Math.max(3, Math.min(5, Math.floor((room + gap) / (wpx + gap))));
     const top = pad, base = top + asc, mid = base - CXH, desc = base + dsc, H = desc + pad, f = (v) => v.toFixed(1);
-    const one = [...word].map((ch, i) => `<g transform="translate(${(pos[i] - x0).toFixed(2)} 0)">${i
-      ? `<path d="${low(ch).d}" fill="${color}"/>`
-      : `<path d="${low(ch).s}" fill="none" stroke="${color}" stroke-width="${(2 / CS).toFixed(2)}" stroke-dasharray="${(1.5 / CS).toFixed(2)} ${(3.4 / CS).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round"/>`}</g>`).join('');
-    const g = Array.from({ length: n }, (_, i) => `<g transform="translate(${f(14 + i * (wpx + gap))} ${f(base)}) scale(${CS.toFixed(4)})">${one}</g>`).join('');
+    const usable = W - leftPad - rightPad;
+    let g = '';
+    if (built.length === 1) {
+      const b = built[0], n = Math.max(3, Math.min(4, Math.floor((330 + gap) / (b.wpx + gap))));
+      g = Array.from({ length: n }, (_, i) => `<g transform="translate(${f(leftPad + i * (b.wpx + gap))} ${f(base)}) scale(${CS.toFixed(4)})">${b.svg}</g>`).join('');
+    } else {
+      const [b1, b2] = built;
+      const sumW = b1.wpx + b2.wpx, free = Math.max(40, usable - sumW);
+      const z1 = b1.wpx + free * (b1.wpx / sumW);
+      const x1 = leftPad, x2 = leftPad + z1;
+      const n1 = (2 * b1.wpx + 22 <= z1 * 0.62) ? 2 : 1;
+      const z2 = usable - z1;
+      const n2 = (2 * b2.wpx + 22 <= z2 * 0.62) ? 2 : 1;
+      for (let i = 0; i < n1; i++) g += `<g transform="translate(${f(x1 + i * (b1.wpx + 22))} ${f(base)}) scale(${CS.toFixed(4)})">${b1.svg}</g>`;
+      for (let i = 0; i < n2; i++) g += `<g transform="translate(${f(x2 + i * (b2.wpx + 22))} ${f(base)}) scale(${CS.toFixed(4)})">${b2.svg}</g>`;
+    }
     return `<svg class="wrow" viewBox="0 0 ${W} ${f(H)}" width="${W}" height="${f(H)}">
       <line x1="0" x2="${W}" y1="${f(top)}" y2="${f(top)}" class="l1"/><line x1="0" x2="${W}" y1="${f(mid)}" y2="${f(mid)}" class="l2"/>
       <line x1="0" x2="${W}" y1="${f(base)}" y2="${f(base)}" class="l3"/><line x1="0" x2="${W}" y1="${f(desc)}" y2="${f(desc)}" class="l1"/>${g}</svg>`;
@@ -483,11 +500,14 @@
     return [it, ...Array(n - 1).fill({ ...it, trace: 1 })];
   };
 
-  // Task 3 row 5 (starting from C): shortest simple kid-friendly word; only its first letter is traced by dots
+  // Task 2 row 5 (C–Z): teacher's cumulative-letter cursive words to trace by dots
   const T2_WORD = {
-    C: 'cat', D: 'dog', E: 'egg', F: 'fox', G: 'girl', H: 'hen', I: 'ink', J: 'jam',
-    K: 'kid', L: 'leg', M: 'man', N: 'nest', O: 'ox', P: 'pen', Q: 'quiz', R: 'red',
-    S: 'sun', T: 'ten', U: 'ugly', V: 'van', W: 'wind', Y: 'year', Z: 'zoo'
+    C: ['cab'], D: ['bad'], E: ['bed'], F: ['face', 'fade'], G: ['bag', 'age'],
+    H: ['head', 'beach'], I: ['hide', 'idea'], J: ['jab'], K: ['cake', 'bike'],
+    L: ['child', 'like'], M: ['make', 'game'], N: ['name', 'nine'], O: ['old', 'dog'],
+    P: ['page', 'gap'], Q: ['quick', 'queen'], R: ['bird', 'bread'], S: ['soap', 'kiss'],
+    T: ['team', 'train'], U: ['cup', 'umbrella'], V: ['vase', 'live'], W: ['wolf', 'now'],
+    X: ['fox', 'box'], Y: ['boy', 'yellow'], Z: ['lazy', 'zoo']
   };
 
   // Filled Task 1 (pictures) & Task 4 (circle words) data; letters not listed render empty templates
