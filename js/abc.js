@@ -646,7 +646,7 @@
   const T4_DATA = {
     A: ['age', 'August', 'April', 'name', 'face', 'tea', 'sea', 'banana'],
     B: ['baby', 'Baku', 'brother', 'hobby', 'rabbit', 'table', 'comb', 'thumb'],
-    C: ['child', 'city', 'class', 'clock', 'cake', 'care', 'clever', 'call', 'cloud', 'cousin', 'crayon', 'can', 'chess', 'chicken'],
+    C: ['can', 'child', 'cloud', 'bicycle', 'clock', 'music', 'magic', 'topic'],
     D: ['daughter', 'day', 'December', 'dream', 'drink', 'draw', 'drive'],
     E: ['evening', 'engineer', 'enjoy', 'equal', 'exit'],
     F: ['face', 'father', 'favourite', 'February', 'food', 'Friday', 'five', 'fix', 'four', 'freeze', 'friend', 'funny', 'feel', 'fog', 'frost', 'form', 'fond'],
