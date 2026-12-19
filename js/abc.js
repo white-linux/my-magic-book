@@ -649,7 +649,7 @@
     C: ['can', 'child', 'cloud', 'bicycle', 'clock', 'music', 'magic', 'topic'],
     D: ['December', 'day', 'daughter', 'soldier', 'study', 'world', 'friend', 'old'],
     E: ['Evening', 'engineer', 'enjoy', 'dream', 'feel', 'clever', 'care', 'cake'],
-    F: ['face', 'father', 'favourite', 'February', 'food', 'Friday', 'five', 'fix', 'four', 'freeze', 'friend', 'funny', 'feel', 'fog', 'frost', 'form', 'fond'],
+    F: ['February', 'Friday', 'father', 'before', 'after', 'leaf', 'scarf', 'wolf'],
     G: ['game', 'grade', 'grow', 'good', 'goodbye', 'goose'],
     H: ['habit', 'hate', 'hello', 'hobby', 'happy', 'have'],
     I: [],
