@@ -656,7 +656,7 @@
     J: ['January', 'June', 'July', 'job', 'joy', 'joke', 'pyjamas', 'subject'],
     K: ['keep', 'know', 'skill', 'take', 'like', 'drink', 'speak', 'bark'],
     L: ['live', 'love', 'learn', 'class', 'play', 'balloon', 'call', 'pencil'],
-    M: ['March', 'May', 'Monday', 'month', 'mother', 'make', 'meet', 'milk', 'mix', 'morning'],
+    M: ['March', 'Monday', 'May', 'mother', 'summer', 'autumn', 'swim', 'team'],
     N: ['name', 'night', 'nine', 'November', 'next', 'noon', 'nature'],
     O: ['October', 'old'],
     P: ['parent', 'paw', 'purple', 'parrot', 'person', 'pink', 'play', 'please', 'puzzle', 'pupil', 'pencil', 'pilot', 'paint', 'pet', 'puppy'],
