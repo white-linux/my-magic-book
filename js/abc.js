@@ -650,7 +650,7 @@
     D: ['December', 'day', 'daughter', 'soldier', 'study', 'world', 'friend', 'old'],
     E: ['Evening', 'engineer', 'enjoy', 'dream', 'feel', 'clever', 'care', 'cake'],
     F: ['February', 'Friday', 'father', 'before', 'after', 'leaf', 'scarf', 'wolf'],
-    G: ['game', 'grade', 'grow', 'good', 'goodbye', 'goose'],
+    G: ['goodbye', 'grow', 'grade', 'language', 'night', 'morning', 'spring', 'fog'],
     H: ['habit', 'hate', 'hello', 'hobby', 'happy', 'have'],
     I: [],
     J: ['January', 'job', 'July', 'jump', 'June', 'jazz'],
