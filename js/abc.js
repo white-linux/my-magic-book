@@ -655,7 +655,7 @@
     I: ['ill', 'idea', 'invite', 'milk', 'paint', 'city', 'ski', 'taxi'],
     J: ['January', 'June', 'July', 'job', 'joy', 'joke', 'pyjamas', 'subject'],
     K: ['keep', 'know', 'skill', 'take', 'like', 'drink', 'speak', 'bark'],
-    L: ['letter', 'lion', 'language', 'lazy', 'let', 'like', 'live', 'love', 'learn'],
+    L: ['live', 'love', 'learn', 'class', 'play', 'balloon', 'call', 'pencil'],
     M: ['March', 'May', 'Monday', 'month', 'mother', 'make', 'meet', 'milk', 'mix', 'morning'],
     N: ['name', 'night', 'nine', 'November', 'next', 'noon', 'nature'],
     O: ['October', 'old'],
