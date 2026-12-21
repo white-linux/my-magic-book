@@ -658,18 +658,18 @@
     L: ['live', 'love', 'learn', 'class', 'play', 'balloon', 'call', 'pencil'],
     M: ['March', 'Monday', 'May', 'mother', 'summer', 'autumn', 'swim', 'team'],
     N: ['name', 'night', 'nine', 'November', 'next', 'noon', 'nature'],
-    O: ['October', 'old'],
-    P: ['parent', 'paw', 'purple', 'parrot', 'person', 'pink', 'play', 'please', 'puzzle', 'pupil', 'pencil', 'pilot', 'paint', 'pet', 'puppy'],
-    Q: ['queen', 'quick', 'quiet', 'quiz'],
-    R: ['red', 'rest', 'relax'],
-    S: ['Saturday', 'September', 'sister', 'son', 'Sunday', 'school', 'see', 'sell', 'size', 'soon', 'spring', 'square', 'study', 'subject', 'summer', 'sunny', 'season', 'soldier', 'speak', 'skill', 'science', 'sport', 'sheep'],
-    T: ['take', 'Thursday', 'Tuesday', 'twenty', 'text', 'thing', 'three', 'too', 'two', 'teacher', 'team'],
-    U: ['uncle', 'unique'],
-    V: ['vacation', 'village'],
-    W: ['Wednesday', 'week', 'winter', 'when', 'where', 'wind', 'work', 'world', 'weather', 'want'],
-    X: [],
-    Y: ['year', 'young'],
-    Z: []
+    O: ['October', 'form', 'frost', 'good', 'soon', 'too', 'school', 'food'],
+    P: ['parent', 'pet', 'person', 'happy', 'sport', 'jump', 'sleep', 'cap'],
+    Q: ['queen', 'quick', 'quiet', 'square', 'squeeze', 'liquid', 'squash', 'squad'],
+    R: ['rest', 'relax', 'remember', 'army', 'art', 'draw', 'drive', 'water'],
+    S: ['Saturday', 'Sunday', 'September', 'son', 'sister', 'season', 'kiss', 'miss'],
+    T: ['Tuesday', 'Thursday', 'teacher', 'letter', 'let', 'habit', 'winter', 'meet'],
+    U: ['uncle', 'aunt', 'unique', 'fun', 'luck', 'hug', 'flu', 'you'],
+    V: ['vacation', 'village', 'movie', 'give', 'oven', 'cave', 'wave', 'stove'],
+    W: ['Wednesday', 'work', 'week', 'want', 'blow', 'new', 'tower', 'awake'],
+    X: ['mix', 'fix', 'next', 'text', 'exit', 'box', 'ox', 'xerox'],
+    Y: ['year', 'young', 'yawn', 'yesterday', 'gym', 'style', 'fly', 'cry'],
+    Z: ['freeze', 'lazy', 'puzzle', 'prize', 'crazy', 'cozy', 'lizard', 'pizza']
   };
 
   // letter spreads + interleaved reviews
