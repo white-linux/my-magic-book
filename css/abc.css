@@ -442,15 +442,27 @@
 .mb-star{position:absolute;right:12px;top:12px;width:40px;height:40px}
 .mb-star path{fill:#fff;stroke:#F5B700;stroke-width:2.2;stroke-linejoin:round}
 .show-answers .mb-star path{fill:#FFD84D}
-.mb-mix{flex:1;display:flex;flex-direction:column;gap:18px;padding-bottom:20px}
-.mb-mr{flex:1;display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:center;background:#fff;border-radius:24px;box-shadow:0 0 0 3px var(--k);padding:14px 18px 14px 14px}
+.mb-mix{display:flex;flex-direction:column;gap:12px;margin-bottom:16px}
+.mb-mr{display:grid;grid-template-columns:104px 1fr;gap:14px;align-items:center;background:#fff;border-radius:22px;box-shadow:0 0 0 3px var(--k);padding:10px 18px 10px 10px}
 .mb-part{height:100%;border-radius:999px;background:var(--kp);box-shadow:0 0 0 2.5px var(--k);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
-.mb-part img{width:100px;height:80px;object-fit:contain}
-.mb-part b{font:600 30px/1 'Fredoka',var(--f-head);color:var(--k)}
+.mb-part img{width:70px;height:52px;object-fit:contain}
+.mb-part b{font:600 24px/1 'Fredoka',var(--f-head);color:var(--k)}
 .mb-lines{display:flex;flex-direction:column;justify-content:space-around;height:100%;gap:10px}
 .mb-l{display:grid;grid-template-columns:118px 22px 1fr;align-items:end;gap:6px}
-.mb-l .mx{display:grid;place-items:center;height:56px;border-radius:14px;border:2.5px solid var(--k);background:var(--kp);font:600 26px/1 'Fredoka',var(--f-head);color:var(--ink);letter-spacing:.03em}
-.mb-l .ar{font:700 26px/56px var(--f-head);color:var(--k);text-align:center}
-.mb-l .wl{height:56px;border-bottom:2.5px solid #C9D2E6;position:relative}
-.mb-l .wl .ans{position:absolute;left:10px;bottom:6px;font:600 30px/1 'Fredoka',var(--f-head);color:var(--k);opacity:0;transition:opacity .3s}
+.mb-l .mx{display:grid;place-items:center;height:46px;border-radius:14px;border:2.5px solid var(--k);background:var(--kp);font:600 26px/1 'Fredoka',var(--f-head);color:var(--ink);letter-spacing:.03em}
+.mb-l .ar{font:700 24px/46px var(--f-head);color:var(--k);text-align:center}
+.mb-l .wl{height:46px;border-bottom:2.5px solid #C9D2E6;position:relative}
+.mb-l .wl .ans{position:absolute;left:10px;bottom:5px;font:600 27px/1 'Fredoka',var(--f-head);color:var(--k);opacity:0;transition:opacity .3s}
 .show-answers .mb-l .wl .ans{opacity:1}
+
+/* task 3: match body part -> word with an arrow */
+.mb-match{display:grid;grid-template-columns:170px 1fr 130px;background:#fff;border-radius:22px;box-shadow:0 0 0 3px #F5A300;padding:12px 16px;margin-bottom:6px}
+.mm-col{display:flex;flex-direction:column;gap:8px}
+.mm-l,.mm-r{height:52px;position:relative;display:flex;align-items:center;border-radius:14px;border:2.5px solid #F5A300;background:#FFF4D9;font:600 26px/1 'Fredoka',var(--f-head);color:var(--ink)}
+.mm-l{gap:8px;padding:0 10px 0 6px}.mm-l img{width:52px;height:42px;object-fit:contain}.mm-l b{font-weight:600}
+.mm-r{justify-content:center;background:#fff}
+.mm-l i,.mm-r i{position:absolute;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:#F5A300}
+.mm-l i{right:-7px}.mm-r i{left:-7px}
+.mm-ans{width:100%;height:calc(4 * 52px + 3 * 8px);opacity:0;transition:opacity .3s}
+.mm-ans line{stroke:#F5A300;stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.show-answers .mm-ans{opacity:1}
