@@ -422,8 +422,8 @@
 .ap-seg .ap-ipa.long{font-size:9.8px;letter-spacing:-.02em}
 
 /* My Body spread (left: look and say, right: the teacher's eye task) */
-.mb-eye{flex:1;display:flex;align-items:center;justify-content:center;padding:0 0 40px}
-.mb-bp{--kc:#EF4A36;--kp:#FFE9E5;--kd:#C2321F;position:relative;width:100%;height:520px;display:grid;grid-template-columns:140px 1fr;border-radius:24px;background:#fff;box-shadow:0 0 0 3px var(--kc),0 7px 0 0 var(--kp);overflow:hidden}
+.mb-eye{display:flex;justify-content:center;margin-bottom:18px}
+.mb-bp{--kc:#EF4A36;--kp:#FFE9E5;--kd:#C2321F;position:relative;width:100%;height:372px;display:grid;grid-template-columns:140px 1fr;border-radius:24px;background:#fff;box-shadow:0 0 0 3px var(--kc),0 7px 0 0 var(--kp);overflow:hidden}
 .mb-h{background:linear-gradient(180deg,var(--kp),#fff);border-right:3px solid var(--kc);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
 .mb-h .pic{width:122px;height:96px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--kp);display:grid;place-items:center;overflow:hidden}
 .mb-h .pic img{width:112%;height:112%;object-fit:contain}
@@ -466,3 +466,18 @@
 .mm-ans{width:100%;height:calc(4 * 52px + 3 * 8px);opacity:0;transition:opacity .3s}
 .mm-ans line{stroke:#F5A300;stroke-width:3;stroke-linecap:round;vector-effect:non-scaling-stroke}
 .show-answers .mm-ans{opacity:1}
+
+/* task 4: hand or leg? picture rows + word bank */
+.mb-hl{display:grid;grid-template-columns:1fr 112px;gap:12px}
+.hl-t{display:flex;flex-direction:column;gap:10px}
+.hl-g{display:grid;grid-template-columns:86px 1fr;gap:10px;background:#fff;border-radius:20px;box-shadow:0 0 0 3px var(--k);padding:8px 14px 8px 8px}
+.hl-p{border-radius:16px;background:var(--kp);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.hl-p img{width:70px;height:54px;object-fit:contain}.hl-p b{font:600 24px/1 'Fredoka',var(--f-head);color:var(--k)}
+.hl-rows{display:flex;flex-direction:column;gap:2px}
+.hl-r{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:end;height:58px}
+.hl-r img{width:84px;height:58px;object-fit:contain}
+.hl-r .wl{height:46px;border-bottom:2.5px solid #C9D2E6;position:relative}
+.hl-r .wl .ans{position:absolute;left:10px;bottom:5px;font:600 27px/1 'Fredoka',var(--f-head);color:var(--k);opacity:0;transition:opacity .3s}
+.show-answers .hl-r .wl .ans{opacity:1}
+.hl-bank{border-radius:20px;border:2.5px dashed #F5A300;background:#FFF8E6;display:flex;flex-direction:column;justify-content:space-evenly;align-items:center;padding:8px 0}
+.hl-bank span{font:600 25px/1 'Fredoka',var(--f-head);color:var(--ink)}

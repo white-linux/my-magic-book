@@ -15,7 +15,7 @@
   const RAIN = ['#EF4A36', '#FF9F43', '#F5B700', '#22B26A', '#1FA7E0', '#2D6BEF', '#7C4DFF', '#E2408A'];
   const seedRnd = (a) => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   const slug = (w) => w.replace(/ /g, '-');
-  const pic = (w) => `img/abc-svg/${slug(w)}.svg?v=20261274`;
+  const pic = (w) => `img/abc-svg/${slug(w)}.svg?v=20261275`;
   const ALLW = LET.flatMap((L) => WORDS[L].map((w) => ({ w, L })));
 
   // Short, concrete, kindergarten & 1st-grade words (ages 5–7) for Task 3 ("Find and circle")
@@ -806,23 +806,32 @@
   // task 2 from the teacher's second sketch: two letters swapped, children write the word correctly (his spellings kept)
   const MIXW = [['ear', [['hera', 'hear'], ['lisnet', 'listen']]], ['nose', [['sllem', 'smell'], ['breahte', 'breathe']]]];
   const EYE = ['see', 'look', 'watch', 'cry'], EYE_MIX = [2, 0, 3, 1], EYE_BALL = ['#EF4A36', '#22B26A', '#2D6BEF', '#F5A300'];
+  // task 2 (Valeh, 24 Dec 18:27 sketch + voice note): draw an arrow from the body part to the word; right column in his order
+  const MATCH_L = ['eye', 'ear', 'mouth', 'lip'], MATCH_R = ['hear', 'kiss', 'see', 'eat'], MATCH_OK = { eye: 'see', ear: 'hear', mouth: 'eat', lip: 'kiss' };
   add('body', `<div class="pg-body">${exH(1, 'Find the missing letter in the circle. Write it. Colour the star.')}
     <div class="mb-eye"><div class="mb-bp"><div class="mb-h"><span class="pic"><img src="${pic('eye')}" alt=""></span><b>eye</b></div>
       <div class="mb-x">${EYE.map((w) => `<div class="q"><span class="slot"><span class="ans">${w[0]}</span></span>${w.slice(1)}</div>`).join('')}
         <div class="mb-c">${EYE_MIX.map((j, k) => `<span style="background:${EYE_BALL[k]}">${EYE[j][0]}</span>`).join('')}</div></div>
-      <svg class="mb-star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5-4.9-4.6 6.6-.8z"/></svg></div></div></div>`,
-    { head: 'Body parts' });
-  // task 3 (Valeh, 24 Dec 18:27 sketch + voice note): draw an arrow from the body part to the word; right column in his order
-  const MATCH_L = ['eye', 'ear', 'mouth', 'lip'], MATCH_R = ['hear', 'kiss', 'see', 'eat'], MATCH_OK = { eye: 'see', ear: 'hear', mouth: 'eat', lip: 'kiss' };
-  add('body2', `<div class="pg-body">
-    ${exH(2, 'Two letters are mixed up. Write the words correctly.')}
-    <div class="mb-mix">${MIXW.map(([part, rows], i) => `<div class="mb-mr" style="--k:${['#22B26A', '#2D6BEF'][i]};--kp:${['#E3F7EA', '#E4EDFF'][i]}">
-      <div class="mb-part"><img src="${pic(part)}" alt=""><b>${part}</b></div>
-      <div class="mb-lines">${rows.map(([mx, ok]) => `<div class="mb-l"><span class="mx">${mx}</span><span class="ar">→</span><span class="wl"><span class="ans">${ok}</span></span></div>`).join('')}</div></div>`).join('')}</div>
-    ${exH(3, 'Draw an arrow from the body part to the word.')}
+      <svg class="mb-star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.5L12 17.2l-5.9 3.2 1.3-6.5-4.9-4.6 6.6-.8z"/></svg></div></div>
+    ${exH(2, 'Draw an arrow from the body part to the word.')}
     <div class="mb-match"><div class="mm-col">${MATCH_L.map((w) => `<div class="mm-l"><img src="${pic(w)}" alt=""><b>${w}</b><i></i></div>`).join('')}</div>
       <svg class="mm-ans" viewBox="0 0 100 232" preserveAspectRatio="none">${MATCH_L.map((w, i) => { const j = MATCH_R.indexOf(MATCH_OK[w]); return `<line x1="2" y1="${26 + 60 * i}" x2="98" y2="${26 + 60 * j}"/>`; }).join('')}</svg>
       <div class="mm-col">${MATCH_R.map((w) => `<div class="mm-r"><i></i>${w}</div>`).join('')}</div></div></div>`,
+    { head: 'Body parts' });
+  // task 4 (Valeh, 24 Dec 18:58 sketch + voice note): hand or leg? small action picture in each row, children write the word from the bank
+  const HL = [['hand', ['take', 'put', 'hold']], ['leg', ['go', 'run', 'stand']]], HL_BANK = ['take', 'go', 'put', 'run', 'hold', 'stand'];
+  add('body2', `<div class="pg-body">
+    ${exH(3, 'Two letters are mixed up. Write the words correctly.')}
+    <div class="mb-mix">${MIXW.map(([part, rows], i) => `<div class="mb-mr" style="--k:${['#22B26A', '#2D6BEF'][i]};--kp:${['#E3F7EA', '#E4EDFF'][i]}">
+      <div class="mb-part"><img src="${pic(part)}" alt=""><b>${part}</b></div>
+      <div class="mb-lines">${rows.map(([mx, ok]) => `<div class="mb-l"><span class="mx">${mx}</span><span class="ar">→</span><span class="wl"><span class="ans">${ok}</span></span></div>`).join('')}</div></div>`).join('')}</div>
+
+    ${exH(4, 'Hand or leg? Look at the picture. Write the word.')}
+    <div class="mb-hl"><div class="hl-t">${HL.map(([part, ws], i) => `<div class="hl-g" style="--k:${['#2D6BEF', '#EF4A36'][i]};--kp:${['#E4EDFF', '#FFE9E5'][i]}">
+      <div class="hl-p"><img src="${pic(part)}" alt=""><b>${part}</b></div>
+      <div class="hl-rows">${ws.map((w) => `<div class="hl-r"><img src="${pic(w)}" alt=""><span class="wl"><span class="ans">${w}</span></span></div>`).join('')}</div></div>`).join('')}</div>
+      <div class="hl-bank">${HL_BANK.map((w) => `<span>${w}</span>`).join('')}</div></div>
+  </div>`,
     { head: 'Body parts' });
 
   // certificate (even left page facing IBC)
@@ -867,7 +876,7 @@
     toc.push({ t: 'Certificate', p: P.length });
     return {
       pages, cover: old.cover, toc,
-      stats: { words: ALLW.length, exercises: 2 * 4 + 24 * 5 + 29, pages: pages.length }
+      stats: { words: ALLW.length, exercises: 2 * 4 + 24 * 5 + 30, pages: pages.length }
     };
   };
 })();
