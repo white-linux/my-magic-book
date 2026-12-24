@@ -420,3 +420,41 @@
 .ap-seg .ap-cu svg{display:block;max-width:100%}
 .ap-seg .ap-ipa{background:#FAFBFD;font:700 12.5px/1 'NotoIPA','Noto Sans',sans-serif;color:#3A4A73;white-space:nowrap}
 .ap-seg .ap-ipa.long{font-size:9.8px;letter-spacing:-.02em}
+
+/* My Body spread (left: look and say, right: the teacher's eye task) */
+.mb-grid{flex:1;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr);gap:12px;margin-top:6px}
+.mb-card{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:#fff;border-radius:20px;box-shadow:0 0 0 2.5px color-mix(in srgb,var(--k) 35%,#fff);padding:6px}
+.mb-card img{width:100%;height:118px;object-fit:contain}
+.mb-card b{font:600 22px/1 'Fredoka',var(--f-head);color:var(--k)}
+.mb-eye{display:flex;justify-content:center;padding:4px 0 6px}
+.mb-bp{--kc:#EF4A36;--kp:#FFE9E5;--kd:#C2321F;position:relative;width:100%;height:330px;display:grid;grid-template-columns:128px 1fr;border-radius:24px;background:#fff;box-shadow:0 0 0 3px var(--kc),0 7px 0 0 var(--kp);overflow:hidden}
+.mb-h{background:linear-gradient(180deg,var(--kp),#fff);border-right:3px solid var(--kc);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.mb-h .pic{width:104px;height:82px;border-radius:50%;background:#fff;box-shadow:0 0 0 3px var(--kp);display:grid;place-items:center;overflow:hidden}
+.mb-h .pic img{width:112%;height:112%;object-fit:contain}
+.mb-h b{font:600 30px/1 'Fredoka',var(--f-head);color:var(--kd)}
+.mb-x{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+.mb-x>.q{display:flex;align-items:center;gap:3px;font:500 36px/1 'Fredoka',var(--f-head);color:var(--ink)}
+.mb-x>.q:nth-child(odd){padding-left:20px;border-right:2.5px dashed var(--kc)}
+.mb-x>.q:nth-child(even){justify-content:flex-end;padding-right:20px}
+.mb-x>.q:nth-child(-n+2){border-bottom:2.5px dashed var(--kc)}
+.mb-x>.q:nth-child(1),.mb-x>.q:nth-child(4){background:color-mix(in srgb,var(--kp) 45%,#fff)}
+.mb-x .slot{display:inline-grid;place-items:center;width:46px;height:52px;border-radius:12px;border:2.5px solid var(--kc);background:#fff}
+.mb-x .slot .ans{font:600 33px/1 'Fredoka',var(--f-head);color:var(--kd);opacity:0;transition:opacity .3s}
+.show-answers .mb-x .slot .ans{opacity:1}
+.mb-c{position:absolute;left:50%;top:50%;width:104px;height:104px;margin:-52px 0 0 -52px;border-radius:50%;background:var(--kp);box-shadow:0 0 0 3px var(--kc),0 0 0 10px #fff;display:grid;grid-template-columns:1fr 1fr;padding:11px;gap:5px;z-index:2}
+.mb-c span{display:grid;place-items:center;border-radius:50%;color:#fff;font:600 25px/1 'Fredoka',var(--f-head)}
+.mb-star{position:absolute;right:12px;top:12px;width:40px;height:40px}
+.mb-star path{fill:#fff;stroke:#F5B700;stroke-width:2.2;stroke-linejoin:round}
+.show-answers .mb-star path{fill:#FFD84D}
+.mb-mix{flex:1;display:flex;flex-direction:column;gap:12px}
+.mb-mr{flex:1;display:grid;grid-template-columns:128px 1fr;gap:14px;align-items:center;background:#fff;border-radius:22px;box-shadow:0 0 0 3px var(--k);padding:10px 16px 10px 10px}
+.mb-part{height:100%;border-radius:999px;background:var(--kp);box-shadow:0 0 0 2.5px var(--k);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.mb-part img{width:76px;height:56px;object-fit:contain}
+.mb-part b{font:600 24px/1 'Fredoka',var(--f-head);color:var(--k)}
+.mb-lines{display:flex;flex-direction:column;justify-content:space-around;height:100%;gap:10px}
+.mb-l{display:grid;grid-template-columns:118px 24px 1fr;align-items:end;gap:6px}
+.mb-l .mx{display:grid;place-items:center;height:44px;border-radius:12px;border:2.5px solid var(--k);background:var(--kp);font:600 24px/1 'Fredoka',var(--f-head);color:var(--ink);letter-spacing:.03em}
+.mb-l .ar{font:700 22px/44px var(--f-head);color:var(--k);text-align:center}
+.mb-l .wl{height:44px;border-bottom:2.5px solid #C9D2E6;position:relative}
+.mb-l .wl .ans{position:absolute;left:10px;bottom:4px;font:600 26px/1 'Fredoka',var(--f-head);color:var(--k);opacity:0;transition:opacity .3s}
+.show-answers .mb-l .wl .ans{opacity:1}
