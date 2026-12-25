@@ -847,13 +847,24 @@
     [['A', 'What is your favourite colour?'], ['B', 'My favourite colour is ___.', ['red', 'blue', 'green', 'yellow', 'pink', '']]],
     [['A', 'What is your hobby?'], ['B', 'I like ___.', ['painting', 'dancing', 'singing']]]];
   const LM_COL = { red: '#EF4A36', blue: '#2D6BEF', green: '#22B26A', yellow: '#F5B700', pink: '#E2408A' };
-  const lmCard = (lines, n) => `<div class="lm-card" style="--k:${RAIN[(n * 3) % 8]}"><span class="lm-n">${n}</span>${lines.map(([who, tx, opts], i) => `
+  const LM_NAMES = ['John', 'Ted'];   // names stay tick boxes; every other option is a dotted word to trace
+  // dotted single-line word (same MONO strokes as the trace rows), stroke = currentColor
+  const dotWord = (w, sz = 22) => {
+    const s = sz / 100, asc = sz * .74, H = asc + sz * .25 + 2; let x = 1, g = '';
+    for (const ch of w) {
+      const mono = MONO[ch], pr = PRT[ch];
+      if (mono && pr) g += `<g transform="translate(${(x - Math.min(0, pr.bb[0] * s)).toFixed(1)} ${asc.toFixed(1)}) scale(${s.toFixed(4)})"><path d="${mono.d}" fill="none" stroke="currentColor" stroke-width="${(1.7 / s).toFixed(2)}" stroke-dasharray="${(1.1 / s).toFixed(2)} ${(2.7 / s).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round"/>${mono.dot ? `<circle cx="${mono.dot[0]}" cy="${mono.dot[1]}" r="${(1.5 / s).toFixed(2)}" fill="currentColor"/>` : ''}</g>`;
+      x += (window.ABC_FADV[ch] || .5) * sz + sz * .07;
+    }
+    return `<svg class="dw" width="${(x + 1).toFixed(0)}" height="${H.toFixed(0)}" viewBox="0 0 ${(x + 1).toFixed(1)} ${H.toFixed(1)}"><line x1="0" x2="${x.toFixed(1)}" y1="${asc.toFixed(1)}" y2="${asc.toFixed(1)}" class="bl"/>${g}</svg>`;
+  };
+  const lmCard = (lines, n, sz) => `<div class="lm-card" style="--k:${RAIN[(n * 3) % 8]}"><span class="lm-n">${n}</span>${lines.map(([who, tx, opts], i) => `
     <div class="lm-ln ${who === 'A' ? 'a' : 'b'}${i && lines[i - 1][0] === who ? ' same' : ''}"><span class="av"><img src="${pic(who === 'A' ? 'girl' : 'boy')}" alt=""><i>${who}</i></span><span class="tx">${tx.replace('___', '<span class="bl"></span>')}</span></div>${opts ? `
-    <div class="lm-ch">${opts.map((o) => o ? `<span class="c"><i></i>${LM_COL[o] ? `<b style="background:${LM_COL[o]}"></b>` : ''}${o}</span>` : '<span class="c e"><i></i><u></u></span>').join('')}</div>` : ''}`).join('')}</div>`;
-  add('meet', `<div class="pg-body">${exH(1, 'Let’s meet! Read with a friend. Tick ✓ your answer.')}
-    <div class="lm-list">${LM_L.map((d, i) => lmCard(d, i + 1)).join('')}</div></div>`, { head: 'Let’s meet' });
-  add('meet2', `<div class="pg-body">${exH(2, 'Talk with a friend. Tick ✓ your answer or write your own.')}
-    <div class="lm-list">${LM_R.map((d, i) => lmCard(d, i + 5)).join('')}</div></div>`, { head: 'Let’s meet' });
+    <div class="lm-ch">${opts.map((o) => !o ? '<span class="c e"><i></i><u></u></span>' : LM_NAMES.includes(o) ? `<span class="c"><i></i>${o}</span>` : `<span class="c d">${LM_COL[o] ? `<b style="background:${LM_COL[o]}"></b>` : ''}${dotWord(o, sz)}</span>`).join('')}</div>` : ''}`).join('')}</div>`;
+  add('meet', `<div class="pg-body">${exH(1, 'Let’s meet! Read with a friend. Choose your answer and trace it.')}
+    <div class="lm-list">${LM_L.map((d, i) => lmCard(d, i + 1, 31)).join('')}</div></div>`, { head: 'Let’s meet' });
+  add('meet2', `<div class="pg-body">${exH(2, 'Talk with a friend. Trace your answer or write your own.')}
+    <div class="lm-list">${LM_R.map((d, i) => lmCard(d, i + 5, 24)).join('')}</div></div>`, { head: 'Let’s meet' });
 
   // certificate (even left page facing IBC)
   add('cert', `<div class="abc-cert"><div class="cbox"><img src="img/logo.png?v=20261137" alt=""><small>Certificate</small><h1>Well done!</h1>
