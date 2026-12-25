@@ -834,6 +834,27 @@
   </div>`,
     { head: 'Body parts' });
 
+  // Let's meet (teacher's 2-page sketch, 25 Dec): short A/B dialogues; children tick an answer or write their own in the empty box
+  const LM_L = [
+    [['A', 'Hello! Let’s meet. I am ___.', ['John', 'Ted', '']], ['A', 'What is your name?'], ['B', 'Hello! My name is ___.', ['John', 'Ted', '']], ['A', 'Nice to meet you!'], ['B', 'Nice to meet you too!']],
+    [['A', 'How old are you?'], ['B', 'I am ___.', ['four', 'five', 'six']]],
+    [['A', 'Where are you from?'], ['B', 'I am from ___.', ['England', 'Azerbaijan', 'America']]],
+    [['A', 'Where do you live?'], ['B', 'I live in ___.', ['London', 'Baku', 'Washington']]]];
+  const LM_R = [
+    [['A', 'What do you do?'], ['B', 'I am a ___.', ['student', 'preschooler', 'pupil']]],
+    [['A', 'Where do you study?'], ['B', 'I study at ___.', ['college', 'school', 'university']]],
+    [['A', 'What do you want to be?'], ['B', 'When I grow up, I want to be a ___.', ['pilot', 'policeman', 'doctor', 'teacher', 'engineer', '']]],
+    [['A', 'What is your favourite colour?'], ['B', 'My favourite colour is ___.', ['red', 'blue', 'green', 'yellow', 'pink', '']]],
+    [['A', 'What is your hobby?'], ['B', 'I like ___.', ['painting', 'dancing', 'singing']]]];
+  const LM_COL = { red: '#EF4A36', blue: '#2D6BEF', green: '#22B26A', yellow: '#F5B700', pink: '#E2408A' };
+  const lmCard = (lines, n) => `<div class="lm-card" style="--k:${RAIN[(n * 3) % 8]}"><span class="lm-n">${n}</span>${lines.map(([who, tx, opts], i) => `
+    <div class="lm-ln ${who === 'A' ? 'a' : 'b'}${i && lines[i - 1][0] === who ? ' same' : ''}"><span class="av"><img src="${pic(who === 'A' ? 'girl' : 'boy')}" alt=""><i>${who}</i></span><span class="tx">${tx.replace('___', '<span class="bl"></span>')}</span></div>${opts ? `
+    <div class="lm-ch">${opts.map((o) => o ? `<span class="c"><i></i>${LM_COL[o] ? `<b style="background:${LM_COL[o]}"></b>` : ''}${o}</span>` : '<span class="c e"><i></i><u></u></span>').join('')}</div>` : ''}`).join('')}</div>`;
+  add('meet', `<div class="pg-body">${exH(1, 'Let’s meet! Read with a friend. Tick ✓ your answer.')}
+    <div class="lm-list">${LM_L.map((d, i) => lmCard(d, i + 1)).join('')}</div></div>`, { head: 'Let’s meet' });
+  add('meet2', `<div class="pg-body">${exH(2, 'Talk with a friend. Tick ✓ your answer or write your own.')}
+    <div class="lm-list">${LM_R.map((d, i) => lmCard(d, i + 5)).join('')}</div></div>`, { head: 'Let’s meet' });
+
   // certificate (even left page facing IBC)
   add('cert', `<div class="abc-cert"><div class="cbox"><img src="img/logo.png?v=20261137" alt=""><small>Certificate</small><h1>Well done!</h1>
     <p>I know the English alphabet from <b style="color:#EF4A36">A</b> to <b style="color:#2D6BEF">Z</b>!</p>
@@ -873,10 +894,11 @@
       }
     });
     toc.push({ t: 'Body parts', p: first('body'), c: '#EF4A36' });
+    toc.push({ t: 'Let’s meet', p: first('meet'), c: '#2D6BEF' });
     toc.push({ t: 'Certificate', p: P.length });
     return {
       pages, cover: old.cover, toc,
-      stats: { words: ALLW.length, exercises: 2 * 4 + 24 * 5 + 30, pages: pages.length }
+      stats: { words: ALLW.length, exercises: 2 * 4 + 24 * 5 + 32, pages: pages.length }
     };
   };
 })();
