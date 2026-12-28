@@ -15,7 +15,7 @@
   const RAIN = ['#EF4A36', '#FF9F43', '#F5B700', '#22B26A', '#1FA7E0', '#2D6BEF', '#7C4DFF', '#E2408A'];
   const seedRnd = (a) => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   const slug = (w) => w.replace(/ /g, '-');
-  const pic = (w) => `img/abc-svg/${slug(w)}.svg?v=20261275`;
+  const pic = (w) => `img/abc-svg/${slug(w)}.svg?v=20261281`;
   const ALLW = LET.flatMap((L) => WORDS[L].map((w) => ({ w, L })));
 
   // Short, concrete, kindergarten & 1st-grade words (ages 5–7) for Task 3 ("Find and circle")
@@ -854,7 +854,7 @@
     for (const ch of w) {
       const mono = MONO[ch], pr = PRT[ch];
       if (mono && pr) g += `<g transform="translate(${(x - Math.min(0, pr.bb[0] * s)).toFixed(1)} ${asc.toFixed(1)}) scale(${s.toFixed(4)})"><path d="${mono.d}" fill="none" stroke="currentColor" stroke-width="${(1.7 / s).toFixed(2)}" stroke-dasharray="${(1.1 / s).toFixed(2)} ${(2.7 / s).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round"/>${mono.dot ? `<circle cx="${mono.dot[0]}" cy="${mono.dot[1]}" r="${(1.5 / s).toFixed(2)}" fill="currentColor"/>` : ''}</g>`;
-      x += (window.ABC_FADV[ch] || .5) * sz + sz * .07;
+      x += ch === ' ' ? sz * .32 : (window.ABC_FADV[ch] || .5) * sz + sz * .07;
     }
     return `<svg class="dw" width="${(x + 1).toFixed(0)}" height="${H.toFixed(0)}" viewBox="0 0 ${(x + 1).toFixed(1)} ${H.toFixed(1)}"><line x1="0" x2="${x.toFixed(1)}" y1="${asc.toFixed(1)}" y2="${asc.toFixed(1)}" class="bl"/>${g}</svg>`;
   };
@@ -865,6 +865,39 @@
     <div class="lm-list">${LM_L.map((d, i) => lmCard(d, i + 1, 31)).join('')}</div></div>`, { head: 'Let’s meet' });
   add('meet2', `<div class="pg-body">${exH(2, 'Talk with a friend. Trace your answer or write your own.')}
     <div class="lm-list">${LM_R.map((d, i) => lmCard(d, i + 5, 24)).join('')}</div></div>`, { head: 'Let’s meet' });
+
+  // Last tasks from the teacher (28 Dec sketches): more dialogues, my family, tall/short + opposites, feelings
+  const LM_3 = [
+    [['A', 'What do you like?'], ['B', 'I like ___.', ['toys', 'sweets', 'flowers', 'dolls', '']]],
+    [['A', 'What can you do?'], ['B', 'I can ___.', ['dance to music', 'sing a song', 'ride a bike', 'paint pictures', 'play chess', '']]],
+    [['A', 'What bad habits do you have?'], ['B', 'I ___.', ['bite my nails', 'smoke', 'tell lies', '']]]];   // teacher wrote "speak a lie" -> "tell lies"
+  add('meet3', `<div class="pg-body">${exH(3, 'Talk with a friend. Trace your answer or write your own.')}
+    <div class="lm-list lm-3">${LM_3.map((d, i) => lmCard(d, i + 10, 28)).join('')}</div></div>`, { head: 'Let’s meet' });
+
+  const FAM = [['father', ['strong', 'weak']], ['mother', ['kind', 'rude']], ['brother', ['lazy', 'diligent']], ['sister', ['neat', 'untidy']]];   // teacher wrote "sloven" -> "untidy"
+  const FAM_K = ['#2D6BEF', '#E2408A', '#22B26A', '#FF9F43'];
+  const famChip = (w, num) => `<span class="c d">${num ? '<u class="nb"></u>' : ''}${dotWord(w, 28)}${num ? '<em>(s)</em>' : ''}</span>`;
+  add('family', `<div class="pg-body">${exH(4, 'My family. Trace your answer or write your own.')}
+    <div class="fm"><div class="lm-card fm-top" style="--k:#7C4DFF"><img src="${pic('family')}" alt="">
+      <div><div class="fm-s">We are a family of <span class="nbx"></span>!</div>
+      <div class="lm-ch">${famChip('father')}${famChip('mother')}${famChip('brother', 1)}${famChip('sister', 1)}</div></div></div>
+      ${FAM.map(([who, ws], i) => `<div class="lm-card fm-r" style="--k:${FAM_K[i]}"><div class="fm-s">My ${who} is <span class="bl"></span>.</div>
+        <div class="lm-ch">${ws.map((w) => `<span class="c d">${dotWord(w, 28)}</span>`).join('')}<span class="c e"><i></i><u></u></span></div></div>`).join('')}</div></div>`, { head: 'My family' });
+
+  const OPP_L = ['fat', 'pretty', 'kind', 'strong'], OPP_R = ['rude', 'weak', 'ugly', 'thin / slim'], OPP_OK = { fat: 'thin / slim', pretty: 'ugly', kind: 'rude', strong: 'weak' };
+  const wbox = (w) => `<span class="wb"><span class="ans">${w}</span></span>`;
+  add('adj', `<div class="pg-body">${exH(5, 'Look at the pictures. Write <b>tall</b> or <b>short</b>.')}
+    <div class="dp-row">${['tall', 'short'].map((w, i) => `<div class="dp-card" style="--k:${['#22B26A', '#E2408A'][i]}"><img src="${pic(w)}" alt="">${wbox(w)}</div>`).join('')}
+      <div class="hl-bank dp-bank"><span>tall</span><span>short</span></div></div>
+    ${exH(6, 'Find the opposite. Draw a line.')}
+    <div class="mb-match op-match"><div class="mm-col">${OPP_L.map((w) => `<div class="mm-l"><b>${w}</b><i></i></div>`).join('')}</div>
+      <svg class="mm-ans" viewBox="0 0 100 232" preserveAspectRatio="none">${OPP_L.map((w, i) => `<line x1="2" y1="${26 + 60 * i}" x2="98" y2="${26 + 60 * OPP_R.indexOf(OPP_OK[w])}"/>`).join('')}</svg>
+      <div class="mm-col">${OPP_R.map((w) => `<div class="mm-r"><i></i>${w}</div>`).join('')}</div></div></div>`, { head: 'Describing words' });
+
+  const FEEL = [['happy', 'happy'], ['sad', 'sad'], ['angry-face', 'angry'], ['surprised', 'surprised']], FEEL_K = ['#F5A300', '#2D6BEF', '#EF4A36', '#7C4DFF'];
+  add('feel', `<div class="pg-body">${exH(7, 'How do they feel? Write the word.')}
+    <div class="fe-bank">${['happy', 'sad', 'angry', 'surprised'].map((w) => `<span>${w}</span>`).join('')}</div>
+    <div class="fe-grid">${FEEL.map(([img, w], i) => `<div class="dp-card" style="--k:${FEEL_K[i]}"><img src="${pic(img)}" alt="">${wbox(w)}</div>`).join('')}</div></div>`, { head: 'Feelings' });
 
   // certificate (even left page facing IBC)
   add('cert', `<div class="abc-cert"><div class="cbox"><img src="img/logo.png?v=20261137" alt=""><small>Certificate</small><h1>Well done!</h1>
@@ -906,10 +939,13 @@
     });
     toc.push({ t: 'Body parts', p: first('body'), c: '#EF4A36' });
     toc.push({ t: 'Let’s meet', p: first('meet'), c: '#2D6BEF' });
+    toc.push({ t: 'My family', p: first('family'), c: '#7C4DFF' });
+    toc.push({ t: 'Describing words', p: first('adj'), c: '#22B26A' });
+    toc.push({ t: 'Feelings', p: first('feel'), c: '#F5A300' });
     toc.push({ t: 'Certificate', p: P.length });
     return {
       pages, cover: old.cover, toc,
-      stats: { words: ALLW.length, exercises: 2 * 4 + 24 * 5 + 32, pages: pages.length }
+      stats: { words: ALLW.length, exercises: 2 * 4 + 24 * 5 + 37, pages: pages.length }
     };
   };
 })();

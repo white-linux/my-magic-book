@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs><clipPath id="happy-clip"><path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z"/></clipPath></defs>
+  <path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#FFF4D9"/>
+  <ellipse cx="200" cy="262" rx="120" ry="10" fill="#000" opacity=".06"/>
+<ellipse cx="108" cy="164" rx="16" ry="22" fill="#EDB38C"/><ellipse cx="292" cy="164" rx="16" ry="22" fill="#EDB38C"/>
+<circle cx="200" cy="156" r="96" fill="#F5C29B"/>
+<path d="M102 152 C 98 46, 302 34, 298 150 C 260 104, 190 92, 102 152 Z" fill="#5A3520"/>
+<path d="M152 162 Q 166 146 180 162" stroke="#2E2A3A" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M220 162 Q 234 146 248 162" stroke="#2E2A3A" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M160 188 Q 200 242 240 188 Z" fill="#B5523E"/><path d="M178 212 Q 200 228 222 212 Q 200 204 178 212 Z" fill="#FF8A80"/>
+<circle cx="138" cy="186" r="14" fill="#FF9C8A" opacity=".65"/><circle cx="262" cy="186" r="14" fill="#FF9C8A" opacity=".65"/>
+</svg>
