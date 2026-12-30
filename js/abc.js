@@ -369,12 +369,15 @@
   const add = (label, html, o = {}) => P.push({ label, html, ...o });
 
   // 1 · title page
-  add('title', `<div class="abc-title t2">   <!-- title page text from the teacher's sketch, 30 Dec -->
+  add('title', `<div class="abc-title t2">
     <div class="ttl">${[...'Alphabet'].map((c, i) => `<span style="color:${RAIN[i]}">${c}</span>`).join('')}</div>
     <div class="sub2">A book for preschoolers<br>learning the English alphabet</div>
-    <div class="cred"><div class="ed">First Edition</div>
+    <div class="sub">English from scratch</div>
+    <div class="slg"><i style="background:#EF4A36">A</i><i style="background:#22B26A">B</i><i style="background:#2D6BEF">C</i><span>Learn English with me!</span></div>
+    <div class="cred"><div class="ed">First Edition 2027</div>
       <p><small>Author</small>Valeh Balabekov</p><p><small>Designer</small>Abdullah Ibrahim</p></div>
-    <div class="pubr"><img src="img/logo.png?v=20261137" alt=""><span>Academy of<br>Bright Future</span></div></div>`, { bare: true });
+    <div class="copy"><div class="pubr"><img src="img/logo.png?v=20261137" alt=""><span>Academy of Bright Future</span></div>
+      <p>This publication is in copyright. No reproduction of any part of the book is allowed.</p></div></div>`, { bare: true });
 
   // 2 · how to use this book
   add('howto', `<div class="pg-body"><div class="h-page"><small>Hello!</small>How to use this book</div>
@@ -900,6 +903,21 @@
     <div class="fe-bank">${['happy', 'sad', 'angry', 'surprised'].map((w) => `<span>${w}</span>`).join('')}</div>
     <div class="fe-grid">${FEEL.map(([img, w], i) => `<div class="dp-card" style="--k:${FEEL_K[i]}"><img src="${pic(img)}" alt="">${wbox(w)}</div>`).join('')}</div></div>`, { head: 'Feelings' });
 
+  // Word list (teacher, 30 Dec): every word used in each letter lesson, also the words without pictures
+  const lessonWords = (L) => {
+    const seen = new Set(), out = [];
+    const keepCap = /^(January|February|March|April|May|June|July|August|September|October|November|December|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|Baku|I)$/;
+    const push = (w) => { if (!w) return; w = w === 'orange-colour' ? 'orange' : w; if (!keepCap.test(w)) w = w.toLowerCase(); const k = w.toLowerCase(); if (!seen.has(k)) { seen.add(k); out.push(w); } };
+    push(WORDS[L][0]); (T1_DATA[L] || []).forEach((c) => push(c.w)); (T2_WORD[L] || []).forEach(push); (T4_DATA[L] || []).forEach(push);
+    return out;
+  };
+  [['A', 'F'], ['G', 'M'], ['N', 'T'], ['U', 'Z']].forEach(([a, b], k) => {
+    const ls = LET.filter((L) => L >= a && L <= b);
+    add('words' + (k + 1), `<div class="pg-body">${k ? '' : '<div class="h-page"><small>All the words in this book</small>Word list</div>'}
+      <div class="wl-list">${ls.map((L) => `<div class="wl-l" style="--k:${COL[unitOf(L)]}"><span class="wl-b">${L}${L.toLowerCase()}</span>
+        <p>${lessonWords(L).map((w) => `<span>${w}</span>`).join('')}</p></div>`).join('')}</div></div>`, { head: `Word list · ${a}–${b}` });
+  });
+
   // certificate (even left page facing IBC)
   add('cert', `<div class="abc-cert"><div class="cbox"><img src="img/logo.png?v=20261137" alt=""><small>Certificate</small><h1>Well done!</h1>
     <p>I know the English alphabet from <b style="color:#EF4A36">A</b> to <b style="color:#2D6BEF">Z</b>!</p>
@@ -912,7 +930,7 @@
     const ucls = p.unit ? ' u' + p.unit : '';
     let head = '', folio = '', thumb = '';
     if (!p.bare) {
-      head = `<header class="run-head"><span><b>The Alphabet</b></span><span>${p.head || ''}</span></header>`;
+      head = `<header class="run-head"><span class="abf"><img src="img/logo.png?v=20261137" alt=""><b>Academy of Bright Future</b></span><span>${p.head || ''}</span></header>`;
       folio = `<footer class="folio"><span class="num">${n}</span><span class="ft">${side === 'left' ? 'The Alphabet' : 'English from scratch'}</span></footer>`;
     }
     if (p.unit) thumb = `<div class="thumb"><span>${GROUPS[p.unit - 1].join('–')}</span></div>`;
@@ -943,6 +961,7 @@
     toc.push({ t: 'My family', p: first('family'), c: '#7C4DFF' });
     toc.push({ t: 'Describing words', p: first('adj'), c: '#22B26A' });
     toc.push({ t: 'Feelings', p: first('feel'), c: '#F5A300' });
+    toc.push({ t: 'Word list', p: first('words1'), c: '#2D6BEF' });
     toc.push({ t: 'Certificate', p: P.length });
     return {
       pages, cover: old.cover, toc,

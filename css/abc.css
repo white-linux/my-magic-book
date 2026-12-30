@@ -569,3 +569,23 @@
 .ep-copy .cp-h span{font:800 18px/1 var(--f-head);color:#3A4A73}
 .ep-copy p{margin:16px 0 0;font:600 15px/1.5 var(--f-body,var(--f-head));color:#3A4A73}
 .ep-copy .cp-ed{margin-top:14px;padding-top:12px;border-top:2px solid #E3E8F2;font:700 15px/1 var(--f-head);color:#64739A}
+
+/* 30 Dec: title page v2 (slogan back, credits higher, copyright at the bottom) */
+.abc-title.t2{padding:96px 64px 44px}
+.abc-title.t2 .sub{margin-top:22px}
+.abc-title.t2 .cred{margin-top:54px;align-self:center;text-align:left;margin-bottom:0}
+.abc-title .copy{margin-top:auto;width:100%;padding-top:16px;border-top:2px solid #E3E8F2;display:flex;align-items:center;gap:18px;text-align:left}
+.abc-title .copy .pubr{flex:none;align-self:center}
+.abc-title .copy .pubr img{width:54px;height:54px}
+.abc-title .copy .pubr span{font-size:13px;width:110px}
+.abc-title .copy p{margin:0;font:600 12.5px/1.45 var(--f-head);color:var(--ink2)}
+/* running head with the academy name */
+.page.abc .run-head .abf{display:inline-flex;align-items:center;gap:6px}
+.page.abc .run-head .abf img{width:16px;height:16px;border-radius:50%}
+/* word list */
+.wl-list{flex:1;display:flex;flex-direction:column;gap:12px}
+.wl-l{flex:1;display:grid;grid-template-columns:58px 1fr;gap:12px;align-items:center;background:#fff;border-radius:18px;box-shadow:0 0 0 2.5px var(--k);padding:10px 14px 10px 10px}
+.wl-b{display:grid;place-items:center;height:100%;max-height:58px;border-radius:14px;background:var(--k);color:#fff;font:700 26px/1 'Fredoka',var(--f-head)}
+.wl-l p{margin:0;display:flex;flex-wrap:wrap;gap:4px 6px}
+.wl-l p span{padding:3px 9px;border-radius:9px;background:color-mix(in srgb,var(--k) 9%,#fff);font:600 15px/1.2 var(--f-head);color:var(--ink)}
+.wl-l p span:first-child{background:var(--k);color:#fff}
