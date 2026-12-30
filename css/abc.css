@@ -550,3 +550,22 @@
 .dp-row .dp-card img{height:250px}
 .op-match{grid-template-columns:170px 1fr 150px;margin-top:4px}
 .lm-3{gap:26px}
+
+/* title page (teacher's sketch, 30 Dec) */
+.abc-title.t2{justify-content:flex-start;padding:120px 70px 60px}
+.abc-title.t2 .ttl{margin-top:0;font-size:112px}
+.abc-title .sub2{margin-top:26px;font:700 24px/1.35 'Fredoka',var(--f-head);color:var(--navy)}
+.abc-title .cred{margin-top:auto;align-self:flex-start;text-align:left;margin-bottom:56px}
+.abc-title .cred .ed{font:700 22px/1 'Fredoka',var(--f-head);color:#EF4A36;margin-bottom:18px}
+.abc-title .cred p{margin:0 0 10px;font:700 21px/1.2 'Fredoka',var(--f-head);color:var(--ink)}
+.abc-title .cred small{display:inline-block;width:112px;font:800 12px/1 var(--f-head);letter-spacing:.18em;text-transform:uppercase;color:var(--ink3)}
+.abc-title .pubr{align-self:flex-end;display:flex;align-items:center;gap:12px;text-align:left}
+.abc-title .pubr img{width:70px;height:70px;border-radius:50%;box-shadow:0 6px 18px rgba(30,42,71,.15)}
+.abc-title .pubr span{font:800 16px/1.15 var(--f-head);color:var(--navy);letter-spacing:.04em}
+/* copyright plate on the inside front cover */
+.endpaper.night-ep .ep-copy{top:150px;left:90px;right:90px;padding:26px 30px;text-align:left}
+.ep-copy .cp-h{display:flex;align-items:center;gap:12px;padding-bottom:14px;border-bottom:2px solid #E3E8F2}
+.ep-copy .cp-h img{width:48px;height:48px;border-radius:50%}
+.ep-copy .cp-h span{font:800 18px/1 var(--f-head);color:#3A4A73}
+.ep-copy p{margin:16px 0 0;font:600 15px/1.5 var(--f-body,var(--f-head));color:#3A4A73}
+.ep-copy .cp-ed{margin-top:14px;padding-top:12px;border-top:2px solid #E3E8F2;font:700 15px/1 var(--f-head);color:#64739A}

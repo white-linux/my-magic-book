@@ -369,11 +369,12 @@
   const add = (label, html, o = {}) => P.push({ label, html, ...o });
 
   // 1 · title page
-  add('title', `<div class="abc-title"><img class="lg" src="img/logo.png?v=20261137" alt=""><div class="pub">Academy of Bright Future</div>
-    <div class="ttl"><span class="the">The</span>${[...'Alphabet'].map((c, i) => `<span style="color:${RAIN[i]}">${c}</span>`).join('')}</div>
-    <div class="sub">English from scratch</div>
-    <div class="slg"><i style="background:#EF4A36">A</i><i style="background:#22B26A">B</i><i style="background:#2D6BEF">C</i><span>Learn English with me!</span></div>
-    <div class="belong"><small>This book belongs to</small><div></div></div></div>`, { bare: true });
+  add('title', `<div class="abc-title t2">   <!-- title page text from the teacher's sketch, 30 Dec -->
+    <div class="ttl">${[...'Alphabet'].map((c, i) => `<span style="color:${RAIN[i]}">${c}</span>`).join('')}</div>
+    <div class="sub2">A book for preschoolers<br>learning the English alphabet</div>
+    <div class="cred"><div class="ed">First Edition</div>
+      <p><small>Author</small>Valeh Balabekov</p><p><small>Designer</small>Abdullah Ibrahim</p></div>
+    <div class="pubr"><img src="img/logo.png?v=20261137" alt=""><span>Academy of<br>Bright Future</span></div></div>`, { bare: true });
 
   // 2 · how to use this book
   add('howto', `<div class="pg-body"><div class="h-page"><small>Hello!</small>How to use this book</div>

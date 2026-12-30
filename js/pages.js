@@ -460,7 +460,8 @@
       else if (t < 0.7) s += `<circle cx="${x}" cy="${y}" r="4" fill="${c}" opacity=".32"/>`;
       else s += `<path d="M${x} ${y - 9}Q${x} ${y} ${x + 9} ${y}Q${x} ${y} ${x} ${y + 9}Q${x} ${y} ${x - 9} ${y}Q${x} ${y} ${x} ${y - 9}Z" fill="#FFF1A8" opacity=".45"/>`;
     }
-    const plate = inside ? '' : `<img class="ep-wiz" src="img/cover-wizard.png?v=20261176" alt="">`;
+    // inside front cover: copyright notice from the teacher's sketch (30 Dec)
+    const plate = inside ? '' : `<div class="ep-plate ep-copy"><div class="cp-h"><img src="img/logo.png?v=20261137" alt=""><span>Academy of Bright Future</span></div><p>This publication is in copyright.<br>No reproduction of any part of the book is allowed.</p><div class="cp-ed">First Edition 2027</div></div><img class="ep-wiz" src="img/cover-wizard.png?v=20261176" alt="">`;
     const back = inside ? `<div class="ep-plate" style="top:300px"><div style="font:700 30px/1.1 Fredoka,var(--f-head);color:#3A4A73">Bye-bye, ABC!</div><div style="font:700 15px/1.4 Fredoka,var(--f-head);color:#64739A;margin-top:10px">See you in My Magic Book (2)!</div><img src="img/logo.png?v=20261137" style="width:56px;height:56px;border-radius:50%;margin-top:16px"></div><img class="ep-racc" src="img/cover-raccoon.png?v=20261176" alt="">` : '';
     return `<div class="endpaper night-ep">${nightSky(640, 904, inside ? 31 : 41, { extra: MOON(inside ? 90 : 556, 90, .9) })}<svg viewBox="0 0 640 904" style="z-index:1">${s}</svg>${plate}${back}</div>`;
   };
