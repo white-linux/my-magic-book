@@ -918,6 +918,39 @@
         <p>${lessonWords(L).map((w) => `<span>${w}</span>`).join('')}</p></div>`).join('')}</div></div>`, { head: `Word list · ${a}–${b}` });
   });
 
+  // Dictionary (30 Dec): every word in the book with a small picture (if there is one), Azerbaijani and Russian
+  {
+    const D = window.ABC_DICT || [], slots = [];
+    let prev = '';
+    D.forEach((r) => { const L = r[0][0].toUpperCase(); if (L !== prev) { slots.push({ div: L }); prev = L; } slots.push({ r }); });
+    const nP = Math.ceil((slots.length + 12) / 45 / 4) * 4;                 // whole sheets of 4 pages, keeps the book printable
+    const rows = Math.ceil((slots.length + 12) / nP / 3);
+    const ent = (s) => {
+      if (s.div) return `<div class="dc-div" style="--k:${COL[unitOf(s.div)]}"><b>${s.div}${s.div.toLowerCase()}</b><i></i></div>`;
+      const [en, az, ru, img] = s.r, k = COL[unitOf(en[0].toUpperCase())];
+      return `<div class="dc-e" style="--k:${k}">${img ? `<img src="${pic(img)}" alt="">` : `<span class="dc-no">${en[0]}</span>`}
+        <div><b>${en}</b><span class="az">${az}</span><span class="ru">${ru}</span></div></div>`;
+    };
+    // fill pages column by column; a letter divider never sits alone at the bottom of a column
+    const pagesS = []; let i = 0;
+    for (let pg = 0; pg < nP; pg++) {
+      const r = pg ? rows : rows - 1, part = [], want = Math.ceil((slots.length - i) / (nP - pg)) + (pg ? 0 : -3);
+      let real = 0;
+      while (part.length < r * 3 && i < slots.length && real < want) {
+        if (slots[i].div && part.length % r === r - 1) part.push({ blank: 1 }); else { part.push(slots[i++]); real++; }
+      }
+      pagesS.push(part);
+    }
+    if (i < slots.length) console.warn('dictionary: words left over', slots.length - i);
+    for (let pg = 0; pg < nP; pg++) {
+      const part = pagesS[pg].map((s) => s.blank ? null : s);
+      const a = part.find((s) => s && s.r), z = [...part].reverse().find((s) => s && s.r);
+      add('dict' + (pg + 1), `<div class="pg-body">${pg ? '' : '<div class="h-page dc-h"><small>English · Azərbaycan · Русский</small>Dictionary</div>'}
+        <div class="dc-grid" style="grid-template-rows:repeat(${pg ? rows : rows - 1},1fr)">${part.map((s) => s ? ent(s) : '<div></div>').join('')}</div></div>`,
+        { head: a ? `Dictionary · ${a.r[0][0].toUpperCase()}–${z.r[0][0].toUpperCase()}` : 'Dictionary' });
+    }
+  }
+
   // certificate (even left page facing IBC)
   add('cert', `<div class="abc-cert"><div class="cbox"><img src="img/logo.png?v=20261137" alt=""><small>Certificate</small><h1>Well done!</h1>
     <p>I know the English alphabet from <b style="color:#EF4A36">A</b> to <b style="color:#2D6BEF">Z</b>!</p>
@@ -962,6 +995,7 @@
     toc.push({ t: 'Describing words', p: first('adj'), c: '#22B26A' });
     toc.push({ t: 'Feelings', p: first('feel'), c: '#F5A300' });
     toc.push({ t: 'Word list', p: first('words1'), c: '#2D6BEF' });
+    toc.push({ t: 'Dictionary', p: first('dict1'), c: '#7C4DFF' });
     toc.push({ t: 'Certificate', p: P.length });
     return {
       pages, cover: old.cover, toc,
