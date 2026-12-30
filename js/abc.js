@@ -15,7 +15,7 @@
   const RAIN = ['#EF4A36', '#FF9F43', '#F5B700', '#22B26A', '#1FA7E0', '#2D6BEF', '#7C4DFF', '#E2408A'];
   const seedRnd = (a) => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
   const slug = (w) => w.replace(/ /g, '-');
-  const pic = (w) => `img/abc-svg/${slug(w)}.svg?v=20261284`;
+  const pic = (w) => `img/abc-svg/${slug(w)}.svg?v=20261293`;
   const ALLW = LET.flatMap((L) => WORDS[L].map((w) => ({ w, L })));
 
   // Short, concrete, kindergarten & 1st-grade words (ages 5–7) for Task 3 ("Find and circle")
@@ -911,44 +911,43 @@
     push(WORDS[L][0]); (T1_DATA[L] || []).forEach((c) => push(c.w)); (T2_WORD[L] || []).forEach(push); (T4_DATA[L] || []).forEach(push);
     return out;
   };
-  [['A', 'F'], ['G', 'M'], ['N', 'T'], ['U', 'Z']].forEach(([a, b], k) => {
-    const ls = LET.filter((L) => L >= a && L <= b);
-    add('words' + (k + 1), `<div class="pg-body">${k ? '' : '<div class="h-page"><small>All the words in this book</small>Word list</div>'}
-      <div class="wl-list">${ls.map((L) => `<div class="wl-l" style="--k:${COL[unitOf(L)]}"><span class="wl-b">${L}${L.toLowerCase()}</span>
-        <p>${lessonWords(L).map((w) => `<span>${w}</span>`).join('')}</p></div>`).join('')}</div></div>`, { head: `Word list · ${a}–${b}` });
-  });
 
-  // Dictionary (30 Dec): every word in the book with a small picture (if there is one), Azerbaijani and Russian
+  // Word list & Dictionary (30 Dec): words grouped by lesson (A–Z, then the other sections); each word = picture + EN + AZ + RU
   {
-    const D = window.ABC_DICT || [], slots = [];
-    let prev = '';
-    D.forEach((r) => { const L = r[0][0].toUpperCase(); if (L !== prev) { slots.push({ div: L }); prev = L; } slots.push({ r }); });
-    const nP = Math.ceil((slots.length + 12) / 45 / 4) * 4;                 // whole sheets of 4 pages, keeps the book printable
-    const rows = Math.ceil((slots.length + 12) / nP / 3);
-    const ent = (s) => {
-      if (s.div) return `<div class="dc-div" style="--k:${COL[unitOf(s.div)]}"><b>${s.div}${s.div.toLowerCase()}</b><i></i></div>`;
-      const [en, az, ru, img] = s.r, k = COL[unitOf(en[0].toUpperCase())];
-      return `<div class="dc-e" style="--k:${k}">${img ? `<img src="${pic(img)}" alt="">` : `<span class="dc-no">${en[0]}</span>`}
-        <div><b>${en}</b><span class="az">${az}</span><span class="ru">${ru}</span></div></div>`;
-    };
-    // fill pages column by column; a letter divider never sits alone at the bottom of a column
-    const pagesS = []; let i = 0;
-    for (let pg = 0; pg < nP; pg++) {
-      const r = pg ? rows : rows - 1, part = [], want = Math.ceil((slots.length - i) / (nP - pg)) + (pg ? 0 : -3);
-      let real = 0;
-      while (part.length < r * 3 && i < slots.length && real < want) {
-        if (slots[i].div && part.length % r === r - 1) part.push({ blank: 1 }); else { part.push(slots[i++]); real++; }
-      }
-      pagesS.push(part);
-    }
-    if (i < slots.length) console.warn('dictionary: words left over', slots.length - i);
-    for (let pg = 0; pg < nP; pg++) {
-      const part = pagesS[pg].map((s) => s.blank ? null : s);
-      const a = part.find((s) => s && s.r), z = [...part].reverse().find((s) => s && s.r);
-      add('dict' + (pg + 1), `<div class="pg-body">${pg ? '' : '<div class="h-page dc-h"><small>English · Azərbaycan · Русский</small>Dictionary</div>'}
-        <div class="dc-grid" style="grid-template-rows:repeat(${pg ? rows : rows - 1},1fr)">${part.map((s) => s ? ent(s) : '<div></div>').join('')}</div></div>`,
-        { head: a ? `Dictionary · ${a.r[0][0].toUpperCase()}–${z.r[0][0].toUpperCase()}` : 'Dictionary' });
-    }
+    const DICT = new Map((window.ABC_DICT || []).map((r) => [r[0].toLowerCase(), r]));
+    const used = new Set(), groups = [];
+    const take = (list) => { const out = []; list.forEach((w) => { const r = DICT.get(String(w).toLowerCase()); if (r && !used.has(r[0])) { used.add(r[0]); out.push(r); } }); return out; };
+    const byAbc = (a, b) => a[0].toLowerCase().localeCompare(b[0].toLowerCase());
+    LET.forEach((L) => { const ws = lessonWords(L), first = take([ws[0]]), rest = take(ws.slice(1)).sort(byAbc); groups.push({ badge: L + L.toLowerCase(), title: `Lesson ${L}`, k: COL[unitOf(L)], rows: [...first, ...rest] }); });
+    const SECT = [
+      ['Body parts', '#EF4A36', ['eye', 'ear', 'nose', 'mouth', 'lip', 'hand', 'leg', ...EYE, ...MIXW.flatMap(([, r]) => r.map((x) => x[1])), ...MATCH_R, ...HL_BANK, 'smell']],
+      ['Let’s meet', '#2D6BEF', ['hello', 'meet', 'name', 'old', 'live', 'favourite', 'hobby', 'like', 'can', 'grow up', 'bad habit', ...[...LM_L, ...LM_R, ...LM_3].flatMap((d) => d.flatMap((l) => l[2] || [])).filter(Boolean), 'America', 'England', 'Azerbaijan', 'London', 'Washington', 'Baku', 'doll', 'flower', 'toy']],
+      ['My family', '#7C4DFF', ['family', ...FAM.flatMap(([w, a]) => [w, ...a])]],
+      ['Describing words', '#22B26A', ['tall', 'short', ...OPP_L, 'thin', 'slim', 'ugly', 'rude', 'weak']],
+      ['Feelings', '#F5A300', ['happy', 'sad', 'angry', 'surprised', 'afraid']]];
+    SECT.forEach(([title, k, ws]) => { const rows = take(ws).sort(byAbc); if (rows.length) groups.push({ badge: '★', title, k, rows }); });
+    // words used only in reviews go to the lesson of their first letter
+    [...DICT.values()].filter((r) => !used.has(r[0])).forEach((r) => { const g = groups[LET.indexOf(r[0][0].toUpperCase())]; used.add(r[0]); g.rows.push(r); g.rows = [g.rows[0], ...g.rows.slice(1).sort(byAbc)]; });
+
+    // fixed-size layout so pages can be cut in JS: band 40px, card row 58px (52 + 6 gap)
+    const H1 = 690, H = 772, BAND = 44, ROW = 58, card = (r, k) => { const [en, az, ru, img] = r;
+      return `<div class="dx-c" style="--k:${k}"><span class="dx-p">${img ? `<img src="${pic(img)}" alt="">` : `<b>${en[0]}</b>`}</span>
+        <div class="dx-t"><b>${en}</b><span class="${az.length > 17 ? 'sm' : ''}">${az}</span><span class="${ru.length > 17 ? 'sm' : ''}">${ru}</span></div></div>`; };
+    const pages = [[]]; let left = H1;
+    groups.forEach((g) => {
+      const rows = []; for (let i = 0; i < g.rows.length; i += 3) rows.push(g.rows.slice(i, i + 3));
+      rows.forEach((row, ri) => {
+        const need = ROW + (ri === 0 ? BAND : 0);
+        if (need > left) { pages.push([]); left = H; }
+        const cur = pages[pages.length - 1];
+        if (ri === 0) cur.push(`<div class="dx-band" style="--k:${g.k}"><span>${g.badge}</span><b>${g.title}</b><em>${g.rows.length} words</em><i></i></div>`);
+        else if (!cur.length) cur.push(`<div class="dx-band dx-cont" style="--k:${g.k}"><span>${g.badge}</span><b>${g.title}</b><em>continued</em><i></i></div>`), left -= BAND;
+        cur.push(`<div class="dx-row">${row.map((r) => card(r, g.k)).join('')}</div>`);
+        left -= need;
+      });
+    });
+    while (pages.length % 4) pages.push(['<div class="dx-notes"><b>My new words</b>' + '<i></i>'.repeat(14) + '</div>']);   // keep whole 4-page sheets
+    pages.forEach((html, pg) => add('dict' + (pg + 1), `<div class="pg-body dx">${pg ? '' : '<div class="h-page dx-h"><small>English · Azərbaycan · Русский</small>Word list &amp; Dictionary</div>'}${html.join('')}</div>`, { head: 'Word list & Dictionary' }));
   }
 
   // certificate (even left page facing IBC)
@@ -994,8 +993,7 @@
     toc.push({ t: 'My family', p: first('family'), c: '#7C4DFF' });
     toc.push({ t: 'Describing words', p: first('adj'), c: '#22B26A' });
     toc.push({ t: 'Feelings', p: first('feel'), c: '#F5A300' });
-    toc.push({ t: 'Word list', p: first('words1'), c: '#2D6BEF' });
-    toc.push({ t: 'Dictionary', p: first('dict1'), c: '#7C4DFF' });
+    toc.push({ t: 'Word list & Dictionary', p: first('dict1'), c: '#7C4DFF' });
     toc.push({ t: 'Certificate', p: P.length });
     return {
       pages, cover: old.cover, toc,

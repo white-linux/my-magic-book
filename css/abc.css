@@ -610,3 +610,29 @@
 .dc-e{grid-template-columns:32px 1fr;gap:6px}
 .dc-e img{width:32px;height:28px}.dc-no{margin-left:2px;width:26px;height:26px}
 .dc-e .az,.dc-e .ru{white-space:nowrap;font-size:10.2px;letter-spacing:-.01em}
+
+/* Word list & Dictionary v2: cards, 3 per row, grouped by lesson */
+.pg-body.dx{gap:0}
+.dx-h{margin-bottom:10px}
+.dx-band{height:34px;margin:4px 0 6px;display:flex;align-items:center;gap:10px}
+.dx-band span{min-width:44px;height:32px;padding:0 8px;border-radius:10px;background:var(--k);color:#fff;display:grid;place-items:center;font:700 19px/1 'Fredoka',var(--f-head);box-shadow:inset 0 -3px 0 rgba(0,0,0,.15)}
+.dx-band b{font:700 17px/1 'Fredoka',var(--f-head);color:var(--k)}
+.dx-band em{font:700 11px/1 var(--f-head);font-style:normal;color:var(--ink3);letter-spacing:.06em;text-transform:uppercase}
+.dx-band i{flex:1;height:2px;border-radius:2px;background:color-mix(in srgb,var(--k) 25%,#fff)}
+.dx-row{height:52px;margin-bottom:6px;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.dx-c{display:grid;grid-template-columns:56px 1fr;gap:8px;align-items:center;background:#fff;border-radius:14px;box-shadow:0 0 0 1.5px color-mix(in srgb,var(--k) 28%,#fff),0 2px 0 color-mix(in srgb,var(--k) 18%,#fff);padding:3px 8px 3px 3px;min-width:0}
+.dx-p{width:56px;height:46px;border-radius:11px;background:color-mix(in srgb,var(--k) 8%,#fff);display:grid;place-items:center;overflow:hidden}
+.dx-p img{width:58px;height:46px;object-fit:contain}
+.dx-p b{font:700 22px/1 'Fredoka',var(--f-head);color:var(--k)}
+.dx-t{min-width:0;display:flex;flex-direction:column;gap:1px}
+.dx-t b{font:700 14.5px/1.05 'Fredoka',var(--f-head);color:var(--k);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dx-t span{font:600 10.4px/1.2 var(--f-head);color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dx-t span+span{color:var(--ink2)}
+.dx-t i{display:inline-block;width:17px;font-style:normal;font-size:7.5px;font-weight:800;letter-spacing:.04em;color:var(--ink3)}
+.dx-notes{flex:1;display:flex;flex-direction:column;gap:0;padding-top:6px}
+.dx-notes b{font:700 20px/1 'Fredoka',var(--f-head);color:var(--navy);margin-bottom:18px}
+.dx-notes i{height:46px;border-bottom:2px dashed #CBD3E3}
+
+.dx-c{grid-template-columns:48px 1fr;gap:7px;padding:3px 6px 3px 3px}
+.dx-p{width:48px;height:46px}.dx-p img{width:50px;height:44px}
+.dx-t span{font-size:10.6px}.dx-t span.sm{font-size:9px;letter-spacing:-.02em}

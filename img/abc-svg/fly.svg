@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<defs><linearGradient id="fly-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6FA0FF"/><stop offset="1" stop-color="#2D6BEF"/></linearGradient><linearGradient id="fly-wing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8CC8FF"/><stop offset="1" stop-color="#2D6BEF"/></linearGradient><linearGradient id="fly-belly" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF4D9"/><stop offset="1" stop-color="#FFE08A"/></linearGradient></defs>
+<path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#E4EDFF"/>
+
+<g opacity="1" fill="#FFFFFF"><ellipse cx="96" cy="220" rx="30.6" ry="13.5"/><circle cx="85.2" cy="212.8" r="12.6"/><circle cx="105.0" cy="209.2" r="16.2"/></g><g opacity="1" fill="#FFFFFF"><ellipse cx="330" cy="70" rx="23.799999999999997" ry="10.5"/><circle cx="321.6" cy="64.4" r="9.799999999999999"/><circle cx="337.0" cy="61.6" r="12.6"/></g><g opacity="1" fill="#FFFFFF"><ellipse cx="320" cy="236" rx="17.0" ry="7.5"/><circle cx="314.0" cy="232.0" r="7.0"/><circle cx="325.0" cy="230.0" r="9.0"/></g>
+<path d="M48 130 L 98 130" stroke="#9FB4E0" stroke-width="7" stroke-linecap="round"/>
+<path d="M34 160 L 94 160" stroke="#9FB4E0" stroke-width="7" stroke-linecap="round"/>
+<path d="M54 190 L 96 190" stroke="#9FB4E0" stroke-width="7" stroke-linecap="round"/>
+<path d="M206 150 C 200 100, 196 70, 170 44 C 214 52, 244 90, 244 144 Z" fill="#2253C4"/>
+<path d="M132 168 L 92 150 L 100 172 L 88 190 L 136 182 Z" fill="#2253C4"/>
+<ellipse cx="200" cy="168" rx="78" ry="44" fill="url(#fly-body)" transform="rotate(-10 200 168)"/>
+<path d="M150 190 C 186 214, 240 206, 262 180 C 236 190, 188 194, 150 190 Z" fill="url(#fly-belly)"/>
+<circle cx="270" cy="134" r="36" fill="url(#fly-body)"/>
+<path d="M300 128 L 336 138 L 300 150 Z" fill="#FF9F43" stroke="#FF9F43" stroke-width="5" stroke-linejoin="round"/>
+<circle cx="284" cy="124" r="9" fill="#fff"/><circle cx="287" cy="124" r="5" fill="#23304D"/><circle cx="288.5" cy="122" r="1.8" fill="#fff"/>
+<circle cx="270" cy="148" r="7" fill="#FF85B8" opacity=".5"/>
+<path d="M176 158 C 168 108, 140 70, 110 54 C 150 48, 210 76, 226 150 Z" fill="url(#fly-wing)"/>
+<path d="M196 148 C 186 116, 166 90, 140 72 M 208 148 C 202 118, 188 96, 170 78" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".5"/>
+<path d="M228 206 L 222 224 M 236 204 L 238 224" stroke="#FF9F43" stroke-width="4" stroke-linecap="round"/>
+</svg>

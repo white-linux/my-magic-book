@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<defs><linearGradient id="form-board" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C98A4B"/><stop offset="1" stop-color="#9B5F2E"/></linearGradient><linearGradient id="form-clip" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D5DAE6"/><stop offset="1" stop-color="#9AA6BF"/></linearGradient></defs>
+<path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#F1E8FF"/>
+<ellipse cx="200" cy="274" rx="100" ry="8" fill="#000" opacity="0.08"/>
+<rect x="104" y="40" width="192" height="232" rx="14" fill="url(#form-board)"/>
+<rect x="118" y="58" width="164" height="204" rx="6" fill="#fff"/>
+<rect x="166" y="28" width="68" height="28" rx="8" fill="url(#form-clip)"/><circle cx="200" cy="36" r="5" fill="#7B869E"/>
+<rect x="132" y="72" width="36" height="40" rx="4" fill="#E4EDFF"/><circle cx="150" cy="86" r="7" fill="#9FB4E0"/><path d="M138 112 C 138 98, 162 98, 162 112 Z" fill="#9FB4E0"/>
+<rect x="178" y="78" width="88" height="8" rx="4" fill="#C9D2E3"/><rect x="178" y="96" width="64" height="8" rx="4" fill="#C9D2E3"/>
+<rect x="132" y="128" width="22" height="22" rx="5" fill="#fff" stroke="#7C4DFF" stroke-width="3"/>
+<rect x="166" y="135" width="100" height="8" rx="4" fill="#C9D2E3"/>
+<path d="M136 139 L 142 146 L 158 126" stroke="#22B26A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="132" y="160" width="22" height="22" rx="5" fill="#fff" stroke="#7C4DFF" stroke-width="3"/>
+<rect x="166" y="167" width="78" height="8" rx="4" fill="#C9D2E3"/>
+<rect x="132" y="192" width="22" height="22" rx="5" fill="#fff" stroke="#7C4DFF" stroke-width="3"/>
+<rect x="166" y="199" width="100" height="8" rx="4" fill="#C9D2E3"/>
+<path d="M136 203 L 142 210 L 158 190" stroke="#22B26A" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="132" y="224" width="22" height="22" rx="5" fill="#fff" stroke="#7C4DFF" stroke-width="3"/>
+<rect x="166" y="231" width="78" height="8" rx="4" fill="#C9D2E3"/>
+<g transform="translate(316 220) rotate(-150)"><rect x="0" y="-7" width="110" height="14" rx="7" fill="#2D6BEF"/><path d="M110 -7 L 128 0 L 110 7 Z" fill="#F6D3A4"/><path d="M122 -2 L 128 0 L 122 2 Z" fill="#23304D"/><rect x="12" y="-10" width="30" height="4" rx="2" fill="#B8C2D6"/></g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<defs><radialGradient id="food-plate" cx="0.5" cy="0.4" r="0.7"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E9EDF5"/></radialGradient><linearGradient id="food-chick" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2A65A"/><stop offset="1" stop-color="#C2672B"/></linearGradient><linearGradient id="food-carrot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB45C"/><stop offset="1" stop-color="#FF7A1A"/></linearGradient></defs>
+<path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#FFF4D9"/>
+
+<ellipse cx="200" cy="164" rx="168" ry="104" fill="#000" opacity=".07" transform="translate(0 8)"/>
+<ellipse cx="200" cy="164" rx="168" ry="104" fill="url(#food-plate)"/><ellipse cx="200" cy="164" rx="128" ry="76" fill="#F6F8FC" stroke="#E3E8F1" stroke-width="3"/>
+<path d="M100 176 C 92 140, 130 116, 160 120 C 186 112, 212 132, 206 160 C 214 186, 180 202, 150 198 C 120 204, 98 196, 100 176 Z" fill="#FFFFFF" stroke="#E6E2D6" stroke-width="2"/>
+<ellipse cx="120" cy="150" rx="5" ry="2.6" fill="#EFEADB" transform="rotate(0 120 150)"/>
+<ellipse cx="136" cy="138" rx="5" ry="2.6" fill="#EFEADB" transform="rotate(37 136 138)"/>
+<ellipse cx="154" cy="132" rx="5" ry="2.6" fill="#EFEADB" transform="rotate(74 154 132)"/>
+<ellipse cx="170" cy="146" rx="5" ry="2.6" fill="#EFEADB" transform="rotate(111 170 146)"/>
+<ellipse cx="186" cy="156" rx="5" ry="2.6" fill="#EFEADB" transform="rotate(148 186 156)"/>
+<ellipse cx="128" cy="172" rx="5" ry="2.6" fill="#EFEADB" transform="rotate(5 128 172)"/>
+<ellipse cx="146" cy="162" rx="5" ry="2.6" fill="#EFEADB" transform="rotate(42 146 162)"/>
+<ellipse cx="164" cy="178" rx="5" ry="2.6" fill="#EFEADB" transform="rotate(79 164 178)"/>
+<ellipse cx="184" cy="178" rx="5" ry="2.6" fill="#EFEADB" transform="rotate(116 184 178)"/>
+<ellipse cx="112" cy="186" rx="5" ry="2.6" fill="#EFEADB" transform="rotate(153 112 186)"/>
+<ellipse cx="148" cy="188" rx="5" ry="2.6" fill="#EFEADB" transform="rotate(10 148 188)"/>
+<ellipse cx="192" cy="140" rx="5" ry="2.6" fill="#EFEADB" transform="rotate(47 192 140)"/>
+<g transform="rotate(-24 262 150)"><rect x="290" y="142" width="44" height="14" rx="7" fill="#FFF6E6"/><circle cx="336" cy="140" r="9" fill="#FFF6E6"/><circle cx="336" cy="158" r="9" fill="#FFF6E6"/>
+<path d="M206 150 C 206 116, 250 112, 274 126 C 286 134, 296 140, 300 149 C 296 158, 286 164, 274 172 C 250 188, 206 184, 206 150 Z" fill="url(#food-chick)"/>
+<path d="M222 136 C 232 126, 248 124, 258 128" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".45"/></g>
+<path d="M232 220 L 238 196" stroke="#7BBE6A" stroke-width="10" stroke-linecap="round"/>
+<circle cx="226" cy="192" r="14" fill="#22B26A"/><circle cx="246" cy="186" r="16" fill="#1A9456"/><circle cx="238" cy="200" r="12" fill="#22B26A"/><circle cx="240" cy="182" r="5" fill="#7EDB8F" opacity=".7"/>
+<circle cx="274" cy="200" r="11" fill="url(#food-carrot)"/><circle cx="274" cy="200" r="5" fill="#FFC98A"/>
+<circle cx="296" cy="190" r="11" fill="url(#food-carrot)"/><circle cx="296" cy="190" r="5" fill="#FFC98A"/>
+<circle cx="286" cy="214" r="11" fill="url(#food-carrot)"/><circle cx="286" cy="214" r="5" fill="#FFC98A"/>
+<circle cx="186" cy="214" r="11" fill="#EF4A36"/><circle cx="170" cy="224" r="9" fill="#EF4A36"/><path d="M182 204 L 190 204 M 186 200 L 186 208" stroke="#22B26A" stroke-width="3" stroke-linecap="round"/><circle cx="183" cy="210" r="3" fill="#fff" opacity=".6"/>
+<path d="M60 52 Q 60 60, 68 60 Q 60 60, 60 68 Q 60 60, 52 60 Q 60 60, 60 52 Z" fill="#FFC93C"/><path d="M342 57 Q 342 64, 349 64 Q 342 64, 342 71 Q 342 64, 335 64 Q 342 64, 342 57 Z" fill="#22B26A"/>
+</svg>

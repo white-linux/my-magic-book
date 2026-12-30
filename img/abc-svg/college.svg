@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<defs><linearGradient id="college-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E6E9F5"/></linearGradient><linearGradient id="college-glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BFE3FF"/><stop offset="1" stop-color="#5C9BF5"/></linearGradient><linearGradient id="college-tower" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9C7BFF"/><stop offset="1" stop-color="#6A3DE8"/></linearGradient><linearGradient id="college-step" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D5DAE6"/><stop offset="1" stop-color="#B4BCCD"/></linearGradient><linearGradient id="college-grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7EDB8F"/><stop offset="1" stop-color="#22B26A"/></linearGradient></defs>
+<path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#E4EDFF"/>
+
+<path d="M40 236 Q 200 222 360 236 L 354 256 Q 200 270 46 256 Z" fill="url(#college-grass)"/>
+<rect x="70" y="120" width="260" height="122" rx="8" fill="url(#college-wall)"/>
+<rect x="66" y="112" width="268" height="12" rx="6" fill="#7C4DFF"/>
+<rect x="84" y="138" width="70" height="32" rx="5" fill="url(#college-glass)"/>
+<path d="M107 138 L 107 170 M 131 138 L 131 170" stroke="#fff" stroke-width="3"/>
+<path d="M90 164 L 100 144" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<rect x="246" y="138" width="70" height="32" rx="5" fill="url(#college-glass)"/>
+<path d="M269 138 L 269 170 M 293 138 L 293 170" stroke="#fff" stroke-width="3"/>
+<path d="M252 164 L 262 144" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<rect x="84" y="184" width="70" height="32" rx="5" fill="url(#college-glass)"/>
+<path d="M107 184 L 107 216 M 131 184 L 131 216" stroke="#fff" stroke-width="3"/>
+<path d="M90 210 L 100 190" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<rect x="246" y="184" width="70" height="32" rx="5" fill="url(#college-glass)"/>
+<path d="M269 184 L 269 216 M 293 184 L 293 216" stroke="#fff" stroke-width="3"/>
+<path d="M252 210 L 262 190" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<rect x="160" y="78" width="80" height="164" rx="8" fill="url(#college-tower)"/>
+<rect x="154" y="70" width="92" height="14" rx="7" fill="#5A2FD0"/>
+<rect x="172" y="96" width="56" height="44" rx="6" fill="url(#college-glass)"/><path d="M200 96 L 200 140" stroke="#fff" stroke-width="3"/>
+<path d="M180 132 L 190 104" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<rect x="174" y="168" width="52" height="74" rx="6" fill="#fff"/><rect x="179" y="173" width="42" height="69" rx="4" fill="url(#college-glass)"/><path d="M200 173 L 200 242" stroke="#fff" stroke-width="3"/>
+<rect x="193" y="204" width="4" height="12" rx="2" fill="#FFC93C"/><rect x="203" y="204" width="4" height="12" rx="2" fill="#FFC93C"/>
+<path d="M166 160 L 234 160 L 226 168 L 174 168 Z" fill="#FFC93C"/>
+<rect x="164" y="240" width="72" height="8" rx="3" fill="url(#college-step)"/><rect x="154" y="247" width="92" height="8" rx="3" fill="url(#college-step)"/><rect x="144" y="254" width="112" height="9" rx="3" fill="url(#college-step)"/>
+<path d="M200 70 L 200 22" stroke="#7B869E" stroke-width="4" stroke-linecap="round"/><circle cx="200" cy="20" r="4" fill="#FFC93C"/>
+<path d="M202 24 Q 236 28 268 38 Q 236 46 202 54 Z" fill="#FF9F43" stroke="#FF9F43" stroke-width="4" stroke-linejoin="round"/>
+<path d="M224 31 L 226.1 36.1 L 231.6 36.5 L 227.4 40.1 L 228.7 45.5 L 224 42.6 L 219.3 45.5 L 220.6 40.1 L 216.4 36.5 L 221.9 36.1 Z" fill="#fff" stroke-linejoin="round" />
+<rect x="48" y="200" width="8" height="44" rx="3" fill="#9B5F2E"/><ellipse cx="52" cy="192" rx="22" ry="32" fill="#22B26A"/><ellipse cx="46" cy="182" rx="9" ry="16" fill="#7EDB8F" opacity=".7"/>
+<rect x="344" y="200" width="8" height="44" rx="3" fill="#9B5F2E"/><ellipse cx="348" cy="192" rx="22" ry="32" fill="#22B26A"/><ellipse cx="342" cy="182" rx="9" ry="16" fill="#7EDB8F" opacity=".7"/>
+</svg>

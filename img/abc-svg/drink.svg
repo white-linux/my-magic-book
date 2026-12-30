@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+<defs><linearGradient id="drink-glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCEEFF"/></linearGradient><linearGradient id="drink-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8CC8FF"/><stop offset="1" stop-color="#2D6BEF"/></linearGradient><clipPath id="drink-clip"><path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z"/></clipPath></defs>
+<path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#E3F0FF"/>
+
+<path clip-path="url(#drink-clip)" d="M120 300 L 126 230 Q 130 206 160 200 L 240 200 Q 270 206 274 230 L 280 300 Z" fill="#22B26A"/>
+<path d="M180 200 Q 200 218 220 200" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+<rect x="188.5" y="159.6" width="23.0" height="25.9" rx="8.6" fill="#E2A67C"/><ellipse cx="155.4" cy="133.8" rx="8.6" ry="11.5" fill="#F5C29B"/><ellipse cx="244.6" cy="133.8" rx="8.6" ry="11.5" fill="#F5C29B"/><circle cx="200" cy="128" r="46" fill="#F5C29B"/><path d="M152.6 130.9 C 148.2 76.2, 243.1 61.9, 248.9 122.2 C 228.8 102.1, 191.4 96.4, 152.6 130.9 Z" fill="#5A3520"/><path d="M174.1 132.3 Q 182.8 140.9 191.4 132.3" fill="none" stroke="#23304D" stroke-width="4.3" stroke-linecap="round"/><path d="M208.6 132.3 Q 217.2 140.9 225.9 132.3" fill="none" stroke="#23304D" stroke-width="4.3" stroke-linecap="round"/><circle cx="169.8" cy="149.6" r="7.9" fill="#FF9C8A" opacity=".6"/><circle cx="230.2" cy="149.6" r="7.9" fill="#FF9C8A" opacity=".6"/>
+<path d="M252 214 L 292 206 L 234 166" fill="none" stroke="#F5C29B" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M252 214 L 282 208" fill="none" stroke="#22B26A" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(197 162) rotate(-100)">
+<path d="M-17 0 L 17 0 L 13 54 L -13 54 Z" fill="url(#drink-glass)" opacity=".92"/>
+<path d="M-17 0 L 17 0 L 15.5 22 L -15.5 22 Z" fill="url(#drink-water)" opacity=".85"/>
+<path d="M-17 0 L 17 0 L 13 54 L -13 54 Z" fill="none" stroke="#9FC6EE" stroke-width="3" stroke-linejoin="round"/>
+<path d="M-9 28 L -8 48" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+</g>
+<rect x="214" y="144" width="26" height="32" rx="11" fill="#F5C29B"/><path d="M221 150 L 221 170 M 228 150 L 228 171 M 235 151 L 235 170" stroke="#E2A67C" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M312 66 C 321 78, 321 88, 312 88 C 303 88, 303 78, 312 66 Z" fill="#5C9BF5"/>
+<path d="M336 110.2 C 342.3 118.6, 342.3 125.6, 336 125.6 C 329.7 125.6, 329.7 118.6, 336 110.2 Z" fill="#5C9BF5"/>
+<path d="M96 78.8 C 103.2 88.4, 103.2 96.4, 96 96.4 C 88.8 96.4, 88.8 88.4, 96 78.8 Z" fill="#5C9BF5"/>
+</svg>
