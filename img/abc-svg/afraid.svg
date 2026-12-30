@@ -1,6 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
   <defs><clipPath id="afraid-clip"><path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z"/></clipPath><linearGradient id="afraid-skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBEBDD"/><stop offset="1" stop-color="#EFCDB2"/></linearGradient><linearGradient id="afraid-sh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B39DFF"/><stop offset="1" stop-color="#7C4DFF"/></linearGradient><linearGradient id="afraid-hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A4E36"/><stop offset="1" stop-color="#4B2B1A"/></linearGradient></defs>
   <path d="M48 84 C 94 24, 274 14, 344 54 C 396 86, 396 212, 348 254 C 296 296, 108 296, 54 256 C 8 220, 12 138, 48 84 Z" fill="#E4E9FB"/>
+  <g transform="translate(-58 14) scale(.9)">
   <g clip-path="url(#afraid-clip)">
     <rect x="182" y="156" width="36" height="40" rx="14" fill="#E9C2A4"/>
     <path d="M112 300 C 112 226, 142 196, 180 190 C 192 200, 208 200, 220 190 C 258 196, 288 226, 288 300 Z" fill="url(#afraid-sh)"/>
@@ -20,4 +21,13 @@
   <!-- sweat drops and shaking lines -->
   <path transform="translate(112 84) scale(1)" d="M0 -12 C 7 -2, 9 3, 9 7 C 9 13, 4 16, 0 16 C -4 16, -9 13, -9 7 C -9 3, -7 -2, 0 -12 Z" fill="#6FA0FF"/><path transform="translate(290 88) scale(1)" d="M0 -12 C 7 -2, 9 3, 9 7 C 9 13, 4 16, 0 16 C -4 16, -9 13, -9 7 C -9 3, -7 -2, 0 -12 Z" fill="#6FA0FF"/><path transform="translate(304 124) scale(0.75)" d="M0 -12 C 7 -2, 9 3, 9 7 C 9 13, 4 16, 0 16 C -4 16, -9 13, -9 7 C -9 3, -7 -2, 0 -12 Z" fill="#6FA0FF"/>
   <path d="M84 150 Q 76 160, 84 170 Q 92 180, 84 190 Q 76 200, 84 210 M316 150 Q 324 160, 316 170 Q 308 180, 316 190 Q 324 200, 316 210" fill="none" stroke="#7C4DFF" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+</g>
+  <!-- the reason he is afraid: a big spider coming down on its thread -->
+  <path d="M330 0 L 330 140" stroke="#8A97B5" stroke-width="2.5"/>
+  <path d="M372 6 L 400 6 M372 6 L 388 30 M372 6 L 396 22 M380 6 Q 386 14 392 12 M376 14 Q 384 20 390 20" stroke="#A9B4CC" stroke-width="2" fill="none"/>
+  <path d="M316 148 Q 294 132 282 142" fill="none" stroke="#2E2A3A" stroke-width="5" stroke-linecap="round"/><path d="M316 156 Q 294 140 282 164" fill="none" stroke="#2E2A3A" stroke-width="5" stroke-linecap="round"/><path d="M316 164 Q 294 148 282 182" fill="none" stroke="#2E2A3A" stroke-width="5" stroke-linecap="round"/><path d="M316 172 Q 294 156 282 198" fill="none" stroke="#2E2A3A" stroke-width="5" stroke-linecap="round"/><path d="M344 148 Q 366 132 378 142" fill="none" stroke="#2E2A3A" stroke-width="5" stroke-linecap="round"/><path d="M344 156 Q 366 140 378 164" fill="none" stroke="#2E2A3A" stroke-width="5" stroke-linecap="round"/><path d="M344 164 Q 366 148 378 182" fill="none" stroke="#2E2A3A" stroke-width="5" stroke-linecap="round"/><path d="M344 172 Q 366 156 378 198" fill="none" stroke="#2E2A3A" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="330" cy="166" rx="22" ry="26" fill="#2E2A3A"/><circle cx="330" cy="140" r="14" fill="#3B364A"/>
+  <circle cx="324" cy="138" r="5" fill="#fff"/><circle cx="336" cy="138" r="5" fill="#fff"/><circle cx="325" cy="139" r="2.4" fill="#2E2A3A"/><circle cx="337" cy="139" r="2.4" fill="#2E2A3A"/>
+  <path d="M323 147 l 3 5 M337 147 l -3 5" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M250 40 v 26 M250 78 v 2 M266 46 v 22 M266 78 v 2" stroke="#EF4A36" stroke-width="7" stroke-linecap="round"/>
 </svg>
